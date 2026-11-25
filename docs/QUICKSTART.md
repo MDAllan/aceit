@@ -24,6 +24,10 @@ Your instructor can see your name, email and progress in their class. Other stud
 
 You can also read the course as a student would: use the **Classes** tab.
 
+**Fix a mistake in the course:** open a lecture of a class you teach and switch on **Edit** in the top bar. Tap any text, question or flashcard to fix it. The fix is for your class only; the ACEIT team sees it and may fix it for everyone. **Undo my fixes** takes them back.
+
+**Class look:** on the class page, open **Class look** to pick a colour and a symbol for your class.
+
 ### Add your own content (10 minutes)
 
 Open a class, then **Class content**. You can add:

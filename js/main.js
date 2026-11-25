@@ -102,15 +102,16 @@ function adopt(l, full, fromDb, at) {
   derive(l, subject, color);
 }
 // What a class sees: the course lecture with its instructor's fixes on top (js/fixes-core.js). l._course is the course's own body; l._raw is what the
-// screens show (and what edit mode changes). While the platform admin edits, or when the class has no fixes, they are the same object, so the admin
-// always edits and saves the course itself and never a class's version of it.
+// screens show (and what edit mode changes). While the platform admin edits they are the same object, so the admin always edits and saves the course
+// itself and never a class's version of it.
 const teacherRow = (subject) => classRows().find((c) => c.course_id === subject && c.role === "teacher") || null;
 const fixRow = (subject) => classRows().find((c) => c.course_id === subject && c.role !== "manager") || null;
 const adminEditing = () => S.isAdmin() && E.editing();
 const fixesFor = (l) => { const row = adminEditing() ? null : fixRow(l.subject); return row ? S.classFixes.get(row.class_id + "|" + l.id) || [] : []; };
 const fixKey = (l) => `${adminEditing() ? "admin" : fixRow(l.subject)?.class_id || ""}|${S.extrasVersion}`;
 function derive(l, subject = l.subject, color = l.color) {
-  const fx = fixesFor(l), body = fx.length ? applyFixes(l._course, fx).body : l._course;
+  // outside admin editing the screens get their own copy, so an instructor's quick edit never changes l._course (the fixes are what differs from it)
+  const body = adminEditing() ? l._course : applyFixes(l._course, fixesFor(l)).body;
   if (l._raw && l._raw !== body) for (const k of Object.keys(l._raw)) if (!(k in body) && k !== "id" && k !== "color") delete l[k];
   Object.assign(l, body, { subject, color, _full: true }); l.games = gamesFor(body);
   l._raw = body; l._fixKey = fixKey(l);

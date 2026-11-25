@@ -54,6 +54,15 @@ Until you run it nothing changes: the Class content screens just say the upgrade
    - **Secure email change**: Providers > Email > turn it **on**. When a person changes their email, the old and the new address must both confirm it.
    - **"Email me a code" sign-in**: keep the Email provider on, and make sure the *Magic Link* and *Confirm signup* email templates (Authentication > Emails) show the 6-digit code (`{{ .Token }}`), not only the link. Do step 1 below first so these emails arrive.
 
+
+## 0d. Class look and instructors' quick fixes (once)
+
+1. Supabase > SQL Editor > New query. Paste the whole of `supabase/RUN-ME-5.sql` and press Run. Run it after step 0c (`RUN-ME-4.sql`). It must say "Success". It is safe to run again.
+2. What it adds:
+   - **Class look.** Instructors pick a colour and a symbol for their class (class page > Class look). Only colours that keep white text readable are offered, and the database refuses any other.
+   - **Quick fixes.** Inside a class they teach, instructors get the **Edit** switch and can fix the text of the course's notes, questions, flashcards and glossary terms. A fix changes that class only. You see every fix in **Platform > Teacher fixes** (and a notice on the Platform page) and choose **Fix for everyone** (saved into the course with a history, so it can be undone) or **Keep for their class only**. When you later change the same text yourself, your version wins.
+3. Until it is run, both features stay hidden behind a friendly message and nothing else changes.
+
 ## 1. Reliable emails (password resets, sign-ups, invites)
 
 Supabase's built-in sender allows only a few emails per hour, which is too few for a school.

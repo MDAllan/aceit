@@ -26,6 +26,7 @@ Preview the staff screens with sample data (no login, no database), on localhost
 - Existing project (before schools existed): run `supabase/RUN-ME-2.sql` once. It is safe to run again. Until it is run the app keeps using the older per-course model.
 - `supabase/patch6.sql` (schools) and `supabase/patch7.sql` (what instructors add, with picture storage) are the sources of `RUN-ME-2.sql`, `RUN-ME-3.sql` and of the end of `schema.sql`; `python tools/build_sql.py` keeps the copies in step. Run `RUN-ME-2.sql` and then `RUN-ME-3.sql` on an existing project.
 - `supabase/patch8.sql` (acceptance of the Terms, account deletion with a 22 day wait and a daily job, the customer service inbox, admin instructor tools, admin lecture editing with history) is the source of `RUN-ME-4.sql` and of the end of `schema.sql` too. Run `RUN-ME-4.sql` after `RUN-ME-2.sql` and `RUN-ME-3.sql`; see `docs/SCHOOL-SETUP.md` step 0c.
+- `supabase/patch9.sql` (class look, instructors' quick fixes for their own class) is the source of `RUN-ME-5.sql` and of the end of `schema.sql`. Run `RUN-ME-5.sql` after `RUN-ME-4.sql`; see `docs/SCHOOL-SETUP.md` step 0d.
 
 ## Checks
 - `python tools/build_stills.py`: after adding an animated picture, makes its still copy (shown to phones set to reduce motion). `npm run check` fails if one is missing.
