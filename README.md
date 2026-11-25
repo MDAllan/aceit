@@ -32,7 +32,8 @@ Preview the staff screens with sample data (no login, no database), on localhost
 - `npm run check`: content checks (JSON, ids, answers, images, manifest, student-safe text), SQL copies in step, database calls match the database, logic tests, content tests (the rules for what instructors add), the glossary rule, the Terms and Privacy Policy (required clauses, versions, no contact details), the badges (config, pictures, every threshold) and the numbers behind them, and the admin edit-mode rules.
 - `node tools/test_sql.mjs` (and `MODE=upgrade node tools/test_sql.mjs`): 490+ database security tests on a throwaway Postgres. Install it first: `npm i --no-save embedded-postgres pg`.
 - `node tools/test_sql_scale.mjs`: how fast the dashboards answer with 6,000 students in 200 classes (all under half a second).
-- `node tools/vendor.mjs`: rebuilds the self-hosted Supabase client and fonts (developer only).
+- `node tools/vendor.mjs`: rebuilds the self-hosted Supabase client, fonts and Mozilla pdf.js (developer only). pdf.js (`js/vendor/pdfjs/`, Apache 2.0) reads slide PDFs for "Make a lecture from slides"; it is loaded only on that instructor page, never by students, and is not kept for offline use. See `js/vendor/README.md`.
+- `node tools/test_slides.mjs`: how a slide PDF's text becomes notes (titles, points, footers, page numbers, limits), including a run of the shipped pdf.js on a small generated PDF.
 - `node tools/browser/run.mjs`: every browser test (needs Chrome and `python -m http.server 8765`): staff screens, real code paths, two-step login, accessibility scans of about 100 screens in light and dark, the phone checks at 375 px (`phone-shots.mjs` also saves a picture of every student screen to your temp folder), account flows, and admin edit mode.
 - CI runs all of these on every push (`.github/workflows/check.yml`).
 

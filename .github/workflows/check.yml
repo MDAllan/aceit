@@ -35,6 +35,8 @@ jobs:
         run: node tools/test_editmode.mjs
       - name: Instructors' class fixes (apply, skip when the course changed) and the class look (colours readable, lists match the database)
         run: node tools/test_fixes.mjs && node tools/test_class_look.mjs
+      - name: Lecture from slides (reading a slide PDF's text into notes, with the self-hosted pdf.js)
+        run: node tools/test_slides.mjs
   database:
     runs-on: ubuntu-latest
     steps:
