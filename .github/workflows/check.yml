@@ -33,6 +33,8 @@ jobs:
         run: node tools/test_stats.mjs
       - name: Admin edit mode rules (what an admin may save, change history)
         run: node tools/test_editmode.mjs
+      - name: Lecture from slides (reading a slide PDF's text into notes, with the self-hosted pdf.js)
+        run: node tools/test_slides.mjs
   database:
     runs-on: ubuntu-latest
     steps:

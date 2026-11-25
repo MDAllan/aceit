@@ -42,6 +42,7 @@ export async function viewContent(c, cls, rest, manage) {
   if (page === "lecture") return lecturePage(ctx, a);
   if (page === "edit") return editor(ctx, a, b, d);
   if (page === "bulk") return bulkPage(ctx, a, b);
+  if (page === "pdf") return import("./slidesimport.js").then((m) => m.pdfPage(ctx)).catch((e) => fail(v, e)); // loaded only here: it brings the PDF reader
   return overview(ctx);
 }
 
@@ -60,7 +61,8 @@ function overview(ctx) {
   const lecs = mine(items, "lecture");
   v.append(h(".card", { style: "margin-top:12px" }, h("h3", "Your lectures"), h(".src", { style: "margin:0 0 6px" }, "Whole lectures of your own, with notes, flashcards and questions. They appear in the class's list, marked as added by you."),
     lecs.length ? h(".stack", lecs.map((it) => lectureRow(ctx, it, lecs))) : h(".src", "No lectures of your own yet."),
-    h("div", { style: "margin-top:10px" }, h("button.btn.sm", { onclick: () => pageOf(cls, "edit/lecture/new") }, ic("plus", 16), "New lecture"))));
+    h(".row", { style: "margin-top:10px" }, h("button.btn.sm", { onclick: () => pageOf(cls, "edit/lecture/new") }, ic("plus", 16), "New lecture"),
+      h("button.btn.alt.sm", { onclick: () => pageOf(cls, "pdf") }, ic("list", 16), "Make a lecture from slides (PDF)"))));
   // additions to the course's lectures
   const base = c.X.LECS.filter((l) => l.subject === cls.course_id && !l.custom);
   const count = (id) => items.filter((i) => i.lecture_ref === id).length;

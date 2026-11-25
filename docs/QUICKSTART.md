@@ -36,7 +36,8 @@ How it works:
 2. Press **Publish** when an item is ready. If your school asks a manager to approve first, the button says **Submit for approval** and the item goes live once it is approved.
 3. **Paste many** lets you copy questions from a Word document (a star after the right option, or a line like `Answer: b`) or flashcards from a spreadsheet (two columns).
 4. Add a picture to a question or a note: choose a file, then describe it for students who cannot see it. Pictures are resized for you and stored privately for your class.
-5. Starting a new term? **Copy for a new term** on the class page, or **Copy from another class** under Class content, brings your lectures, notes, flashcards and questions along as drafts.
+5. **Make a lecture from slides (PDF)** (under Your lectures): choose a PDF of your slides (up to 60 MB and 120 slides; in PowerPoint, Keynote or Google Slides use Save as or Download > PDF). Each slide becomes a note with the slide's picture, its title and its text as points. Untick the slides you do not want, press **Create draft lecture**, then check the text, add questions with **Paste many** and press **Publish**. Nothing is published by itself. Only upload slides you have the right to use.
+6. Starting a new term? **Copy for a new term** on the class page, or **Copy from another class** under Class content, brings your lectures, notes, flashcards and questions along as drafts.
 
 Your words are shown to students exactly as you write them. Put two stars on each side of a word to highlight it. Only add pictures you have the right to use.
 

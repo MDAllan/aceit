@@ -1,7 +1,7 @@
 // Builds the third-party code and fonts that ACEIT serves itself, so the page never loads anything from another website
 // (which lets the Content-Security-Policy in index.html forbid it, and means a compromised CDN cannot touch student data).
 //   node tools/vendor.mjs
-// Needs network access and npm. Output: js/vendor/supabase.js, fonts/*.woff2, css/fonts.css (all committed).
+// Needs network access and npm. Output: js/vendor/supabase.js, js/vendor/pdfjs/*, fonts/*.woff2, css/fonts.css (all committed).
 import { execSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, readFileSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -9,7 +9,7 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const PIN = { "@supabase/supabase-js": "2.45.4", esbuild: "0.25.0", "@fontsource-variable/lexend": "5.3.0", "@fontsource-variable/nunito": "5.3.0", "@fontsource/atkinson-hyperlegible": "5.3.0" };
+const PIN = { "@supabase/supabase-js": "2.45.4", esbuild: "0.25.0", "@fontsource-variable/lexend": "5.3.0", "@fontsource-variable/nunito": "5.3.0", "@fontsource/atkinson-hyperlegible": "5.3.0", "pdfjs-dist": "4.10.38" };
 const work = mkdtempSync(path.join(tmpdir(), "aceit-vendor-"));
 writeFileSync(path.join(work, "package.json"), JSON.stringify({ name: "vendor", private: true }));
 execSync(`npm i --no-audit --no-fund ${Object.entries(PIN).map(([k, v]) => `${k}@${v}`).join(" ")}`, { cwd: work, stdio: "inherit" });
@@ -20,7 +20,12 @@ writeFileSync(path.join(work, "entry.js"), 'export { createClient } from "@supab
 mkdirSync(path.join(ROOT, "js", "vendor"), { recursive: true });
 await esbuild.build({ entryPoints: [path.join(work, "entry.js")], bundle: true, format: "esm", minify: true, target: "es2020", outfile: path.join(ROOT, "js", "vendor", "supabase.js"), legalComments: "none", banner: { js: `/* @supabase/supabase-js ${PIN["@supabase/supabase-js"]} (MIT), bundled with esbuild by tools/vendor.mjs */` } });
 
-// 2. fonts (SIL Open Font License 1.1)
+// 2. Mozilla pdf.js (Apache 2.0) for "Make a lecture from slides": the two built files as published, loaded only on that instructor page
+mkdirSync(path.join(ROOT, "js", "vendor", "pdfjs"), { recursive: true });
+for (const f of ["pdf.min.mjs", "pdf.worker.min.mjs"]) copyFileSync(path.join(work, "node_modules", "pdfjs-dist", "build", f), path.join(ROOT, "js", "vendor", "pdfjs", f));
+copyFileSync(path.join(work, "node_modules", "pdfjs-dist", "LICENSE"), path.join(ROOT, "js", "vendor", "pdfjs", "LICENSE"));
+
+// 3. fonts (SIL Open Font License 1.1)
 mkdirSync(path.join(ROOT, "fonts"), { recursive: true });
 const nm = (p) => path.join(work, "node_modules", p);
 const files = [
@@ -39,6 +44,6 @@ writeFileSync(path.join(ROOT, "css", "fonts.css"), [
   face('"Atkinson Hyperlegible"', "atkinson-400.woff2", "400", LATIN), face('"Atkinson Hyperlegible"', "atkinson-700.woff2", "700", LATIN), "",
 ].join("\n"));
 writeFileSync(path.join(ROOT, "fonts", "LICENSE.txt"), "Lexend, Nunito and Atkinson Hyperlegible are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).\nCopyright belongs to their authors: Lexend (The Lexend Project Authors), Nunito (The Nunito Project Authors), Atkinson Hyperlegible (Braille Institute of America, Inc.).\nThe files are copied unmodified from the npm packages @fontsource-variable/lexend, @fontsource-variable/nunito and @fontsource/atkinson-hyperlegible.\n");
-writeFileSync(path.join(ROOT, "js", "vendor", "README.md"), `# Vendored code\n\n\`supabase.js\` is @supabase/supabase-js ${PIN["@supabase/supabase-js"]} (MIT licence) bundled into one file with esbuild ${PIN.esbuild}.\nRebuild it with \`node tools/vendor.mjs\` (needs npm and network). Review the diff of this file when you update the pinned version in that script.\n`);
+writeFileSync(path.join(ROOT, "js", "vendor", "README.md"), `# Vendored code\n\n\`supabase.js\` is @supabase/supabase-js ${PIN["@supabase/supabase-js"]} (MIT licence) bundled into one file with esbuild ${PIN.esbuild}.\nRebuild it with \`node tools/vendor.mjs\` (needs npm and network). Review the diff of this file when you update the pinned version in that script.\n\n\`pdfjs/pdf.min.mjs\` and \`pdfjs/pdf.worker.min.mjs\` are Mozilla pdf.js (pdfjs-dist ${PIN["pdfjs-dist"]}, Apache License 2.0, see \`pdfjs/LICENSE\`), copied unchanged from the package's \`build\` folder by the same script.\nThey are loaded only by the instructor page "Make a lecture from slides (PDF)" (js/slidesimport.js), never by students, and are not in the service worker's list of files kept for offline use.\n`);
 const kb = (p) => (statSync(path.join(ROOT, p)).size / 1024).toFixed(0) + " KB";
 console.log("js/vendor/supabase.js", kb("js/vendor/supabase.js"), "| fonts:", files.map(([, to]) => to + " " + kb("fonts/" + to)).join(", "));
