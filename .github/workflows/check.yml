@@ -33,6 +33,8 @@ jobs:
         run: node tools/test_stats.mjs
       - name: Admin edit mode rules (what an admin may save, change history)
         run: node tools/test_editmode.mjs
+      - name: Instructors' class fixes (apply, skip when the course changed) and the class look (colours readable, lists match the database)
+        run: node tools/test_fixes.mjs && node tools/test_class_look.mjs
   database:
     runs-on: ubuntu-latest
     steps:

@@ -8,6 +8,8 @@ import { mfaCard } from "./mfa.js";
 import { contentCard, viewContent, reviewTab } from "./author.js";
 import { itemId } from "./classcontent.js";
 import { shareSurveyBox, feedbackSummary } from "./survey.js";
+import { LOOK_COLOURS, LOOK_SYMBOLS } from "./classlook.js";
+import { describeFix } from "./fixes-core.js";
 
 /* ---------- small helpers ---------- */
 import { ago, when, quiet, plural, site, initials, nameOf, meter, csvCell, copy, field, panel, busy, go, tile, empty, warn, crumb, loading, fail } from "./wsui.js";
@@ -22,7 +24,7 @@ const managesSchool = (sid) => S.isAdmin() || managedSchools().some((m) => m.sch
 
 function tabsFor() {
   const t = [];
-  if (S.isAdmin()) t.push({ k: "schools", label: "Schools", icon: "school" }, { k: "teaching", label: "My classes", icon: "users" }, { k: "admins", label: "Admins", icon: "shieldcheck" }, { k: "people", label: "People", icon: "users" }, { k: "content", label: "Content", icon: "layers" }, { k: "settings", label: "Settings", icon: "gear" }, { k: "feedback", label: "Feedback", icon: "heart" }, { k: "activity", label: "Activity", icon: "history" });
+  if (S.isAdmin()) t.push({ k: "schools", label: "Schools", icon: "school" }, { k: "teaching", label: "My classes", icon: "users" }, { k: "admins", label: "Admins", icon: "shieldcheck" }, { k: "people", label: "People", icon: "users" }, { k: "content", label: "Content", icon: "layers" }, { k: "settings", label: "Settings", icon: "gear" }, { k: "feedback", label: "Feedback", icon: "heart" }, { k: "fixes", label: "Teacher fixes", icon: "pencil" }, { k: "activity", label: "Activity", icon: "history" });
   else {
     const ms = managedSchools();
     ms.forEach((m) => t.push({ k: "school/" + m.school_id, label: ms.length > 1 ? m.school_name : "My school", icon: "school" }));
@@ -53,6 +55,7 @@ export async function viewWorkspace(v, X, parts) {
   if (page === "content" && S.isAdmin()) { head("Course content", "What students and instructors can read."); v.append(tabBar("content")); return pageContent(c); }
   if (page === "settings" && S.isAdmin()) { head("Settings", "Sign-up safety and allowed emails."); v.append(tabBar("settings")); return pageSettings(c); }
   if (page === "feedback" && S.isAdmin()) { head("Student feedback", "Survey answers and reviews from every class."); v.append(tabBar("feedback")); return pageFeedback(c); }
+  if (page === "fixes" && S.isAdmin()) { head("Teacher fixes", "Mistakes instructors fixed in the course lectures for their own class. Make a fix for everyone, or keep it for that class only."); v.append(tabBar("fixes")); return pageFixes(c); }
   if (page === "activity" && S.isAdmin()) { head("Activity", "Recent changes and problems."); v.append(tabBar("activity")); return pageActivity(c); }
   return v.append(empty("That page doesn't exist."));
 }
@@ -62,7 +65,9 @@ async function pageSchools(c) {
   const { v } = c, done = loading(v), r = await A.mySchools(); done();
   if (r.error) return fail(v, r.error);
   const list = r.data, sum = (k) => list.reduce((t, s) => t + (s[k] || 0), 0);
-  v.append(h(".tiles", tile("Schools", list.length), tile("Classes", sum("classes")), tile("Instructors", sum("teachers")), tile("Students", sum("students")), tile("Active this week", sum("active7"))), newSchoolPanel(c),
+  const note = h("div"); // a notice when instructors fixed something the admin has not looked at yet
+  S.adminClassFixes("new").then((x) => { const n = (x.data || []).length; if (n) note.append(warn(h("b", `Instructors fixed mistakes in ${n} lecture${n === 1 ? "" : "s"} for their class.`), h(".row", { style: "margin-top:6px" }, h(".src", { style: "margin:0;flex:1" }, "Fix it for everyone, or keep it for that class only."), h("button.btn.sm", { onclick: () => go("fixes") }, ic("pencil", 16), "Review")))); });
+  v.append(note, h(".tiles", tile("Schools", list.length), tile("Classes", sum("classes")), tile("Instructors", sum("teachers")), tile("Students", sum("students")), tile("Active this week", sum("active7"))), newSchoolPanel(c),
     list.length ? h(".stack", { style: "margin-top:12px" }, list.map((s) => schoolCard(c, s))) : empty("No schools yet. Create the first one above."));
 }
 function schoolCard(c, s) {
@@ -252,7 +257,27 @@ async function pageClass(c, kid, sub = []) {
   v.append(c.tabBar(S.isAdmin() ? "schools" : manage ? "school/" + cls.school_id : "teaching"), crumb(manage ? cls.school_name : "My classes", backTo),
     h(".hero", h("h1", cls.name, cls.archived ? h("span.pill.mute", { style: "margin-left:10px;vertical-align:middle" }, "Archived") : ""), h("p", [c.courseName(cls.course_id), cls.term, cls.school_name].filter(Boolean).join(" · "))),
     h(".tiles", tile("Students", cls.students, cls.max_students ? `of ${cls.max_students} seats` : ""), tile("Active this week", cls.active7), tile("Average progress", cls.avg_pct + "%"), tile("Average mastery", cls.avg_mastery + "%")),
-    codeCard(c, cls, manage), examCard(c, cls), contentCard(c, cls), rosterCard(c, cls, rows, col), insightsCard(c, cls, rows, added), manage ? teachersCard(c, cls) : "", feedbackCard(cls));
+    codeCard(c, cls, manage), examCard(c, cls), lookCard(c, cls), contentCard(c, cls), rosterCard(c, cls, rows, col), insightsCard(c, cls, rows, added), manage ? teachersCard(c, cls) : "", feedbackCard(cls));
+}
+
+// the class look: a colour and a symbol for the class (students see them on Home and inside the class). Every colour keeps white text readable.
+const COURSE_LOOK = { erth209: ["#2F9E94", "globe"], astr207: ["#6F66D6", "telescope"], biol305: ["#C8627A", "heart"] };
+function lookCard(c, cls) {
+  const cur = S.classLooks.get(cls.class_id) || {}, [courseCol, courseSym] = COURSE_LOOK[cls.course_id] || ["#324586", "notes"];
+  let colour = cur.colour || "", symbol = cur.symbol || "";
+  const preview = h("div"), cols = h(".row", { role: "radiogroup", "aria-label": "Class colour", style: "gap:8px;flex-wrap:wrap" }), syms = h(".row", { role: "radiogroup", "aria-label": "Class symbol", style: "gap:6px;flex-wrap:wrap" });
+  const swatch = (hex, name) => h("button", { type: "button", role: "radio", "aria-checked": String(colour === hex), "aria-label": name, title: name, onclick: () => { colour = hex; draw(); },
+    style: `width:40px;height:40px;border-radius:50%;cursor:pointer;background:${hex || courseCol};border:3px solid ${colour === hex ? "var(--ink)" : "transparent"};color:#fff;font-weight:700;font-size:18px` }, colour === hex ? "\u2713" : "");
+  const symBtn = (id, name) => h("button.chip" + (symbol === id ? ".on" : ""), { type: "button", role: "radio", "aria-checked": String(symbol === id), "aria-label": name, title: name, onclick: () => { symbol = id; draw(); } }, ic(id || courseSym, 18), id ? "" : "Course");
+  const draw = () => {
+    cols.replaceChildren(swatch("", "The course colour"), ...LOOK_COLOURS.map(([hex, name]) => swatch(hex, name)));
+    syms.replaceChildren(symBtn("", "The course symbol"), ...LOOK_SYMBOLS.map(([id, name]) => symBtn(id, name)));
+    preview.replaceChildren(h(".row", { style: "flex-wrap:nowrap;margin-top:10px" }, h(".symtile", { style: `width:52px;height:52px;--tc:${colour || courseCol}` }, ic(symbol || courseSym, 26)), h("div", h("b", cls.name), h(".src", { style: "margin:0" }, "How students see your class on Home"))));
+  };
+  const save = h("button.btn.sm", { style: "margin-top:10px", onclick: () => busy(save, async () => { const r = await S.setClassLook(cls.class_id, colour, symbol); if (r.error) { toast(/Could not find the function|does not exist/i.test(r.error.message) ? "Ask the site owner to run supabase/RUN-ME-5.sql first." : r.error.message); return; } toast("Class look saved"); c.X.route(); }) }, ic("check", 16), "Save look");
+  draw();
+  return h("details.card.panel", { style: "margin-top:12px" }, h("summary", "Class look"), h("div", { style: "margin-top:8px" },
+    h(".src", { style: "margin:0 0 6px" }, "Pick a colour and a symbol for this class. Every colour keeps text readable."), h("label", "Colour"), cols, h("label", { style: "margin-top:10px" }, "Symbol"), syms, preview, save));
 }
 
 function codeCard(c, cls, manage) {
@@ -435,6 +460,33 @@ async function pageFeedback(c) {
   const { v } = c, done = loading(v), list = S.DEMO ? await A.feedbackFor("demo") : await S.feedbackList(); done();
   v.append(h(".card", h("h3", "Survey link"), shareSurveyBox(null)), h(".card", { style: "margin-top:12px" }, h("h3", "Answers"), feedbackSummary(list, { showClass: true })));
 }
+/* ---------- platform admin: instructors' fixes for their own class ---------- */
+async function pageFixes(c) {
+  const { v, X } = c, done = loading(v), r = await S.adminClassFixes(null); done();
+  if (r.error) return fail(v, /Could not find the function|does not exist/i.test(r.error.message) ? { message: "Run supabase/RUN-ME-5.sql in Supabase first: it adds class looks and instructors' fixes." } : r.error);
+  const list = r.data || [];
+  if (!list.length) return v.append(empty("No instructor has fixed anything yet. When one does, it shows here and on the Platform page."));
+  const STATE = { new: ["New", "amber"], kept: ["Kept for that class", "mute"], adopted: ["Fixed for everyone", "ok"] };
+  for (const row of list) {
+    try { await X.ensureCourse(row.course_id); } catch {}
+    const l = X.LECS.find((x) => x.id === row.lecture_id), course = l?._course;
+    const changes = (row.fixes || []).map((f) => describeFix(course, f));
+    const everyone = h("button.btn.sm", { onclick: () => busy(everyone, async () => {
+      if (!confirm(`Make ${changes.length === 1 ? "this fix" : "these " + changes.length + " fixes"} for every class? It is saved in the lecture's Change history, so it can be undone.`)) return;
+      const res = await X.adoptFixes(row.lecture_id, row.fixes, `Instructor fix from ${row.class_name}`);
+      if (res.error) { toast(res.error); return; }
+      const x = await S.adminSetFixReview(row.id, "adopted"); if (x.error) toast(x.error.message); else toast(res.applied ? "Fixed for everyone" : "The course already says this. Marked as done."); X.route();
+    }) }, ic("check", 16), "Fix for everyone");
+    const keepBtn = h("button.btn.alt.sm", { onclick: () => busy(keepBtn, async () => { const x = await S.adminSetFixReview(row.id, "kept"); if (x.error) { toast(x.error.message); return; } toast("Kept for that class only"); X.route(); }) }, "Keep for their class only");
+    v.append(h(".card", { style: "margin-top:12px" },
+      h(".row", { style: "justify-content:space-between" }, h("b", l ? l.title : row.lecture_id), h("span.pill." + STATE[row.review][1], STATE[row.review][0])),
+      h(".src", { style: "margin:2px 0 8px" }, `${row.class_name} · ${row.school_name} · ${row.author_name || "An instructor"} · ${when(row.updated_at)}`),
+      h("ol", { style: "margin:0;padding-left:20px" }, changes.map((d) => h("li", { style: "margin:6px 0" }, h("b", d.where), h(".src", { style: "margin:2px 0 0" }, "Course: ", h("span", { style: "text-decoration:line-through" }, clipText(d.before))), h("div", "Their class: ", clipText(d.after))))),
+      row.review === "adopted" ? "" : h(".row", { style: "margin-top:10px;gap:6px" }, everyone, row.review === "new" ? keepBtn : "")));
+  }
+}
+const clipText = (t) => (t.length > 400 ? t.slice(0, 399) + "\u2026" : t);
+
 async function pageActivity(c) {
   const { v } = c, done = loading(v), [rows, errs] = await Promise.all([A.auditLines(null), A.errorLines()]); done();
   v.append(h(".card", h("h3", "Recent changes"), rows.length ? h("div", rows.map((r) => h(".logrow", h("span.src", { style: "margin:0" }, when(r.at)), h("span", `${r.action}${r.target ? ": " + r.target : ""}${r.detail ? " (" + r.detail + ")" : ""}`)))) : h(".src", "Nothing yet.")),

@@ -7,19 +7,24 @@ import * as S from "./store.js";
 import { h, md, ic, toast, openModal, pic } from "./ui.js";
 import * as C from "./editmode-core.js";
 import { inGlossary, termOf, glossaryFor } from "./glossaryrules.js";
+import { diffBody } from "./fixes-core.js";
 
 /* ---------- who may, and what the page gives us ---------- */
 // main.js registers: route() draws the screen again, rebuild(l) refills the lecture's lists from its body, adopt(l, body) replaces the body,
-// gotoPage(l, i) selects a topic of the notes
-const host = { route: async () => {}, rebuild: () => {}, adopt: () => {}, gotoPage: () => {} };
+// gotoPage(l, i) selects a topic of the notes, fixClass(l) the class an instructor's fixes to this lecture are for (or null),
+// fixesSaved(l) tells the page the fixes it shows are the saved ones
+const host = { route: async () => {}, rebuild: () => {}, adopt: () => {}, gotoPage: () => {}, fixClass: () => null, fixesSaved: () => {} };
 export const setHost = (o) => Object.assign(host, o);
 
 // the stylesheet of edit mode is loaded the first time it is needed, so nobody else ever downloads it
 let cssAdded = false;
 function ensureCss() { if (cssAdded) return; cssAdded = true; if (!document.querySelector('link[href$="edit.css"]')) document.head.append(h("link", { rel: "stylesheet", href: "css/edit.css" })); }
-export const editing = () => { const on = S.isAdmin() && !S.pref("student") && S.pref("edit"); if (on) ensureCss(); return on; };
+// Two kinds of editing: the platform admin changes the course for everyone (with a history); an instructor fixes mistakes in the text of a course
+// lecture for their own class only (quick edit: no adding, deleting, moving or pictures; their fixes go to the admin as a notice).
+export const full = () => S.isAdmin();
+export const editing = () => { const on = (S.isAdmin() || S.isTeacher()) && !S.pref("student") && S.pref("edit"); if (on) ensureCss(); return on; };
 // a course lecture loaded from its body (not an instructor's own lecture, which is edited in the Workspace)
-export const canEdit = (l) => editing() && !!l && !l.custom && !!l._raw && Array.isArray(l._raw.sections);
+export const canEdit = (l) => editing() && !!l && !l.custom && !!l._raw && Array.isArray(l._raw.sections) && (full() || !!host.fixClass(l));
 export const rerender = async () => { const y = window.scrollY; await host.route(); window.scrollTo(0, y); };
 
 /* ---------- small building blocks ---------- */
@@ -67,6 +72,7 @@ let queue = Promise.resolve();
 // Saves the lecture's whole body. Saves run one after the other so two quick edits never race, and each one sends the body as it was when
 // the edit was made. If it fails the change stays on the screen and a "Not saved" note with a retry button shows on the toolbar.
 export function saveLecture(l, summary) {
+  if (!full()) return saveFixes(l);
   const check = C.checkBody(l._raw);
   if (!check.ok) { l._failed = check.why; toast(check.why); paintBars(); return Promise.resolve({ ok: false, error: check.why }); }
   const snap = JSON.stringify(l._raw);
@@ -86,6 +92,35 @@ export function saveLecture(l, summary) {
   const p = queue.then(run, run);
   queue = p.then(() => {}, () => {});
   return p;
+}
+
+// An instructor's save: what differs from the course lecture (l._course) becomes the class's list of fixes, saved for that class only.
+function saveFixes(l, fx = null) {
+  const cls = host.fixClass(l);
+  if (!cls) { toast("You can only fix lectures of a class you teach."); return Promise.resolve({ ok: false }); }
+  const list = fx || diffBody(l._course, l._raw);
+  l._pending = (l._pending || 0) + 1; paintBars();
+  const run = async () => {
+    let r; try { r = await S.saveClassFixes(cls.class_id, l.id, l.subject, list); } catch (e) { r = { error: e }; }
+    l._pending = Math.max(0, (l._pending || 1) - 1);
+    if (r.error) {
+      const m = r.error?.message || String(r.error);
+      l._failed = /PGRST202|Could not find the function|does not exist/i.test(m) ? "The database upgrade for class fixes is not installed yet. Ask the site owner to run supabase/RUN-ME-5.sql." : friendly(r.error);
+      toast("Not saved. " + l._failed); paintBars(); return { ok: false, error: l._failed };
+    }
+    l._failed = ""; host.fixesSaved(l);
+    toast(list.length ? `Saved for ${cls.name} only. The site owner gets a note about it.` : "Your class sees the course's own text again."); paintBars();
+    return { ok: true };
+  };
+  const p = queue.then(run, run);
+  queue = p.then(() => {}, () => {});
+  return p;
+}
+// takes back every fix an instructor made to this lecture
+export async function clearFixes(l) {
+  if (!confirm("Take back all your fixes to this lecture? Your class will see the course's own text again.")) return;
+  const r = await saveFixes(l, []);
+  if (r.ok) { host.adopt(l, l._course, l._fromDb); rerender(); }
 }
 
 /* ---------- inline text editing ---------- */
@@ -259,9 +294,9 @@ function bulletList(l, read, ensure, base, again) {
       if ((await confirmDelete("point", { detail: C.clip(C.plain(txt), 140) })) !== "delete") return;
       const i = arr.indexOf(txt); if (i < 0) return; arr.splice(i, 1); again(); saveLecture(l, C.summaryFor("delete-bullet", `${base}: ${txt}`));
     };
-    ul.append(h("li", t, h(".ed-tools", iconBtn(`Move up: ${lab}`, "up2", k === 0, move(-1)), iconBtn(`Move down: ${lab}`, "down2", k === arr.length - 1, move(1)), iconBtn(`Delete: ${lab}`, "trash", false, del))));
+    ul.append(h("li", t, full() ? h(".ed-tools", iconBtn(`Move up: ${lab}`, "up2", k === 0, move(-1)), iconBtn(`Move down: ${lab}`, "down2", k === arr.length - 1, move(1)), iconBtn(`Delete: ${lab}`, "trash", false, del)) : ""));
   });
-  return h("div.ed-points", arr.length ? ul : "", textBtn("Add a point", "plus", () => pointSheet(l, ensure, base, again), ".ed-add"));
+  return h("div.ed-points", arr.length ? ul : "", full() ? textBtn("Add a point", "plus", () => pointSheet(l, ensure, base, again), ".ed-add") : "");
 }
 
 /* ---------- picture steps and topics ---------- */
@@ -320,14 +355,14 @@ export function forPage(l, sec, again) {
       editableText(t, { l, label: `${name} box of ${secLabel()}`, name: "This text", get: () => x.text, set: (v) => { x.text = v; }, required: true, max: C.LIMITS.box, summary: (v) => C.summaryFor("edit-box", `${secLabel()}: ${v}`) });
       return t;
     },
-    // tapping a picture (instead of enlarging it): replace it, change its description or remove it
-    pic(st, redraw) {
+    // tapping a picture (instead of enlarging it): replace it, change its description or remove it (the platform admin only: an instructor's tap enlarges it)
+    pic: !full() ? null : (st, redraw) => {
       pictureDialog(l, { current: st.img, title: "Picture",
         onApply: (img, replaced) => { st.img = img; redraw(); saveLecture(l, C.summaryFor(replaced ? "replace-picture" : "edit-alt", `${secLabel()}: ${img.alt}`)); },
         onRemove: () => { delete st.img; redraw(); saveLecture(l, C.summaryFor("remove-picture", secLabel())); } });
     },
     // a step with no picture: a button to add one
-    addPic(st, redraw) {
+    addPic: !full() ? null : (st, redraw) => {
       return h(".ed-addpic", textBtn("Add a picture to this step", "image", () => pictureDialog(l, { current: null, title: "Add a picture",
         onApply: (img) => { st.img = img; redraw(); saveLecture(l, C.summaryFor("add-picture", `${secLabel()}: ${img.alt}`)); } })));
     },
@@ -335,7 +370,7 @@ export function forPage(l, sec, again) {
       const tt = h("span", renderText(st.title, "Add a step title")), n = (sec.steps || []).indexOf(st) + 1, where = n ? `${secLabel()}, step ${n}` : secLabel();
       editableText(tt, { l, label: `step title of ${where}`, name: "The step title", get: () => st.title || "", set: (v) => { st.title = v; }, max: C.LIMITS.title,
         container: () => tt.closest("h3") || tt, summary: (v) => C.summaryFor("edit-text", `${where} title: ${v}`) });
-      const del = n ? textBtn("Delete this step", "trash", async () => {
+      const del = n && full() ? textBtn("Delete this step", "trash", async () => {
         if ((await confirmDelete("step", { detail: C.clip(C.plain(st.title || where), 120) })) !== "delete") return;
         const i = sec.steps.indexOf(st); if (i < 0) return; sec.steps.splice(i, 1);
         saveLecture(l, C.summaryFor("delete-step", where)); rerender();
@@ -344,6 +379,7 @@ export function forPage(l, sec, again) {
     },
     // add a topic, delete this topic (never the last one)
     pageTools() {
+      if (!full()) return "";
       const can = C.canDeleteSection(l._raw), hint = can.ok ? "" : h("p.ed-hint", can.why);
       const del = textBtn("Delete this topic", "trash", async () => {
         const c = C.canDeleteSection(l._raw); if (!c.ok) { toast(c.why); return; }
@@ -360,7 +396,7 @@ export function forPage(l, sec, again) {
 
 /* ---------- questions ---------- */
 export function questionEditor(l, q, o = {}) {
-  if (!canEdit(l)) return;
+  if (!canEdit(l) || (!q && !full())) return;
   const isNew = !q, sectionIds = l._raw.sections.map((s) => s.id);
   const qText = h("textarea", { rows: "4", maxlength: String(C.LIMITS.question[1] + 200), autofocus: "" }); qText.value = q?.q || "";
   const fq = fieldBox("Question", qText, { hint: "Put two stars on each side of a word to highlight it." });
@@ -386,11 +422,11 @@ export function questionEditor(l, q, o = {}) {
   const topic = h("select"); topic.append(h("option", { value: "" }, "No topic"), ...l._raw.sections.map((s, k) => h("option", { value: s.id }, `${k + 1}. ${C.clip(C.plain(s.title), 60)}`)));
   topic.value = q?.topic && sectionIds.includes(q.topic) ? q.topic : "";
   const ft = fieldBox("Topic (optional)", topic, { hint: "Which topic of the lecture the question is about." });
-  const ctl = pictureControl(l, q?.img, { removable: true, label: "Picture (optional)" });
+  const ctl = full() ? pictureControl(l, q?.img, { removable: true, label: "Picture (optional)" }) : { node: "", validate: () => true, commit: async () => ({ img: q?.img || null }), dispose() {} }; // an instructor keeps the picture as it is
   const err = h("p.ed-msg", { role: "alert" }), save = h("button.btn.ed-btn", { type: "button" }, ic("check", 16), isNew ? "Add question" : "Save question");
   const m = openSheet(isNew ? "Add a question" : "Edit question", fq.node,
     h(".ed-field", h("label", { id: gid }, "Answer options"), h("p.ed-hint", "Choose the correct answer with the round button. Use 2 to 6 options."), group, gerr, addOpt),
-    fw.node, ft.node, ctl.node, err, actions(textBtn("Cancel", "", () => m.close()), save), sheetOpts({ onClose: ctl.dispose }));
+    fw.node, full() ? ft.node : "", ctl.node, err, actions(textBtn("Cancel", "", () => m.close()), save), sheetOpts({ onClose: ctl.dispose }));
   save.onclick = () => busy(save, async () => {
     err.textContent = "";
     const rows = opts.map((t, i) => ({ t, i })).filter((r) => r.t.trim()), kept = rows.map((r) => r.t), ans = rows.findIndex((r) => r.i === correct);
@@ -419,7 +455,7 @@ export function questionEditor(l, q, o = {}) {
   });
 }
 export async function deleteQuestion(l, q, after) {
-  if (!canEdit(l)) return;
+  if (!canEdit(l) || !full()) return;
   if ((await confirmDelete("question", { detail: C.clip(C.plain(String(q.q).split("\n")[0]), 160) })) !== "delete") return;
   const i = l._raw.quiz.indexOf(q); if (i < 0) return;
   l._raw.quiz.splice(i, 1); host.rebuild(l);
@@ -432,17 +468,17 @@ export function questionPanel(l) {
   const list = h("ol.ed-list", qs.map((q, k) => {
     const first = C.clip(C.plain(String(q.q).split("\n")[0]), 150);
     return h("li.ed-item", h(".ed-item-t", h("b", `${k + 1}. `), first, q.topic && secTitle(q.topic) ? h("span.pill.mute.ed-topic", secTitle(q.topic)) : ""),
-      h(".ed-item-b", qBtn(`Edit question ${k + 1}: ${first}`, "Edit", "edit", () => questionEditor(l, q)), qBtn(`Delete question ${k + 1}: ${first}`, "Delete", "trash", () => deleteQuestion(l, q))));
+      h(".ed-item-b", qBtn(`Edit question ${k + 1}: ${first}`, "Edit", "edit", () => questionEditor(l, q)), full() ? qBtn(`Delete question ${k + 1}: ${first}`, "Delete", "trash", () => deleteQuestion(l, q)) : ""));
   }));
   return h("details.panel.card.ed-panel", { open: "" }, h("summary", `Edit questions (${qs.length})`),
-    h("div", qs.length ? list : h("p.ed-hint", "This lecture has no questions of its own yet."), h(".ed-actions.start", textBtn("Add question", "plus", () => questionEditor(l, null)))));
+    h("div", qs.length ? list : h("p.ed-hint", "This lecture has no questions of its own yet."), full() ? h(".ed-actions.start", textBtn("Add question", "plus", () => questionEditor(l, null))) : h("p.ed-hint", "To add questions for your class, use Class content in your Teaching tab.")));
 }
 const qBtn = (aria, label, icon, onclick) => h("button.btn.alt.ed-btn", { type: "button", "aria-label": aria, onclick }, ic(icon, 16), label);
 
 /* ---------- flashcards and the glossary ---------- */
 // the form for a flashcard (card = null adds one). A card that was in the glossary and whose front is no longer a term stays a flashcard.
 export function cardEditor(l, card, o = {}) {
-  if (!canEdit(l)) return;
+  if (!canEdit(l) || (!card && !full())) return;
   const isNew = !card, wasListed = !!card && inGlossary(card);
   const front = h("textarea", { rows: "2", maxlength: String(C.LIMITS.front + 100), autofocus: "" }); front.value = card?.front || "";
   const ff = fieldBox("Front (the term or question)", front);
@@ -476,7 +512,7 @@ export function cardEditor(l, card, o = {}) {
   });
 }
 export async function deleteCard(l, card, after, o = {}) {
-  if (!canEdit(l)) return;
+  if (!canEdit(l) || !full()) return;
   const c = await confirmDelete(o.glossary ? "term" : "flashcard", { detail: C.clip(C.plain(card.front), 140), alt: o.glossary ? "Remove from glossary only" : "",
     title: o.glossary ? `Delete the term "${C.clip(C.plain(termOf(card)), 50)}"?` : "" });
   if (!c) return;
@@ -489,13 +525,13 @@ export async function deleteCard(l, card, after, o = {}) {
 export function cardTools(l, card, redraw) {
   if (!canEdit(l) || !l._raw.cards.includes(card)) return "";
   const what = C.clip(C.plain(card.front), 60);
-  return h(".ed-cardtools", qBtn(`Edit card: ${what}`, "Edit card", "edit", () => cardEditor(l, card, { after: redraw })), qBtn(`Delete card: ${what}`, "Delete card", "trash", () => deleteCard(l, card)));
+  return h(".ed-cardtools", qBtn(`Edit card: ${what}`, "Edit card", "edit", () => cardEditor(l, card, { after: redraw })), full() ? qBtn(`Delete card: ${what}`, "Delete card", "trash", () => deleteCard(l, card)) : "");
 }
 
 // a glossary term: the term (checked live with the glossary rule; Save stays off while it fails) and its meaning
 export function termEditor(lectures, entry, o = {}) {
   const pool = lectures.filter(canEdit);
-  if (!pool.length) return;
+  if (!pool.length || (!entry && !full())) return;
   const isNew = !entry, existing = glossaryFor(lectures).map((e) => e.term).filter((t) => !entry || t.toLowerCase() !== entry.term.toLowerCase());
   const term = h("input", { maxlength: "120", autofocus: "", autocomplete: "off" }); term.value = entry?.term || "";
   const ft = fieldBox("Term", term, { hint: "A word, a piece of vocabulary or a name (up to 4 words). Not a question or a sentence." });
@@ -538,13 +574,13 @@ export function termEditor(lectures, entry, o = {}) {
 }
 // the "Add term" button at the top of the glossary (nothing unless editing)
 export function termAddButton(lectures, after) {
-  if (!editing() || !lectures.some(canEdit)) return "";
+  if (!editing() || !full() || !lectures.some(canEdit)) return "";
   return h(".ed-glossbar", textBtn("Add term", "plus", () => termEditor(lectures, null, { after })));
 }
 // Edit / Delete inside an open glossary entry
 export function glossaryTools(lectures, entry, after) {
   if (!canEdit(entry.lec) || !entry.lec._raw.cards.includes(entry.card)) return "";
-  return h(".ed-cardtools", qBtn(`Edit term: ${entry.term}`, "Edit term", "edit", () => termEditor(lectures, entry, { after })), qBtn(`Delete term: ${entry.term}`, "Delete term", "trash", () => deleteCard(entry.lec, entry.card, after, { glossary: true })));
+  return h(".ed-cardtools", qBtn(`Edit term: ${entry.term}`, "Edit term", "edit", () => termEditor(lectures, entry, { after })), full() ? qBtn(`Delete term: ${entry.term}`, "Delete term", "trash", () => deleteCard(entry.lec, entry.card, after, { glossary: true })) : "");
 }
 
 /* ---------- history ---------- */
@@ -582,6 +618,17 @@ export function toolbar(l, tab, ctx = {}) {
   const status = h("span.ed-status", { role: "status" }), retry = h("button.btn.alt.ed-btn", { type: "button", hidden: true, onclick: () => saveLecture(l, "Saved earlier changes") }, ic("refresh", 16), "Try saving again");
   const secNow = () => { const s = ctx.section?.(); return s && l._raw.sections.includes(s) ? s : null; };
   const adds = [];
+  if (!full()) { // an instructor's quick edit: fix the text for their class
+    const cls = host.fixClass(l), n = (S.classFixes.get(cls.class_id + "|" + l.id) || []).length;
+    const node = h(".ed-bar", { role: "region", "aria-label": "Editing tools" },
+      h(".ed-bar-top", h("b.ed-title", ic("pencil", 16), "Fixing mistakes"), h("button.btn.ed-btn", { type: "button", onclick: () => { S.setPref("edit", false); rerender(); } }, ic("check", 16), "Done")),
+      h("p.ed-hint", `Tap any text, question or flashcard to fix it. Fixes are saved at once and only ${cls.name} sees them. The site owner gets a note and may fix it for everyone.`),
+      status, retry, n ? h(".ed-actions.start", textBtn(`Undo my ${n} fix${n === 1 ? "" : "es"} to this lecture`, "history", () => clearFixes(l))) : "");
+    retry.onclick = () => saveLecture(l);
+    const paint = () => { status.textContent = l._failed ? "Not saved: " + l._failed : l._pending ? "Saving..." : ""; status.className = "ed-status" + (l._failed ? " bad" : ""); retry.hidden = !l._failed; };
+    bars.add({ node, paint }); paint();
+    return node;
+  }
   if (tab === "notes") {
     adds.push(textBtn("Add point", "plus", () => { const s = secNow(); if (!s) { toast("Open one of the lecture's own topics first."); return; } pointSheet(l, () => (s.bullets ||= []), C.plain(s.title), rerender); }));
     adds.push(textBtn("Add picture", "image", () => { const s = secNow(); if (!s) { toast("Open one of the lecture's own topics first."); return; } stepSheet(l, s); }));

@@ -22,6 +22,8 @@ import { geologyVisual } from "./geology-visuals.js";
 import { prepareOptions } from "./quiz-options.js";
 import { balancedQuestionSample } from "./practice-questions.js";
 import { viewSurvey } from "./survey.js";
+import { applyFixes } from "./fixes-core.js";
+import { lookForCourse } from "./classlook.js";
 
 // This page is not meant to be shown inside another site's frame (clickjacking): break out, or stay blank.
 if (window.top !== window.self) { document.documentElement.style.display = "none"; try { window.top.location.href = window.self.location.href; } catch {} }
@@ -69,6 +71,12 @@ function applyExtras(l) {
 }
 const classRows = () => (S.DEMO ? Demo.classRows() : S.classes);
 const wantDrafts = () => S.isStaff() && !S.pref("student"); // instructors see their own unpublished items too, marked as drafts
+// the class look: a class whose instructor picked a colour or a symbol shows it instead of the course's own (js/classlook.js)
+let looksVersion = -1;
+function applyLooks() {
+  if (looksVersion === S.extrasVersion) return; looksVersion = S.extrasVersion;
+  for (const sj of SUBJECTS) { const look = lookForCourse(sj.id, classRows(), S.classLooks); sj.color = look?.colour || CLASS_COLORS[sj.id] || "#324586"; if (look?.symbol) sj.sym = look.symbol; else delete sj.sym; }
+}
 function buildLecs() {
   builtVersion = S.itemsVersion; builtDrafts = wantDrafts();
   EXTRA = buildExtras(S.classItems, classRows(), { showDrafts: builtDrafts, today: new Date().toISOString().slice(0, 10) });
@@ -90,8 +98,22 @@ function adopt(l, full, fromDb, at) {
   full.learningObjectives ||= inheritedObjectives;
   full.sections ||= []; full.cards ||= []; full.quiz ||= [];
   const text = JSON.stringify(full);
-  Object.assign(l, full, { subject, color, _full: true }); l.games = gamesFor(full);
-  l._raw = full; l._fromDb = fromDb; l._stamp = at || null; l._at = Date.now(); l._snap = text; l._orig ||= text;
+  l._course = full; l._fromDb = fromDb; l._stamp = at || null; l._at = Date.now(); l._snap = text; l._orig ||= text;
+  derive(l, subject, color);
+}
+// What a class sees: the course lecture with its instructor's fixes on top (js/fixes-core.js). l._course is the course's own body; l._raw is what the
+// screens show (and what edit mode changes). While the platform admin edits, or when the class has no fixes, they are the same object, so the admin
+// always edits and saves the course itself and never a class's version of it.
+const teacherRow = (subject) => classRows().find((c) => c.course_id === subject && c.role === "teacher") || null;
+const fixRow = (subject) => classRows().find((c) => c.course_id === subject && c.role !== "manager") || null;
+const adminEditing = () => S.isAdmin() && E.editing();
+const fixesFor = (l) => { const row = adminEditing() ? null : fixRow(l.subject); return row ? S.classFixes.get(row.class_id + "|" + l.id) || [] : []; };
+const fixKey = (l) => `${adminEditing() ? "admin" : fixRow(l.subject)?.class_id || ""}|${S.extrasVersion}`;
+function derive(l, subject = l.subject, color = l.color) {
+  const fx = fixesFor(l), body = fx.length ? applyFixes(l._course, fx).body : l._course;
+  if (l._raw && l._raw !== body) for (const k of Object.keys(l._raw)) if (!(k in body) && k !== "id" && k !== "color") delete l[k];
+  Object.assign(l, body, { subject, color, _full: true }); l.games = gamesFor(body);
+  l._raw = body; l._fixKey = fixKey(l);
   rebuildLecture(l);
 }
 const rebuildLecture = (l) => { l._base = { sections: l._raw.sections, cards: l._raw.cards, quiz: l._raw.quiz }; applyExtras(l); };
@@ -99,6 +121,7 @@ const rebuildLecture = (l) => { l._base = { sections: l._raw.sections, cards: l.
 const STALE_MS = 120000;
 const stale = (l) => !!l._raw && !S.DEMO && navigator.onLine !== false && !l._pending && !l._failed && Date.now() - (l._at || 0) > STALE_MS;
 async function loadFull(l) {
+  if (l._full && l._course && l._fixKey !== fixKey(l) && !l._pending) derive(l); // the class's fixes changed, or admin edit mode was switched
   if (l._full && !stale(l)) return;
   inflight[l.id] ||= (async () => {
     if (l._full) { // shown before: only a newer copy from the database counts; offline or on an error the lecture stays as it is
@@ -126,6 +149,17 @@ async function loadFull(l) {
   })();
   try { await inflight[l.id]; } finally { delete inflight[l.id]; }
 }
+// the platform admin makes an instructor's fixes part of the course for everyone (saved like any admin edit, with a history that can be undone)
+async function adoptFixes(lid, fixes, summary) {
+  const l = LECS.find((x) => x.id === lid && !x.custom); if (!l) return { error: "That lecture was not found." };
+  try { await loadFull(l); } catch { return { error: "The lecture could not be loaded." }; }
+  const r = applyFixes(l._course, fixes);
+  if (!r.applied) return { applied: 0 };
+  const s = await S.saveLecture(l.id, l.subject, r.body, l._fromDb || !l._orig ? null : JSON.parse(l._orig), summary);
+  if (s.error) return { error: s.error.message };
+  adopt(l, r.body, true, null);
+  return { applied: r.applied };
+}
 const ensureCourse = (cid) => Promise.all([...LECS.filter((l) => l.subject === cid).map(loadFull), loadExams(cid)]);
 async function loadExams(sjId) {
   const sj = SUBJECTS.find((x) => x.id === sjId);
@@ -148,7 +182,8 @@ async function boot() {
   SUBJECTS = subs; MAN = man;
   BADGE_CFG = await loadBadgeConfig();
   SUBJECTS.forEach((sj) => (sj.color = CLASS_COLORS[sj.id] || "#324586"));
-  E.setHost({ route, rebuild: rebuildLecture, adopt: (l, body) => adopt(l, body, true), gotoPage: (l, i) => { pageIdx[l.id] = i; } });
+  E.setHost({ route, rebuild: rebuildLecture, adopt: (l, body, fromDb = true) => adopt(l, body, fromDb), gotoPage: (l, i) => { pageIdx[l.id] = i; },
+    fixClass: (l) => (S.isAdmin() ? null : teacherRow(l.subject)), fixesSaved: (l) => { l._fixKey = fixKey(l); } });
   if (S.DEMO) { S.setDemoContent(() => Demo.items(), (p) => Demo.media(p)); await S.loadClassItems(); }
   buildLecs();
   baselineBadges();
@@ -236,6 +271,7 @@ async function route() {
   const claimed = S.takeInvitesClaimed(); if (claimed) toast("Your invite was accepted. Your Workspace tab is ready.");
   if (S.takeDeletionCancelled()) toast("Welcome back. Your account deletion was cancelled and your account is restored.", 5000);
   if (builtVersion !== S.itemsVersion || builtDrafts !== wantDrafts()) buildLecs(); // classes or their content changed since the lists were built
+  applyLooks();
   baselineBadges(); // a person who just signed up or logged in has no saved badge baseline yet (it returns at once when there is one)
   // Home is the only place to pick a class: these screens show the class opened from Home and nothing else
   if (["cards", "practice", "progress", "glossary", "search"].includes(parts[0]) && !clsOf()) { toast(myClasses().length ? "Pick a class on Home first." : "Join a class first."); location.hash = "#/"; return; }
@@ -263,7 +299,7 @@ function shell(parts, query) {
     h("header.top", h(".in",
       h("button.brand", { "aria-label": "ACEIT home", onclick: () => (location.hash = "#/") }, logo(22)),
       h("span.grow"),
-      admin && !S.pref("student") ? h("button.chip.editpill" + (S.pref("edit") ? ".on" : ""), { "aria-pressed": String(S.pref("edit")), onclick: () => { S.setPref("edit", !S.pref("edit")); route(); } }, ic("pencil", 14), "Edit") : "",
+      (admin || (cc && teacherRow(cc.id))) && !S.pref("student") ? h("button.chip.editpill" + (S.pref("edit") ? ".on" : ""), { "aria-pressed": String(S.pref("edit")), title: admin ? "Edit the course for everyone" : "Fix mistakes for your class", onclick: () => { S.setPref("edit", !S.pref("edit")); route(); } }, ic("pencil", 14), "Edit") : "", // instructors: quick edit inside a class they teach
       h("button.chip.wide-only", { "aria-label": "Search your class", onclick: () => (location.hash = "#/search") }, ic("zoom", 16)),
       h("button.lvl", { "aria-label": `Lv ${x.lvl}, open your profile`, onclick: () => (location.hash = "#/profile") }, "Lv " + x.lvl),
       h("button.me", { onclick: () => (location.hash = "#/profile") }, first ? h("span.nm", first) : "", h("span.avatar", { style: avatarStyle(), "aria-hidden": "true" }, avatarNode(18)), h("span.sr", first ? ", your profile" : "Your profile"),
@@ -291,7 +327,7 @@ function shell(parts, query) {
   if (page === "cards") return viewAllCards(v, parts[1]);
   if (page === "practice") return viewPractice(v);
   if (page === "progress") return viewProgress(v);
-  if (page === "work" && staff) return viewWorkspace(v, { LECS, SUBJECTS, EXAMS, route, ensureCourse, refreshExtras: () => S.loadClassItems() }, parts);
+  if (page === "work" && staff) return viewWorkspace(v, { LECS, SUBJECTS, EXAMS, route, ensureCourse, refreshExtras: () => S.loadClassItems(), adoptFixes }, parts);
   if (page === "admin" && staff) return adminView(v, { LECS, SUBJECTS, route }); // legacy
   viewHome(v);
 }
@@ -696,7 +732,7 @@ function stepper(sec, X, lectureId) {
     const figure = figures[figureIndex];
     const im = figure?.img;
     const fig = im ? h(".fig",
-      h("button.figbtn", { "aria-label": X ? "Edit picture" : "Enlarge picture", onclick: () => (X ? X.pic(st, draw) : lightbox(im)) }, pic({ ...im, alt: im.alt || figure.title || sec.title }, { loading: "lazy" }), h("span.zoom", ic(X ? "pencil" : "zoom", 14), X ? "Edit" : "Enlarge"))) : X ? X.addPic(st, draw) : "";
+      h("button.figbtn", { "aria-label": X?.pic ? "Edit picture" : "Enlarge picture", onclick: () => (X?.pic ? X.pic(st, draw) : lightbox(im)) }, pic({ ...im, alt: im.alt || figure.title || sec.title }, { loading: "lazy" }), h("span.zoom", ic(X?.pic ? "pencil" : "zoom", 14), X?.pic ? "Edit" : "Enlarge"))) : X?.addPic ? X.addPic(st, draw) : "";
     // one step control row in the same place for every step (never laid over a picture, where it hid labels)
     const stepNav = n > 1 ? h(".stepnav",
       h("button.chip", { "aria-label": "Previous step", onclick: () => go(-1) }, ic("left", 16), "Back"),

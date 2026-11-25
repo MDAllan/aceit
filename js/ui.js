@@ -139,7 +139,7 @@ export const SYM = {
   deformation: "mountain", streams: "wave", groundwater: "layers", resources: "gem",
   biol305: "heart", biobasics: "person", cellgrowth: "cell", nervous: "brain", digestive: "spiral", respiratory: "wind", cardio: "heart", endocrine: "bolt", immune: "shieldcheck", urinary: "spiral", atmospheres: "wave", atmhistory: "fire", moons: "orbit", solarlife: "cell", jovian: "orbit", smallbodies: "orbit", kuiper: "orbit",
 };
-export const symOf = (x) => SYM[x.id] || "notes";
+export const symOf = (x) => x.sym || SYM[x.id] || "notes"; // x.sym: the symbol an instructor picked for their class
 export function symTile(x, size = 52) {
   return h(".symtile", { style: `width:${size}px;height:${size}px`, "aria-hidden": "true" }, ic(symOf(x), Math.round(size * 0.52)));
 }

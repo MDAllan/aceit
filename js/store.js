@@ -175,7 +175,38 @@ export async function loadClassItems() {
   if (!sb || !session || model !== "v2" || !ids.length || mfaGate) { classItems = []; return; }
   const r = await sb.from("class_items").select("id,class_id,kind,lecture_ref,position,status,body,author_name,created_at,updated_at").in("class_id", ids);
   classItems = r.error ? [] : r.data || []; // an error means the database upgrade for this feature is not installed yet: nothing was added
+  await loadClassExtras();
 }
+/* ---------- the class look and instructors' fixes of the person's classes (supabase/patch9.sql) ---------- */
+export let classLooks = new Map(), classFixes = new Map(), extrasVersion = 0; // looks: class_id -> { colour, symbol }; fixes: "class_id|lecture_id" -> [fix]
+const demoLooks = new Map(), demoFixes = new Map();
+export async function loadClassExtras() {
+  extrasVersion++;
+  if (DEMO) { classLooks = new Map(demoLooks); classFixes = new Map(demoFixes); return; }
+  const ids = [...new Set(classes.map((c) => c.class_id))];
+  if (!sb || !session || model !== "v2" || !ids.length || mfaGate) { classLooks = new Map(); classFixes = new Map(); return; }
+  const [l, f] = await Promise.all([
+    sb.from("class_looks").select("class_id,colour,symbol").in("class_id", ids),
+    sb.from("class_fixes").select("class_id,lecture_id,fixes").in("class_id", ids),
+  ]);
+  // an error means RUN-ME-5.sql is not installed yet: every class keeps the course's own look and text
+  classLooks = new Map((l.error ? [] : l.data || []).map((x) => [x.class_id, { colour: x.colour, symbol: x.symbol }]));
+  classFixes = new Map((f.error ? [] : f.data || []).map((x) => [x.class_id + "|" + x.lecture_id, x.fixes || []]));
+}
+export async function setClassLook(kid, colour, symbol) {
+  if (DEMO) { if (colour || symbol) demoLooks.set(kid, { colour: colour || null, symbol: symbol || null }); else demoLooks.delete(kid); await loadClassExtras(); return { error: null }; }
+  const r = await sb.rpc("set_class_look", { kid, col: colour || "", sym: symbol || "" });
+  if (!r.error) await loadClassExtras();
+  return r;
+}
+export async function saveClassFixes(kid, lid, cid, fx) {
+  if (DEMO) { if (fx.length) demoFixes.set(kid + "|" + lid, fx); else demoFixes.delete(kid + "|" + lid); classFixes = new Map(demoFixes); extrasVersion++; return { error: null }; }
+  const r = await sb.rpc("save_class_fixes", { kid, lid, cid, fx });
+  if (!r.error) { if (fx.length) classFixes.set(kid + "|" + lid, fx); else classFixes.delete(kid + "|" + lid); extrasVersion++; }
+  return r;
+}
+export const adminClassFixes = (st = null) => (DEMO ? Promise.resolve({ data: [], error: null }) : sb.rpc("admin_class_fixes", { st }));
+export const adminSetFixReview = (fid, st) => (DEMO ? Promise.resolve({ error: null }) : sb.rpc("admin_set_fix_review", { fid, st }));
 // the picture file of an item, from the class's private storage, as an address the page can show (cached for the session)
 const mediaCache = new Map();
 // a picture is a plain file inside a class's folder, named the way the app names them (the database refuses anything else); the storage library

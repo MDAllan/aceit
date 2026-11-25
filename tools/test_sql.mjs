@@ -2,7 +2,7 @@
 // with simulated people: platform admins, school managers, instructors and students of two different schools.
 //   npm i --no-save embedded-postgres pg
 //   node tools/test_sql.mjs                 fresh install of supabase/schema.sql
-//   MODE=upgrade node tools/test_sql.mjs    the owner's real path: first schema + patch 1 + RUN-ME.sql, legacy data, then RUN-ME-2.sql, RUN-ME-3.sql and RUN-ME-4.sql
+//   MODE=upgrade node tools/test_sql.mjs    the owner's real path: first schema + patch 1 + RUN-ME.sql, legacy data, then RUN-ME-2.sql, RUN-ME-3.sql, RUN-ME-4.sql and RUN-ME-5.sql
 import EmbeddedPostgres from "embedded-postgres";
 import pg from "pg";
 import { readFileSync, rmSync } from "node:fs";
@@ -90,6 +90,7 @@ if (process.env.MODE === "upgrade") {
   try { await q(read("RUN-ME-2.sql")); ok(true, "RUN-ME-2.sql upgrades it"); } catch (e) { console.log("RUNME2 ERROR:", e.message); await finish(1); }
   try { await q(read("RUN-ME-3.sql")); ok(true, "RUN-ME-3.sql adds instructor content on top"); } catch (e) { console.log("RUNME3 ERROR:", e.message); await finish(1); }
   try { await q(read("RUN-ME-4.sql")); ok(true, "RUN-ME-4.sql adds terms, account deletion, questions and admin content tools on top"); } catch (e) { console.log("RUNME4 ERROR:", e.message); await finish(1); }
+  try { await q(read("RUN-ME-5.sql")); ok(true, "RUN-ME-5.sql adds the class look and instructors' class fixes on top"); } catch (e) { console.log("RUNME5 ERROR:", e.message); await finish(1); }
   const cls = Object.fromEntries((await q(`select c.course_id, c.code, c.exam_name, c.exam_date::text d, (select count(*) from public.enrollments e where e.class_id=c.id)::int en, (select count(*) from public.class_teachers t where t.class_id=c.id)::int te from public.classes c`)).rows.map((r) => [r.course_id, r]));
   ok(cls.astr207?.code === "cry@18" && cls.erth209?.code === "madi@77", "the two existing classes keep their codes: " + JSON.stringify(cls));
   ok(cls.astr207?.exam_name === "Midterm" && cls.astr207?.d === "2026-11-02", "the exam date is carried over: " + JSON.stringify(cls.astr207));
@@ -100,7 +101,7 @@ if (process.env.MODE === "upgrade") {
 }
 // (no blanket grants here: the privileges are exactly what the patches leave, as in the real project)
 // the patches must be safe to run again
-for (const f of ["patch5.sql", "patch6.sql", "RUN-ME-2.sql", "patch7.sql", "RUN-ME-3.sql", "patch8.sql", "RUN-ME-4.sql"]) { try { await q(read(f)); ok(true, f + " reruns cleanly"); } catch (e) { ok(false, f + " rerun: " + e.message); } }
+for (const f of ["patch5.sql", "patch6.sql", "RUN-ME-2.sql", "patch7.sql", "RUN-ME-3.sql", "patch8.sql", "RUN-ME-4.sql", "patch9.sql", "RUN-ME-5.sql"]) { try { await q(read(f)); ok(true, f + " reruns cleanly"); } catch (e) { ok(false, f + " rerun: " + e.message); } }
 
 // ---- people ----
 const adminEmail = (await q(`select value from public.app_secrets where key='admin_email'`)).rows[0].value;
@@ -1118,6 +1119,47 @@ ok(await fails(() => keep(ADMIN, (x) => x(`select public.delete_my_account()`)),
     ok((await q(`select public, file_size_limit from storage.buckets where id='course-media'`)).rows.every((r) => r.public === false && Number(r.file_size_limit) === 2097152) && (await q(`select count(*)::int n from pg_policies where schemaname='storage' and policyname like 'course media %'`)).rows[0].n === 4, "...the course picture bucket is still private with its 4 rules");
     ok((await nAcc(TU)) >= 2 && (await mk("after-rerun@alpha.ca", "Aft")) && (await q(`select count(*)::int n from pg_trigger where tgname in ('on_auth_user_email_changed', 'scrub_support_on_user_delete', 'on_auth_user_created')`)).rows[0].n === 3, "...nothing was lost, and sign-up and the triggers still work");
   }
+}
+
+// ---- patch 9: the class look and instructors' fixes for their own class ----
+{
+  const priv = async (role, sig) => (await q(`select has_function_privilege($1, $2::regprocedure, 'execute') ok`, [role, sig])).rows[0].ok;
+  await q(`update public.schools set active = true where id in ($1, $2)`, [A, B]);
+  const P1 = await mk("p9.student@alpha.ca", "Pia"), P2 = await mk("p9.other@beta.ca", "Pat");
+  await q(`insert into public.enrollments (user_id, class_id) values ($1, $2), ($3, $4) on conflict do nothing`, [P1, KA, P2, KB]);
+  // the look
+  ok(await fails(() => keep(P1, (x) => x(`select public.set_class_look($1,'#2563eb','globe')`, [KA])), /instructors only/), "a student cannot change the class look");
+  ok(await fails(() => keep(T2, (x) => x(`select public.set_class_look($1,'#2563eb','globe')`, [KA])), /instructors only/), "an instructor cannot change another class's look");
+  ok(await fails(() => keep(T1, (x) => x(`select public.set_class_look($1,'#ffffff','globe')`, [KA])), /colours shown/), "a colour that is not on the list is refused");
+  ok(await fails(() => keep(T1, (x) => x(`select public.set_class_look($1,'#2563eb','<script>')`, [KA])), /symbols shown/), "a symbol that is not on the list is refused");
+  await keep(T1, (x) => x(`select public.set_class_look($1,'#7C3AED','atom')`, [KA]));
+  ok((await one(P1, `select colour, symbol from public.class_looks where class_id=$1`, [KA]))?.colour === "#7c3aed", "the instructor sets the look and the class's students see it");
+  ok((await rows(P2, `select * from public.class_looks where class_id=$1`, [KA])).length === 0, "a student of another class does not see it");
+  ok(await denied(T1, `update public.class_looks set colour='#000000'`) && await denied(P1, `insert into public.class_looks (class_id, colour) values ($1,'#2563eb')`, [KB]), "nobody writes the table directly");
+  await keep(T1, (x) => x(`select public.set_class_look($1,'','')`, [KA]));
+  ok((await q(`select count(*)::int n from public.class_looks where class_id=$1`, [KA])).rows[0].n === 0, "clearing both puts the course's own look back");
+  // the fixes
+  const FX = [{ path: ["quiz", "#mo-1", "q"], before: "Old wording?", after: "New wording?" }];
+  ok(await fails(() => keep(P1, (x) => x(`select public.save_class_fixes($1,'motion','astr207',$2::jsonb)`, [KA, JSON.stringify(FX)])), /instructors only/), "a student cannot save fixes");
+  ok(await fails(() => keep(T2, (x) => x(`select public.save_class_fixes($1,'motion','astr207',$2::jsonb)`, [KA, JSON.stringify(FX)])), /instructors only/), "an instructor cannot save fixes to another class");
+  ok(await fails(() => keep(T1, (x) => x(`select public.save_class_fixes($1,'motion','erth209',$2::jsonb)`, [KA, JSON.stringify(FX)])), /not part of this class/), "a lecture of another course is refused");
+  ok(await fails(() => keep(T1, (x) => x(`select public.save_class_fixes($1,'motion','astr207',$2::jsonb)`, [KA, JSON.stringify([{ nope: 1 }])])), /not valid/), "a change without a path is refused");
+  ok(await fails(() => keep(T1, (x) => x(`select public.save_class_fixes($1,'motion','astr207',$2::jsonb)`, [KA, JSON.stringify(Array.from({ length: 301 }, () => FX[0]))])), /too many/), "more than 300 changes is refused");
+  await keep(T1, (x) => x(`select public.save_class_fixes($1,'motion','astr207',$2::jsonb)`, [KA, JSON.stringify(FX)]));
+  ok((await one(P1, `select fixes from public.class_fixes where class_id=$1 and lecture_id='motion'`, [KA]))?.fixes?.[0]?.after === "New wording?", "the instructor saves a fix and the class's students read it");
+  ok((await rows(P2, `select * from public.class_fixes where class_id=$1`, [KA])).length === 0 && (await rows(T2, `select * from public.class_fixes where class_id=$1`, [KA])).length === 0, "nobody outside the class reads it");
+  ok(await denied(T1, `update public.class_fixes set review='adopted'`) && await denied(T1, `delete from public.class_fixes`), "the instructor cannot change the table directly");
+  const list = await rows(ADMIN, `select * from public.admin_class_fixes('new')`);
+  ok(list.some((r) => r.lecture_id === "motion" && r.class_name && r.school_name && r.author_name), "the platform admin sees it as a new fix, with the class, school and instructor");
+  ok((await rows(T1, `select * from public.admin_class_fixes(null)`)).length === 0 && await fails(() => keep(T1, (x) => x(`select public.admin_set_fix_review($1,'kept')`, [list[0].id])), /admin only/), "instructors cannot use the admin's list");
+  await keep(ADMIN, (x) => x(`select public.admin_set_fix_review($1,'adopted')`, [list.find((r) => r.lecture_id === "motion").id]));
+  ok((await q(`select review from public.class_fixes where class_id=$1 and lecture_id='motion'`, [KA])).rows[0].review === "adopted", "the admin marks it as made for everyone");
+  await keep(T1, (x) => x(`select public.save_class_fixes($1,'motion','astr207',$2::jsonb)`, [KA, JSON.stringify([...FX, { path: ["cards", "#c1", "back"], before: "a", after: "b" }])]));
+  ok((await q(`select review from public.class_fixes where class_id=$1 and lecture_id='motion'`, [KA])).rows[0].review === "new", "a later change shows as new again");
+  await keep(T1, (x) => x(`select public.save_class_fixes($1,'motion','astr207','[]'::jsonb)`, [KA]));
+  ok((await q(`select count(*)::int n from public.class_fixes where class_id=$1`, [KA])).rows[0].n === 0, "an empty list removes the class's fixes");
+  ok((await Promise.all(["public.set_class_look(uuid,text,text)", "public.save_class_fixes(uuid,text,text,jsonb)", "public.admin_class_fixes(text)", "public.admin_set_fix_review(bigint,text)"].map((s) => priv("anon", s)))).every((v) => v === false), "visitors who are not logged in cannot call the new functions");
+  try { await q(read("patch9.sql")); ok(true, "patch9.sql runs again with data in place"); } catch (e) { ok(false, "patch9.sql rerun with data: " + e.message); }
 }
 
 // ---- the existing codes still work through the older entry points ----
