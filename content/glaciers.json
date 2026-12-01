@@ -1,0 +1,3210 @@
+{
+ "id": "glaciers",
+ "title": "Glaciers and Ice Ages",
+ "chapter": "Nov 25",
+ "icon": "🧊",
+ "color": "#3a7ca5",
+ "slideFile": "2026 Nov.25 & 27 Ch 18 Glaciers and Ice Ages.pdf",
+ "intro": "Glaciers are rivers and sheets of ice that carve valleys, carry rock and leave distinctive deposits. These notes cover what ice is, how glaciers form, move and balance their budget, ice in the sea, glacial erosion and deposits, how ice sheets change the land and sea level, the Pleistocene ice ages, their causes, and recent climate and the Sun.",
+ "learningObjectives": [
+  {
+   "id": "goal-01",
+   "text": "Explain how erratics and unsorted sediment revealed past ice ages and how much of Earth ice covers today and in ice ages."
+  },
+  {
+   "id": "goal-02",
+   "text": "Describe ice as a mineral and a rock, and how snow becomes firn and glacial ice."
+  },
+  {
+   "id": "goal-03",
+   "text": "State the three conditions needed to form a glacier and classify mountain glaciers and continental ice sheets."
+  },
+  {
+   "id": "goal-04",
+   "text": "Explain how glaciers move: brittle crevassed ice, plastic flow, basal slip and changes in velocity."
+  },
+  {
+   "id": "goal-05",
+   "text": "Use accumulation, ablation and the equilibrium line to explain why a glacier's toe advances or retreats."
+  },
+  {
+   "id": "goal-06",
+   "text": "Describe tidewater glaciers, ice shelves, calving and icebergs."
+  },
+  {
+   "id": "goal-07",
+   "text": "Explain abrasion and plucking and identify landforms carved by glaciers."
+  },
+  {
+   "id": "goal-08",
+   "text": "Distinguish the types of glacial drift and the landforms built from glacial deposits."
+  },
+  {
+   "id": "goal-09",
+   "text": "Explain ice loading and rebound, sea-level change, ice-dammed and pluvial lakes, and permafrost."
+  },
+  {
+   "id": "goal-10",
+   "text": "Describe the timing of the Pleistocene and older ice ages and explain Milankovitch cycles and long-term cooling."
+  },
+  {
+   "id": "goal-11",
+   "text": "Describe recent climate change, the Little Ice Age and the Sun's role in Earth's energy budget."
+  }
+ ],
+ "sections": [
+  {
+   "id": "intro",
+   "title": "Why ice matters",
+   "slides": "3-5 (69 is a review question)",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/amazing_3.webp",
+      "slide": "slide 3",
+      "alt": "Blue blocks of glacier ice in front of jagged snowy peaks, with text boxes: glaciers cover about 10% of Earth today and about 30% during ice ages; the last ice age ended about 11 thousand years ago."
+     },
+     "title": "Ice covers a lot of Earth",
+     "bullets": [
+      "Glaciers cover about **10%** of Earth today. During **ice ages** that grows to about **30%**.",
+      "The most recent ice age ended about **11 ka** (ka = thousand years ago, so about 11,000 years ago).",
+      "New York, Montreal, London and Paris were buried under hundreds to thousands of metres of crushing, grinding ice."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/agassiz_4.webp",
+      "slide": "slide 4",
+      "alt": "A grassy meadow with pine trees scattered with large boulders, some as big as a house, that do not match the ground they sit on."
+     },
+     "title": "Agassiz and erratic boulders",
+     "bullets": [
+      "**Louis Agassiz**, a Swiss geologist, saw that glaciers explained **erratic boulders**: big rocks sitting far from the bedrock they came from.",
+      "Glaciers carried sand, mud and huge boulders long distances and dropped them when the ice melted.",
+      "So glaciers are powerful agents of landscape change."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/europe_5.webp",
+      "slide": "slide 5",
+      "alt": "A steep slope of mixed boulders and mud with a geologist at the bottom, and an inset photo of a cut bank of pale unsorted sediment."
+     },
+     "title": "An ice age in Europe",
+     "bullets": [
+      "Agassiz proposed that **ice sheets** once covered Europe, shaped the land and then retreated.",
+      "They left behind fine-grained **unsorted** soils and erratic boulders.",
+      "His idea was criticized for decades but finally accepted because the evidence was too strong. He found the same evidence in North America."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Ice moves rock and leaves jumbled sediment and stray boulders behind, so these marks reveal old ice sheets even where no ice is left today."
+    },
+    {
+     "type": "trick",
+     "text": "Erratic means wandering: an erratic boulder wandered far from home riding on the ice."
+    },
+    {
+     "type": "trap",
+     "text": "Slide 3: about 10% of Earth under ice today vs about 30% in ice ages; do not swap them. Ka = thousand years ago. Slide 69 review question: an erratic is carried by ICE, not water or wind. Slide 2 (quote) skipped."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 3-5. Slide 2 is a quote slide and is skipped.",
+    "Slide 4 photo credit: Earth (4th edition), Fig. 22.19d."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/amazing_3.webp",
+     "slide": "slide 3",
+     "alt": "Blue blocks of glacier ice in front of jagged snowy peaks, with text boxes: glaciers cover about 10% of Earth today and about 30% during ice ages; the last ice age ended about 11 thousand years ago."
+    },
+    {
+     "src": "img/glaciers/agassiz_4.webp",
+     "slide": "slide 4",
+     "alt": "A grassy meadow with pine trees scattered with large boulders, some as big as a house, that do not match the ground they sit on."
+    },
+    {
+     "src": "img/glaciers/europe_5.webp",
+     "slide": "slide 5",
+     "alt": "A steep slope of mixed boulders and mud with a geologist at the bottom, and an inset photo of a cut bank of pale unsorted sediment."
+    }
+   ]
+  },
+  {
+   "id": "what-ice",
+   "title": "What ice is",
+   "slides": "7-9 (68 is a review question)",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/mineral_7.webp",
+      "slide": "slide 7",
+      "alt": "Cracked lake ice with a person's shadow, a close-up of a six-sided snowflake and frost crystals, with text boxes describing igneous, sedimentary and metamorphic ice."
+     },
+     "title": "Ice is a mineral and a rock",
+     "bullets": [
+      "Ice is solid water (H₂O). It grows as **hexagonal** (six-sided) crystals when water cools below freezing, so natural ice is a **mineral**.",
+      "Ice forms all three rock types: **igneous ice** crystallizes from a melt (freezing water), **sedimentary ice** is snow piled up by gravity, and **metamorphic ice** is deformed by plastic flow.",
+      "Ice moves through the rock cycle very quickly."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/strata_8.webp",
+      "slide": "slide 8",
+      "alt": "Two photos of glaciers: a close-up of layered bands in glacier ice and a valley glacier, with an arrow showing where the layers are."
+     },
+     "title": "Snow layers become glacial ice",
+     "bullets": [
+      "Snow falls like sediment and piles up in layered **strata**.",
+      "Buried layers of snow **recrystallize** into metamorphic **glacial ice**, keeping their layering."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/firn_9.webp",
+      "slide": "slide 9",
+      "alt": "A colourful microscope view of large ice crystals with air bubbles beside a column showing loose snow (90% air), granular snow (50% air), firn (25% air), fine-grained ice and coarse-grained ice (less than 20% air), reached at 250 m after 10,000 years and 2,000 m after 130,000 years."
+     },
+     "title": "Snow to firn to glacial ice",
+     "bullets": [
+      "Loose snow is about **90% air**. It packs into granular snow (50% air), then **firn** (25% air), then glacial ice with less than 20% air in bubbles.",
+      "Snow compacts and partly melts into firn, which **recrystallizes** into ice. **Crystal size increases with depth.**",
+      "Under a microscope glacial ice has coarse grains and air bubbles. Air content decreases with age and degree of metamorphism."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Burial squeezes out air and lets crystals regrow, so deeper, older ice has bigger crystals and less air."
+    },
+    {
+     "type": "trick",
+     "text": "Snow to firn to ice is like loose sediment to packed sediment to metamorphic rock."
+    },
+    {
+     "type": "trap",
+     "text": "Slide 68 review question: ice can be igneous, sedimentary AND metamorphic, so the answer is 'all of the above'. Air drops 90% to 50% to 25% to under 20%; crystals get BIGGER with depth."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 7-9 (Fig. 18.2a-d). Ages and depths read from the slide 9 diagram."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/mineral_7.webp",
+     "slide": "slide 7",
+     "alt": "Cracked lake ice with a person's shadow, a close-up of a six-sided snowflake and frost crystals, with text boxes describing igneous, sedimentary and metamorphic ice."
+    },
+    {
+     "src": "img/glaciers/strata_8.webp",
+     "slide": "slide 8",
+     "alt": "Two photos of glaciers: a close-up of layered bands in glacier ice and a valley glacier, with an arrow showing where the layers are."
+    },
+    {
+     "src": "img/glaciers/firn_9.webp",
+     "slide": "slide 9",
+     "alt": "A colourful microscope view of large ice crystals with air bubbles beside a column showing loose snow (90% air), granular snow (50% air), firn (25% air), fine-grained ice and coarse-grained ice (less than 20% air), reached at 250 m after 10,000 years and 2,000 m after 130,000 years."
+    }
+   ]
+  },
+  {
+   "id": "forming",
+   "title": "How a glacier forms",
+   "slides": "10",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/conditions_10.webp",
+      "slide": "slide 10",
+      "alt": "Snowy mountain slopes under a grey sky with a text box listing three conditions: a cold local climate, more snow falling than melts, and snow not removed by avalanches or wind."
+     },
+     "title": "Three conditions for a glacier",
+     "bullets": [
+      "1. A **cold local climate**, which needs polar latitudes or a high elevation.",
+      "2. Snow must **accumulate**: more snow must fall than melts.",
+      "3. Snow must **not be removed** by avalanches or wind."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/gen_conditions.webp",
+      "slide": "none (original diagram)",
+      "alt": "Three labelled panels: a snowy peak with a cold thermometer, a balance where snow in outweighs melt, and a sheltered bowl keeping its snow while wind and avalanches strip a steep slope."
+     },
+     "title": "All three at once",
+     "bullets": [
+      "A place that is cold but loses all its snow each summer cannot grow a glacier.",
+      "Snow piles up year after year only where all three conditions meet."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "If summer melt removes all the winter snow, nothing builds up from year to year, so no ice can form."
+    },
+    {
+     "type": "trick",
+     "text": "Cold, Collect, Keep."
+    },
+    {
+     "type": "trap",
+     "text": "Being cold is not enough: snow must also accumulate and must not be blown or avalanched away."
+    }
+   ],
+   "sourceNotes": [
+    "Slide 10 (text slide with a photo).",
+    "gen_conditions is an original diagram of the three conditions."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/conditions_10.webp",
+     "slide": "slide 10",
+     "alt": "Snowy mountain slopes under a grey sky with a text box listing three conditions: a cold local climate, more snow falling than melts, and snow not removed by avalanches or wind."
+    },
+    {
+     "src": "img/glaciers/gen_conditions.webp",
+     "slide": "none (original diagram)",
+     "alt": "Three labelled panels: a snowy peak with a cold thermometer, a balance where snow in outweighs melt, and a sheltered bowl keeping its snow while wind and avalanches strip a steep slope."
+    }
+   ]
+  },
+  {
+   "id": "mountain",
+   "title": "Mountain glaciers",
+   "slides": "11-14",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/mountain_11.webp",
+      "slide": "slide 11",
+      "alt": "A block diagram of a mountain range labelled cirque glacier in a high bowl, valley glacier down a valley, mountain ice cap over the summits and piedmont glacier spreading out at the valley mouth."
+     },
+     "title": "Kinds of mountain glacier",
+     "bullets": [
+      "Mountain glaciers are classified by **shape and position**.",
+      "**Cirque glaciers** fill mountain-top bowls. **Valley glaciers** flow like rivers down valleys.",
+      "**Mountain ice caps** cover peaks and ridges. **Piedmont glaciers** spread out at the end of a valley."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/cirque_valley_12.webp",
+      "slide": "slide 12",
+      "alt": "A long valley glacier with dark stripes curving down a Swiss valley, an arrow showing its flow, and small cirque glaciers in bowls on the peaks above."
+     },
+     "title": "Valley and cirque glaciers",
+     "bullets": [
+      "A **valley glacier** in Switzerland flows down its valley like a river of ice.",
+      "Small **cirque glaciers** sit in bowls high on the peaks above it."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/icecap_13.webp",
+      "slide": "slide 13",
+      "alt": "An aerial photo of a broad ice cap covering mountain tops in Alaska, draining into a long curving valley glacier with an arrow showing its flow."
+     },
+     "title": "An ice cap feeds a valley glacier",
+     "bullets": [
+      "Valley glaciers are **rivers of ice** that flow through valleys.",
+      "Here a valley glacier in Alaska drains a **mountain ice cap**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/piedmont_14.webp",
+      "slide": "slide 14",
+      "alt": "A computer view of a glacier leaving a mountain valley and spreading into a wide, round lobe of ice on the flat land in front."
+     },
+     "title": "Piedmont glaciers",
+     "bullets": [
+      "A **piedmont glacier** spreads out into a broad lobe at the base of a mountain valley, where the ice is no longer held between valley walls."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Where the ice sits sets its shape: in a bowl, down a valley, over the summits, or spreading out once it leaves the valley."
+    },
+    {
+     "type": "trick",
+     "text": "Piedmont means foot of the mountain: the piedmont glacier spreads at the mountain's foot."
+    },
+    {
+     "type": "trap",
+     "text": "A cirque glacier is the ICE in the bowl; a cirque is the bowl landform left after the ice melts. A mountain ice cap is much smaller than a continental ice sheet."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 11-14 (Fig. 18.3a-d).",
+    "Piedmont = foot of the mountain (outside source, word origin only)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/mountain_11.webp",
+     "slide": "slide 11",
+     "alt": "A block diagram of a mountain range labelled cirque glacier in a high bowl, valley glacier down a valley, mountain ice cap over the summits and piedmont glacier spreading out at the valley mouth."
+    },
+    {
+     "src": "img/glaciers/cirque_valley_12.webp",
+     "slide": "slide 12",
+     "alt": "A long valley glacier with dark stripes curving down a Swiss valley, an arrow showing its flow, and small cirque glaciers in bowls on the peaks above."
+    },
+    {
+     "src": "img/glaciers/icecap_13.webp",
+     "slide": "slide 13",
+     "alt": "An aerial photo of a broad ice cap covering mountain tops in Alaska, draining into a long curving valley glacier with an arrow showing its flow."
+    },
+    {
+     "src": "img/glaciers/piedmont_14.webp",
+     "slide": "slide 14",
+     "alt": "A computer view of a glacier leaving a mountain valley and spreading into a wide, round lobe of ice on the flat land in front."
+    }
+   ]
+  },
+  {
+   "id": "sheets",
+   "title": "Continental ice sheets",
+   "slides": "6, 15",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/antarctica_15.webp",
+      "slide": "slide 15",
+      "alt": "A map of Antarctica coloured by ice elevation up to 4,000 m, with East and West Antarctica, the Transantarctic Mountains, the Ross Ice Shelf, and a cross-section from X to Y showing the ice resting on continental crust."
+     },
+     "title": "Ice sheets today",
+     "bullets": [
+      "Two major **continental ice sheets** exist today: **Antarctica** and **Greenland**.",
+      "Antarctica's ice surface reaches about 4,000 m. The Transantarctic Mountains split it into the **East** and **West Antarctic** ice sheets.",
+      "The cross-section shows the ice resting on continental crust, with the East Antarctic sheet thicker and higher."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/pleistocene_6.webp",
+      "slide": "slide 6",
+      "alt": "A map centred on the North Pole showing ice sheets in white with flow arrows: the Laurentide and Cordilleran sheets over North America, the Greenland ice, and the Scandinavian and Siberian sheets over Eurasia."
+     },
+     "title": "Pleistocene ice sheets",
+     "bullets": [
+      "During the **Pleistocene** ice age, several distinct ice sheets formed. In several places neighbouring sheets met.",
+      "The **Laurentide** and **Cordilleran** ice sheets covered much of North America; the **Scandinavian** and **Siberian** sheets covered northern Eurasia.",
+      "The arrows show ice flowing outward from the thickest parts of each sheet."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Continental glaciers are thick enough to bury whole landscapes, and they flow outward in all directions from their thickest part."
+    },
+    {
+     "type": "trick",
+     "text": "Today there are only two ice sheets: A and G, Antarctica and Greenland."
+    },
+    {
+     "type": "trap",
+     "text": "Laurentide and Cordilleran are Pleistocene ice sheets that are gone today; only Antarctica and Greenland remain."
+    }
+   ],
+   "sourceNotes": [
+    "Slide 15 (Fig. 18.4) and slide 6 (Fig. 18.23)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/antarctica_15.webp",
+     "slide": "slide 15",
+     "alt": "A map of Antarctica coloured by ice elevation up to 4,000 m, with East and West Antarctica, the Transantarctic Mountains, the Ross Ice Shelf, and a cross-section from X to Y showing the ice resting on continental crust."
+    },
+    {
+     "src": "img/glaciers/pleistocene_6.webp",
+     "slide": "slide 6",
+     "alt": "A map centred on the North Pole showing ice sheets in white with flow arrows: the Laurentide and Cordilleran sheets over North America, the Greenland ice, and the Scandinavian and Siberian sheets over Eurasia."
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "title": "How glacial ice moves",
+   "slides": "16-19",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/honey_16.webp",
+      "slide": "slide 16",
+      "alt": "Block diagrams of snow falling on a small ice sheet in a zone of accumulation, the sheet growing and flowing outward in all directions, honey poured onto a plate spreading outward, and a cross-section of the dome-shaped ice."
+     },
+     "title": "Flowing like honey",
+     "bullets": [
+      "Ice flows **away from the thickest part** of a continental glacier, in all directions.",
+      "It is like **honey** poured on a plate spreading away from the thickest part of the pile."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/crevasses_17.webp",
+      "slide": "slide 17",
+      "alt": "A block diagram of a glacier with deep cracks in its upper part and a dashed brittle-plastic transition near 60 m depth, beside photos of a crevassed glacier and a close-up of a field of crevasses."
+     },
+     "title": "Brittle top, plastic below",
+     "bullets": [
+      "The upper layer of a glacier is **brittle**: it cracks into **crevasses**.",
+      "Below about **60 m**, ice is a **ductile plastic** that bends and flows instead of cracking.",
+      "Cracking often happens where the glacier bends while flowing over steps or ridges in its bed."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/gravity_18.webp",
+      "slide": "slide 18",
+      "alt": "A valley glacier block diagram with a zoomed circle splitting gravity into a downslope shear force and a normal force, and an inset of honey flowing downhill even over a small rise in its base."
+     },
+     "title": "Gravity drives the flow",
+     "bullets": [
+      "Ice flows **downhill under gravity**. Gravity (g) splits into a **downslope shear force** (gₛ) that pushes the ice along and a **normal force** (gₙ) that presses it onto the bed.",
+      "Because the flow follows the slope of the ice surface, the base of the ice **can flow up a local incline**, just as honey does."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/velocity_19.webp",
+      "slide": "slide 19",
+      "alt": "A cut-away valley glacier with a brittle zone over a plastic zone and a drill hole that started straight and is bent forward, showing plastic flow and basal slip along the bedrock, plus a flow arrow and crevasses."
+     },
+     "title": "Plastic flow and basal slip",
+     "bullets": [
+      "Ice moves in two ways: **plastic flow** (ice deforming inside the glacier) and **basal slip** (the whole glacier sliding on its bed).",
+      "A straight drill hole becomes bent: its top moves farthest, and its base also moves forward by basal slip.",
+      "Overall, ice flows from the **zone of accumulation to the toe**. Velocity is greatest in the **centre** and slows at the edges because of **friction** with the rock."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/gen_velocity.webp",
+      "slide": "none (original diagram)",
+      "alt": "Two labelled views of a valley glacier: from above, flow arrows that are longest in the centre and shortest by the valley walls; from the side, crevasses only in the brittle top 60 m, arrows getting longer toward the surface, and a short arrow at the bed showing basal slip."
+     },
+     "title": "Fastest in the middle",
+     "bullets": [
+      "Seen from above, arrows are longest in the centre and shortest along the valley walls.",
+      "Seen from the side, speed grows toward the surface; the base still moves a little by basal slip."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Deep ice is under so much pressure that it deforms slowly like a very thick liquid, while the top has nothing pressing on it and cracks instead."
+    },
+    {
+     "type": "trick",
+     "text": "Honey on a plate: pile it up and it spreads out from the thickest part, even over small bumps."
+    },
+    {
+     "type": "trap",
+     "text": "Plastic flow (ice deforms inside) is not basal slip (the glacier slides on its bed). Crevasses only reach about 60 m. Ice can flow UP a local slope at its base."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 16-19 (Fig. 18.5, 18.6a-b, 18.7a).",
+    "gen_velocity is an original diagram of slides 17 and 19 (velocity profile across and down through the glacier)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/honey_16.webp",
+     "slide": "slide 16",
+     "alt": "Block diagrams of snow falling on a small ice sheet in a zone of accumulation, the sheet growing and flowing outward in all directions, honey poured onto a plate spreading outward, and a cross-section of the dome-shaped ice."
+    },
+    {
+     "src": "img/glaciers/crevasses_17.webp",
+     "slide": "slide 17",
+     "alt": "A block diagram of a glacier with deep cracks in its upper part and a dashed brittle-plastic transition near 60 m depth, beside photos of a crevassed glacier and a close-up of a field of crevasses."
+    },
+    {
+     "src": "img/glaciers/gravity_18.webp",
+     "slide": "slide 18",
+     "alt": "A valley glacier block diagram with a zoomed circle splitting gravity into a downslope shear force and a normal force, and an inset of honey flowing downhill even over a small rise in its base."
+    },
+    {
+     "src": "img/glaciers/velocity_19.webp",
+     "slide": "slide 19",
+     "alt": "A cut-away valley glacier with a brittle zone over a plastic zone and a drill hole that started straight and is bent forward, showing plastic flow and basal slip along the bedrock, plus a flow arrow and crevasses."
+    },
+    {
+     "src": "img/glaciers/gen_velocity.webp",
+     "slide": "none (original diagram)",
+     "alt": "Two labelled views of a valley glacier: from above, flow arrows that are longest in the centre and shortest by the valley walls; from the side, crevasses only in the brittle top 60 m, arrows getting longer toward the surface, and a short arrow at the bed showing basal slip."
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "title": "The glacier budget",
+   "slides": "20",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/budget_20.webp",
+      "slide": "slide 20",
+      "alt": "A valley glacier block diagram with snow falling in the zone of accumulation above the equilibrium line, the zone of ablation below it with sublimation, a meltwater pool, a meltwater tunnel and stream at the toe, calving icebergs, and curved flow lines."
+     },
+     "title": "Accumulation and ablation",
+     "bullets": [
+      "In the **zone of accumulation** more snow is added each year than is lost. In the **zone of ablation** more ice is lost than is added, by **melting**, **sublimation** (ice turning straight to vapour) and **calving**.",
+      "The **equilibrium line** separates the two zones.",
+      "Ice flows **downward** into the glacier in the zone of accumulation and **upward** toward the surface in the zone of ablation, ending at the **terminus (toe)**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/gen_budget.webp",
+      "slide": "none (original diagram)",
+      "alt": "An animation of a glacier on a slope with an equilibrium line: blue ice parcels always move downhill, while the toe first advances in snowy years and then melts back uphill in warm years."
+     },
+     "title": "Advance and retreat",
+     "bullets": [
+      "When accumulation is greater than ablation, the toe **advances**. When ablation is greater, the toe **retreats**.",
+      "Either way, the ice itself **always flows forward**, downhill toward the toe. A retreating toe is just melting back faster than ice arrives."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Whether the toe moves forward or back depends on the balance between ice gained high up and ice lost low down."
+    },
+    {
+     "type": "trick",
+     "text": "A glacier is like a conveyor belt feeding a furnace: the belt always moves forward; where the end sits depends on feeding vs burning."
+    },
+    {
+     "type": "trap",
+     "text": "A retreating glacier does NOT flow backward uphill. Accumulation zone flow lines point down; ablation zone flow lines point up."
+    }
+   ],
+   "sourceNotes": [
+    "Slide 20 (Fig. 18.7b).",
+    "Advance/retreat wording (budget balance, ice still flows forward) follows from slides 19-20 and 59-60; framed as standard glacier-budget reasoning (outside source for the wording).",
+    "gen_budget is an original animation."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/budget_20.webp",
+     "slide": "slide 20",
+     "alt": "A valley glacier block diagram with snow falling in the zone of accumulation above the equilibrium line, the zone of ablation below it with sublimation, a meltwater pool, a meltwater tunnel and stream at the toe, calving icebergs, and curved flow lines."
+    },
+    {
+     "src": "img/glaciers/gen_budget.webp",
+     "slide": "none (original diagram)",
+     "alt": "An animation of a glacier on a slope with an equilibrium line: blue ice parcels always move downhill, while the toe first advances in snowy years and then melts back uphill in warm years."
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "title": "Ice in the sea",
+   "slides": "21-22",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/tidewater_21.webp",
+      "slide": "slide 21",
+      "alt": "A block diagram of a tidewater glacier reaching the sea: grounded ice on the bed, floating ice beyond it, icebergs calving off the front, dropstones falling to the sea floor and a layer of glacial marine sediment."
+     },
+     "title": "Tidewater glaciers and ice shelves",
+     "bullets": [
+      "**Tidewater glaciers** end in the ocean. Continental glaciers entering the sea form broad, flat floating sheets called **ice shelves**.",
+      "Icebergs form when the leading edge of a tidewater glacier or ice shelf breaks away: **calving**.",
+      "Floating ice is about **80% below the waterline**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/icebergs_22.webp",
+      "slide": "slide 22",
+      "alt": "An iceberg with a small white peak above the water and a huge blue mass below, beside an aerial photo of broken sea ice and floating slabs near a glacier."
+     },
+     "title": "Icebergs",
+     "bullets": [
+      "Floating ice comes in many shapes and sizes. About **80%** of it lies beneath the water's surface.",
+      "Ice shelves produce large, flat **tabular** bergs.",
+      "A floating mass of ice is formally an **iceberg** if it is at least **6 m** above the water and more than **15 m** long."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Ice is only a little less dense than water, so it floats but rides low, with most of its volume below the surface."
+    },
+    {
+     "type": "trick",
+     "text": "Iceberg rule: 6 m up, 15 m long."
+    },
+    {
+     "type": "trap",
+     "text": "Slides 21-22 give about 80% below the waterline; a calculation with pure-ice density would give nearer 90%. Use 80% for this course. An iceberg needs BOTH at least 6 m above water AND more than 15 m long."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 21-22 (Fig. 18.9a-c).",
+    "Ice less dense than water (outside source, general)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/tidewater_21.webp",
+     "slide": "slide 21",
+     "alt": "A block diagram of a tidewater glacier reaching the sea: grounded ice on the bed, floating ice beyond it, icebergs calving off the front, dropstones falling to the sea floor and a layer of glacial marine sediment."
+    },
+    {
+     "src": "img/glaciers/icebergs_22.webp",
+     "slide": "slide 22",
+     "alt": "An iceberg with a small white peak above the water and a huge blue mass below, beside an aerial photo of broken sea ice and floating slabs near a glacier."
+    }
+   ]
+  },
+  {
+   "id": "erosion",
+   "title": "How glaciers erode",
+   "slides": "23, 27, 32",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/erosion_23.webp",
+      "slide": "slide 23",
+      "alt": "Jagged snowy peaks and knife-edge ridges above a deep valley holding a glacier."
+     },
+     "title": "Ice is a strong eroder",
+     "bullets": [
+      "Ice is an **aggressive agent of erosion**.",
+      "Glacial erosion makes deep, steep-sided valleys, jagged knife-edged ridges and pointed spires."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/striations_27.webp",
+      "slide": "slide 27",
+      "alt": "A large smooth, polished rock outcrop in a park with people on top, and a close-up of bedrock scored by long parallel grooves."
+     },
+     "title": "Abrasion and striations",
+     "bullets": [
+      "Rock fragments stuck in the ice act like **sandpaper** on the bedrock below: **abrasion**.",
+      "Rocks dragged across the bedrock gouge **striations**, scratches that run **parallel** to the direction the ice moved."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/roche_32.webp",
+      "slide": "slide 32",
+      "alt": "A diagram of ice flowing over a bedrock knob, smoothed by abrasion on its upstream side and broken into steps by plucking on its downstream side, beside a photo of a smooth granite knob."
+     },
+     "title": "Roche moutonnée",
+     "bullets": [
+      "A **roche moutonnée** is an asymmetric bedrock hill shaped by flowing ice.",
+      "**Abrasion** rasps the **upstream** side smooth and gentle.",
+      "**Plucking** carries away fracture-bounded blocks from the **downstream** side, leaving it steep and jagged."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Ice armed with rock fragments grinds like sandpaper, and it can freeze onto cracked bedrock and pull blocks loose."
+    },
+    {
+     "type": "trick",
+     "text": "Roche moutonnée: smooth where the ice came FROM, rough and plucked where it went TO."
+    },
+    {
+     "type": "trap",
+     "text": "Abrasion = grinding (polish, striations, upstream side); plucking = lifting out blocks (downstream side). Striations run parallel to flow, not across it."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 23 (4th ed. Fig. 18.10b), 27 (Fig. 18.10c, d), 32 (Fig. 18.12). Erosion slides grouped together; landform slides 24-31 follow."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/erosion_23.webp",
+     "slide": "slide 23",
+     "alt": "Jagged snowy peaks and knife-edge ridges above a deep valley holding a glacier."
+    },
+    {
+     "src": "img/glaciers/striations_27.webp",
+     "slide": "slide 27",
+     "alt": "A large smooth, polished rock outcrop in a park with people on top, and a close-up of bedrock scored by long parallel grooves."
+    },
+    {
+     "src": "img/glaciers/roche_32.webp",
+     "slide": "slide 32",
+     "alt": "A diagram of ice flowing over a bedrock knob, smoothed by abrasion on its upstream side and broken into steps by plucking on its downstream side, beside a photo of a smooth granite knob."
+    }
+   ]
+  },
+  {
+   "id": "landscapes",
+   "title": "Landforms carved by ice",
+   "slides": "24-26, 28-31 (70 is a review question)",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/before_24.webp",
+      "slide": "slide 24",
+      "alt": "A block diagram of a river landscape with V-shaped trunk valleys and tributary valleys whose mouths meet the trunk valley at the same level."
+     },
+     "title": "Before: V-shaped valleys",
+     "bullets": [
+      "Before glaciation, river valleys are **V-shaped**.",
+      "Tributary valleys meet the trunk (main) stream at the **same elevation**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/during_25.webp",
+      "slide": "slide 25",
+      "alt": "The same landscape with glaciers filling the valleys and snow on the high ridges."
+     },
+     "title": "During: valleys fill with ice",
+     "bullets": [
+      "During glaciation the valleys fill with ice and are aggressively eroded and **oversteepened**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/after_26.webp",
+      "slide": "slide 26",
+      "alt": "The same landscape after the ice melts, labelled with U-shaped valley, cirque, arête, horn, hanging valley and truncated spur."
+     },
+     "title": "After: a glacial landscape",
+     "bullets": [
+      "After the ice melts the landscape holds **U-shaped valleys**, **hanging valleys**, **cirques**, **arêtes** and **horns**.",
+      "A **hanging valley** is a tributary valley left high above the main valley floor because the bigger glacier cut deeper; streams spill out as waterfalls.",
+      "**Truncated spurs** are ridge ends sliced off as the glacier straightened its valley."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/horn_28.webp",
+      "slide": "slide 28",
+      "alt": "The Matterhorn, a sharp pyramid-shaped mountain peak with snow on its faces and a cloud at its tip."
+     },
+     "title": "Horns",
+     "bullets": [
+      "A **horn** is a pointed peak formed where **three or more cirques** meet.",
+      "The **Matterhorn** in Switzerland is the classic example."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/arete_29.webp",
+      "slide": "slide 29",
+      "alt": "An aerial view of high mountains with bowl-shaped basins and sharp ridges, and an inset of a cirque holding a small lake called a tarn."
+     },
+     "title": "Cirques, arêtes and tarns",
+     "bullets": [
+      "A **cirque** is a bowl-shaped basin at the top of a glacial valley. Freeze-thaw chews into its back wall (headwall).",
+      "An **arête** is a knife-edge ridge left where **two cirques** eroded toward each other.",
+      "After the ice melts, a cirque often holds a lake called a **tarn**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/uvalley_30.webp",
+      "slide": "slide 30",
+      "alt": "A deep valley with steep straight walls and a broad rounded floor holding a winding stream and a lake."
+     },
+     "title": "U-shaped trough valleys",
+     "bullets": [
+      "Glacial erosion makes distinctive **U-shaped trough valleys**.",
+      "They are easy to tell from the **V-shaped** valleys that rivers cut."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/fjord_31.webp",
+      "slide": "slide 31",
+      "alt": "A long blue sea inlet between very steep rock walls, with a boat far below a cliff-top viewpoint."
+     },
+     "title": "Fjords",
+     "bullets": [
+      "**Fjords** are U-shaped glacial troughs that have been **flooded by the sea**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "A glacier fills its whole valley, so it grinds the sides and floor at once, turning a V into a broad U and deepening the main valley more than its tributaries."
+    },
+    {
+     "type": "trick",
+     "text": "Count the cirques: two make an arête, three or more make a horn."
+    },
+    {
+     "type": "trap",
+     "text": "Rivers make V-shaped valleys; glaciers make U-shaped valleys and fjords. Slide 70 review question: both the U-shaped valley and the fjord are glacial (option E). Cirque = bowl; tarn = lake in the bowl."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 24-26 (Fig. 18.11a), 28-29 (Fig. 18.11a-b), 30 (Fig. 18.11c), 31 (Fig. 18.13).",
+    "Hanging valley and truncated spur explanations: labels only on slide 26; short definitions are general (outside source)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/before_24.webp",
+     "slide": "slide 24",
+     "alt": "A block diagram of a river landscape with V-shaped trunk valleys and tributary valleys whose mouths meet the trunk valley at the same level."
+    },
+    {
+     "src": "img/glaciers/during_25.webp",
+     "slide": "slide 25",
+     "alt": "The same landscape with glaciers filling the valleys and snow on the high ridges."
+    },
+    {
+     "src": "img/glaciers/after_26.webp",
+     "slide": "slide 26",
+     "alt": "The same landscape after the ice melts, labelled with U-shaped valley, cirque, arête, horn, hanging valley and truncated spur."
+    },
+    {
+     "src": "img/glaciers/horn_28.webp",
+     "slide": "slide 28",
+     "alt": "The Matterhorn, a sharp pyramid-shaped mountain peak with snow on its faces and a cloud at its tip."
+    },
+    {
+     "src": "img/glaciers/arete_29.webp",
+     "slide": "slide 29",
+     "alt": "An aerial view of high mountains with bowl-shaped basins and sharp ridges, and an inset of a cirque holding a small lake called a tarn."
+    },
+    {
+     "src": "img/glaciers/uvalley_30.webp",
+     "slide": "slide 30",
+     "alt": "A deep valley with steep straight walls and a broad rounded floor holding a winding stream and a lake."
+    },
+    {
+     "src": "img/glaciers/fjord_31.webp",
+     "slide": "slide 31",
+     "alt": "A long blue sea inlet between very steep rock walls, with a boat far below a cliff-top viewpoint."
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "Carrying sediment: moraines",
+   "slides": "33-34",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/conveyor_33.webp",
+      "slide": "slide 33",
+      "alt": "A conveyor belt dropping rocks off its end, above a cross-section of a glacier carrying a surface load and an internal load to its melting toe, where the debris piles up as an end moraine."
+     },
+     "title": "The glacial conveyor",
+     "bullets": [
+      "Glaciers act as large **sediment conveyor belts**.",
+      "Sediment falls onto the glacier (**surface load**) or is plucked up from below (**internal load**).",
+      "The ice carries it to the **toe**, where it piles up as an **end moraine** as the ice melts."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/moraines_34.webp",
+      "slide": "slide 34",
+      "alt": "A sketch of two valley glaciers joining, with rockfall feeding dark lateral moraines along their sides that merge into a medial moraine, beside a photo of a glacier with dark stripes down its middle."
+     },
+     "title": "Lateral and medial moraines",
+     "bullets": [
+      "**Lateral moraines** form along either side of a valley glacier, fed by rockfall from the valley walls.",
+      "When two glaciers join, two lateral moraines merge into a **medial moraine** down the middle."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Ice can carry any size of rock without sorting it, so it dumps a jumbled pile wherever it melts."
+    },
+    {
+     "type": "trick",
+     "text": "Lateral = side, medial = middle, end = at the toe."
+    },
+    {
+     "type": "trap",
+     "text": "A medial moraine needs two glaciers merging. The conveyor keeps running even when the toe stays put, so that is when an end moraine grows biggest."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 33-34 (Fig. 18.14a-b)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/conveyor_33.webp",
+     "slide": "slide 33",
+     "alt": "A conveyor belt dropping rocks off its end, above a cross-section of a glacier carrying a surface load and an internal load to its melting toe, where the debris piles up as an end moraine."
+    },
+    {
+     "src": "img/glaciers/moraines_34.webp",
+     "slide": "slide 34",
+     "alt": "A sketch of two valley glaciers joining, with rockfall feeding dark lateral moraines along their sides that merge into a medial moraine, beside a photo of a glacier with dark stripes down its middle."
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "title": "Glacial drift",
+   "slides": "35-40, 21 (69 is a review question)",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/drift_35.webp",
+      "slide": "slide 35",
+      "alt": "A cliff of layered sand and gravel with text boxes defining glacial drift and listing its types."
+     },
+     "title": "What glacial drift is",
+     "bullets": [
+      "**Glacial drift** is all the sediment made by glaciation.",
+      "Drift may be **stratified** (layered), meaning water carried it, or **unstratified**, meaning the ice dropped it directly.",
+      "Types: **till**, **erratics**, **glacial marine** sediment, **outwash**, **loess** and **glacial lake-bed** sediment."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/till_36.webp",
+      "slide": "slide 36",
+      "alt": "A geologist standing beside a tall grey bank of mud packed with scattered pebbles, cobbles and boulders of many sizes, with no layering."
+     },
+     "title": "Till",
+     "bullets": [
+      "**Till** is **unsorted, unstratified** sediment dropped by glacial ice.",
+      "It holds every grain size, from **boulders to clay**.",
+      "Till builds up beneath the ice, at the toe and along the glacier's sides."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/erratic_37.webp",
+      "slide": "slide 37",
+      "alt": "Several large rounded boulders resting on a smooth, pale bedrock surface in a forest."
+     },
+     "title": "Erratics",
+     "bullets": [
+      "**Glacial erratics** are cobbles and boulders dropped by a glacier, often on glacially polished bedrock.",
+      "They are usually a different rock type from the bedrock under them, because ice carried them a long way."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/outwash_38.webp",
+      "slide": "slide 38",
+      "alt": "A bank of layered sand and gravel, a braided meltwater river on a gravel plain, and an aerial view of a braided river flowing away from a glacier."
+     },
+     "title": "Outwash",
+     "bullets": [
+      "**Glacial outwash** is sediment carried by **meltwater**.",
+      "It is mostly **sand and gravel** with the mud washed out. Grains are **graded and stratified**, abraded and rounded."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/loess_39.webp",
+      "slide": "slide 39",
+      "alt": "Two geologists studying a tall, pale, crumbly cliff of fine silt beneath a forest."
+     },
+     "title": "Loess",
+     "bullets": [
+      "**Loess** (said 'luss') is **wind-blown silt**.",
+      "Glaciers grind up lots of fine sediment, which the wind picks up and carries downwind."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/varves_40.webp",
+      "slide": "slide 40",
+      "alt": "A glacier ending in a lake beneath snowy peaks, and a road cut through thin, evenly banded brown layers of fine lake sediment."
+     },
+     "title": "Glacial lake sediment and varves",
+     "bullets": [
+      "Glacial lakes collect fine **rock flour** that settles out of the water in deep lakes.",
+      "The sediment often shows seasonal **varves**: the finest silt and clay settle in frozen winter months, coarser silt and sand in summer.",
+      "One summer layer plus one winter layer records one year."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/gen_dropstone.webp",
+      "slide": "none (original diagram)",
+      "alt": "A labelled diagram of an iceberg floating with most of its bulk underwater, dropping rock fragments that fall to the sea floor and land as a dropstone bending the fine layered mud beneath."
+     },
+     "title": "Glacial marine sediment",
+     "bullets": [
+      "Icebergs carry rock debris out to sea and drop it as they melt.",
+      "A **dropstone** lands in fine, layered sea-floor mud, making **glacial marine sediment**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Ice dumps everything it carries in one jumbled heap, but water and wind sort grains by size, so sorting tells you which agent did the work."
+    },
+    {
+     "type": "trick",
+     "text": "Ice is messy (till), water is tidy and layered (outwash, varves), wind carries only the fines (loess)."
+    },
+    {
+     "type": "trap",
+     "text": "Till = unsorted and unstratified; outwash = sorted and stratified; both are drift. Slide 69 review question: an erratic is carried far by ICE, not by water or wind."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 35-40 (Fig. 18.15a-e); glacial marine sediment and dropstones are labelled on slide 21.",
+    "Varve pair = one year follows from 'seasonal' layers on slide 40.",
+    "gen_dropstone is an original diagram."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/drift_35.webp",
+     "slide": "slide 35",
+     "alt": "A cliff of layered sand and gravel with text boxes defining glacial drift and listing its types."
+    },
+    {
+     "src": "img/glaciers/till_36.webp",
+     "slide": "slide 36",
+     "alt": "A geologist standing beside a tall grey bank of mud packed with scattered pebbles, cobbles and boulders of many sizes, with no layering."
+    },
+    {
+     "src": "img/glaciers/erratic_37.webp",
+     "slide": "slide 37",
+     "alt": "Several large rounded boulders resting on a smooth, pale bedrock surface in a forest."
+    },
+    {
+     "src": "img/glaciers/outwash_38.webp",
+     "slide": "slide 38",
+     "alt": "A bank of layered sand and gravel, a braided meltwater river on a gravel plain, and an aerial view of a braided river flowing away from a glacier."
+    },
+    {
+     "src": "img/glaciers/loess_39.webp",
+     "slide": "slide 39",
+     "alt": "Two geologists studying a tall, pale, crumbly cliff of fine silt beneath a forest."
+    },
+    {
+     "src": "img/glaciers/varves_40.webp",
+     "slide": "slide 40",
+     "alt": "A glacier ending in a lake beneath snowy peaks, and a road cut through thin, evenly banded brown layers of fine lake sediment."
+    },
+    {
+     "src": "img/glaciers/gen_dropstone.webp",
+     "slide": "none (original diagram)",
+     "alt": "A labelled diagram of an iceberg floating with most of its bulk underwater, dropping rock fragments that fall to the sea floor and land as a dropstone bending the fine layered mud beneath."
+    }
+   ]
+  },
+  {
+   "id": "landforms",
+   "title": "Landforms built by ice",
+   "slides": "41-45",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/landforms_41.webp",
+      "slide": "slide 41",
+      "alt": "Two block diagrams: two ice lobes joining with meltwater tunnels and outwash, then the same land after melting labelled with terminal and recessional moraines, kettle lakes, eskers, drumlins, till, ground moraine, an erratic, a delta, a glacial lake bed and an outwash plain."
+     },
+     "title": "Depositional landforms",
+     "bullets": [
+      "Glacial sediment builds distinctive landforms: **end moraines** (including **terminal** and **recessional** moraines), **ground moraine**, **kettle lakes**, **drumlins**, **eskers** and **outwash plains**.",
+      "A **terminal moraine** marks the farthest the ice reached; **recessional moraines** mark places where the toe paused while retreating.",
+      "**Ground moraine** is till spread out beneath the ice."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/longisland_42.webp",
+      "slide": "slide 42",
+      "alt": "A map of the northeastern United States coast with orange strips of exposed moraine along Long Island, Block Island, Martha's Vineyard, Nantucket and Cape Cod."
+     },
+     "title": "Long Island and Cape Cod",
+     "bullets": [
+      "Cape Cod, Nantucket, Martha's Vineyard, Block Island and Long Island formed at the **end of the continental ice sheet**.",
+      "They are built largely of **end moraine**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/kettles_43.webp",
+      "slide": "slide 43",
+      "alt": "Block diagrams of an ice block calving off a glacier and being buried in sediment, then melting into kettle holes and kettle lakes in bumpy knob-and-kettle ground, with an aerial photo of a kettle lake."
+     },
+     "title": "Kettles",
+     "bullets": [
+      "Ice blocks calve off a glacier and get **buried in sediment**. When the ice melts, the ground sags into a **kettle**.",
+      "If the water table is high, the kettle fills to become a **kettle lake**.",
+      "Hummocky **knob-and-kettle** topography is typical of ground moraine."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/drumlins_44.webp",
+      "slide": "slide 44",
+      "alt": "A shaded map near Sodus and Lake Ontario covered with many parallel streamlined hills, an aerial photo of rolling farmland hills, and a block diagram of drumlins forming under a glacier."
+     },
+     "title": "Drumlins",
+     "bullets": [
+      "**Drumlins** are elongate, tapered hills of molded **till** formed underneath the continental ice sheet.",
+      "They are **steep on the up-ice end** and tapered down-ice.",
+      "They come in swarms lined up **parallel to ice flow**, like a 'field of swimming whales'."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/eskers_45.webp",
+      "slide": "slide 45",
+      "alt": "A block diagram of a meltwater tunnel under the ice leaving a winding ridge of sand and gravel called an esker across ground moraine to an end moraine and outwash, beside an aerial photo of a long winding ridge across farmland."
+     },
+     "title": "Eskers",
+     "bullets": [
+      "**Eskers** are long, winding ridges of **sand and gravel**.",
+      "They form in **meltwater channels** within or below the ice. The channel sediment is left behind when the ice melts."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Each landform records where sediment was dropped: at the ice front (moraines), under moving ice (drumlins), in meltwater tunnels (eskers) or around buried ice (kettles)."
+    },
+    {
+     "type": "trick",
+     "text": "A drumlin is a whale swimming with the ice: its blunt head faces where the ice came from."
+    },
+    {
+     "type": "trap",
+     "text": "Drumlin = unsorted till shaped under ice; esker = stratified sand and gravel from a meltwater tunnel. Terminal = farthest advance; recessional = pauses during retreat."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 41-45 (Fig. 18.16a-c, 18.17a-e, 18.18).",
+    "Terminal/recessional/ground moraine definitions: slide 41 labels; short definitions are general (outside source)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/landforms_41.webp",
+     "slide": "slide 41",
+     "alt": "Two block diagrams: two ice lobes joining with meltwater tunnels and outwash, then the same land after melting labelled with terminal and recessional moraines, kettle lakes, eskers, drumlins, till, ground moraine, an erratic, a delta, a glacial lake bed and an outwash plain."
+    },
+    {
+     "src": "img/glaciers/longisland_42.webp",
+     "slide": "slide 42",
+     "alt": "A map of the northeastern United States coast with orange strips of exposed moraine along Long Island, Block Island, Martha's Vineyard, Nantucket and Cape Cod."
+    },
+    {
+     "src": "img/glaciers/kettles_43.webp",
+     "slide": "slide 43",
+     "alt": "Block diagrams of an ice block calving off a glacier and being buried in sediment, then melting into kettle holes and kettle lakes in bumpy knob-and-kettle ground, with an aerial photo of a kettle lake."
+    },
+    {
+     "src": "img/glaciers/drumlins_44.webp",
+     "slide": "slide 44",
+     "alt": "A shaded map near Sodus and Lake Ontario covered with many parallel streamlined hills, an aerial photo of rolling farmland hills, and a block diagram of drumlins forming under a glacier."
+    },
+    {
+     "src": "img/glaciers/eskers_45.webp",
+     "slide": "slide 45",
+     "alt": "A block diagram of a meltwater tunnel under the ice leaving a winding ridge of sand and gravel called an esker across ground moraine to an end moraine and outwash, beside an aerial photo of a long winding ridge across farmland."
+    }
+   ]
+  },
+  {
+   "id": "rebound",
+   "title": "Ice loading and glacial rebound",
+   "slides": "46",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/loading_46.webp",
+      "slide": "slide 46",
+      "alt": "A cross-section of an ice sheet pressing the crust and lithospheric mantle down below a reference line while the asthenosphere flows outward, with text boxes on subsidence and rebound."
+     },
+     "title": "Subsidence and rebound",
+     "bullets": [
+      "Ice sheets push the **lithosphere** down into the mantle. This ice loading and crustal lowering is **subsidence**.",
+      "The soft **asthenosphere** below flows aside to make room.",
+      "After the ice melts, the depressed lithosphere **rebounds** and the land rises: **glacial rebound**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/gen_rebound.webp",
+      "slide": "none (original diagram)",
+      "alt": "An animation in four stages: flat crust over mantle, an ice sheet growing and pushing the crust down as mantle flows aside, the ice melting while the land stays low, and the land slowly rising back as mantle flows back."
+     },
+     "title": "Watch the land sink and rise",
+     "bullets": [
+      "The land stays low for a while after the ice is gone, because the mantle flows back only slowly.",
+      "This is **isostasy**: the lithosphere floats on the mantle and adjusts to the load on top."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The lithosphere floats on the mantle, so adding a huge load of ice pushes it down, and removing the load lets it float back up."
+    },
+    {
+     "type": "trick",
+     "text": "A loaded raft sinks; unload it and it bobs back up, here in slow motion because the mantle flows like very thick putty."
+    },
+    {
+     "type": "trap",
+     "text": "Subsidence happens UNDER the load; rebound happens AFTER the ice melts, and it lags behind the melting."
+    }
+   ],
+   "sourceNotes": [
+    "Slide 46 (Fig. 18.19).",
+    "Isostasy link (earlier ERTH 209 unit) and slow rebound wording: general (outside source).",
+    "gen_rebound is an original animation."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/loading_46.webp",
+     "slide": "slide 46",
+     "alt": "A cross-section of an ice sheet pressing the crust and lithospheric mantle down below a reference line while the asthenosphere flows outward, with text boxes on subsidence and rebound."
+    },
+    {
+     "src": "img/glaciers/gen_rebound.webp",
+     "slide": "none (original diagram)",
+     "alt": "An animation in four stages: flat crust over mantle, an ice sheet growing and pushing the crust down as mantle flows aside, the ice melting while the land stays low, and the land slowly rising back as mantle flows back."
+    }
+   ]
+  },
+  {
+   "id": "sealevel",
+   "title": "Ice ages and sea level",
+   "slides": "47-48",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/sealevel_47.webp",
+      "slide": "slide 47",
+      "alt": "A map of the United States showing the ice-age coastline far offshore and a future coastline far inland, reaching Houston, Memphis and Orlando, if today's ice sheets melted."
+     },
+     "title": "Ice on land lowers the sea",
+     "bullets": [
+      "Ice ages make sea level **fall and rise** because water is stored on land as ice.",
+      "Sea level was about **100 m lower** during the last ice age.",
+      "**Deglaciation** returns water to the oceans and sea level rises. If today's ice sheets melted, coastal regions would flood."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/bering_48.webp",
+      "slide": "slide 48",
+      "alt": "A graph of sea level rising from about 100 m below today 18 thousand years ago to today's level by about 6 thousand years ago, beside a map of the Bering Strait land bridge joining Siberia and Alaska."
+     },
+     "title": "Sea level since the last ice age",
+     "bullets": [
+      "Sea level rose between **17 ka and 7 ka** as the ice melted.",
+      "Low sea level during the ice age exposed **continental shelves**.",
+      "Prehistoric people migrated from Asia to North America across the **Bering Strait land bridge**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Every cubic kilometre of ice piled on land is water missing from the ocean."
+    },
+    {
+     "type": "trick",
+     "text": "Ice up on land, sea down; ice melts, sea up."
+    },
+    {
+     "type": "trap",
+     "text": "Sea level was about 100 m LOWER (not higher) in the ice age. The big rise was 17 to 7 ka; the graph is nearly flat for the last 6,000 years."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 47-48 (Fig. 18.20a-c)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/sealevel_47.webp",
+     "slide": "slide 47",
+     "alt": "A map of the United States showing the ice-age coastline far offshore and a future coastline far inland, reaching Houston, Memphis and Orlando, if today's ice sheets melted."
+    },
+    {
+     "src": "img/glaciers/bering_48.webp",
+     "slide": "slide 48",
+     "alt": "A graph of sea level rising from about 100 m below today 18 thousand years ago to today's level by about 6 thousand years ago, beside a map of the Bering Strait land bridge joining Siberia and Alaska."
+    }
+   ]
+  },
+  {
+   "id": "lakes",
+   "title": "Ice dams, pluvial lakes and permafrost",
+   "slides": "49-51",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/agassizlake_49.webp",
+      "slide": "slide 49",
+      "alt": "A map of the Canada-USA border region with the huge Glacial Lake Agassiz in blue south of the Laurentide Ice Sheet, across parts of Manitoba, Saskatchewan, Ontario, North Dakota and Minnesota."
+     },
+     "title": "Ice-dammed lakes",
+     "bullets": [
+      "Gigantic **proglacial lakes** formed near the ice margin.",
+      "**Glacial Lake Agassiz** formed when continental ice pushed the land down and meltwater flooded the neighbouring landscape.",
+      "It drained **abruptly** when the ice dam failed."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/bonneville_50.webp",
+      "slide": "slide 50",
+      "alt": "A map of Nevada and Utah with many ancient lakes outlined in blue, including Lake Bonneville around today's Great Salt Lake, and a photo of the Great Salt Lake."
+     },
+     "title": "Pluvial lakes",
+     "bullets": [
+      "Weather patterns were different during glaciation: the American Southwest was much **wetter**.",
+      "Large **pluvial lakes** filled today's Basin and Range deserts.",
+      "The **Great Salt Lake** is a small remnant of the much larger **Lake Bonneville**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/permafrost_51.webp",
+      "slide": "slide 51",
+      "alt": "A map of North America with continuous, discontinuous and alpine permafrost and the much farther south limit of permafrost in the last ice age, beside an aerial photo of polygon-patterned ground around a lake."
+     },
+     "title": "Permafrost and patterned ground",
+     "bullets": [
+      "Where the mean annual temperature is below **-5 °C**, soil moisture and groundwater freeze, forming **permafrost**.",
+      "The top few metres thaw in summer and refreeze in winter, making **patterned ground**.",
+      "During the last ice age permafrost reached much farther south."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Ice sheets changed far more than the ground under them: they dammed meltwater, shifted rain belts and froze ground far beyond their edges."
+    },
+    {
+     "type": "trick",
+     "text": "Pluvial means rainy: pluvial lakes come from a wetter climate, not from meltwater."
+    },
+    {
+     "type": "trap",
+     "text": "Lake Agassiz = proglacial, ice-dammed meltwater lake; Lake Bonneville = pluvial lake from a wetter climate. Do not swap them."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 49-51 (Fig. 18.21a-b, 18.22)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/agassizlake_49.webp",
+     "slide": "slide 49",
+     "alt": "A map of the Canada-USA border region with the huge Glacial Lake Agassiz in blue south of the Laurentide Ice Sheet, across parts of Manitoba, Saskatchewan, Ontario, North Dakota and Minnesota."
+    },
+    {
+     "src": "img/glaciers/bonneville_50.webp",
+     "slide": "slide 50",
+     "alt": "A map of Nevada and Utah with many ancient lakes outlined in blue, including Lake Bonneville around today's Great Salt Lake, and a photo of the Great Salt Lake."
+    },
+    {
+     "src": "img/glaciers/permafrost_51.webp",
+     "slide": "slide 51",
+     "alt": "A map of North America with continuous, discontinuous and alpine permafrost and the much farther south limit of permafrost in the last ice age, beside an aerial photo of polygon-patterned ground around a lake."
+    }
+   ]
+  },
+  {
+   "id": "pleistocene",
+   "title": "Pleistocene life, climate and timing",
+   "slides": "52-55",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/lifeclimate_52.webp",
+      "slide": "slide 52",
+      "alt": "Maps of eastern North America and Europe during the ice age showing glaciers, tundra, cold conifer forest and other belts shifted south, and a painting of woolly mammoths in snow."
+     },
+     "title": "Life and climate belts",
+     "bullets": [
+      "All climate and vegetation belts were **shifted south**.",
+      "**Tundra** covered parts of the United States, and southern states had forests like New England's today.",
+      "Cold-adapted large mammals, now **extinct**, roamed regions that are now temperate."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/timing_53.webp",
+      "slide": "slide 53",
+      "alt": "A map of the Great Lakes region showing the extents of the Wisconsinan, Illinoian and pre-Illinoian glaciations, curving end moraines and an unglaciated area."
+     },
+     "title": "Pulses of glaciation",
+     "bullets": [
+      "Curving moraines in the north-central United States preserve the shapes of **glacial lobes**.",
+      "Several pulses are recognized: **Pre-Illinoian** (once called Kansan and Nebraskan), **Illinoian** and **Wisconsinan**.",
+      "The **Wisconsinan** is the most recent."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/isotopes_54.webp",
+      "slide": "slide 54",
+      "alt": "A graph of oxygen isotope values from sea-floor sediment over the last 2 million years swinging between glacial and interglacial many times, beside a timeline of Earth history marking Late Proterozoic, Permian and Pleistocene ice ages."
+     },
+     "title": "Oxygen isotopes and older ice ages",
+     "bullets": [
+      "**Oxygen isotope ratios** in marine sediments record **20 to 30** Pleistocene glaciations, far more than the few named pulses on land.",
+      "Earth history has had **many ice ages**, including Late Proterozoic and Permian ice ages."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/cenozoic_55.webp",
+      "slide": "slide 55",
+      "alt": "A map of North America covered by the ice sheets of the last glaciation, with ice flow lines spreading south from Canada."
+     },
+     "title": "Cenozoic cooling",
+     "bullets": [
+      "**Cenozoic** cooling expanded ice cover and lowered sea level. Glaciers have covered **Antarctica** continuously since about **24 Ma** (million years ago).",
+      "In the past **2 Ma**, continental glaciers advanced and retreated many times: the **Pleistocene Ice Age**.",
+      "Earth is now in an **interglacial** period."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Each new ice advance bulldozes older deposits on land, so the land shows only a few glaciations while sea-floor mud keeps a fuller record."
+    },
+    {
+     "type": "trick",
+     "text": "Oldest to youngest: Pre-Illinoian, Illinoian, Wisconsinan; just read the names forward."
+    },
+    {
+     "type": "trap",
+     "text": "Wisconsinan is the MOST RECENT pulse. Land record: three named pulses; ocean isotopes: 20 to 30 glaciations. Ma = million years ago."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 52-55 (Fig. 18.24, 18.25, 18.26a-b, Fig. 11.21).",
+    "Why the land record is incomplete (bulldozing older deposits): general reasoning (outside source), not used in a quiz key."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/lifeclimate_52.webp",
+     "slide": "slide 52",
+     "alt": "Maps of eastern North America and Europe during the ice age showing glaciers, tundra, cold conifer forest and other belts shifted south, and a painting of woolly mammoths in snow."
+    },
+    {
+     "src": "img/glaciers/timing_53.webp",
+     "slide": "slide 53",
+     "alt": "A map of the Great Lakes region showing the extents of the Wisconsinan, Illinoian and pre-Illinoian glaciations, curving end moraines and an unglaciated area."
+    },
+    {
+     "src": "img/glaciers/isotopes_54.webp",
+     "slide": "slide 54",
+     "alt": "A graph of oxygen isotope values from sea-floor sediment over the last 2 million years swinging between glacial and interglacial many times, beside a timeline of Earth history marking Late Proterozoic, Permian and Pleistocene ice ages."
+    },
+    {
+     "src": "img/glaciers/cenozoic_55.webp",
+     "slide": "slide 55",
+     "alt": "A map of North America covered by the ice sheets of the last glaciation, with ice flow lines spreading south from Canada."
+    }
+   ]
+  },
+  {
+   "id": "causes",
+   "title": "What causes ice ages",
+   "slides": "56-58",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/milankovitch_56.webp",
+      "slide": "slide 56",
+      "alt": "Three diagrams of Earth and the Sun: the axis wobbling every 23,000 years, the tilt changing between 22.5 and 24.5 degrees every 41,000 years, and the orbit changing from nearly round to more oval every 100,000 years, beside a wavy graph of sunlight over 400 thousand years."
+     },
+     "title": "Milankovitch cycles",
+     "bullets": [
+      "**Milankovitch** proposed that climate changes over 100,000 to 300,000 years follow cycles in Earth's **orbit**.",
+      "**Precession**: Earth's axis wobbles every **23,000 years**. **Obliquity**: the tilt changes between **22.5° and 24.5°** every **41,000 years**. **Eccentricity**: the orbit's shape changes every **100,000 years**.",
+      "Ice ages may happen when the **cooling effects coincide**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/gen_milankovitch.webp",
+      "slide": "none (original diagram)",
+      "alt": "An animation of three panels: Earth's axis nodding between 22.5 and 24.5 degrees every 41,000 years, the axis tip tracing a circle every 23,000 years, and the orbit stretching from round to oval and back every 100,000 years."
+     },
+     "title": "Three cycles in motion",
+     "bullets": [
+      "Each cycle changes how sunlight falls on Earth through the seasons.",
+      "Wobble 23,000 years, tilt 41,000 years, orbit shape 100,000 years."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/fivemillion_57.webp",
+      "slide": "slide 57",
+      "alt": "A graph of temperature from sediment cores over 5 million years trending colder and swinging more widely, with a 41 thousand year cycle before about 1 million years ago and a 100 thousand year cycle after."
+     },
+     "title": "Five million years of climate",
+     "bullets": [
+      "The Milankovitch cycles ride on the general **cooling trend** of the Pleistocene.",
+      "Early swings followed a **41,000-year** cycle; in about the last million years they follow a **100,000-year** cycle and grow larger.",
+      "Why the cycles control temperature so strongly is still a **mystery**; both positive and negative feedbacks are proposed."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/cooling_58.webp",
+      "slide": "slide 58",
+      "alt": "A graph of average temperature and atmospheric carbon dioxide over the last 100 million years, both falling from a mid-Cretaceous high, with Eocene and Pliocene highs along the way."
+     },
+     "title": "Long-term Cenozoic cooling",
+     "bullets": [
+      "Over the last 100 million years Earth went from a warm **mid-Cretaceous** to long-term cooling, with brief Eocene and Pliocene highs.",
+      "Atmospheric **CO₂** fell along with temperature.",
+      "Long-term change (millions of years) is controlled largely by the **plate-tectonic arrangement** of continents and oceans and related processes."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Orbital cycles move sunlight between seasons and latitudes; ice sheets grow when the cool effects line up, on top of a slow cooling set by plate tectonics."
+    },
+    {
+     "type": "trick",
+     "text": "Wobble, nod, stretch: 23, 41, 100 thousand years."
+    },
+    {
+     "type": "trap",
+     "text": "Milankovitch = short-term (tens of thousands of years); plate tectonics and CO₂ = long-term (millions). Do not swap 23,000 (precession) and 41,000 (obliquity)."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 56 (Fig. 18.27a-c), 57 (figure from Abbott and Sampson, 2012), 58 (Fig. 18.28).",
+    "41 kyr to 100 kyr switch read from the slide 57 graph labels.",
+    "gen_milankovitch is an original animation."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/milankovitch_56.webp",
+     "slide": "slide 56",
+     "alt": "Three diagrams of Earth and the Sun: the axis wobbling every 23,000 years, the tilt changing between 22.5 and 24.5 degrees every 41,000 years, and the orbit changing from nearly round to more oval every 100,000 years, beside a wavy graph of sunlight over 400 thousand years."
+    },
+    {
+     "src": "img/glaciers/gen_milankovitch.webp",
+     "slide": "none (original diagram)",
+     "alt": "An animation of three panels: Earth's axis nodding between 22.5 and 24.5 degrees every 41,000 years, the axis tip tracing a circle every 23,000 years, and the orbit stretching from round to oval and back every 100,000 years."
+    },
+    {
+     "src": "img/glaciers/fivemillion_57.webp",
+     "slide": "slide 57",
+     "alt": "A graph of temperature from sediment cores over 5 million years trending colder and swinging more widely, with a 41 thousand year cycle before about 1 million years ago and a 100 thousand year cycle after."
+    },
+    {
+     "src": "img/glaciers/cooling_58.webp",
+     "slide": "slide 58",
+     "alt": "A graph of average temperature and atmospheric carbon dioxide over the last 100 million years, both falling from a mid-Cretaceous high, with Eocene and Pliocene highs along the way."
+    }
+   ]
+  },
+  {
+   "id": "recent",
+   "title": "Recent climate and the next ice age",
+   "slides": "59-61",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/littleiceage_59.webp",
+      "slide": "slide 59",
+      "alt": "A painting of people skating on a frozen river in a winter village, with an inset graph of northern temperatures over 2,000 years marking the Medieval Warm Period, the Little Ice Age and a sharp rise by 2004."
+     },
+     "title": "The Little Ice Age",
+     "bullets": [
+      "Are we in an interglacial, and will ice return? **Very likely**: interglacials last about **10,000 years**, and it has been about **11,000 years** since the last ice age.",
+      "A cool period from **1300 to 1850** caused the **Little Ice Age** in Europe, after the **Medieval Warm Period**.",
+      "Today a warming trend has made glaciers recede. Earth's climate changes without consulting humanity."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/retreat_60.webp",
+      "slide": "slide 60",
+      "alt": "A mountain valley of bare rock and rubble with a small glacier high at its head and a lateral moraine marking where the ice once filled the valley."
+     },
+     "title": "Glaciers in retreat",
+     "bullets": [
+      "In the last **150 years** temperatures warmed and most mountain glaciers **retreated** a lot.",
+      "This valley was filled by a glacier during the Little Ice Age; most of the retreat happened in the last century."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/europeanwinters_61.webp",
+      "slide": "slide 61",
+      "alt": "A graph of European winter climate from 900 to 1900 showing a warm Medieval Maximum, a cold Little Ice Age with its lowest dip at the Maunder Minimum near 1700, and a rise after 1850, spanning about 1.5 degrees Celsius."
+     },
+     "title": "A thousand years of winters",
+     "bullets": [
+      "Climate over the last 1,000 years, from European winters: a warm **Medieval Maximum**, then the cold **Little Ice Age**.",
+      "The coldest dip, around 1700, is the **Maunder Minimum**. The whole swing is only about **1.5 °C**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "A change of only a degree or two in average temperature is enough to make mountain glaciers advance or retreat a long way."
+    },
+    {
+     "type": "trick",
+     "text": "Warm Middle Ages, cold Little Ice Age, warm again today."
+    },
+    {
+     "type": "trap",
+     "text": "Slide 59 dates the Little Ice Age 1300 to 1850; the slide 61 graph shows its coldest part in the 1400s to 1800s, with the Maunder Minimum near 1650 to 1715."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 59-60 (Fig. 18.29a-c), 61 (Figure 9.4, data from Imbrie and Imbrie 1979; caption cropped out)."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/littleiceage_59.webp",
+     "slide": "slide 59",
+     "alt": "A painting of people skating on a frozen river in a winter village, with an inset graph of northern temperatures over 2,000 years marking the Medieval Warm Period, the Little Ice Age and a sharp rise by 2004."
+    },
+    {
+     "src": "img/glaciers/retreat_60.webp",
+     "slide": "slide 60",
+     "alt": "A mountain valley of bare rock and rubble with a small glacier high at its head and a lateral moraine marking where the ice once filled the valley."
+    },
+    {
+     "src": "img/glaciers/europeanwinters_61.webp",
+     "slide": "slide 61",
+     "alt": "A graph of European winter climate from 900 to 1900 showing a warm Medieval Maximum, a cold Little Ice Age with its lowest dip at the Maunder Minimum near 1700, and a rise after 1850, spanning about 1.5 degrees Celsius."
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "title": "The Sun and Earth's climate",
+   "slides": "62-67",
+   "steps": [
+    {
+     "img": {
+      "src": "img/glaciers/gen_energy.webp",
+      "slide": "none (original diagram)",
+      "alt": "A bar chart on a log scale of energy reaching Earth's surface: solar radiation 99.97%, internal heat flow 0.025% and tidal dissipation 0.0017%."
+     },
+     "title": "Where surface energy comes from",
+     "bullets": [
+      "**Solar radiation** supplies **99.97%** of the energy reaching Earth's surface.",
+      "**Internal heat flow** adds only **0.025%** and **tidal dissipation** only **0.0017%**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/sun_63.webp",
+      "slide": "slide 63",
+      "alt": "A cut-away of the Sun showing the core, radiative zone, tachocline, convective zone, photosphere, chromosphere, transition region and corona, with a sunspot close-up, flares and a prominence."
+     },
+     "title": "Layers of the Sun",
+     "bullets": [
+      "The Sun has a **core**, a **radiative zone** and a **convective zone**, separated by the tachocline.",
+      "Its visible surface is the **photosphere**, with the chromosphere, transition region and **corona** above it.",
+      "**Sunspots** (dark umbra, lighter penumbra), flares and prominences show its activity."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/irradiance_64.webp",
+      "slide": "slide 64",
+      "alt": "A graph of solar irradiance from 1975 to 2005 rising and falling between about 1365.5 and 1366.5 watts per square metre, peaking near 1980, 1990 and 2001 together with sunspot counts, flare index and radio flux."
+     },
+     "title": "Solar output changes a little",
+     "bullets": [
+      "The Sun's brightness (**solar irradiance**) rises and falls with the **sunspot cycle**.",
+      "The change is tiny: about **1 W/m²** out of about **1366 W/m²**, roughly **0.1%**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/sunspots_65.webp",
+      "slide": "slide 65",
+      "alt": "A graph of monthly sunspot numbers from 1750 to 2025 with about 25 numbered peaks."
+     },
+     "title": "The 11-year sunspot cycle",
+     "bullets": [
+      "Sunspot numbers rise and fall in a cycle of about **11 years**.",
+      "About 25 cycles have been counted since 1750."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/glaciers/maunder_66.webp",
+      "slide": "slide 66",
+      "alt": "A graph of 400 years of sunspot observations with almost no sunspots during the Maunder Minimum about 1645 to 1715, a dip at the Dalton Minimum near 1800 to 1820, and a Modern Maximum in the 1900s."
+     },
+     "title": "The Maunder Minimum",
+     "bullets": [
+      "Almost no sunspots were seen during the **Maunder Minimum** (about 1645 to 1715), during the coldest part of the Little Ice Age.",
+      "How much the Sun varies, and how much that matters, may be one of the **largest open questions** about Earth's climate."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The Sun supplies nearly all surface energy, so even a small change in its output is a possible driver of climate."
+    },
+    {
+     "type": "trick",
+     "text": "About 11 years per sunspot cycle; more spots go with a slightly brighter Sun."
+    },
+    {
+     "type": "trap",
+     "text": "The irradiance change over a cycle is only about 0.1%. Internal heat (0.025%) is larger than tidal dissipation (0.0017%). Solar variability as a climate driver is an open question, not settled."
+    }
+   ],
+   "sourceNotes": [
+    "Slides 62 (table), 63-66 (pictures), 67 (text only: solar variability is one of the largest questions).",
+    "~0.1% and ~11 years read from the slide 64 and 65 graphs.",
+    "gen_energy is an original chart of the slide 62 table."
+   ],
+   "images": [
+    {
+     "src": "img/glaciers/gen_energy.webp",
+     "slide": "none (original diagram)",
+     "alt": "A bar chart on a log scale of energy reaching Earth's surface: solar radiation 99.97%, internal heat flow 0.025% and tidal dissipation 0.0017%."
+    },
+    {
+     "src": "img/glaciers/sun_63.webp",
+     "slide": "slide 63",
+     "alt": "A cut-away of the Sun showing the core, radiative zone, tachocline, convective zone, photosphere, chromosphere, transition region and corona, with a sunspot close-up, flares and a prominence."
+    },
+    {
+     "src": "img/glaciers/irradiance_64.webp",
+     "slide": "slide 64",
+     "alt": "A graph of solar irradiance from 1975 to 2005 rising and falling between about 1365.5 and 1366.5 watts per square metre, peaking near 1980, 1990 and 2001 together with sunspot counts, flare index and radio flux."
+    },
+    {
+     "src": "img/glaciers/sunspots_65.webp",
+     "slide": "slide 65",
+     "alt": "A graph of monthly sunspot numbers from 1750 to 2025 with about 25 numbered peaks."
+    },
+    {
+     "src": "img/glaciers/maunder_66.webp",
+     "slide": "slide 66",
+     "alt": "A graph of 400 years of sunspot observations with almost no sunspots during the Maunder Minimum about 1645 to 1715, a dip at the Dalton Minimum near 1800 to 1820, and a Modern Maximum in the 1900s."
+    }
+   ]
+  }
+ ],
+ "table": {
+  "title": "Glaciers at a glance",
+  "head": [
+   "Feature",
+   "What it is",
+   "What it tells you"
+  ],
+  "rows": [
+   [
+    "Erratic",
+    "Boulder unlike the bedrock under it",
+    "Ice carried it a long way"
+   ],
+   [
+    "Striations",
+    "Scratches in bedrock",
+    "Direction the ice moved"
+   ],
+   [
+    "Roche moutonnée",
+    "Hill smooth on one side, plucked on the other",
+    "Ice came from the smooth side"
+   ],
+   [
+    "U-shaped valley",
+    "Steep-walled trough",
+    "A glacier, not a river, carved it"
+   ],
+   [
+    "Horn / arête",
+    "Peak from 3+ cirques / ridge from 2",
+    "Mountain glaciers once filled the cirques"
+   ],
+   [
+    "Fjord",
+    "Flooded U-shaped trough",
+    "Glacial valley later drowned by the sea"
+   ],
+   [
+    "Till",
+    "Unsorted, unstratified sediment",
+    "Dropped directly by ice"
+   ],
+   [
+    "Outwash",
+    "Sorted, layered sand and gravel",
+    "Carried by meltwater"
+   ],
+   [
+    "End moraine",
+    "Ridge of debris at the toe",
+    "Where the ice edge stood"
+   ],
+   [
+    "Drumlin",
+    "Streamlined till hill",
+    "Blunt end faces where the ice came from"
+   ],
+   [
+    "Esker",
+    "Winding sand and gravel ridge",
+    "Meltwater tunnel in or under the ice"
+   ],
+   [
+    "Kettle",
+    "Hollow or lake in drift",
+    "A buried ice block melted"
+   ],
+   [
+    "Varves",
+    "Paired summer and winter layers",
+    "Years of glacial lake sediment"
+   ]
+  ]
+ },
+ "cards": [
+  {
+   "id": "gla-c1",
+   "front": "Glacial erratic",
+   "back": "A cobble or boulder dropped by a glacier, usually a different rock type from the bedrock under it because ice carried it a long way.",
+   "short": "Boulder carried far by ice",
+   "src": "Slides 4, 37, 69"
+  },
+  {
+   "id": "gla-c2",
+   "front": "Ice as a rock",
+   "back": "Ice is a mineral (H₂O in hexagonal crystals). Frozen melt is igneous ice, snow is sedimentary ice, and glacial ice deformed by flow is metamorphic ice.",
+   "short": "Igneous, sedimentary and metamorphic",
+   "src": "Slides 7, 68"
+  },
+  {
+   "id": "gla-c3",
+   "front": "Firn",
+   "back": "Compacted, partly melted granular snow (about 25% air) that recrystallizes into glacial ice. Air drops and crystals grow with depth.",
+   "short": "Packed snow halfway to ice",
+   "src": "Slide 9"
+  },
+  {
+   "id": "gla-c4",
+   "front": "Conditions to form a glacier",
+   "back": "A cold local climate (polar or high elevation), more snow falling than melts, and snow not removed by avalanches or wind.",
+   "short": "Cold, accumulate, not removed",
+   "src": "Slide 10",
+   "gloss": false
+  },
+  {
+   "id": "gla-c5",
+   "front": "Cirque glacier",
+   "back": "A small mountain glacier filling a bowl at a mountain top.",
+   "short": "Ice filling a mountain-top bowl",
+   "src": "Slides 11-12"
+  },
+  {
+   "id": "gla-c6",
+   "front": "Valley glacier",
+   "back": "A river of ice flowing down a mountain valley, often fed by cirque glaciers or an ice cap.",
+   "short": "River of ice in a valley",
+   "src": "Slides 11-13"
+  },
+  {
+   "id": "gla-c7",
+   "front": "Piedmont glacier",
+   "back": "A glacier that spreads out into a broad lobe at the base of a mountain valley.",
+   "short": "Ice lobe at a valley's mouth",
+   "src": "Slides 11, 14"
+  },
+  {
+   "id": "gla-c8",
+   "front": "Continental ice sheet",
+   "back": "A huge glacier covering a continent and flowing outward from its thickest part. Only Antarctica and Greenland have them today.",
+   "short": "Antarctica and Greenland today",
+   "src": "Slides 6, 15-16"
+  },
+  {
+   "id": "gla-c9",
+   "front": "Crevasse",
+   "back": "A crack in the brittle upper part of a glacier (top ~60 m), often where it bends over steps or ridges in its bed.",
+   "short": "Crack in brittle top ice",
+   "src": "Slide 17"
+  },
+  {
+   "id": "gla-c10",
+   "front": "Plastic flow",
+   "back": "Ice deeper than about 60 m deforming slowly like a ductile plastic, moving without breaking.",
+   "short": "Deep ice deforms without breaking",
+   "src": "Slides 17, 19"
+  },
+  {
+   "id": "gla-c11",
+   "front": "Basal slip",
+   "back": "The whole glacier sliding along its bed. Together with plastic flow it moves the ice.",
+   "short": "Glacier sliding on its bed",
+   "src": "Slide 19"
+  },
+  {
+   "id": "gla-c12",
+   "front": "Zone of accumulation",
+   "back": "The upper part of a glacier, where more snow is added each year than is lost. Ice flow lines point down into the glacier.",
+   "short": "Where snow builds up",
+   "src": "Slide 20"
+  },
+  {
+   "id": "gla-c13",
+   "front": "Zone of ablation",
+   "back": "The lower part of a glacier, where more ice is lost (melting, sublimation, calving) than added. Flow lines point up toward the surface.",
+   "short": "Where ice is lost",
+   "src": "Slide 20"
+  },
+  {
+   "id": "gla-c14",
+   "front": "Equilibrium line",
+   "back": "The line separating the zone of accumulation from the zone of ablation.",
+   "short": "Boundary of gain and loss",
+   "src": "Slide 20"
+  },
+  {
+   "id": "gla-c15",
+   "front": "Terminus (toe)",
+   "back": "The downhill end of a glacier. It advances when accumulation beats ablation and retreats when ablation wins, while the ice keeps flowing forward.",
+   "short": "The glacier's downhill end",
+   "src": "Slides 19-20"
+  },
+  {
+   "id": "gla-c16",
+   "front": "Tidewater glacier",
+   "back": "A glacier that ends in the ocean and calves icebergs.",
+   "short": "Glacier ending in the sea",
+   "src": "Slide 21"
+  },
+  {
+   "id": "gla-c17",
+   "front": "Calving",
+   "back": "The leading edge of a tidewater glacier or ice shelf breaking away to form icebergs.",
+   "short": "Ice breaking off into the sea",
+   "src": "Slides 20-21"
+  },
+  {
+   "id": "gla-c18",
+   "front": "Iceberg",
+   "back": "Floating ice at least 6 m above the water and more than 15 m long. About 80% of floating ice is below the surface.",
+   "short": "6 m high, over 15 m long",
+   "src": "Slides 21-22"
+  },
+  {
+   "id": "gla-c19",
+   "front": "Abrasion",
+   "back": "Rock fragments in the ice grinding bedrock like sandpaper, leaving polish and striations parallel to ice flow.",
+   "short": "Ice-held rocks sanding bedrock",
+   "src": "Slides 27, 32"
+  },
+  {
+   "id": "gla-c20",
+   "front": "Plucking",
+   "back": "Ice pulling away fracture-bounded blocks of bedrock, mainly on the downstream side of a hill.",
+   "short": "Ice lifting out rock blocks",
+   "src": "Slide 32"
+  },
+  {
+   "id": "gla-c21",
+   "front": "Roche moutonnée",
+   "back": "An asymmetric bedrock hill: smoothed by abrasion on the upstream side, steep and plucked on the downstream side.",
+   "short": "Smooth up-ice, plucked down-ice",
+   "src": "Slide 32"
+  },
+  {
+   "id": "gla-c22",
+   "front": "U-shaped valley",
+   "back": "A glacial trough with steep walls and a broad floor. Rivers cut V-shaped valleys instead.",
+   "short": "Glacier-carved trough valley",
+   "src": "Slides 26, 30, 70"
+  },
+  {
+   "id": "gla-c23",
+   "front": "Hanging valley",
+   "back": "A tributary valley left high above the main valley floor because the main glacier cut deeper.",
+   "short": "Tributary left high above",
+   "src": "Slides 24, 26"
+  },
+  {
+   "id": "gla-c24",
+   "front": "Cirque",
+   "back": "A bowl-shaped basin at the head of a glacial valley; freeze-thaw chews its headwall. A tarn lake often fills it after the ice melts.",
+   "short": "Bowl at a valley head",
+   "src": "Slide 29"
+  },
+  {
+   "id": "gla-c25",
+   "front": "Arête",
+   "back": "A knife-edge ridge formed where two cirques erode toward each other.",
+   "short": "Knife-edge ridge, two cirques",
+   "src": "Slide 29"
+  },
+  {
+   "id": "gla-c26",
+   "front": "Horn",
+   "back": "A pointed peak formed where three or more cirques meet, like the Matterhorn.",
+   "short": "Peak carved by 3+ cirques",
+   "src": "Slide 28"
+  },
+  {
+   "id": "gla-c27",
+   "front": "Fjord",
+   "back": "A U-shaped glacial trough flooded by the sea.",
+   "short": "Drowned glacial valley",
+   "src": "Slides 31, 70"
+  },
+  {
+   "id": "gla-c28",
+   "front": "Moraine",
+   "back": "A ridge of glacial sediment: lateral along a valley glacier's sides, medial in the middle where two lateral moraines merge, end moraine at the toe (terminal = farthest advance).",
+   "short": "Ridges of ice-carried debris",
+   "src": "Slides 33-34, 41"
+  },
+  {
+   "id": "gla-c29",
+   "front": "Glacial drift",
+   "back": "All sediment made by glaciation. Stratified drift was carried by water; unstratified drift was dropped directly by ice.",
+   "short": "All sediment from glaciation",
+   "src": "Slide 35"
+  },
+  {
+   "id": "gla-c30",
+   "front": "Till",
+   "back": "Unsorted, unstratified sediment of every grain size, boulders to clay, dropped directly by glacial ice.",
+   "short": "Unsorted sediment dropped by ice",
+   "src": "Slide 36"
+  },
+  {
+   "id": "gla-c31",
+   "front": "Outwash",
+   "back": "Sand and gravel carried by meltwater, with muds removed; graded, stratified, abraded and rounded.",
+   "short": "Meltwater sand and gravel",
+   "src": "Slide 38"
+  },
+  {
+   "id": "gla-c32",
+   "front": "Loess",
+   "back": "Wind-blown silt; glaciers make lots of fine sediment that the wind carries downwind.",
+   "short": "Wind-blown glacial silt",
+   "src": "Slide 39"
+  },
+  {
+   "id": "gla-c33",
+   "front": "Varves",
+   "back": "Seasonal layers in glacial lake sediment: finest silt and clay in winter, coarser silt and sand in summer.",
+   "short": "Winter-summer lake layers",
+   "src": "Slide 40"
+  },
+  {
+   "id": "gla-c34",
+   "front": "Dropstone",
+   "back": "A stone dropped from a melting iceberg into fine sea-floor mud, part of glacial marine sediment.",
+   "short": "Stone dropped by an iceberg",
+   "src": "Slide 21"
+  },
+  {
+   "id": "gla-c35",
+   "front": "Kettle",
+   "back": "A hollow left when a block of ice buried in sediment melts; it becomes a kettle lake if the water table is high.",
+   "short": "Hollow from a buried ice block",
+   "src": "Slide 43"
+  },
+  {
+   "id": "gla-c36",
+   "front": "Drumlin",
+   "back": "An elongate, tapered hill of molded till formed under an ice sheet; steep up-ice, tapered down-ice, lined up with flow.",
+   "short": "Streamlined till hill",
+   "src": "Slide 44"
+  },
+  {
+   "id": "gla-c37",
+   "front": "Esker",
+   "back": "A long, winding ridge of sand and gravel left by a meltwater channel within or below the ice.",
+   "short": "Winding ridge from ice tunnel",
+   "src": "Slide 45"
+  },
+  {
+   "id": "gla-c38",
+   "front": "Glacial rebound",
+   "back": "The rise of land after an ice sheet melts, as the lithosphere pushed down by the ice load (subsidence) floats back up.",
+   "short": "Land rising after ice melts",
+   "src": "Slide 46"
+  },
+  {
+   "id": "gla-c39",
+   "front": "Pluvial lake",
+   "back": "A lake made by a wetter climate during glaciation, like Lake Bonneville, whose remnant is the Great Salt Lake.",
+   "short": "Lake from a wetter climate",
+   "src": "Slide 50"
+  },
+  {
+   "id": "gla-c40",
+   "front": "Permafrost",
+   "back": "Ground that stays frozen where the mean annual temperature is below -5 °C; summer thaw and winter refreeze make patterned ground.",
+   "short": "Ground frozen year-round",
+   "src": "Slide 51"
+  },
+  {
+   "id": "gla-c41",
+   "front": "Wisconsinan glaciation",
+   "back": "The most recent Pleistocene glacial pulse, after the Illinoian and Pre-Illinoian (once called Kansan and Nebraskan).",
+   "short": "Most recent Pleistocene pulse",
+   "src": "Slide 53"
+  },
+  {
+   "id": "gla-c42",
+   "front": "Milankovitch cycles",
+   "back": "Orbital cycles that pace ice ages: precession (axis wobble) 23,000 years, obliquity (tilt 22.5° to 24.5°) 41,000 years, eccentricity (orbit shape) 100,000 years.",
+   "short": "Orbital cycles pacing ice ages",
+   "src": "Slides 56-57"
+  },
+  {
+   "id": "gla-c43",
+   "front": "Little Ice Age",
+   "back": "A cool period from about 1300 to 1850 in Europe; mountain glaciers have retreated since.",
+   "short": "Cool period, 1300 to 1850",
+   "src": "Slides 59-61"
+  },
+  {
+   "id": "gla-c44",
+   "front": "Sunspot cycle",
+   "back": "Sunspot numbers rise and fall about every 11 years; solar irradiance changes by only about 0.1% over a cycle.",
+   "short": "About 11 years per cycle",
+   "src": "Slides 64-66"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "gla-1",
+   "q": "Ice on Earth can form which kind of rock?",
+   "options": [
+    "an igneous rock",
+    "a sedimentary rock",
+    "a metamorphic rock",
+    "all of the above",
+    "none of the above"
+   ],
+   "answer": 3,
+   "why": "Freezing water makes igneous ice, falling snow piles up as sedimentary ice, and glacial ice deformed by plastic flow is metamorphic ice, so all three.",
+   "source": "Slide 68 (in-class question); slide 7"
+  },
+  {
+   "id": "gla-2",
+   "q": "An erratic is...",
+   "options": [
+    "an isolated species of tree in a forest",
+    "a surface or near-surface clast, pebble to boulder size, usually a different rock type from the bedrock under it because ice carried it a long way",
+    "a clast carried a long way by wind",
+    "a clast carried a long way by running water",
+    "a boulder that rolled downhill from the nearest cliff"
+   ],
+   "answer": 1,
+   "why": "Erratics are carried far by glacial ice and dropped when it melts, so they rarely match the bedrock beneath them. Water and wind carry sediment too, but those clasts are not called erratics.",
+   "source": "Slide 69 (in-class question, joke option replaced); slides 4, 37"
+  },
+  {
+   "id": "gla-3",
+   "q": "Which of the following is made by a glacier?",
+   "options": [
+    "a U-shaped valley",
+    "a V-shaped valley",
+    "an S-shaped valley",
+    "a fjord",
+    "both the U-shaped valley and the fjord"
+   ],
+   "answer": 4,
+   "why": "Glaciers carve U-shaped troughs, and a fjord is a U-shaped trough flooded by the sea. V-shaped valleys are cut by rivers.",
+   "source": "Slide 70 (in-class question; key E); slides 30-31"
+  },
+  {
+   "id": "gla-4",
+   "q": "Which of the following is NOT one of the conditions needed to form a glacier?",
+   "options": [
+    "The site must be at a polar latitude or a high elevation to stay cold",
+    "More snow must fall than melts",
+    "Snow must not be removed by avalanches or wind",
+    "The land must be at or near sea level",
+    "The local climate must be cold"
+   ],
+   "answer": 3,
+   "why": "The three conditions are a cold local climate (from polar latitude or high elevation), snow accumulation, and no removal by avalanches or wind. Being near sea level is not one of them.",
+   "source": "Slide 10"
+  },
+  {
+   "id": "gla-5",
+   "q": "A high, cold mountain valley gets heavy snow every winter, but every summer all of it melts. What would you expect?",
+   "options": [
+    "A glacier forms only if the valley faces the wind",
+    "Firn forms but turns back into snow each summer",
+    "A glacier forms, because the climate is cold enough",
+    "A piedmont glacier forms at the valley mouth",
+    "No glacier forms, because snow never builds up from one year to the next"
+   ],
+   "answer": 4,
+   "why": "Cold is not enough: more snow must fall than melts so it accumulates year after year. If all of it melts, nothing is left to turn into firn and ice.",
+   "source": "Slide 10",
+   "img": {
+    "src": "img/glaciers/conditions_10.webp",
+    "alt": "Snowy mountain slopes under a grey sky with a text box listing three conditions: a cold local climate, more snow falling than melts, and snow not removed by avalanches or wind."
+   }
+  },
+  {
+   "id": "gla-6",
+   "q": "Which statement about how snow becomes glacial ice is INCORRECT?",
+   "options": [
+    "Crystal size increases with depth",
+    "Firn is a stage between snow and glacial ice",
+    "Older, deeper glacial ice holds more air than fresh snow",
+    "Layers of snow recrystallize into metamorphic ice",
+    "Air content falls from about 90% in loose snow to under 20% in glacial ice"
+   ],
+   "answer": 2,
+   "why": "Air decreases with age and metamorphism: loose snow is about 90% air, firn 25%, glacial ice under 20%. So deeper, older ice holds LESS air.",
+   "source": "Slides 8-9",
+   "img": {
+    "src": "img/glaciers/firn_9.webp",
+    "alt": "A colourful microscope view of large ice crystals with air bubbles beside a column showing loose snow (90% air), granular snow (50% air), firn (25% air), fine-grained ice and coarse-grained ice (less than 20% air), reached at 250 m after 10,000 years and 2,000 m after 130,000 years."
+   }
+  },
+  {
+   "id": "gla-7",
+   "q": "In this block diagram, what is the glacier that spreads into a broad lobe where a valley opens onto flat land?",
+   "options": [
+    "A piedmont glacier",
+    "A cirque glacier",
+    "A continental ice sheet",
+    "A mountain ice cap",
+    "A valley glacier"
+   ],
+   "answer": 0,
+   "why": "Piedmont glaciers spread out at the end or base of a mountain valley. Cirque glaciers fill bowls, valley glaciers fill valleys, and ice caps cover peaks and ridges.",
+   "source": "Slides 11, 14",
+   "img": {
+    "src": "img/glaciers/mountain_11.webp",
+    "alt": "A block diagram of a mountain range labelled cirque glacier in a high bowl, valley glacier down a valley, mountain ice cap over the summits and piedmont glacier spreading out at the valley mouth."
+   }
+  },
+  {
+   "id": "gla-8",
+   "q": "Crevasses are common near a glacier's surface, but none are found deeper than about 60 m. Why?",
+   "options": [
+    "Meltwater fills the deep cracks and refreezes them every summer",
+    "Deep ice is warmer than 0 °C and has melted",
+    "Crevasses only form at the bed where ice rubs on rock",
+    "Deep ice is sedimentary ice, which cannot crack",
+    "Below about 60 m the ice behaves as a ductile plastic and flows instead of cracking"
+   ],
+   "answer": 4,
+   "why": "The top layer is brittle and cracks where the glacier bends over steps in its bed. Below about 60 m the ice is a ductile plastic, so it deforms rather than breaks.",
+   "source": "Slides 17, 19",
+   "img": {
+    "src": "img/glaciers/crevasses_17.webp",
+    "alt": "A block diagram of a glacier with deep cracks in its upper part and a dashed brittle-plastic transition near 60 m depth, beside photos of a crevassed glacier and a close-up of a field of crevasses."
+   }
+  },
+  {
+   "id": "gla-9",
+   "q": "A straight, vertical pipe is set in a hole drilled through a valley glacier to its bed. A few years later it is surveyed again. What would you expect to see?",
+   "options": [
+    "The pipe is still straight and vertical but the whole thing slid forward equally",
+    "The pipe is bent forward with its top moved farthest, and its bottom has also moved forward",
+    "The pipe is bent backward, uphill, with its top moved farthest back",
+    "The pipe is still vertical and in exactly the same place",
+    "The pipe is bent with its bottom moved farthest and its top not moved"
+   ],
+   "answer": 1,
+   "why": "Plastic flow makes the ice move faster toward the surface, bending the pipe forward at the top, and basal slip moves the base along the bed too.",
+   "source": "Slide 19",
+   "img": {
+    "src": "img/glaciers/velocity_19.webp",
+    "alt": "A cut-away valley glacier with a brittle zone over a plastic zone and a drill hole that started straight and is bent forward, showing plastic flow and basal slip along the bedrock, plus a flow arrow and crevasses."
+   }
+  },
+  {
+   "id": "gla-10",
+   "q": "Across the surface of a valley glacier, where does the ice move fastest, and why?",
+   "options": [
+    "Everywhere at the same speed, because ice is solid",
+    "At the edges, because the valley walls push the ice along",
+    "In the centre, because friction with the valley walls slows the edges",
+    "In the centre, because the ice there is thinnest",
+    "At the edges, because meltwater lubricates the sides"
+   ],
+   "answer": 2,
+   "why": "Flow velocity is greatest in the centre of the glacier and decreases toward the margins because of friction with the rock.",
+   "source": "Slide 19"
+  },
+  {
+   "id": "gla-11",
+   "q": "The base of a glacier can flow a short way UP a local rise in its bed. What best explains this?",
+   "options": [
+    "The Moon's tides pull the ice uphill",
+    "Rebounding bedrock lifts the ice over the rise",
+    "Meltwater under the glacier pushes the ice uphill",
+    "Gravity acting on the whole thick mass of ice drives it along its surface slope, like honey spreading over a bump",
+    "Wind blowing on the surface drags the ice uphill"
+   ],
+   "answer": 3,
+   "why": "Ice flows under gravity away from where it is thickest and down its surface slope, so the base can ride up a small rise, as in the honey analogy.",
+   "source": "Slides 16, 18",
+   "img": {
+    "src": "img/glaciers/gravity_18.webp",
+    "alt": "A valley glacier block diagram with a zoomed circle splitting gravity into a downslope shear force and a normal force, and an inset of honey flowing downhill even over a small rise in its base."
+   }
+  },
+  {
+   "id": "gla-12",
+   "q": "During several warm decades, a valley glacier's toe moves 300 m back up its valley. What is the ice inside the glacier doing?",
+   "options": [
+    "Still flowing downhill toward the toe, but the toe melts faster than ice arrives",
+    "Standing completely still until the climate cools",
+    "Flowing backward, uphill, toward the zone of accumulation",
+    "Flowing faster downhill because more snow is being added",
+    "Freezing to the bed so that it can no longer move"
+   ],
+   "answer": 0,
+   "why": "Ice always flows from the zone of accumulation toward the toe. Retreat means ablation is greater than accumulation, so the toe melts back even though the ice keeps moving forward.",
+   "source": "Slides 19-20; budget reasoning",
+   "img": {
+    "src": "img/glaciers/budget_20.webp",
+    "alt": "A valley glacier block diagram with snow falling in the zone of accumulation above the equilibrium line, the zone of ablation below it with sublimation, a meltwater pool, a meltwater tunnel and stream at the toe, calving icebergs, and curved flow lines."
+   }
+  },
+  {
+   "id": "gla-13",
+   "q": "Which statement about ice in the sea is NOT correct?",
+   "options": [
+    "About 80% of floating ice lies below the water's surface",
+    "Icebergs form mainly when snow piles up on the sea surface",
+    "Calving is the breaking away of the leading edge of a glacier or ice shelf",
+    "Ice shelves are broad, flat sheets of floating glacier ice",
+    "Tidewater glaciers end in the ocean"
+   ],
+   "answer": 1,
+   "why": "Icebergs form when the leading edge of a tidewater glacier or ice shelf calves (breaks away), not from snow on the sea.",
+   "source": "Slides 21-22",
+   "img": {
+    "src": "img/glaciers/tidewater_21.webp",
+    "alt": "A block diagram of a tidewater glacier reaching the sea: grounded ice on the bed, floating ice beyond it, icebergs calving off the front, dropstones falling to the sea floor and a layer of glacial marine sediment."
+   }
+  },
+  {
+   "id": "gla-14",
+   "q": "Which floating mass of ice is formally called an iceberg?",
+   "options": [
+    "Any floating ice, whatever its size",
+    "One standing 10 m above the water and 12 m long",
+    "One standing 8 m above the water and 40 m long",
+    "One standing 2 m above the water and 10 m long",
+    "One standing 3 m above the water and 50 m long"
+   ],
+   "answer": 2,
+   "why": "An iceberg must be at least 6 m above the water AND more than 15 m long. Only the 8 m by 40 m mass meets both rules.",
+   "source": "Slide 22"
+  },
+  {
+   "id": "gla-15",
+   "q": "A bedrock knob is smooth and gently sloping on its east side but steep and blocky on its west side. Which way did the ice flow?",
+   "options": [
+    "Downward off the top in both directions",
+    "From north to south",
+    "It cannot be told from the shape",
+    "From east to west",
+    "From west to east"
+   ],
+   "answer": 3,
+   "why": "This is a roche moutonnée. Abrasion smooths the upstream side and plucking leaves the downstream side steep, so the ice came from the smooth east side and moved west.",
+   "source": "Slide 32",
+   "img": {
+    "src": "img/glaciers/roche_32.webp",
+    "alt": "A diagram of ice flowing over a bedrock knob, smoothed by abrasion on its upstream side and broken into steps by plucking on its downstream side, beside a photo of a smooth granite knob."
+   }
+  },
+  {
+   "id": "gla-16",
+   "q": "A tributary stream leaves its valley as a waterfall, dropping far down to the floor of a wide U-shaped main valley. What best explains this?",
+   "options": [
+    "The waterfall formed where a tarn lake overflowed",
+    "The tributary is a truncated spur",
+    "A fault lifted the tributary valley up",
+    "The tributary stream eroded downward faster than the main river",
+    "A large glacier deepened the main valley more than the tributary, leaving a hanging valley"
+   ],
+   "answer": 4,
+   "why": "Before glaciation tributaries meet the trunk stream at the same level. The main glacier cut much deeper, so the tributary valley was left hanging above it.",
+   "source": "Slides 24-26",
+   "img": {
+    "src": "img/glaciers/after_26.webp",
+    "alt": "The same landscape after the ice melts, labelled with U-shaped valley, cirque, arête, horn, hanging valley and truncated spur."
+   }
+  },
+  {
+   "id": "gla-17",
+   "q": "Which of these pairings is correct?\nI. Arête: two cirques eroding toward each other\nII. Horn: three or more cirques meeting\nIII. Tarn: a lake filling a cirque",
+   "options": [
+    "I, II and III",
+    "I and II only",
+    "I only",
+    "None of them",
+    "II only"
+   ],
+   "answer": 0,
+   "why": "All three are right: two cirques leave a knife-edge arête, three or more carve a horn, and a tarn lake fills a cirque after the ice melts.",
+   "source": "Slides 28-29",
+   "img": {
+    "src": "img/glaciers/arete_29.webp",
+    "alt": "An aerial view of high mountains with bowl-shaped basins and sharp ridges, and an inset of a cirque holding a small lake called a tarn."
+   }
+  },
+  {
+   "id": "gla-18",
+   "q": "A long, narrow sea inlet has steep walls hundreds of metres high and a U-shaped cross-section. How did it most likely form?",
+   "options": [
+    "A river cut a V-shaped valley that the sea later flooded",
+    "Ocean waves cut it into the coast",
+    "A glacier carved a U-shaped trough that was later flooded by the sea",
+    "A cave roof collapsed",
+    "A fault opened a crack in the crust"
+   ],
+   "answer": 2,
+   "why": "Fjords are U-shaped glacial troughs flooded by the sea; the U shape is the mark of a glacier, not a river.",
+   "source": "Slide 31",
+   "img": {
+    "src": "img/glaciers/fjord_31.webp",
+    "alt": "A long blue sea inlet between very steep rock walls, with a boat far below a cliff-top viewpoint."
+   }
+  },
+  {
+   "id": "gla-19",
+   "q": "Two valley glaciers join. What is the dark stripe running down the middle of the combined glacier?",
+   "options": [
+    "A lateral moraine",
+    "An esker",
+    "A crevasse",
+    "An end moraine",
+    "A medial moraine formed from two lateral moraines"
+   ],
+   "answer": 4,
+   "why": "Each glacier carries a lateral moraine on its sides. Where they join, two lateral moraines merge into a medial moraine down the middle.",
+   "source": "Slide 34",
+   "img": {
+    "src": "img/glaciers/moraines_34.webp",
+    "alt": "A sketch of two valley glaciers joining, with rockfall feeding dark lateral moraines along their sides that merge into a medial moraine, beside a photo of a glacier with dark stripes down its middle."
+   }
+  },
+  {
+   "id": "gla-20",
+   "q": "A road cut exposes a jumble of boulders, pebbles, sand and clay all mixed together, with no layers. What is it most likely to be?",
+   "options": [
+    "Glacial marine mud with no stones",
+    "Varved glacial lake sediment",
+    "Loess blown by the wind",
+    "Till dropped directly by glacial ice",
+    "Outwash from meltwater streams"
+   ],
+   "answer": 3,
+   "why": "Unsorted, unstratified sediment with every grain size is till. Water and wind sort grains and make layers.",
+   "source": "Slides 35-36",
+   "img": {
+    "src": "img/glaciers/till_36.webp",
+    "alt": "A geologist standing beside a tall grey bank of mud packed with scattered pebbles, cobbles and boulders of many sizes, with no layering."
+   }
+  },
+  {
+   "id": "gla-21",
+   "q": "A geologist counts 300 pairs of layers in a glacial lake sediment, each a coarser silt-and-sand layer topped by a finer clay layer. About how long did the lake collect sediment?",
+   "options": [
+    "About 300 days",
+    "About 300 years",
+    "About 150 years",
+    "About 600 years",
+    "About 300 separate ice ages"
+   ],
+   "answer": 1,
+   "why": "Varves are seasonal: coarser silt and sand settle in summer and the finest silt and clay in frozen winter months, so each pair is one year.",
+   "source": "Slide 40",
+   "img": {
+    "src": "img/glaciers/varves_40.webp",
+    "alt": "A glacier ending in a lake beneath snowy peaks, and a road cut through thin, evenly banded brown layers of fine lake sediment."
+   }
+  },
+  {
+   "id": "gla-22",
+   "q": "Which landform is a long, winding ridge of stratified sand and gravel left by meltwater flowing in a tunnel within or below the ice?",
+   "options": [
+    "An esker",
+    "A drumlin",
+    "A roche moutonnée",
+    "A kettle",
+    "A terminal moraine"
+   ],
+   "answer": 0,
+   "why": "Eskers form in meltwater channels in or under the ice. Drumlins are molded till, kettles are hollows, and moraines are unsorted ridges at the ice edge.",
+   "source": "Slide 45",
+   "img": {
+    "src": "img/glaciers/eskers_45.webp",
+    "alt": "A block diagram of a meltwater tunnel under the ice leaving a winding ridge of sand and gravel called an esker across ground moraine to an end moraine and outwash, beside an aerial photo of a long winding ridge across farmland."
+   }
+  },
+  {
+   "id": "gla-23",
+   "q": "In a swarm of drumlins, every hill has its steep, blunt end facing north and its tapered end pointing south. Which way did the ice move?",
+   "options": [
+    "From east to west",
+    "Outward in every direction from each hill",
+    "From south to north",
+    "From west to east",
+    "From north to south"
+   ],
+   "answer": 4,
+   "why": "Drumlins are steep on the up-ice end and tapered down-ice, and they line up parallel to the flow, so the ice came from the north.",
+   "source": "Slide 44",
+   "img": {
+    "src": "img/glaciers/drumlins_44.webp",
+    "alt": "A shaded map near Sodus and Lake Ontario covered with many parallel streamlined hills, an aerial photo of rolling farmland hills, and a block diagram of drumlins forming under a glacier."
+   }
+  },
+  {
+   "id": "gla-24",
+   "q": "Long Island, Martha's Vineyard, Nantucket and Cape Cod are built largely of...",
+   "options": [
+    "end moraine left at the edge of the continental ice sheet",
+    "drumlins shaped beneath the ice",
+    "loess blown from the ice margin",
+    "lava from coastal volcanoes",
+    "eskers from meltwater tunnels"
+   ],
+   "answer": 0,
+   "why": "These islands formed at the end of the continental ice sheet; the map shows them lined with exposed moraine.",
+   "source": "Slide 42",
+   "img": {
+    "src": "img/glaciers/longisland_42.webp",
+    "alt": "A map of the northeastern United States coast with orange strips of exposed moraine along Long Island, Block Island, Martha's Vineyard, Nantucket and Cape Cod."
+   }
+  },
+  {
+   "id": "gla-25",
+   "q": "A thick ice sheet melts away. What happens to the land that was beneath it?",
+   "options": [
+    "It stays low forever",
+    "It is pushed up by new volcanoes",
+    "It slowly rises as the pushed-down lithosphere rebounds",
+    "It springs back up the moment the ice is gone",
+    "It sinks further because meltwater replaces the ice"
+   ],
+   "answer": 2,
+   "why": "The ice load pushed the lithosphere down into the mantle (subsidence). After the ice melts the lithosphere rebounds and the land rises, slowly, because the mantle flows back slowly.",
+   "source": "Slide 46",
+   "img": {
+    "src": "img/glaciers/loading_46.webp",
+    "alt": "A cross-section of an ice sheet pressing the crust and lithospheric mantle down below a reference line while the asthenosphere flows outward, with text boxes on subsidence and rebound."
+   }
+  },
+  {
+   "id": "gla-26",
+   "q": "During the last ice age, people could walk from Asia to North America. Why?",
+   "options": [
+    "Glacial rebound lifted the sea floor above the water",
+    "A continuous ice sheet bridged the ocean between them",
+    "The two continents were joined by plate motion until 7,000 years ago",
+    "Sea level was about 100 m lower, exposing the continental shelf as the Bering land bridge",
+    "Sea level was higher, so boats were not needed"
+   ],
+   "answer": 3,
+   "why": "Water locked up as ice on land lowered sea level by about 100 m, exposing continental shelves such as the Bering Strait land bridge.",
+   "source": "Slides 47-48",
+   "img": {
+    "src": "img/glaciers/bering_48.webp",
+    "alt": "A graph of sea level rising from about 100 m below today 18 thousand years ago to today's level by about 6 thousand years ago, beside a map of the Bering Strait land bridge joining Siberia and Alaska."
+   }
+  },
+  {
+   "id": "gla-27",
+   "q": "Which statement correctly contrasts Glacial Lake Agassiz and Lake Bonneville?",
+   "options": [
+    "Agassiz was a pluvial lake; Bonneville was dammed by ice",
+    "Agassiz was a meltwater lake dammed by ice; Bonneville was a pluvial lake from a wetter climate",
+    "Both were pluvial lakes in today's deserts",
+    "Agassiz is still full today; Bonneville drained abruptly when its ice dam failed",
+    "Both were dammed by the Laurentide Ice Sheet"
+   ],
+   "answer": 1,
+   "why": "Lake Agassiz formed from meltwater on land pushed down by the ice and drained when the ice dam failed. Lake Bonneville filled a Basin and Range valley when the Southwest was wetter; the Great Salt Lake is its remnant.",
+   "source": "Slides 49-50"
+  },
+  {
+   "id": "gla-28",
+   "q": "Which lists the Pleistocene glacial pulses of the north-central United States from OLDEST to YOUNGEST?",
+   "options": [
+    "Pre-Illinoian, Illinoian, Wisconsinan",
+    "Illinoian, Pre-Illinoian, Wisconsinan",
+    "Wisconsinan, Illinoian, Pre-Illinoian",
+    "Pre-Illinoian, Wisconsinan, Illinoian",
+    "Illinoian, Wisconsinan, Pre-Illinoian"
+   ],
+   "answer": 0,
+   "why": "Pre-Illinoian (once Kansan and Nebraskan) is oldest, then Illinoian, and the Wisconsinan is the most recent.",
+   "source": "Slide 53",
+   "img": {
+    "src": "img/glaciers/timing_53.webp",
+    "alt": "A map of the Great Lakes region showing the extents of the Wisconsinan, Illinoian and pre-Illinoian glaciations, curving end moraines and an unglaciated area."
+   }
+  },
+  {
+   "id": "gla-29",
+   "q": "Which statement is best supported by oxygen isotopes in marine sediments?",
+   "options": [
+    "There has been only one ice age in Earth history",
+    "The Pleistocene had exactly three glaciations",
+    "The Wisconsinan was the oldest Pleistocene glaciation",
+    "Glaciers first formed on Antarctica about 11,000 years ago",
+    "The Pleistocene had 20 to 30 glaciations, many more than the few pulses named from deposits on land"
+   ],
+   "answer": 4,
+   "why": "Oxygen isotope ratios in sea-floor sediment define 20 to 30 Pleistocene glaciations, and Earth history includes many older ice ages too.",
+   "source": "Slides 54-55",
+   "img": {
+    "src": "img/glaciers/isotopes_54.webp",
+    "alt": "A graph of oxygen isotope values from sea-floor sediment over the last 2 million years swinging between glacial and interglacial many times, beside a timeline of Earth history marking Late Proterozoic, Permian and Pleistocene ice ages."
+   }
+  },
+  {
+   "id": "gla-30",
+   "q": "Earth's axial tilt slowly changes between 22.5° and 24.5°. What is this cycle called, and how long does it take?",
+   "options": [
+    "Eccentricity, about 100,000 years",
+    "Obliquity, about 100,000 years",
+    "Obliquity, about 41,000 years",
+    "Precession, about 23,000 years",
+    "Precession, about 41,000 years"
+   ],
+   "answer": 2,
+   "why": "Obliquity is the tilt cycle (41,000 years). Precession is the axis wobble (23,000 years) and eccentricity is the orbit shape (100,000 years).",
+   "source": "Slide 56",
+   "img": {
+    "src": "img/glaciers/milankovitch_56.webp",
+    "alt": "Three diagrams of Earth and the Sun: the axis wobbling every 23,000 years, the tilt changing between 22.5 and 24.5 degrees every 41,000 years, and the orbit changing from nearly round to more oval every 100,000 years, beside a wavy graph of sunlight over 400 thousand years."
+   }
+  },
+  {
+   "id": "gla-31",
+   "q": "What does this sediment-core record show about glacial cycles over the last 5 million years?",
+   "options": [
+    "The cycles stayed exactly the same size throughout",
+    "The cycles follow the 11-year sunspot cycle",
+    "The cycles changed from a 100,000-year to a 41,000-year cycle",
+    "Climate cooled overall, and the swings changed from a 41,000-year to a larger 100,000-year cycle",
+    "Climate warmed steadily with no cycles"
+   ],
+   "answer": 3,
+   "why": "The graph trends colder, and its labels show a 41-kyr cycle earlier and a 100-kyr cycle in the last million years, with larger swings. Why the cycles control climate so strongly is still debated.",
+   "source": "Slide 57",
+   "img": {
+    "src": "img/glaciers/fivemillion_57.webp",
+    "alt": "A graph of temperature from sediment cores over 5 million years trending colder and swinging more widely, with a 41 thousand year cycle before about 1 million years ago and a 100 thousand year cycle after."
+   }
+  },
+  {
+   "id": "gla-32",
+   "q": "Over tens of millions of years, which is mainly responsible for the long cooling since the mid-Cretaceous?",
+   "options": [
+    "Tidal dissipation of energy",
+    "The plate-tectonic arrangement of continents and oceans and related processes",
+    "Milankovitch cycles in Earth's orbit",
+    "The 11-year sunspot cycle",
+    "The Little Ice Age"
+   ],
+   "answer": 1,
+   "why": "Long-term climate change over millions of years is controlled largely by plate tectonics and related processes such as changing CO₂; orbital cycles act over tens of thousands of years.",
+   "source": "Slide 58",
+   "img": {
+    "src": "img/glaciers/cooling_58.webp",
+    "alt": "A graph of average temperature and atmospheric carbon dioxide over the last 100 million years, both falling from a mid-Cretaceous high, with Eocene and Pliocene highs along the way."
+   }
+  },
+  {
+   "id": "gla-33",
+   "q": "Interglacials last about 10,000 years, and it has been about 11,000 years since the last ice age ended. What conclusion fits best?",
+   "options": [
+    "Ice ages only happen when sunspots disappear",
+    "The next ice age cannot happen for millions of years",
+    "Ice ages ended for good at the close of the Pleistocene",
+    "Another glacial advance is very likely in the future",
+    "We are in the middle of a glacial advance right now"
+   ],
+   "answer": 3,
+   "why": "Earth is in an interglacial and this one is already about as long as a typical interglacial, so ice will very likely return.",
+   "source": "Slides 55, 59"
+  },
+  {
+   "id": "gla-34",
+   "q": "Over one 11-year sunspot cycle, how much does the Sun's irradiance change?",
+   "options": [
+    "About 10%, enough to start an ice age each cycle",
+    "About 1366 W/m², so the Sun nearly switches off",
+    "It does not change at all",
+    "About 99.97%",
+    "About 1 W/m² out of about 1366 W/m², roughly 0.1%"
+   ],
+   "answer": 4,
+   "why": "The graph swings between about 1365.5 and 1366.5 W/m²: about 1 W/m², or roughly 0.1%. How much such variation affects climate is still an open question.",
+   "source": "Slides 64, 67",
+   "img": {
+    "src": "img/glaciers/irradiance_64.webp",
+    "alt": "A graph of solar irradiance from 1975 to 2005 rising and falling between about 1365.5 and 1366.5 watts per square metre, peaking near 1980, 1990 and 2001 together with sunspot counts, flare index and radio flux."
+   }
+  },
+  {
+   "id": "gla-35",
+   "q": "A curving ridge crosses a valley floor. It is made of boulders, pebbles, sand and clay all mixed together with no layers. Down-valley from it, a broad flat plain is made of layered, rounded sand and gravel. What do the two deposits most likely represent?",
+   "options": [
+    "An esker of till and a field of drumlins",
+    "A lateral moraine of outwash and a delta of loess",
+    "An end moraine of till, with an outwash plain beyond it",
+    "Two stacked layers of glacial lake varves",
+    "A medial moraine and a kettle lake"
+   ],
+   "answer": 2,
+   "why": "Unsorted, unlayered sediment dropped directly by ice is till, and a curving ridge of it across a valley marks the toe of the glacier: an end moraine. Meltwater sorts and rounds sediment, so the layered sand and gravel beyond it is outwash.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gla-36",
+   "q": "A valley glacier's toe has stayed in exactly the same place for 20 years. Which statement is correct?",
+   "options": [
+    "The ice has stopped moving because the glacier is in balance",
+    "The ice still flows toward the toe; accumulation and ablation are balanced",
+    "The ice is flowing back uphill as fast as snow is added",
+    "The glacier must be frozen to its bed, so only the surface moves",
+    "The equilibrium line has moved down to the toe"
+   ],
+   "answer": 1,
+   "why": "Ice always flows from the zone of accumulation toward the toe. The toe stays put when the ice delivered to it is matched by ablation, so a stationary toe means a balanced budget, not motionless ice.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gla-37",
+   "q": "Around Hudson Bay, old beach ridges now sit well above today's shoreline, even though no ice sheet covers the region. What best explains this?",
+   "options": [
+    "Sea level has risen since the ice age",
+    "New volcanoes are pushing the land upward",
+    "The beaches were built by storm waves far higher than today's",
+    "Glacial rebound: the land pushed down by the ice sheet is still slowly rising",
+    "Loess has buried the old beaches and raised them"
+   ],
+   "answer": 3,
+   "why": "The weight of the ice sheet pushed the lithosphere down into the mantle. After the ice melted the land began to rebound, slowly, because the mantle flows back slowly, so old shorelines are lifted above sea level.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gla-38",
+   "q": "Which of the following would NOT be expected during the peak of the last ice age?",
+   "options": [
+    "Rivers cutting down toward a lower base level",
+    "A Bering land bridge between Asia and North America",
+    "Large lakes filling basins in today's American Southwest",
+    "The Atlantic coastline lying farther inland than it does today",
+    "Tundra in parts of what is now the United States"
+   ],
+   "answer": 3,
+   "why": "With sea level about 100 m lower, continental shelves were exposed and the ice-age coastline lay farther OUT to sea, not inland. The other four all happened: lower base level, the land bridge, pluvial lakes and climate belts shifted south.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gla-39",
+   "q": "A round, steep-sided lake sits in hummocky till, and no stream feeds or drains it. What is the most likely origin of the lake?",
+   "options": [
+    "A block of ice was buried in sediment and later melted, leaving a kettle",
+    "A cirque was carved by a mountain glacier and filled as a tarn",
+    "An oxbow lake was cut off from a meandering river",
+    "A sinkhole formed where groundwater dissolved limestone",
+    "An ice dam blocked a river and formed a proglacial lake"
+   ],
+   "answer": 0,
+   "why": "Hummocky knob-and-kettle topography is typical of ground moraine. Ice blocks left behind by the glacier were buried in sediment; when they melted the ground collapsed into a kettle, which fills with water where the water table is high.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gla-40",
+   "q": "What is the most recent time that Canada was almost entirely covered by a continental ice sheet?",
+   "options": [
+    "180 years ago",
+    "1,800 years ago",
+    "18,000 years ago",
+    "180,000 years ago",
+    "1,800,000 years ago"
+   ],
+   "answer": 2,
+   "why": "At the last glacial maximum, about 18,000 years ago, a continental ice sheet covered almost all of Canada. It melted back over the following thousands of years; 180 years ago was the end of the Little Ice Age, which only advanced mountain glaciers.",
+   "source": "admin-only: 2026 final exam examples, question 1"
+  },
+  {
+   "id": "gla-41",
+   "q": "Glaciers flow because they are...?",
+   "options": [
+    "made out of water",
+    "brittle",
+    "ductile",
+    "fragile",
+    "sessile"
+   ],
+   "answer": 2,
+   "why": "Below about 60 m, the weight of the ice above makes glacial ice ductile: it deforms and flows like a very stiff plastic instead of cracking. Only the brittle top layer cracks into crevasses.",
+   "source": "admin-only: 2026 final exam examples, question 4"
+  },
+  {
+   "id": "gla-42",
+   "q": "At the most recent glacial maximum, sea level was depressed by about...?",
+   "options": [
+    "~10 m",
+    "~1 km",
+    "~100 m",
+    "~200 m",
+    "~20 m"
+   ],
+   "answer": 2,
+   "why": "So much ocean water was locked up in ice sheets that sea level was about 100 m lower (a little over 100 m) than today, which exposed land bridges such as Beringia.",
+   "source": "admin-only: 2026 final exam examples, question 7"
+  },
+  {
+   "id": "gla-43",
+   "q": "During the Pleistocene the Milankovitch cycles were modifying ice sheet advance and retreat. However, they are not the cause of the Pleistocene cool climate because...?",
+   "options": [
+    "volcanic dust is so abundant during the Pleistocene",
+    "the Earth's core is made out of Ni-Fe alloy",
+    "the Earth's atmospheric composition changed significantly during the Pleistocene",
+    "Milankovitch cycles have occurred since the origin of the Earth, but the Earth's climate varies in and out of \"icehouse\" conditions over geologic time",
+    "no correlation exists between the Milankovitch cycles and ice sheet movements"
+   ],
+   "answer": 3,
+   "why": "The orbital cycles have run through all of Earth history, yet most of that time was ice-free. They only pace the advances and retreats once the planet is already in an icehouse period; the long cooling that made the Pleistocene icehouse has other causes.",
+   "source": "admin-only: 2026 final exam examples, question 9"
+  }
+ ],
+ "games": [
+  "match"
+ ],
+ "order": [
+  {
+   "title": "From snow to glacial ice",
+   "prompt": "Put the stages in order, from the first at the bottom to the last at the top.",
+   "why": "Loose snow (90% air) packs into granular snow (50% air), then firn (25% air), which recrystallizes into fine-grained ice and finally coarse-grained glacial ice with less than 20% air.",
+   "topLabel": "Deepest, oldest",
+   "bottomLabel": "Fresh snow",
+   "layers": [
+    {
+     "name": "Loose snow, 90% air",
+     "color": "#60a5fa"
+    },
+    {
+     "name": "Granular snow, 50% air",
+     "color": "#3b82f6"
+    },
+    {
+     "name": "Firn, 25% air",
+     "color": "#2563eb"
+    },
+    {
+     "name": "Fine-grained ice",
+     "color": "#1d4ed8"
+    },
+    {
+     "name": "Coarse-grained glacial ice",
+     "color": "#1e3a8a"
+    }
+   ]
+  },
+  {
+   "title": "A valley shaped by ice",
+   "prompt": "Put the stages in order, from the first at the bottom to the last at the top.",
+   "why": "A river first cuts V-shaped valleys with tributaries at the same level. Glaciers fill the valleys, erode and oversteepen them, and when the ice melts it leaves U-shaped valleys, hanging valleys, cirques, arêtes and horns.",
+   "topLabel": "Last",
+   "bottomLabel": "First",
+   "layers": [
+    {
+     "name": "River cuts V-shaped valleys",
+     "color": "#16a34a"
+    },
+    {
+     "name": "Glaciers fill the valleys",
+     "color": "#0891b2"
+    },
+    {
+     "name": "Ice erodes and oversteepens the valleys",
+     "color": "#2563eb"
+    },
+    {
+     "name": "Ice melts, leaving U-shaped and hanging valleys",
+     "color": "#7c3aed"
+    }
+   ]
+  },
+  {
+   "title": "Pleistocene glacial pulses",
+   "prompt": "Put the pulses in order, from the oldest at the bottom to the youngest at the top.",
+   "why": "Pre-Illinoian (once called Kansan and Nebraskan) came first, then the Illinoian, then the Wisconsinan, the most recent. Earth is now in an interglacial.",
+   "topLabel": "Youngest",
+   "bottomLabel": "Oldest",
+   "layers": [
+    {
+     "name": "Pre-Illinoian",
+     "color": "#7c3aed"
+    },
+    {
+     "name": "Illinoian",
+     "color": "#2563eb"
+    },
+    {
+     "name": "Wisconsinan",
+     "color": "#0891b2"
+    },
+    {
+     "name": "Today's interglacial",
+     "color": "#16a34a"
+    }
+   ]
+  },
+  {
+   "title": "Climate cycles by length",
+   "prompt": "Order the cycles from the shortest at the bottom to the longest at the top.",
+   "why": "The sunspot cycle is about 11 years; precession 23,000 years; obliquity 41,000 years; eccentricity 100,000 years; long-term Cenozoic cooling acts over tens of millions of years.",
+   "topLabel": "Longest",
+   "bottomLabel": "Shortest",
+   "layers": [
+    {
+     "name": "Sunspot cycle",
+     "color": "#d97706"
+    },
+    {
+     "name": "Precession (axis wobble)",
+     "color": "#0d9488"
+    },
+    {
+     "name": "Obliquity (tilt)",
+     "color": "#2563eb"
+    },
+    {
+     "name": "Eccentricity (orbit shape)",
+     "color": "#7c3aed"
+    },
+    {
+     "name": "Long-term Cenozoic cooling",
+     "color": "#b91c1c"
+    }
+   ]
+  }
+ ],
+ "sort": [
+  {
+   "title": "Carved or built?",
+   "prompt": "Sort each feature by how the glacier made it.",
+   "buckets": [
+    "Glacial erosion",
+    "Glacial deposition"
+   ],
+   "items": [
+    {
+     "text": "U-shaped valley",
+     "b": 0
+    },
+    {
+     "text": "Horn",
+     "b": 0
+    },
+    {
+     "text": "Arête",
+     "b": 0
+    },
+    {
+     "text": "Cirque",
+     "b": 0
+    },
+    {
+     "text": "Fjord",
+     "b": 0
+    },
+    {
+     "text": "Striations",
+     "b": 0
+    },
+    {
+     "text": "Drumlin",
+     "b": 1
+    },
+    {
+     "text": "Esker",
+     "b": 1
+    },
+    {
+     "text": "Terminal moraine",
+     "b": 1
+    },
+    {
+     "text": "Kettle lake",
+     "b": 1
+    },
+    {
+     "text": "Outwash plain",
+     "b": 1
+    },
+    {
+     "text": "Erratic boulder",
+     "b": 1
+    }
+   ],
+   "why": "Ice carves valleys, horns, arêtes, cirques, fjords and striations by abrasion and plucking. It builds drumlins, eskers, moraines, kettles, outwash plains and leaves erratics from the sediment it carries."
+  },
+  {
+   "title": "Dropped by ice or sorted?",
+   "prompt": "Sort each deposit by what laid it down.",
+   "buckets": [
+    "Unsorted, dropped by ice",
+    "Sorted by water or wind"
+   ],
+   "items": [
+    {
+     "text": "Till",
+     "b": 0
+    },
+    {
+     "text": "Ground moraine",
+     "b": 0
+    },
+    {
+     "text": "Lateral moraine",
+     "b": 0
+    },
+    {
+     "text": "Drumlin",
+     "b": 0
+    },
+    {
+     "text": "Erratic boulders",
+     "b": 0
+    },
+    {
+     "text": "Outwash",
+     "b": 1
+    },
+    {
+     "text": "Varves",
+     "b": 1
+    },
+    {
+     "text": "Esker sand and gravel",
+     "b": 1
+    },
+    {
+     "text": "Loess",
+     "b": 1
+    },
+    {
+     "text": "Outwash plain gravel",
+     "b": 1
+    }
+   ],
+   "why": "Ice drops everything at once, making unsorted till, moraines, drumlins and erratics. Meltwater sorts and layers outwash, varves and esker gravel, and wind carries only silt (loess)."
+  },
+  {
+   "title": "Accumulation or ablation?",
+   "prompt": "Sort each feature into the zone of the glacier where it belongs.",
+   "buckets": [
+    "Zone of accumulation",
+    "Zone of ablation"
+   ],
+   "items": [
+    {
+     "text": "More snow added than lost",
+     "b": 0
+    },
+    {
+     "text": "Above the equilibrium line",
+     "b": 0
+    },
+    {
+     "text": "Flow lines point down into the ice",
+     "b": 0
+    },
+    {
+     "text": "Fresh snow on the surface",
+     "b": 0
+    },
+    {
+     "text": "More ice lost than added",
+     "b": 1
+    },
+    {
+     "text": "Calving icebergs",
+     "b": 1
+    },
+    {
+     "text": "Meltwater pools and streams",
+     "b": 1
+    },
+    {
+     "text": "Flow lines point up to the surface",
+     "b": 1
+    },
+    {
+     "text": "The terminus (toe)",
+     "b": 1
+    }
+   ],
+   "why": "Above the equilibrium line snow builds up and the ice flows down into the glacier. Below it ice is lost by melting, sublimation and calving, flow lines turn upward, and the glacier ends at its toe."
+  }
+ ],
+ "calc": [
+  "gla-sealevel",
+  "gla-cycles"
+ ]
+}

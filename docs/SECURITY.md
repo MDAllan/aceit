@@ -18,6 +18,7 @@ For school IT teams, privacy officers and instructors who want to know how stude
 | A summary of that progress: percent complete, mastery, last time ACEIT was opened | So an instructor can see how a class is doing without downloading everyone's detail |
 | Feedback messages a student chooses to send | To improve the product |
 | Notes, flashcards, questions, lectures, announcements and pictures that instructors add to their class | So the class can use them. Pictures are stored privately, in a folder for that class |
+| A student's own classes: the notes, flashcards, questions and lectures they write, paste or read from their slides (text only) | So the student can study any course. Readable only by that student. A slide PDF is read on the student's device and never uploaded |
 | Technical error reports (message, page) | To fix bugs |
 | An audit trail of staff actions (who, what, when) | Accountability |
 
@@ -32,7 +33,9 @@ No date of birth, address, phone number, grades from the school's gradebook, pho
 | School manager | The same for every class in their school, plus the instructors of that school and that school's audit trail. Can create classes and invite instructors |
 | Platform admin | Everything, to run the service. Can add schools, add admins, block or delete accounts |
 
-These rules are enforced **in the database** (row level security and permission-checked functions), not just in the screens. They are checked by 190+ automated tests that run on every change against a real Postgres, including: a manager of one school cannot see another school; an instructor cannot see another instructor's class; a student cannot see anyone else; a visitor who is not logged in gets nothing; roles cannot be claimed by registering someone else's email.
+A student's own classes are the one exception: only the student who made them can read them. Instructors, school managers and the platform admin cannot see them; deleting the account deletes them.
+
+These rules are enforced **in the database** (row level security and permission-checked functions), not just in the screens. They are checked by 190+ automated tests that run on every change against a real Postgres, including: a manager of one school cannot see another school; nobody but its owner can read or change a student's own class; an instructor cannot see another instructor's class; a student cannot see anyone else; a visitor who is not logged in gets nothing; roles cannot be claimed by registering someone else's email.
 
 ## 4. Sign-in and account protection
 

@@ -155,6 +155,7 @@ export async function loadClasses() {
     instructorOf = new Set(classes.filter((x) => x.role !== "student").map((x) => x.course_id));
     settings = examByCourse(classes);
     await loadClassItems();
+    await loadOwn();
     return;
   }
   model = "legacy"; classes = []; managed = []; // legacy
@@ -176,6 +177,79 @@ export async function loadClassItems() {
   const r = await sb.from("class_items").select("id,class_id,kind,lecture_ref,position,status,body,author_name,created_at,updated_at").in("class_id", ids);
   classItems = r.error ? [] : r.data || []; // an error means the database upgrade for this feature is not installed yet: nothing was added
   await loadClassExtras();
+}
+/* ---------- the person's own classes (supabase/patch10.sql): private classes a student makes and fills themselves ---------- */
+// ownReady: the database upgrade is installed (until then the "Make your own class" card stays hidden). ownVersion goes up on every change.
+// ownAccess: the subject ids of the person's own classes (main.js sets it), so hasAccess() lets them in like a class they joined.
+export let ownClasses = [], ownItems = [], ownReady = false, ownVersion = 0, ownAccess = new Set(), ownExams = {};
+export const setOwnAccess = (ids, exams) => { ownAccess = new Set(ids); for (const k of Object.keys(ownExams)) if (settings[k] === ownExams[k]) delete settings[k]; ownExams = exams || {}; Object.assign(settings, ownExams); };
+const OWN_ITEM_COLS = "id,class_id,kind,lecture_id,position,body,created_at,updated_at";
+export async function loadOwn() {
+  ownVersion++;
+  if (DEMO) { const D = await import("./own-demo.js"); ({ classes: ownClasses, items: ownItems } = D.state()); ownReady = true; return; }
+  if (!sb || !session || !profile || profile.blocked) { ownClasses = []; ownItems = []; ownReady = false; return; }
+  const c = await sb.from("own_classes").select("id,name,title,icon,colour,exam_name,exam_date,created_at").order("created_at");
+  if (c.error) { ownClasses = []; ownItems = []; ownReady = false; return; } // RUN-ME-6.sql is not installed yet
+  ownReady = true; ownClasses = c.data || [];
+  if (!ownClasses.length) { ownItems = []; return; }
+  const all = [];
+  for (let from = 0; from < 20000; from += 1000) { // the service answers at most 1000 rows at a time
+    const r = await sb.from("own_items").select(OWN_ITEM_COLS).order("id").range(from, from + 999);
+    if (r.error) break;
+    all.push(...(r.data || [])); if ((r.data || []).length < 1000) break;
+  }
+  ownItems = all;
+}
+const ownWords = (m, code) => (/PGRST202|PGRST205/.test(code || "") || /Could not find the (function|table)|does not exist/.test(m) ? "Your own classes are not switched on yet. The site owner needs to install supabase/RUN-ME-6.sql." : m);
+async function ownRpc(name, args) {
+  if (DEMO) { const D = await import("./own-demo.js"); try { return { data: D.rpc(name, args) }; } catch (e) { return { error: { message: e.message } }; } }
+  try { const r = await sb.rpc(name, args); return r.error ? { error: { message: ownWords(r.error.message || "Something went wrong.", r.error.code) } } : { data: r.data }; }
+  catch (e) { return { error: { message: e?.message || "Something went wrong. Check your connection and try again." } }; }
+}
+// every change answers { data } or { error: { message } } and, when it worked, the lists above are up to date
+const changed = (r) => { if (!r.error) ownVersion++; return r; };
+export async function createOwnClass(f) {
+  const r = await ownRpc("create_own_class", { nm: f.name || "", ttl: f.title || "", col: f.colour || "", icn: f.icon || "", ename: f.exam_name || "", edate: f.exam_date || null });
+  if (!r.error) await loadOwn();
+  return r;
+}
+export async function updateOwnClass(kid, f) {
+  const r = await ownRpc("update_own_class", { kid, nm: f.name || "", ttl: f.title || "", col: f.colour || "", icn: f.icon || "", ename: f.exam_name || "", edate: f.exam_date || null });
+  if (!r.error) await loadOwn();
+  return r;
+}
+export async function deleteOwnClass(kid) {
+  const r = await ownRpc("delete_own_class", { kid });
+  if (!r.error) { ownClasses = ownClasses.filter((c) => c.id !== kid); ownItems = ownItems.filter((i) => i.class_id !== kid); }
+  return changed(r);
+}
+// one lecture, note, flashcard or question: new (no id) or changed
+export async function saveOwnItem(kid, kind, lec, body, id) {
+  const r = await ownRpc("save_own_item", { kid, k: kind, lec: lec || null, b: body, item_id: id || null, pos: null });
+  if (r.error) return r;
+  const now = new Date().toISOString(), old = id && ownItems.find((i) => i.id === id);
+  if (old) ownItems = ownItems.map((i) => (i.id === id ? { ...i, body, lecture_id: lec || null, updated_at: now } : i));
+  else {
+    const pos = Math.max(0, ...ownItems.filter((i) => i.class_id === kid && i.kind === kind && (i.lecture_id || null) === (lec || null)).map((i) => i.position || 0)) + 1;
+    ownItems = [...ownItems, { id: r.data, class_id: kid, kind, lecture_id: lec || null, position: pos, body, created_at: now, updated_at: now }];
+  }
+  return changed(r);
+}
+// many notes, flashcards or questions into one lecture at once (all or none)
+export async function saveOwnItems(kid, lec, kind, list) {
+  const r = await ownRpc("save_own_items", { kid, lec, k: kind, list });
+  if (!r.error) await loadOwn();
+  return r;
+}
+export async function deleteOwnItem(id) {
+  const r = await ownRpc("delete_own_item", { item_id: id });
+  if (!r.error) ownItems = ownItems.filter((i) => i.id !== id && i.lecture_id !== id); // a lecture takes its items with it
+  return changed(r);
+}
+export async function reorderOwnItems(kid, ids) {
+  const r = await ownRpc("reorder_own_items", { kid, ids });
+  if (!r.error) { const at = new Map(ids.map((x, i) => [x, i + 1])); ownItems = ownItems.map((i) => (at.has(i.id) ? { ...i, position: at.get(i.id) } : i)); }
+  return changed(r);
 }
 /* ---------- the class look and instructors' fixes of the person's classes (supabase/patch9.sql) ---------- */
 export let classLooks = new Map(), classFixes = new Map(), extrasVersion = 0; // looks: class_id -> { colour, symbol }; fixes: "class_id|lecture_id" -> [fix]
@@ -285,12 +359,12 @@ export async function signIn(email, password) {
   return r;
 }
 // "local" ends this device's session only; "global" ends every device's
-export async function signOut(scope = "local") { await sb.auth.signOut({ scope }); classItems = []; session = null; profile = null; access = new Set(); instructorOf = new Set(); settings = {}; classes = []; managed = []; lastSummary = ""; mfaGate = null; mfaLevel = "aal1"; }
+export async function signOut(scope = "local") { await sb.auth.signOut({ scope }); classItems = []; ownClasses = []; ownItems = []; ownReady = false; ownAccess = new Set(); ownExams = {}; session = null; profile = null; access = new Set(); instructorOf = new Set(); settings = {}; classes = []; managed = []; lastSummary = ""; mfaGate = null; mfaLevel = "aal1"; }
 export async function forgot(email) {
   return sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
 }
 export async function setNewPassword(pw) { return sb.auth.updateUser({ password: pw }); }
-export const hasAccess = (classId) => DEMO || !!profile?.is_admin || access.has(classId) || instructorOf.has(classId);
+export const hasAccess = (classId) => DEMO || !!profile?.is_admin || access.has(classId) || instructorOf.has(classId) || ownAccess.has(classId);
 // "Join a class": type any class code and join whichever class it belongs to.
 // Answers { ok: true, cid (course id), name } or { ok: false, reason } with reason one of
 // wrong, too_many_attempts, class_closed, code_expired, class_full, school_full, school_inactive, error.

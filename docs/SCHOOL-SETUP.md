@@ -63,6 +63,16 @@ Until you run it nothing changes: the Class content screens just say the upgrade
    - **Quick fixes.** Inside a class they teach, instructors get the **Edit** switch and can fix the text of the course's notes, questions, flashcards and glossary terms. A fix changes that class only. You see every fix in **Platform > Teacher fixes** (and a notice on the Platform page) and choose **Fix for everyone** (saved into the course with a history, so it can be undone) or **Keep for their class only**. When you later change the same text yourself, your version wins.
 3. Until it is run, both features stay hidden behind a friendly message and nothing else changes.
 
+## 0e. Students' own classes (once)
+
+1. Supabase > SQL Editor > New query. Paste the whole of `supabase/RUN-ME-6.sql` and press Run. Run it after step 0d (`RUN-ME-5.sql`). It must say "Success". It is safe to run again.
+2. What it adds:
+   - **Make your own class.** Any student can make a private class for any course (Home > Make your own class) and fill its lectures with notes, flashcards and questions: typed into the templates, pasted as a list (`term - meaning` on each line, or two columns from a spreadsheet or Quizlet), or read from a slide PDF. The PDF is read on the student's device and only the text is saved; no pictures are stored.
+   - **Questions made by rules, not AI.** Once a class has 4 or more flashcards, the app makes multiple-choice questions from them on the device ("which term matches?", "what does X mean?", fill in the blank from the notes), with the wrong answers taken from the student's other flashcards. These are never stored and cost nothing to run. Flashcards, the quiz, games, the glossary, practice exams, progress, streaks and badges all work on an own class.
+   - **Private.** Only the student who made a class can read or change it: not instructors, not school managers, and not you. Own classes never appear in the Workspace, in class dashboards or in feedback.
+   - **Limits per student:** 12 classes, 60 lectures per class, 300 items per lecture, 2,000 items per class and 6,000 in all. Text only, so a student who builds four full courses uses roughly 2 to 3 MB of the database.
+3. Until it is run, the Make your own class card stays hidden and nothing else changes.
+
 ## 1. Reliable emails (password resets, sign-ups, invites)
 
 Supabase's built-in sender allows only a few emails per hour, which is too few for a school.

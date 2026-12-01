@@ -20,10 +20,12 @@ import { loadBadgeConfig, evaluateBadges, badgesSection, celebrate } from "./bad
 import { inlineCourseFigures, needsPublishedFigures, stripSvgFigures } from "./lecture-source.js";
 import { geologyVisual } from "./geology-visuals.js";
 import { prepareOptions } from "./quiz-options.js";
-import { balancedQuestionSample } from "./practice-questions.js";
+import { balancedQuestionSample, importantQuestionSample } from "./practice-questions.js";
 import { viewSurvey } from "./survey.js";
 import { applyFixes } from "./fixes-core.js";
 import { lookForCourse } from "./classlook.js";
+import { buildOwn, OWN_LIMITS } from "./own-core.js";
+import { viewOwn } from "./ownclass.js";
 
 // This page is not meant to be shown inside another site's frame (clickjacking): break out, or stay blank.
 if (window.top !== window.self) { document.documentElement.style.display = "none"; try { window.top.location.href = window.self.location.href; } catch {} }
@@ -40,9 +42,10 @@ function setA11y(patch) { try { localStorage.setItem(A11Y_KEY, JSON.stringify({ 
 const app = $("#app");
 let LECS = [];
 let SUBJECTS = [];
+let BASE_SUBJECTS = [];                         // the courses (content/subjects.json); SUBJECTS adds the person's own classes
 let MAN = {};                                  // the course lectures' skeletons (content/manifest.json)
 let EXTRA = { lectures: [], extra: {}, announcements: [] }; // what instructors added to the person's classes
-let builtVersion = -1, builtDrafts = null;
+let builtVersion = -1, builtDrafts = null, builtOwn = -1;
 const EXAMS = {};
 const CLASS_COLORS = { erth209: "#2F9E94", astr207: "#6F66D6", biol305: "#C8627A" };
 const PALETTES = {
@@ -75,17 +78,24 @@ const wantDrafts = () => S.isStaff() && !S.pref("student"); // instructors see t
 let looksVersion = -1;
 function applyLooks() {
   if (looksVersion === S.extrasVersion) return; looksVersion = S.extrasVersion;
-  for (const sj of SUBJECTS) { const look = lookForCourse(sj.id, classRows(), S.classLooks); sj.color = look?.colour || CLASS_COLORS[sj.id] || "#324586"; if (look?.symbol) sj.sym = look.symbol; else delete sj.sym; }
+  for (const sj of SUBJECTS) { if (sj.own) continue; const look = lookForCourse(sj.id, classRows(), S.classLooks); sj.color = look?.colour || CLASS_COLORS[sj.id] || "#324586"; if (look?.symbol) sj.sym = look.symbol; else delete sj.sym; }
 }
 function buildLecs() {
-  builtVersion = S.itemsVersion; builtDrafts = wantDrafts();
+  builtVersion = S.itemsVersion; builtDrafts = wantDrafts(); builtOwn = S.ownVersion;
   EXTRA = buildExtras(S.classItems, classRows(), { showDrafts: builtDrafts, today: new Date().toISOString().slice(0, 10) });
+  // the person's own classes (js/own-core.js): their lectures, with the quiz questions made from their flashcards
+  const OWN = buildOwn(S.ownClasses, S.ownItems);
+  SUBJECTS = [...BASE_SUBJECTS, ...OWN.subjects];
+  S.setOwnAccess(OWN.subjects.map((sj) => sj.id), OWN.exams);
+  for (const sj of OWN.subjects) EXAMS[sj.id] = null; // no practice tests file
   const keep = new Map(LECS.filter((l) => !l.custom).map((l) => [l.id, l]));
-  const base = SUBJECTS.flatMap((sj) => sj.lectures.map((id) => keep.get(id) || (MAN[id] ? skeleton(MAN[id], sj.id) : null))).filter(Boolean);
+  const base = BASE_SUBJECTS.flatMap((sj) => sj.lectures.map((id) => keep.get(id) || (MAN[id] ? skeleton(MAN[id], sj.id) : null))).filter(Boolean);
   const n = {}, color = (l) => { const pal = PALETTES[l.subject] || ["#324586"]; n[l.subject] = n[l.subject] || 0; return pal[n[l.subject]++ % pal.length]; };
   base.forEach((l) => { l.color = color(l); applyExtras(l); });
   EXTRA.lectures.forEach((l) => { l.color = color(l); });
-  LECS = [...base, ...EXTRA.lectures];
+  const ownColor = new Map(OWN.subjects.map((sj) => [sj.id, sj.color]));
+  OWN.lectures.forEach((l) => { l.color = ownColor.get(l.subject); });
+  LECS = [...base, ...EXTRA.lectures, ...OWN.lectures];
 }
 const inflight = {};
 const getJson = async (url) => { const r = await fetch(url); if (!r.ok) throw new Error(r.status); return r.json(); };
@@ -180,12 +190,12 @@ async function boot() {
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
   await S.initBackend();
   const [subs, man] = await Promise.all([fetch("content/subjects.json").then((r) => r.json()), fetch("content/manifest.json").then((r) => r.json())]);
-  SUBJECTS = subs; MAN = man;
+  BASE_SUBJECTS = subs; SUBJECTS = subs.slice(); MAN = man;
   BADGE_CFG = await loadBadgeConfig();
   SUBJECTS.forEach((sj) => (sj.color = CLASS_COLORS[sj.id] || "#324586"));
   E.setHost({ route, rebuild: rebuildLecture, adopt: (l, body, fromDb = true) => adopt(l, body, fromDb), gotoPage: (l, i) => { pageIdx[l.id] = i; },
     fixClass: (l) => (S.isAdmin() ? null : teacherRow(l.subject)), fixesSaved: (l) => { l._fixKey = fixKey(l); } });
-  if (S.DEMO) { S.setDemoContent(() => Demo.items(), (p) => Demo.media(p)); await S.loadClassItems(); }
+  if (S.DEMO) { S.setDemoContent(() => Demo.items(), (p) => Demo.media(p)); await S.loadClassItems(); await S.loadOwn(); }
   buildLecs();
   baselineBadges();
   S.onChange(checkMilestones);
@@ -197,7 +207,7 @@ async function boot() {
   if (S.DEMO && S.isStaff()) Demo.init(LECS);
   route();
   S.pushSummary(true);
-  setTimeout(() => maybeAskReview(clsOf()?.id), 3500); // a friendly "how is it going?" a day after the first visit
+  setTimeout(() => maybeAskReview(clsOf()?.own ? null : clsOf()?.id), 3500); // a friendly "how is it going?" a day after the first visit
 }
 
 // both bars shrink while the page scrolls down and grow back when it scrolls up (CSS reads data-bars on the root element)
@@ -271,7 +281,11 @@ async function route() {
   if (g === "mfa") return viewMfa();
   const claimed = S.takeInvitesClaimed(); if (claimed) toast("Your invite was accepted. Your Workspace tab is ready.");
   if (S.takeDeletionCancelled()) toast("Welcome back. Your account deletion was cancelled and your account is restored.", 5000);
-  if (builtVersion !== S.itemsVersion || builtDrafts !== wantDrafts()) buildLecs(); // classes or their content changed since the lists were built
+  if (builtVersion !== S.itemsVersion || builtDrafts !== wantDrafts() || builtOwn !== S.ownVersion) { // classes or their content changed since the lists were built
+    buildLecs();
+    if (parts[0] === "s" && S.hasAccess(parts[1])) setCls(parts[1]); // one of the person's own classes is known only now
+    if (parts[0] === "l") { const lx = LECS.find((z) => z.id === parts[1]); if (lx && S.hasAccess(lx.subject)) setCls(lx.subject); }
+  }
   applyLooks();
   baselineBadges(); // a person who just signed up or logged in has no saved badge baseline yet (it returns at once when there is one)
   // Home is the only place to pick a class: these screens show the class opened from Home and nothing else
@@ -280,7 +294,7 @@ async function route() {
   if (page === "l" || page === "play") { const lx = LECS.find((z) => z.id === parts[1]); if (lx && S.hasAccess(lx.subject)) need.push(lx); }
   else if (["cards", "practice", "progress", "search", "glossary"].includes(page)) need.push(...pool_());
   else if (page === "admin" && !S.isV2()) need.push(...LECS); // legacy: the older admin screen needs every lecture
-  const exSj = page === "s" ? parts[1] : null;
+  const exSj = page === "s" ? parts[1] : page === "practice" ? clsOf()?.id : null; // the Practice tab also reads the practice tests
   if (need.some((l) => !l._full || stale(l)) || (exSj && !(exSj in EXAMS))) {
     const t = setTimeout(() => { if (my === routeSeq) app.replaceChildren(h("p.boot", "Loading...")); }, 180);
     try { await Promise.all([...need.map(loadFull), exSj ? loadExams(exSj) : null]); } catch { clearTimeout(t); app.replaceChildren(h("p.boot", "Couldn't load this page. Check your connection and try again.")); return; }
@@ -308,7 +322,7 @@ function shell(parts, query) {
     )),
     h("main.wrap#view"),
     h("nav.nav" + (page === "work" ? ".ws" : ""), { "aria-label": "Main" },
-      nav("home", "Home", "", page === "" || page === "l" || page === "s" || page === "play"),
+      nav("home", "Home", "", page === "" || page === "l" || page === "s" || page === "play" || page === "own"),
       nav("cards", "Cards", "cards", page === "cards" || page === "glossary"),
       nav("quiz", "Practice", "practice", page === "practice"),
       nav("chart", "Progress", "progress", page === "progress"),
@@ -319,8 +333,9 @@ function shell(parts, query) {
   const v = $("#view");
   if (page === "l") return viewLecture(v, parts[1], parts[2] || "notes");
   if (page === "s") return viewSubject(v, parts[1]);
+  if (page === "own") return viewOwn(v, parts.slice(1), { route, lectures: () => LECS, subjects: () => SUBJECTS, setCls });
   if (page === "profile") return viewProfile(v, profileCtx());
-  if (page === "feedback") return viewSurvey(v, { courseId: decodeURIComponent(parts[1] || ""), classes: myClasses(), current: clsOf()?.id || null, subjects: SUBJECTS }); // the survey link staff send to students
+  if (page === "feedback") return viewSurvey(v, { courseId: decodeURIComponent(parts[1] || ""), classes: myClasses().filter((sj) => !sj.own), current: (!clsOf()?.own && clsOf()?.id) || null, subjects: BASE_SUBJECTS }); // the survey link staff send to students
   if (page === "help") return viewHelp(v, parts[1] || "", { route });
   if (page === "play") return viewPlay(v, parts[1], parts[2], query);
   if (page === "search") return viewSearch(v);
@@ -328,8 +343,8 @@ function shell(parts, query) {
   if (page === "cards") return viewAllCards(v, parts[1]);
   if (page === "practice") return viewPractice(v);
   if (page === "progress") return viewProgress(v);
-  if (page === "work" && staff) return viewWorkspace(v, { LECS, SUBJECTS, EXAMS, route, ensureCourse, refreshExtras: () => S.loadClassItems(), adoptFixes }, parts);
-  if (page === "admin" && staff) return adminView(v, { LECS, SUBJECTS, route }); // legacy
+  if (page === "work" && staff) return viewWorkspace(v, { LECS: LECS.filter((l) => !l.own), SUBJECTS: BASE_SUBJECTS, EXAMS, route, ensureCourse, refreshExtras: () => S.loadClassItems(), adoptFixes }, parts);
+  if (page === "admin" && staff) return adminView(v, { LECS: LECS.filter((l) => !l.own), SUBJECTS: BASE_SUBJECTS, route }); // legacy
   viewHome(v);
 }
 const nav = (icon, label, to, on) => h("button" + (on ? ".on" : ""), { "aria-current": on ? "page" : "false", onclick: () => (location.hash = "#/" + to) }, ic(icon, 22), h("span.lbl", label));
@@ -361,7 +376,7 @@ function viewSearch(v) {
 }
 const snippet = (text, q) => { const t = clean(text), i = t.toLowerCase().indexOf(q); const a = Math.max(0, i - 50); return (a ? "..." : "") + t.slice(a, a + 140).replace(/\*\*/g, "") + (t.length > a + 140 ? "..." : ""); };
 // everything the profile screen needs from this file
-const profileCtx = () => ({ route, setTheme, a11y, setA11y, lectures: open_, classId: () => clsOf()?.id || null, SUBJECTS, badges: () => badgesNode(), adminCard: () => adminCard({ route, SUBJECTS }) });
+const profileCtx = () => ({ route, setTheme, a11y, setA11y, lectures: open_, classId: () => (!clsOf()?.own && clsOf()?.id) || null, SUBJECTS: BASE_SUBJECTS, badges: () => badgesNode(), adminCard: () => adminCard({ route, SUBJECTS: BASE_SUBJECTS }) });
 
 /* ---------- sync status ---------- */
 function paintSync(st) {
@@ -500,6 +515,13 @@ function joinCard() {
   go.onclick = submit; inp.onkeydown = (e) => { if (e.key === "Enter") submit(); };
   return h(".card", { style: "margin-bottom:14px" }, h("h3", "Join a class"), h("p", { style: "margin:0 0 8px;color:var(--mute);font-size:.9rem" }, "Each class has its own code from your instructor."), h(".row.joinrow", { style: "flex-wrap:nowrap" }, inp, go), err);
 }
+// a class of one's own: any course, filled with the student's own notes and flashcards (js/ownclass.js)
+function ownCard() {
+  const n = S.ownClasses.length, full = n >= OWN_LIMITS.classes;
+  return h(".card", { style: "margin-bottom:14px" }, h("h3", "Make your own class"),
+    h("p", { style: "margin:0 0 8px;color:var(--mute);font-size:.9rem" }, "Add your notes and flashcards for any course. ACEIT makes quizzes and games from them. Only you can see it."),
+    full ? h(".src", `You have ${n} classes of your own, the most you can make. Delete one to make another.`) : h("button.btn", { onclick: () => (location.hash = "#/own/new") }, ic("plus", 18), "Make a class"));
+}
 // three small steps for a brand-new student; disappears once done or dismissed
 function onboardCard() {
   const pf = S.prefs(); if (S.DEMO || pf.onboarded) return "";
@@ -551,15 +573,15 @@ function viewHome(v) {
         h("span.when" + (e.days <= 3 ? ".hot" : ""), e.days === 0 ? "Today" : e.days === 1 ? "Tomorrow" : `In ${e.days} days`)))) : "",
     announcementsCard(null),
     h("h2", "Your classes"),
-    mine.length ? "" : h(".card", { style: "margin-bottom:12px" }, h("b", "You haven't joined a class yet"), h("p", { style: "margin:4px 0 0;color:var(--mute)" }, "Enter the class code from your instructor below to get started.")),
+    mine.length ? "" : h(".card", { style: "margin-bottom:12px" }, h("b", "You haven't joined a class yet"), h("p", { style: "margin:4px 0 0;color:var(--mute)" }, S.ownReady ? "Enter the class code from your instructor below, or make a class of your own for any course." : "Enter the class code from your instructor below to get started.")),
     h(".grid", mine.map((sj, i) => {
       const t = subjectStats(sj);
       return h("button.card.lec", { style: `animation-delay:${i * 60}ms;--tc:${sj.color}`, onclick: () => (location.hash = `#/s/${sj.id}`) },
         emojiTile(sj, 52),
-        h("div", { style: "flex:1" }, h("b", `${sj.name}: ${sj.title}`), h("small", t.n ? `${t.n} lectures` : "Coming soon"), classLine(sj.id) ? h("small", { style: "display:block" }, classLine(sj.id)) : ""),
+        h("div", { style: "flex:1" }, h("b", `${sj.name}: ${sj.title}`), h("small", t.n ? `${t.n} lecture${t.n === 1 ? "" : "s"}` : sj.own ? "No lectures yet" : "Coming soon"), sj.own ? h("small", { style: "display:block" }, "Your own class") : classLine(sj.id) ? h("small", { style: "display:block" }, classLine(sj.id)) : ""),
         t.n ? ring(t.pct, sj.color) : "");
     })),
-    S.DEMO ? "" : h("div", { style: "margin-top:16px" }, joinCard()));
+    h("div", { style: "margin-top:16px" }, S.DEMO ? "" : joinCard(), S.ownReady ? ownCard() : ""));
   v.querySelectorAll("[data-count]").forEach((el) => countUp(el, +el.dataset.count));
 }
 
@@ -578,34 +600,14 @@ function viewSubject(v, id) {
     return v.append(h(".card", h("h2", "Enter the class code"), h("p", { style: "color:var(--mute)" }, `Each class has its own code. Enter the ${sj.name} code to open it.`), code, err, go));
   }
   const ls = LECS.filter((l) => l.subject === sj.id);
+  const editOwn = sj.own ? h("button.chip", { onclick: () => (location.hash = `#/own/${sj.classId}`) }, ic("pencil", 14), "Edit this class") : "";
+  if (!ls.length && sj.own) return v.append(h(".card", h("h2", "Add your first lecture"), h("p", "Make a lecture, then add notes and flashcards to it: type them in, paste a list, or read them from a slide PDF. ACEIT makes the quiz questions."),
+    h("button.btn", { onclick: () => (location.hash = `#/own/${sj.classId}`) }, ic("plus", 18), "Add a lecture")));
   if (!ls.length) return v.append(h(".card", h("h2", "Coming soon"), h("p", "Lectures for this class are being added.")));
-  v.append(h(".swipe", h("button.chip", { onclick: () => (location.hash = "#/glossary") }, "Glossary"), h("button.chip", { onclick: () => (location.hash = "#/search") }, ic("zoom", 14), "Search this class")));
+  v.append(h(".swipe", editOwn, h("button.chip", { onclick: () => (location.hash = "#/glossary") }, "Glossary"), h("button.chip", { onclick: () => (location.hash = "#/search") }, ic("zoom", 14), "Search this class")));
   v.append(announcementsCard(sj.id));
   const biolNotePractice = sj.id === "biol305";
-  const ex = biolNotePractice
-    ? { intro: "Topic-focused practice drawn from BIOL 305 quizzes, with explanations for every answer.", tests: [
-      {
-        id: "biol305-notes",
-        title: "Cumulative Midterm Practice",
-        blurb: "24 questions: three from each BIOL 305 lecture.",
-        questions: [],
-      },
-      {
-        id: "quiz-3",
-        title: "Quiz 3: The Gastrointestinal System",
-        blurb: "Six questions covering digestion, the microbiome, and gut development.",
-        questionIds: ["gi-31", "gi-32", "gi-33", "gi-34", "gi-35", "gi-36"],
-        questions: [],
-      },
-      {
-        id: "quiz-4",
-        title: "Quiz 4: Respiratory and Cardiovascular Systems",
-        blurb: "Six questions covering respiration, blood compatibility, circulation, and vessel development.",
-        questionIds: ["rs-31", "rs-32", "rs-33", "cs-31", "cs-32", "cs-33"],
-        questions: [],
-      },
-    ] }
-    : EXAMS[sj.id];
+  const ex = biolNotePractice ? BIOL_PRACTICE : EXAMS[sj.id];
   const cfg = S.settings[sj.id], days = cfg?.exam_date ? Math.ceil((new Date(cfg.exam_date + "T00:00:00") - new Date().setHours(0, 0, 0, 0)) / 864e5) : null;
   if (days !== null && days >= 0) {
     const weakest = ls.map((l) => ({ l, m: S.mastery(l) })).sort((a, b) => a.m - b.m).slice(0, 3);
@@ -621,7 +623,7 @@ function viewSubject(v, id) {
     const s = S.lectureStats(l);
     return h("button.card.lec", { style: `animation-delay:${i * 45}ms;--tc:${l.color}`, onclick: () => (location.hash = `#/l/${l.id}/notes`) },
       emojiTile(l, 52),
-      h("div", { style: "flex:1" }, h("b", l.title), h("small", (l.chapter || "") + ` · ${l.sections.length} topics`), l.custom ? h("small", { style: "display:block" }, "Added by your instructor" + (l.draft ? " (draft)" : "")) : "", h(".mastery", { title: "How well you remember this lecture" }, h("i", { style: `width:${S.mastery(l)}%` }), h("span", `Mastery ${S.mastery(l)}%`))),
+      h("div", { style: "flex:1" }, h("b", l.title), h("small", (l.chapter || "") + ` · ${l.sections.length} topics`), l.custom && !l.own ? h("small", { style: "display:block" }, "Added by your instructor" + (l.draft ? " (draft)" : "")) : "", h(".mastery", { title: "How well you remember this lecture" }, h("i", { style: `width:${S.mastery(l)}%` }), h("span", `Mastery ${S.mastery(l)}%`))),
       ring(s.pct, l.color));
   })));
   if (ex) {
@@ -633,8 +635,8 @@ function viewSubject(v, id) {
         try {
           await Promise.all(ls.map(loadFull));
           const courseQuestions = ls.flatMap((l) => (l.quiz || []).map((q) => ({ ...q, lec: l.id })));
-          if (t.questionIds) {
-            const byId = new Map(courseQuestions.map((q) => [q.id, q]));
+          if (t.questionIds) { // the ids may name questions in the lecture pools or the test's own questions
+            const byId = new Map([...courseQuestions, ...(t.questions || [])].map((q) => [q.id, q]));
             questions = t.questionIds.map((id) => byId.get(id));
             if (questions.some((q) => !q)) throw new Error(`The question pool is missing an item from ${t.title}.`);
           } else {
@@ -678,6 +680,16 @@ function viewSubject(v, id) {
 }
 
 const pool_ = () => { const c = clsOf(); return c ? open_().filter((l) => l.subject === c.id) : []; };
+// BIOL 305's practice quizzes are built from its lecture quiz pools (it has no practice tests file)
+const BIOL_PRACTICE = { intro: "Topic-focused practice drawn from BIOL 305 quizzes, with explanations for every answer.", tests: [
+  { id: "biol305-notes", title: "Cumulative Midterm Practice", blurb: "24 questions: three from each BIOL 305 lecture.", questions: [] },
+  { id: "quiz-3", title: "Quiz 3: The Gastrointestinal System", blurb: "Six questions covering digestion, the microbiome, and gut development.",
+    questionIds: ["gi-31", "gi-32", "gi-33", "gi-34", "gi-35", "gi-36"], questions: [] },
+  { id: "quiz-4", title: "Quiz 4: Respiratory and Cardiovascular Systems", blurb: "Six questions covering respiration, blood compatibility, circulation, and vessel development.",
+    questionIds: ["rs-31", "rs-32", "rs-33", "cs-31", "cs-32", "cs-33"], questions: [] },
+] };
+const practiceTestsOf = (cid) => (cid === "biol305" ? BIOL_PRACTICE : EXAMS[cid])?.tests || [];
+const EXAM_STYLE = /\b(final|midterm|exam|challenge|quiz \d+)\b/i;
 
 /* ---------- lecture ---------- */
 const TABS = [["notes", "notes", "Notes"], ["cards", "cards", "Cards"], ["quiz", "quiz", "Quiz"], ["games", "games", "Games"]];
@@ -784,7 +796,7 @@ function notes(b, l) {
       h(".pager", h("button.arrow", { "aria-label": "Previous topic", disabled: i === 0, onclick: () => go(i - 1) }, ic("left", 22)), h(".mid", sel), h("button.arrow", { "aria-label": "Next topic", disabled: i === pages.length - 1, onclick: () => go(i + 1) }, ic("right", 22))),
       h(".dots", pages.map((q, k) => h("i" + (k === i ? ".on" : readSet()[q.id] ? ".done" : "")))),
       h(".card.page" + (dir < 0 ? ".back" : ""),
-        h("h2", X ? X.title() : p.title, refs && p.slides ? h("span.refchip", "Slides " + p.slides) : "", p.custom ? h("span.pill.mute", { style: "font-size:.7rem" }, "Your instructor") : "", p.draft ? h("span.pill.bad", { style: "font-size:.7rem" }, "Draft") : ""),
+        h("h2", X ? X.title() : p.title, refs && p.slides ? h("span.refchip", "Slides " + p.slides) : "", p.custom && !p.own ? h("span.pill.mute", { style: "font-size:.7rem" }, "Your instructor") : "", p.draft ? h("span.pill.bad", { style: "font-size:.7rem" }, "Draft") : ""),
         X && i === 0 ? X.intro() : i === 0 && l.intro ? h("p", { style: "color:var(--mute);margin:0 0 6px" }, md(l.intro)) : "",
         stepper(p, X, l.id),
         l.subject === "erth209" ? geologyVisual(l.id, p) : "",
@@ -829,7 +841,7 @@ export function cards(b, all, color, startMode = "all", deckId = null, edit = nu
       return;
     }
     const c = deck[i];
-    const front = h(".face.front", h("span.tag", c.custom ? "Term · your instructor" + (c.draft ? " · draft" : "") : "Term"), h("b", md(c.front)), h(".hint", "Tap to reveal")), back = h(".face.back", { "aria-hidden": "true" }, h("span.tag", "Meaning"), h("div", md(c.back)), S.canSeeRefs() && c.src ? h(".src.admin", c.src) : "");
+    const front = h(".face.front", h("span.tag", c.custom && !c.own ? "Term · your instructor" + (c.draft ? " · draft" : "") : "Term"), h("b", md(c.front)), h(".hint", "Tap to reveal")), back = h(".face.back", { "aria-hidden": "true" }, h("span.tag", "Meaning"), h("div", md(c.back)), S.canSeeRefs() && c.src ? h(".src.admin", c.src) : "");
     const fc = h(".fc", { role: "button", tabindex: 0 }, h(".inner", front, back));
     const flip = () => { const f = fc.classList.toggle("flip"); front.setAttribute("aria-hidden", String(f)); back.setAttribute("aria-hidden", String(!f)); };
     let sx = 0, dx = 0, drag = false, moved = false;
@@ -978,7 +990,7 @@ export function runQuiz(b, list, title, color, back, examOpts = {}) {
     });
     if (alreadyAnswered) showFeedback(savedAnswer === q.answer, picked);
     b.append(h(".src", `${title} · Question ${i + 1} of ${list.length}`), h(".bar", { style: `--c:${color}` }, h("i", { style: `width:${(i / list.length) * 100}%` })),
-      h(".card", { style: "margin-top:10px" }, q.custom ? h(".src", { style: "margin:0 0 6px" }, "From your instructor" + (q.draft ? " (draft)" : "")) : "", examOpts.biol305 ? h(".src", { style: "margin:0 0 6px" }, "Select the single best response for each of the following questions:") : "", q.img ? h(".qimg", { role: "button", tabindex: 0, "aria-label": "Enlarge picture", onclick: () => lightbox(q.img) }, pic({ ...q.img, alt: q.img.alt || "Figure for the question" }, { loading: "lazy" })) : "", h(".q", md(q.q)), opts, fb));
+      h(".card", { style: "margin-top:10px" }, q.custom ? h(".src", { style: "margin:0 0 6px" }, q.auto ? "Made from your flashcards" : q.source === "Your own question" ? "Your own question" : "From your instructor" + (q.draft ? " (draft)" : "")) : "", examOpts.biol305 ? h(".src", { style: "margin:0 0 6px" }, "Select the single best response for each of the following questions:") : "", q.img ? h(".qimg", { role: "button", tabindex: 0, "aria-label": "Enlarge picture", onclick: () => lightbox(q.img) }, pic({ ...q.img, alt: q.img.alt || "Figure for the question" }, { loading: "lazy" })) : "", h(".q", md(q.q)), opts, fb));
   };
   draw();
 }
@@ -1004,7 +1016,11 @@ function viewPractice(v) {
   const dismissedRunPrompts = new Set();
   const draw = () => {
     const LS = pool_(), all = LS.flatMap((l) => (l.quiz || []).map((q) => ({ ...q, lec: l.id })));
-    v.replaceChildren(h(".hero", h(".ctag", h("i"), cls.name), h("h1", "Practice exam"), h("p", "Mixed questions, shuffled like the real thing. Pick lectures or take them all.")));
+    const tests = practiceTestsOf(cls.id); // exam-style sets (final, midterm, challenge, quiz) mark the questions that matter most
+    const examIds = new Set(tests.filter((t) => EXAM_STYLE.test(t.title)).flatMap((t) => t.questionIds || []));
+    const resumable = [...all, ...tests.flatMap((t) => t.questions || [])]; // a practice test run may hold the test's own questions too
+    v.replaceChildren(h(".hero", h(".ctag", h("i"), cls.name), h("h1", "Practice exam"), h("p", "Mixed questions, shuffled like the real thing. Pick lectures or take them all."),
+      h("p", { style: "margin-top:6px" }, "However many you choose, the questions cover the most important learning objectives of each lecture first, with your weakest lectures and the questions you missed coming up sooner.")));
     const activeRuns = Object.entries(S.progress().quizRuns || {})
       .filter(([key, run]) => run.courseId === cls.id && !run.completed && /^(practice|exam):/.test(key))
       .filter(([key]) => !dismissedRunPrompts.has(key))
@@ -1013,7 +1029,7 @@ function viewPractice(v) {
       const rows = activeRuns.map(([runKey, run]) => h(".row.resume-row", { style: "justify-content:space-between;margin-top:8px" },
         h("span", run.title),
         h(".row", { style: "gap:4px" },
-            h("button.btn.sm", { onclick: () => resumeQuizRun(v, runKey, all, draw, { biol305: cls.id === "biol305", courseId: cls.id }) }, "Continue"),
+            h("button.btn.sm", { onclick: () => resumeQuizRun(v, runKey, resumable, draw, { biol305: cls.id === "biol305", courseId: cls.id }) }, "Continue"),
             h("button.btn.alt.sm", { style: "min-width:28px;min-height:28px;padding:2px 7px", title: "Dismiss continue prompt", "aria-label": "Dismiss continue prompt", onclick: (event) => {
               dismissedRunPrompts.add(runKey);
               const row = event.currentTarget.closest(".resume-row");
@@ -1027,7 +1043,7 @@ function viewPractice(v) {
     v.append(h(".swipe", { role: "group", "aria-label": "Lectures" }, h("button.chip" + (!sel ? ".on" : ""), { onclick: () => { sel = null; draw(); } }, "All lectures"),
       ...LS.map((l) => h("button.chip" + (sel?.has(l.id) ? ".on" : ""), { onclick: () => { sel = sel || new Set(); sel.has(l.id) ? sel.delete(l.id) : sel.add(l.id); if (!sel.size) sel = null; draw(); } }, [ic(symOf(l), 15), l.title]))),
       h(".card", h("p", `${pool.length} questions available.`),
-        h(".row", [10, 20, 40, pool.length].filter((n, k, a) => n <= pool.length && a.indexOf(n) === k).flatMap((n) => {
+        h(".row", [10, 20, 30, 40, pool.length].filter((n, k, a) => n <= pool.length && a.indexOf(n) === k).flatMap((n) => {
           const scope = sel ? [...sel].sort().join(",") : "all";
           const runKey = `practice:${cls.id}:${scope}:${n}`, saved = S.quizRun(runKey);
           return [
@@ -1035,7 +1051,8 @@ function viewPractice(v) {
               ? h("button.btn", { style: "--c:var(--blue)", onclick: () => resumeQuizRun(v, runKey, all, draw, { exam: true, courseId: cls.id, biol305: cls.id === "biol305" }) }, "Continue")
               : "",
             h("button.btn.alt", { onclick: () => {
-              const questions = balancedQuestionSample(pool, n, shuffle);
+              const lectures = sel ? LS.filter((l) => sel.has(l.id)) : LS;
+              const questions = importantQuestionSample(lectures, n, { shuffle, history: S.progress().quiz || {}, examIds, unitNeed: (l) => 100 - S.mastery(l) });
               v.replaceChildren();
               runQuiz(v, questions, `${cls.name} practice · ${n} questions`, "var(--brand)", draw, { exam: true, courseId: cls.id, biol305: cls.id === "biol305", runKey });
             } }, saved && !saved.completed ? `Start new (${n})` : n === pool.length ? `All ${n}` : `${n} questions`),

@@ -1,7 +1,7 @@
 // The feedback survey: a link (#/feedback, or #/feedback/<course>) that staff send to students, the short survey the link opens,
 // and the summary staff see. Answers go into the same feedback list as the profile review (a star rating and one message),
 // so nothing new is needed in the database.
-// The survey is: stars, one 1-5 bar ("how much has Ace It helped you study?"), a written review (required) and permission to quote.
+// The survey is: stars, one 1-5 bar ("how much has Ace It helped you study?"), a written review (optional) and permission to quote.
 // The stars and the bar turn straight into lines for the website: "4.8 stars from 52 students", "92% say it helped them study".
 import * as S from "./store.js";
 import { h, ic, toast } from "./ui.js";
@@ -34,36 +34,36 @@ export function parseMessage(m) {
   return out;
 }
 
-// a bar of 5 boxes, each with its word: tap one and the bar fills up to it (arrow keys work too)
-const HELP_WORDS = ["Not at all", "A little", "Somewhat", "A lot", "Very much"];
+// 5 number boxes, grey until one is tapped; then the boxes up to it take that number's colour, red (1) to deep green (5).
+// The colours live in css/style.css (.helpbar, .hb). Arrow keys work too.
 function helpBar() {
   let value = 0;
-  const label = h(".src", { "aria-live": "polite", style: "margin:4px 0 0" });
-  const bar = h("div", { role: "radiogroup", "aria-label": HELP_Q, style: "display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:8px" });
-  const paint = () => {
-    [...bar.children].forEach((b, i) => { const on = i < value; b.style.background = on ? "var(--c, var(--brand))" : "transparent"; b.style.color = on ? "#fff" : "inherit"; b.setAttribute("aria-checked", String(i + 1 === value)); b.tabIndex = (value ? i + 1 === value : i === 0) ? 0 : -1; });
-    label.textContent = value ? `${value} out of 5: ${HELP_WORDS[value - 1]}` : "Tap the bar";
+  const hint = h(".src", { style: "margin:6px 0 0;min-height:1.2em" });
+  const bar = h(".helpbar", { role: "radiogroup", "aria-label": HELP_Q });
+  const paint = (picked) => {
+    bar.dataset.v = String(value);
+    [...bar.children].forEach((b, i) => { b.classList.toggle("on", i < value); b.classList.toggle("pick", i + 1 === picked); b.setAttribute("aria-checked", String(i + 1 === value)); b.tabIndex = (value ? i + 1 === value : i === 0) ? 0 : -1; });
+    hint.textContent = value ? "" : "Tap a number";
   };
-  const set = (n) => { value = Math.max(1, Math.min(5, n)); paint(); bar.children[value - 1].focus(); };
-  HELP_WORDS.forEach((w, i) => bar.append(h("button", { type: "button", role: "radio", "aria-label": `${i + 1} out of 5, ${w}`, style: "min-height:52px;border:2px solid var(--c, var(--brand));border-radius:8px;font:inherit;font-size:.8rem;line-height:1.15;font-weight:700;cursor:pointer;padding:4px 2px",
-    onclick: () => { value = i + 1; paint(); }, onkeydown: (e) => { if (e.key === "ArrowRight" || e.key === "ArrowUp") { set((value || 0) + 1); e.preventDefault(); } else if (e.key === "ArrowLeft" || e.key === "ArrowDown") { set((value || 2) - 1); e.preventDefault(); } } }, h("div", String(i + 1)), h("div", { style: "font-weight:400" }, w))));
+  const set = (n) => { value = Math.max(1, Math.min(5, n)); paint(value); bar.children[value - 1].focus(); };
+  for (let n = 1; n <= 5; n++) bar.append(h("button.hb", { type: "button", role: "radio", "aria-label": `${n} out of 5`,
+    onclick: () => { value = n; paint(n); }, onkeydown: (e) => { if (e.key === "ArrowRight" || e.key === "ArrowUp") { set((value || 0) + 1); e.preventDefault(); } else if (e.key === "ArrowLeft" || e.key === "ArrowDown") { set((value || 2) - 1); e.preventDefault(); } } }, String(n)));
   paint();
-  return { el: h("div", bar, label), get value() { return value; } };
+  return { el: h("div", bar, hint), get value() { return value; } };
 }
 
 /* ---------- what the student sees ---------- */
 export function viewSurvey(v, { courseId, classes = [], current = null, subjects = [] } = {}) {
   const course = courseFor(courseId, classes, current), name = subjects.find((s) => s.id === course)?.name;
   const stars = starPicker(), bar = helpBar();
-  const review = h("textarea", { rows: 4, maxlength: 600, placeholder: "For example: what got easier, or how it helped you before a test", "aria-label": "Your review", required: true });
+  const review = h("textarea", { rows: 4, maxlength: 600, placeholder: "For example: what got easier, or how it helped you before a test", "aria-label": "Your review" });
   const quote = h("input", { type: "checkbox", id: "svq" });
   const err = h(".src", { role: "alert", style: "color:var(--coral);margin:6px 0 0" });
   const q = (n, text, ...body) => h("div", { style: "margin-top:16px" }, h("b", `${n}. ${text}`), ...body);
   const send = h("button.btn", { style: "margin-top:16px", onclick: async () => {
     err.textContent = "";
     if (!stars.value) { err.textContent = "Pick a star rating for question 1."; return; }
-    if (!bar.value) { err.textContent = "Tap the bar for question 2."; return; }
-    if (review.value.trim().length < 15) { err.textContent = "Please write a short review for question 3 (a sentence is enough)."; review.focus(); return; }
+    if (!bar.value) { err.textContent = "Tap a number for question 2."; return; }
     send.disabled = true;
     const msg = buildMessage({ help: bar.value, review: review.value, quote: quote.checked });
     const r = S.DEMO ? { error: null } : await S.sendFeedback(course, stars.value, msg);
@@ -106,7 +106,7 @@ export function websiteStats(list) {
     stars: rated.length ? rated.reduce((t, f) => t + f.rating, 0) / rated.length : 0,
     answered: scores.length,
     helpAvg: scores.length ? scores.reduce((t, n) => t + n, 0) / scores.length : 0,
-    helpedPct: scores.length ? Math.round((100 * scores.filter((n) => n >= 4).length) / scores.length) : 0, // "A lot" or "Very much" (4 or 5) counts as "helped"
+    helpedPct: scores.length ? Math.round((100 * scores.filter((n) => n >= 4).length) / scores.length) : 0, // a 4 or 5 counts as "helped"
   };
 }
 
@@ -117,7 +117,7 @@ export function feedbackSummary(list, { showClass = false } = {}) {
   if (!list.length) return h(".src", "No reviews yet. Send students the link above.");
   const st = websiteStats(list), out = h("div");
   out.append(h("b", `${st.stars.toFixed(1)} out of 5 stars`), h(".src", { style: "margin:0" }, `from ${st.reviews} review${st.reviews === 1 ? "" : "s"}`), meter((st.stars / 5) * 100));
-  if (st.answered) out.append(h("b", `${st.helpedPct}% say Ace It helped them study`), h(".src", { style: "margin:0" }, `"A lot" or "Very much" · average ${st.helpAvg.toFixed(1)} out of 5 · ${st.answered} answer${st.answered === 1 ? "" : "s"}`), meter(st.helpedPct));
+  if (st.answered) out.append(h("b", `${st.helpedPct}% say Ace It helped them study`), h(".src", { style: "margin:0" }, `picked 4 or 5 · average ${st.helpAvg.toFixed(1)} out of 5 · ${st.answered} answer${st.answered === 1 ? "" : "s"}`), meter(st.helpedPct));
   const lines = [`${st.stars.toFixed(1)} ★ from ${st.reviews} student review${st.reviews === 1 ? "" : "s"}`, st.answered ? `${st.helpedPct}% of students say Ace It helped them study` : ""].filter(Boolean).join("\n");
   out.append(h("button.chip", { onclick: () => copyText(lines, "Copied the website lines") }, ic("copy", 14), "Copy the numbers for the website"));
 

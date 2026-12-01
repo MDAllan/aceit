@@ -77,7 +77,7 @@ def sql_functions():
 def js_calls(path):
     """yield (line number, function name, argument names or None when none are sent)"""
     text = path.read_text(encoding="utf8")
-    for m in re.finditer(r"(?:\.rpc|\bcall|\brows)\(\s*\"(\w+)\"\s*(?:,\s*\{)?", text):
+    for m in re.finditer(r"(?:\.rpc|\bcall|\brows|\bownRpc)\(\s*\"(\w+)\"\s*(?:,\s*\{)?", text):
         name = m.group(1)
         line = text.count("\n", 0, m.start()) + 1
         src_line = text.split("\n")[line - 1]

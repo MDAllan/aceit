@@ -11,6 +11,19 @@ One page for each person. Share the part that applies.
 
 Your instructor can see your name, email and progress in their class. Other students cannot.
 
+### Make your own class (any course)
+
+1. On Home, tap **Make a class**. Give it a short name (like CHEM 101), an icon and a colour, and an exam date if you have one.
+2. Add a lecture, then fill it in any of these ways:
+   - **Paste a list of flashcards**: one per line, `term - meaning` (a colon or a tab works too, so two columns from a spreadsheet or a Quizlet export paste straight in).
+   - **Paste your notes**: a title line, then the points; a blank line starts the next note.
+   - **Notes from a slide PDF**: each slide becomes a note with its title and points. The PDF stays on your device; only the text is saved.
+   - **Find flashcards in my notes**: picks out lines like "Magma is molten rock..." and offers them as flashcards.
+   - Or write a note, a flashcard or a question one at a time.
+3. With 4 or more flashcards, ACEIT makes quiz questions from them by itself, and the flashcards, games, glossary and practice exams work like in any class.
+
+Only you can see your own classes. Not your instructors, not your school, and not the ACEIT team.
+
 ## For an instructor (5 minutes)
 
 1. Your school manager adds your email address. Sign up (or log in) with that address and confirm it if asked. A **Teaching** tab appears.

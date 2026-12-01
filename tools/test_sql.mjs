@@ -2,7 +2,7 @@
 // with simulated people: platform admins, school managers, instructors and students of two different schools.
 //   npm i --no-save embedded-postgres pg
 //   node tools/test_sql.mjs                 fresh install of supabase/schema.sql
-//   MODE=upgrade node tools/test_sql.mjs    the owner's real path: first schema + patch 1 + RUN-ME.sql, legacy data, then RUN-ME-2.sql, RUN-ME-3.sql, RUN-ME-4.sql and RUN-ME-5.sql
+//   MODE=upgrade node tools/test_sql.mjs    the owner's real path: first schema + patch 1 + RUN-ME.sql, legacy data, then RUN-ME-2.sql, RUN-ME-3.sql, RUN-ME-4.sql, RUN-ME-5.sql and RUN-ME-6.sql
 import EmbeddedPostgres from "embedded-postgres";
 import pg from "pg";
 import { readFileSync, rmSync } from "node:fs";
@@ -91,6 +91,7 @@ if (process.env.MODE === "upgrade") {
   try { await q(read("RUN-ME-3.sql")); ok(true, "RUN-ME-3.sql adds instructor content on top"); } catch (e) { console.log("RUNME3 ERROR:", e.message); await finish(1); }
   try { await q(read("RUN-ME-4.sql")); ok(true, "RUN-ME-4.sql adds terms, account deletion, questions and admin content tools on top"); } catch (e) { console.log("RUNME4 ERROR:", e.message); await finish(1); }
   try { await q(read("RUN-ME-5.sql")); ok(true, "RUN-ME-5.sql adds the class look and instructors' class fixes on top"); } catch (e) { console.log("RUNME5 ERROR:", e.message); await finish(1); }
+  try { await q(read("RUN-ME-6.sql")); ok(true, "RUN-ME-6.sql adds students' own classes on top"); } catch (e) { console.log("RUNME6 ERROR:", e.message); await finish(1); }
   const cls = Object.fromEntries((await q(`select c.course_id, c.code, c.exam_name, c.exam_date::text d, (select count(*) from public.enrollments e where e.class_id=c.id)::int en, (select count(*) from public.class_teachers t where t.class_id=c.id)::int te from public.classes c`)).rows.map((r) => [r.course_id, r]));
   ok(cls.astr207?.code === "cry@18" && cls.erth209?.code === "madi@77", "the two existing classes keep their codes: " + JSON.stringify(cls));
   ok(cls.astr207?.exam_name === "Midterm" && cls.astr207?.d === "2026-11-02", "the exam date is carried over: " + JSON.stringify(cls.astr207));
@@ -101,7 +102,7 @@ if (process.env.MODE === "upgrade") {
 }
 // (no blanket grants here: the privileges are exactly what the patches leave, as in the real project)
 // the patches must be safe to run again
-for (const f of ["patch5.sql", "patch6.sql", "RUN-ME-2.sql", "patch7.sql", "RUN-ME-3.sql", "patch8.sql", "RUN-ME-4.sql", "patch9.sql", "RUN-ME-5.sql"]) { try { await q(read(f)); ok(true, f + " reruns cleanly"); } catch (e) { ok(false, f + " rerun: " + e.message); } }
+for (const f of ["patch5.sql", "patch6.sql", "RUN-ME-2.sql", "patch7.sql", "RUN-ME-3.sql", "patch8.sql", "RUN-ME-4.sql", "patch9.sql", "RUN-ME-5.sql", "patch10.sql", "RUN-ME-6.sql"]) { try { await q(read(f)); ok(true, f + " reruns cleanly"); } catch (e) { ok(false, f + " rerun: " + e.message); } }
 
 // ---- people ----
 const adminEmail = (await q(`select value from public.app_secrets where key='admin_email'`)).rows[0].value;
@@ -1160,6 +1161,86 @@ ok(await fails(() => keep(ADMIN, (x) => x(`select public.delete_my_account()`)),
   ok((await q(`select count(*)::int n from public.class_fixes where class_id=$1`, [KA])).rows[0].n === 0, "an empty list removes the class's fixes");
   ok((await Promise.all(["public.set_class_look(uuid,text,text)", "public.save_class_fixes(uuid,text,text,jsonb)", "public.admin_class_fixes(text)", "public.admin_set_fix_review(bigint,text)"].map((s) => priv("anon", s)))).every((v) => v === false), "visitors who are not logged in cannot call the new functions");
   try { await q(read("patch9.sql")); ok(true, "patch9.sql runs again with data in place"); } catch (e) { ok(false, "patch9.sql rerun with data: " + e.message); }
+}
+
+// ---- patch 10: students' own classes ----
+{
+  const priv = async (role, sig) => (await q(`select has_function_privilege($1, $2::regprocedure, 'execute') ok`, [role, sig])).rows[0].ok;
+  const O1 = await mk("own.one@alpha.ca", "Ona"), O2 = await mk("own.two@beta.ca", "Oli"), OB = await mk("own.blocked@x.ca", "Obi");
+  await q(`update public.profiles set blocked = true where id = $1`, [OB]);
+  const val = async (uid, sql, p) => Object.values((await keep(uid, (x) => x(sql, p))).rows[0])[0];
+  // classes
+  ok(await fails(() => keep(null, (x) => x(`select public.create_own_class('CHEM 101')`)), /Sign in|permission denied/), "nobody signed out can make a class");
+  ok(await fails(() => keep(OB, (x) => x(`select public.create_own_class('CHEM 101')`)), /cannot make classes/), "a blocked account cannot make a class");
+  ok(await fails(() => keep(O1, (x) => x(`select public.create_own_class('C')`)), /short name/), "a one-letter name is refused");
+  ok(await fails(() => keep(O1, (x) => x(`select public.create_own_class('CHEM 101','Chemistry','#ffffff')`)), /colours shown/), "a colour that is not on the list is refused");
+  ok(await fails(() => keep(O1, (x) => x(`select public.create_own_class('CHEM 101','Chemistry','','123456789')`)), /Pick an icon/), "an icon longer than 8 characters is refused");
+  ok(await fails(() => keep(O1, (x) => x(`select public.create_own_class($1)`, ["CHEM​101"])), /short name/), "a name with invisible characters is refused");
+  const K1 = await val(O1, `select public.create_own_class('  CHEM 101 ','Organic Chemistry','#047857',$1,'Midterm','2026-12-10')`, ["\u{1F9EA}"]);
+  const c1 = await one(O1, `select * from public.own_classes where id=$1`, [K1]);
+  ok(c1?.name === "CHEM 101" && c1.title === "Organic Chemistry" && c1.colour === "#047857" && c1.icon === "\u{1F9EA}" && c1.exam_name === "Midterm", "a student makes a class of their own (name trimmed): " + JSON.stringify(c1));
+  ok((await rows(O2, `select * from public.own_classes`)).length === 0 && (await rows(ADMIN, `select * from public.own_classes where id=$1`, [K1])).length === 0 && (await rows(T1, `select * from public.own_classes`)).length === 0, "nobody else sees it: not another student, not an instructor, not the platform admin");
+  ok(await denied(O1, `update public.own_classes set name='Hacked' where id=$1`, [K1]) && await denied(O1, `insert into public.own_classes (owner_id, name) values ($1,'Sneaky')`, [O1]) && await denied(O1, `delete from public.own_classes where id=$1`, [K1]), "even its owner cannot write the table directly");
+  ok(await fails(() => keep(O2, (x) => x(`select public.update_own_class($1,'Mine now')`, [K1])), /not one of yours/), "another student cannot rename it");
+  ok(await fails(() => keep(O2, (x) => x(`select public.delete_own_class($1)`, [K1])), /not one of yours/), "another student cannot delete it");
+  await keep(O1, (x) => x(`select public.update_own_class($1,'CHEM 102','','','','',null)`, [K1]));
+  const c1b = await one(O1, `select * from public.own_classes where id=$1`, [K1]);
+  ok(c1b.name === "CHEM 102" && c1b.colour === null && c1b.icon === "\u{1F4D8}" && c1b.exam_date === null, "the owner renames it and clears the colour, the icon (back to the book) and the exam date");
+  // lectures and items
+  const L1 = await val(O1, `select public.save_own_item($1,'lecture',null,$2::jsonb)`, [K1, JSON.stringify({ title: "Alkanes", icon: "\u{1F9EA}" })]);
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_item($1,'card',null,$2::jsonb)`, [K1, JSON.stringify({ front: "a", back: "b" })])), /Choose a lecture/), "a flashcard needs a lecture");
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_item($1,'lecture',$2,$3::jsonb)`, [K1, L1, JSON.stringify({ title: "Inside" })])), /cannot be inside/), "a lecture cannot sit inside a lecture");
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_item($1,'announcement',null,$2::jsonb)`, [K1, JSON.stringify({ title: "Hi" })])), /Unknown kind/), "announcements are for instructors' classes only");
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_item($1,'note',$2,$3::jsonb)`, [K1, L1, JSON.stringify({ title: "Pic", img: { path: K1 + "/abcdefgh.webp", alt: "x" } })])), /Pictures cannot/), "pictures are refused");
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_item($1,'card',$2,$3::jsonb)`, [K1, L1, JSON.stringify({ front: "a", back: "b", evil: 1 })])), /not allowed/), "the same item rules as instructors' items apply");
+  const I1 = await val(O1, `select public.save_own_item($1,'card',$2,$3::jsonb)`, [K1, L1, JSON.stringify({ front: "Methane", back: "CH4, the simplest alkane" })]);
+  await val(O1, `select public.save_own_item($1,'question',$2,$3::jsonb)`, [K1, L1, JSON.stringify({ q: "How many carbons in ethane?", options: ["1", "2", "3"], answer: 1 })]);
+  ok((await rows(O1, `select id from public.own_items where class_id=$1`, [K1])).length === 3, "the owner adds a lecture, a flashcard and a question and reads them back");
+  ok((await rows(O2, `select * from public.own_items`)).length === 0 && (await rows(ADMIN, `select * from public.own_items where class_id=$1`, [K1])).length === 0, "nobody else reads the items");
+  ok(await denied(O1, `update public.own_items set body='{}'::jsonb where id=$1`, [I1]) && await denied(O1, `delete from public.own_items where id=$1`, [I1]), "the owner cannot change the items table directly");
+  const K2 = await val(O2, `select public.create_own_class('BIO 110')`);
+  const L2 = await val(O2, `select public.save_own_item($1,'lecture',null,$2::jsonb)`, [K2, JSON.stringify({ title: "Cells" })]);
+  ok(await fails(() => keep(O2, (x) => x(`select public.save_own_item($1,'card',$2,$3::jsonb)`, [K2, L1, JSON.stringify({ front: "a", back: "b" })])), /not in this class/), "an item cannot go into another person's lecture");
+  ok(await fails(() => keep(O2, (x) => x(`select public.save_own_item($1,'card',$2,$3::jsonb)`, [K1, L1, JSON.stringify({ front: "a", back: "b" })])), /not one of yours/), "nobody adds to another person's class");
+  ok(await fails(() => keep(O2, (x) => x(`select public.save_own_item($1,'card',$2,$3::jsonb,$4)`, [K2, L2, JSON.stringify({ front: "a", back: "b" }), I1])), /not in this class/), "nobody changes another person's item by its id");
+  ok(await fails(() => keep(O2, (x) => x(`select public.delete_own_item($1)`, [I1])), /not one of yours/), "nobody deletes another person's item");
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_item($1,'question',$2,$3::jsonb,$4)`, [K1, L1, JSON.stringify({ q: "Now a question?", options: ["a", "b"], answer: 0 }), I1])), /cannot change/), "the kind of an item cannot change");
+  await keep(O1, (x) => x(`select public.save_own_item($1,'card',$2,$3::jsonb,$4)`, [K1, L1, JSON.stringify({ front: "Methane", back: "CH4" }), I1]));
+  ok((await one(O1, `select body from public.own_items where id=$1`, [I1])).body.back === "CH4", "the owner edits a flashcard");
+  // a list at once
+  const many = Array.from({ length: 5 }, (_, i) => ({ front: "Term " + i, back: "Meaning " + i }));
+  ok((await val(O1, `select public.save_own_items($1,$2,'card',$3::jsonb)`, [K1, L1, JSON.stringify(many)])) === 5, "five flashcards are added at once");
+  const pos = (await rows(O1, `select body->>'front' f, position from public.own_items where lecture_id=$1 and kind='card' order by position`, [L1])).map((r) => r.f);
+  ok(pos[0] === "Methane" && pos[1] === "Term 0" && pos[5] === "Term 4", "...after the earlier ones, in the order given: " + pos.join(", "));
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_items($1,$2,'card',$3::jsonb)`, [K1, L1, JSON.stringify([{ front: "ok", back: "ok" }, { front: "", back: "x" }])])), /Item 2/), "one bad item in a list names it and adds none");
+  ok((await rows(O1, `select 1 from public.own_items where lecture_id=$1 and kind='card'`, [L1])).length === 6, "...so nothing from that list was added");
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_items($1,$2,'card',$3::jsonb)`, [K1, L1, JSON.stringify(Array.from({ length: 151 }, (_, i) => ({ front: "t" + i, back: "b" })))])), /at most 150/), "at most 150 at a time");
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_items($1,null,'lecture',$2::jsonb)`, [K1, JSON.stringify([{ title: "x" }])])), /Only notes/), "lectures are not added as a list");
+  // order
+  const ids = (await rows(O1, `select id from public.own_items where lecture_id=$1 and kind='card' order by position desc`, [L1])).map((r) => r.id);
+  await keep(O1, (x) => x(`select public.reorder_own_items($1,$2::uuid[])`, [K1, ids]));
+  ok((await one(O1, `select body->>'front' f from public.own_items where lecture_id=$1 and kind='card' order by position limit 1`, [L1])).f === "Term 4", "the owner reorders the flashcards");
+  ok(await fails(() => keep(O2, (x) => x(`select public.reorder_own_items($1,$2::uuid[])`, [K2, ids])), /not in this class/), "nobody reorders another person's items");
+  // limits
+  await q(`insert into public.own_items (class_id, owner_id, kind, lecture_id, body) select $1, $2, 'card', $3, jsonb_build_object('front', 'f' || g, 'back', 'b') from generate_series(1, 290) g`, [K1, O1, L1]);
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_items($1,$2,'card',$3::jsonb)`, [K1, L1, JSON.stringify(Array.from({ length: 10 }, (_, i) => ({ front: "x" + i, back: "y" })))])), /more than 300/), "a lecture holds at most 300 items");
+  await q(`insert into public.own_items (class_id, owner_id, kind, body) select $1, $2, 'lecture', jsonb_build_object('title', 'L' || g) from generate_series(1, 59) g`, [K1, O1]);
+  ok(await fails(() => keep(O1, (x) => x(`select public.save_own_item($1,'lecture',null,$2::jsonb)`, [K1, JSON.stringify({ title: "One too many" })])), /60 lectures/), "a class holds at most 60 lectures");
+  await q(`insert into public.own_classes (owner_id, name) select $1, 'C' || g from generate_series(1, 11) g`, [O1]);
+  ok(await fails(() => keep(O1, (x) => x(`select public.create_own_class('Thirteen')`)), /12 classes/), "a student can make at most 12 classes");
+  // deleting
+  await keep(O1, (x) => x(`select public.delete_own_item($1)`, [L1]));
+  ok((await q(`select count(*)::int n from public.own_items where lecture_id=$1 or id=$1`, [L1])).rows[0].n === 0, "deleting a lecture removes its notes, flashcards and questions");
+  await keep(O1, (x) => x(`select public.delete_own_class($1)`, [K1]));
+  ok((await q(`select count(*)::int n from public.own_items where class_id=$1`, [K1])).rows[0].n === 0 && (await q(`select count(*)::int n from public.own_classes where id=$1`, [K1])).rows[0].n === 0, "deleting a class removes everything in it");
+  await q(`delete from auth.users where id=$1`, [O2]);
+  ok((await q(`select count(*)::int n from public.own_classes where id=$1`, [K2])).rows[0].n === 0 && (await q(`select count(*)::int n from public.own_items where class_id=$1`, [K2])).rows[0].n === 0, "an account that is removed takes its own classes with it");
+  // who may call what
+  const pub = ["public.create_own_class(text,text,text,text,text,date)", "public.update_own_class(uuid,text,text,text,text,text,date)", "public.delete_own_class(uuid)", "public.save_own_item(uuid,text,uuid,jsonb,uuid,int)", "public.save_own_items(uuid,uuid,text,jsonb)", "public.delete_own_item(uuid)", "public.reorder_own_items(uuid,uuid[])"];
+  const inner = ["public.require_own_user()", "public.require_own_class(uuid)", "public.own_room(uuid,text,uuid,int)", "public.own_lecture_ok(uuid,text,uuid)", "public.own_item_problem(text,jsonb)"];
+  ok((await Promise.all(pub.map((s) => priv("anon", s)))).every((v) => v === false) && (await Promise.all(pub.map((s) => priv("authenticated", s)))).every((v) => v === true), "signed-in people can call the own-class functions, anonymous visitors cannot");
+  ok((await Promise.all(inner.map((s) => priv("authenticated", s)))).every((v) => v === false), "the helper checks cannot be called directly");
+  try { await q(read("patch10.sql")); ok(true, "patch10.sql runs again with data in place"); } catch (e) { ok(false, "patch10.sql rerun with data: " + e.message); }
 }
 
 // ---- the existing codes still work through the older entry points ----

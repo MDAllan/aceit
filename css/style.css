@@ -430,6 +430,29 @@ body.noscroll{overflow:hidden}
 @keyframes starpop{0%{transform:scale(.7)}60%{transform:scale(1.25) rotate(8deg)}100%{transform:scale(1)}}
 .starhint{text-align:center;color:var(--mute);min-height:1.4em;font-weight:700}
 
+/* the survey's "how much has it helped" boxes: numbers only, grey until picked, then the boxes up to the pick take its colour
+   (1 red, 2 orange, 3 yellow, 4 light green, 5 deep green). Colour-blind friendly mode swaps in a vermillion-to-blue scale. */
+.helpbar{--off:#E3E5E8;--off-ink:#646B78;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px;max-width:360px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .helpbar{--off:#2A3460;--off-ink:#A9B1CF}}
+:root[data-theme=dark] .helpbar{--off:#2A3460;--off-ink:#A9B1CF}
+.helpbar[data-v="1"]{--hv:#E03131;--hv-ink:#fff}
+.helpbar[data-v="2"]{--hv:#F76707;--hv-ink:#3D1600}
+.helpbar[data-v="3"]{--hv:#FCC419;--hv-ink:#4A3500}
+.helpbar[data-v="4"]{--hv:#69DB7C;--hv-ink:#0B3B17}
+.helpbar[data-v="5"]{--hv:linear-gradient(135deg,#37B24D,#0B5D2A);--hv-ink:#fff;--hv-glow:0 4px 14px rgba(11,93,42,.38)}
+:root[data-cb="1"] .helpbar[data-v="1"]{--hv:#D55E00;--hv-ink:#fff}
+:root[data-cb="1"] .helpbar[data-v="2"]{--hv:#E69F00;--hv-ink:#3D2600}
+:root[data-cb="1"] .helpbar[data-v="3"]{--hv:#F0E442;--hv-ink:#3B3600}
+:root[data-cb="1"] .helpbar[data-v="4"]{--hv:#56B4E9;--hv-ink:#062A40}
+:root[data-cb="1"] .helpbar[data-v="5"]{--hv:linear-gradient(135deg,#1A8FD0,#004E7A);--hv-ink:#fff;--hv-glow:0 4px 14px rgba(0,78,122,.38)}
+.hb{aspect-ratio:1;min-height:48px;border:0;border-radius:14px;background:var(--off);color:var(--off-ink);font:800 1.4rem/1 Lexend,sans-serif;cursor:pointer;padding:0;
+  box-shadow:inset 0 -4px 0 rgba(0,0,0,.12);transition:transform .15s var(--ease),background .2s,color .2s}
+.hb.on{background:var(--hv);color:var(--hv-ink);box-shadow:inset 0 -4px 0 rgba(0,0,0,.16),var(--hv-glow,0 0 0 transparent)}
+.hb.pick{animation:hbpop .3s var(--ease)}
+.hb:active{transform:scale(.92)}
+.hb:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@keyframes hbpop{0%{transform:scale(.85)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+
 /* glossary */
 .gl-top{margin:0 0 6px}
 .gl-letter{margin:16px 0 4px;color:var(--ct);font-size:1.05rem}

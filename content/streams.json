@@ -2665,6 +2665,118 @@
     "src": "img/streams/riskmap_69.webp",
     "alt": "Block diagram of a valley with a non-flood channel and dashed lines marking the limit of the 2-year flood (50% probability) close to the stream and the 100-year flood (1% probability) farther out."
    }
+  },
+  {
+   "id": "stm-31",
+   "q": "Upstream, a channel is 20 m wide and 3 m deep, and the water moves at 2 m/s. Farther downstream, after a tributary joins, the channel is 30 m wide and 4 m deep and carries 360 m³/s. How fast is the water moving downstream?",
+   "options": [
+    "2 m/s",
+    "1.5 m/s",
+    "3 m/s",
+    "4 m/s",
+    "12 m/s"
+   ],
+   "answer": 2,
+   "why": "Downstream area = 30 × 4 = 120 m², so v = Q ÷ A = 360 ÷ 120 = 3 m/s. Discharge grew from 120 m³/s (20 × 3 × 2) because the tributary added water.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "stm-32",
+   "q": "A flood spills out of its channel and spreads across the floodplain, slowing as it goes. Walking from the channel outward after the water drains, what sequence of deposits would you expect?",
+   "options": [
+    "Mud in the channel, sand on the levees, gravel far out on the floodplain",
+    "The same well-mixed gravel, sand and mud everywhere",
+    "Sand in the channel, gravel on the levees, mud far out on the floodplain",
+    "Gravel in the channel, sand on the levees, mud far out on the floodplain",
+    "Nothing is deposited, because floods only erode"
+   ],
+   "answer": 3,
+   "why": "Competence drops as velocity drops, so the water sorts grains: gravel stays where flow is fastest (the channel), sand drops just outside it (levees), and mud settles in the slack water farther out.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "stm-33",
+   "q": "During an ice age, sea level falls by about 100 m. What do rivers that flow to the coast most likely do?",
+   "options": [
+    "Cut down into their valleys, because their ultimate base level dropped",
+    "Fill their valleys with alluvium, because base level rose",
+    "Stop flowing, because the ocean is now farther away",
+    "Switch from dendritic to radial drainage patterns",
+    "Nothing changes, because base level is set by lakes, not the sea"
+   ],
+   "answer": 0,
+   "why": "Sea level is the ultimate base level. Lowering base level speeds up erosion, so streams cut down (the same response that makes incised meanders and terraces).",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "stm-34",
+   "q": "Which description does NOT fit the headwaters of a stream compared with its mouth?",
+   "options": [
+    "A steep gradient",
+    "Low discharge",
+    "Coarse sediment",
+    "Broad meander belts",
+    "A straight, rocky channel"
+   ],
+   "answer": 3,
+   "why": "Broad meander belts form near the mouth, where the gradient flattens and discharge is high. The headwaters are steep, low in discharge, coarse-grained and straight and rocky.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "stm-35",
+   "q": "A town had a 100-year flood last spring. A resident says, \"Good, we're safe for the next 99 years.\" What is the best reply?",
+   "options": [
+    "She is right: a 100-year flood happens only once per century",
+    "The chance next year is now 50%, because floods cluster",
+    "The chance next year is 2%, because one has just happened",
+    "The chance stays 1% every year, so it can happen again next year",
+    "The chance is now 0% until the river's base level changes"
+   ],
+   "answer": 3,
+   "why": "Recurrence intervals are probabilities. A 100-year flood has a 1% chance in any year, no matter when the last one happened, so two can come in back-to-back years.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "stm-36",
+   "q": "A drainage basin is...?",
+   "options": [
+    "the land area that drains into a stream or river",
+    "an area that is drained by water instead of eroded by wind",
+    "an underground channel that a stream flows into",
+    "a subterranean collapse beneath a lake",
+    "none of the above"
+   ],
+   "answer": 0,
+   "why": "A drainage basin (catchment or watershed) is the land area whose water drains into one particular stream or river. Divides separate one basin from the next.",
+   "source": "admin-only: 2026 final exam examples, question 5"
+  },
+  {
+   "id": "stm-37",
+   "q": "Alluvial fans are produced by...?",
+   "options": [
+    "fast flowing streams from mountainous terrain eroding intermontane valley deposits",
+    "rocks sliding off mountain sides",
+    "piedmont glaciers",
+    "fast flowing streams from mountainous terrain carrying more sediment than they can transport when they enter a larger valley",
+    "fast flowing streams from mountainous terrain depositing sediment into a lake"
+   ],
+   "answer": 3,
+   "why": "Where a steep mountain stream leaves its narrow canyon and enters a wide, flat valley, it spreads out and slows, so it can no longer carry its load and drops it in a fan at the mountain front. Depositing into a lake builds a delta instead.",
+   "source": "admin-only: 2026 final exam examples, question 6"
+  },
+  {
+   "id": "stm-38",
+   "q": "On Earth, why are so much of the continents' surfaces just above sea level?",
+   "options": [
+    "Because they match by chance.",
+    "Because the continents are mostly composed of metamorphic rocks.",
+    "Because oceanic crust is mostly composed of igneous rocks.",
+    "Because the ocean surface represents a base level for erosion.",
+    "Because the ocean deposits sediment on the continents to raise them to that level."
+   ],
+   "answer": 3,
+   "why": "Sea level is the ultimate base level: streams cannot erode below it. Over long times erosion wears the land down toward that level, so much of the continents ends up just above sea level.",
+   "source": "admin-only: 2026 final exam examples, question 10"
   }
  ],
  "games": [

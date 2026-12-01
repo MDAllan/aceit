@@ -6,6 +6,8 @@ Plain-language notes, flashcards, quizzes and games for several classes (ERTH 20
 
 Instructors can add their own questions, flashcards, notes, whole lectures and announcements (with pictures) to their class, and a school can require a manager to approve what is published: class page > Class content. See `docs/QUICKSTART.md`.
 
+Students can make private classes of their own for any course (Home > Make your own class) and fill them from templates, pasted lists, pasted notes or a slide PDF. Rules in `js/own-core.js` (no AI) find flashcards in the notes and make quiz questions from the flashcards. Only the student can see them.
+
 ## Add a lecture
 1. Add `content/<id>.json` (copy `content/biography.json` as the template).
 2. Add `"<id>"` to that course's `lectures` list in `content/subjects.json`.
@@ -27,6 +29,7 @@ Preview the staff screens with sample data (no login, no database), on localhost
 - `supabase/patch6.sql` (schools) and `supabase/patch7.sql` (what instructors add, with picture storage) are the sources of `RUN-ME-2.sql`, `RUN-ME-3.sql` and of the end of `schema.sql`; `python tools/build_sql.py` keeps the copies in step. Run `RUN-ME-2.sql` and then `RUN-ME-3.sql` on an existing project.
 - `supabase/patch8.sql` (acceptance of the Terms, account deletion with a 22 day wait and a daily job, the customer service inbox, admin instructor tools, admin lecture editing with history) is the source of `RUN-ME-4.sql` and of the end of `schema.sql` too. Run `RUN-ME-4.sql` after `RUN-ME-2.sql` and `RUN-ME-3.sql`; see `docs/SCHOOL-SETUP.md` step 0c.
 - `supabase/patch9.sql` (class look, instructors' quick fixes for their own class) is the source of `RUN-ME-5.sql` and of the end of `schema.sql`. Run `RUN-ME-5.sql` after `RUN-ME-4.sql`; see `docs/SCHOOL-SETUP.md` step 0d.
+- `supabase/patch10.sql` (students' own classes) is the source of `RUN-ME-6.sql` and of the end of `schema.sql`. Run `RUN-ME-6.sql` after `RUN-ME-5.sql`; see `docs/SCHOOL-SETUP.md` step 0e.
 
 ## Checks
 - `python tools/build_stills.py`: after adding an animated picture, makes its still copy (shown to phones set to reduce motion). `npm run check` fails if one is missing.
@@ -34,8 +37,9 @@ Preview the staff screens with sample data (no login, no database), on localhost
 - `node tools/test_sql.mjs` (and `MODE=upgrade node tools/test_sql.mjs`): 490+ database security tests on a throwaway Postgres. Install it first: `npm i --no-save embedded-postgres pg`.
 - `node tools/test_sql_scale.mjs`: how fast the dashboards answer with 6,000 students in 200 classes (all under half a second).
 - `node tools/vendor.mjs`: rebuilds the self-hosted Supabase client, fonts and Mozilla pdf.js (developer only). pdf.js (`js/vendor/pdfjs/`, Apache 2.0) reads slide PDFs for "Make a lecture from slides"; it is loaded only on that instructor page, never by students, and is not kept for offline use. See `js/vendor/README.md`.
+- `node tools/test_own.mjs`: students' own classes: pasted term lists and notes, flashcards found in notes, the quiz questions made from flashcards (always the same, never a repeated option), and the limits matching the database.
 - `node tools/test_slides.mjs`: how a slide PDF's text becomes notes (titles, points, footers, page numbers, limits), including a run of the shipped pdf.js on a small generated PDF.
-- `node tools/browser/run.mjs`: every browser test (needs Chrome and `python -m http.server 8765`): staff screens, real code paths, two-step login, accessibility scans of about 100 screens in light and dark, the phone checks at 375 px (`phone-shots.mjs` also saves a picture of every student screen to your temp folder), account flows, and admin edit mode.
+- `node tools/browser/run.mjs`: every browser test (needs Chrome; uses the site on port 8765 if `python -m http.server 8765` is running, otherwise serves the folder there itself while the tests run): staff screens, real code paths, two-step login, accessibility scans of about 100 screens in light and dark, the phone checks at 375 px (`phone-shots.mjs` also saves a picture of every student screen to your temp folder), account flows, admin edit mode, and students' own classes (`own-demo.mjs`).
 - CI runs all of these on every push (`.github/workflows/check.yml`).
 
 ## Documents

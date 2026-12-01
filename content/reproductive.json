@@ -1,0 +1,4631 @@
+{
+ "id": "reproductive",
+ "title": "The Reproductive System",
+ "chapter": "Unit 12",
+ "icon": "🤰",
+ "color": "#c0392b",
+ "slideFile": "The Reproductive System (Part 2).pdf; The Human Placenta.pdf",
+ "intro": "How humans make the next generation, from gametes to birth. The first part covers the typical male and female reproductive systems, how sperm are made, testosterone and its feedback loop, the 28-day menstrual cycle with ovulation and its hormones, where the reproductive organs come from in the embryo, and how primary and secondary sex determination work. The second part follows the placenta: how it develops from the trophoblast, how oxygen, nutrients and waste cross its barrier, the hormones it makes, how it protects the fetus, what goes wrong, how it is delivered and how it is studied.",
+ "learningObjectives": [
+  {
+   "id": "goal-01",
+   "text": "Describe the organization and function of both the typical male human reproductive system and female human reproductive system."
+  },
+  {
+   "id": "goal-02",
+   "text": "Describe the processes of spermatogenesis in the testes, and ovulation in the ovaries."
+  },
+  {
+   "id": "goal-03",
+   "text": "Understand the human menstrual cycle, including the functions of cyclically-secreted hormones."
+  },
+  {
+   "id": "goal-04",
+   "text": "Understand the embryonic origins of the human reproductive system."
+  },
+  {
+   "id": "goal-05",
+   "text": "Understand human primary and secondary sex determination, and how each is controlled in the developing embryo/fetus."
+  },
+  {
+   "id": "goal-06",
+   "text": "Understand how the placenta develops from the embryonic trophoblast and interacts with maternal tissue and blood."
+  },
+  {
+   "id": "goal-07",
+   "text": "Describe the main components of the placenta and the critical functions of the placenta during pregnancy."
+  },
+  {
+   "id": "goal-08",
+   "text": "Understand how placental abnormalities and dysfunction can lead to pregnancy complications and disease."
+  },
+  {
+   "id": "goal-09",
+   "text": "Understand how human cell lines and mouse models are used to better understand human placenta biology."
+  }
+ ],
+ "sections": [
+  {
+   "id": "rfunction",
+   "title": "What the reproductive system does",
+   "slides": "3",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/gen_function.webp",
+      "slide": "none (original diagram)",
+      "alt": "Two rows: testes (gonads) hold diploid spermatogonia, which divide and develop into haploid sperm, made constantly; ovaries hold diploid oogonia, which become haploid eggs, about one a month. A sperm and an egg join at fertilization to make a zygote, which can develop into progeny."
+     },
+     "title": "Gonads make gametes",
+     "bullets": [
+      "The main job of the human reproductive system is making **progeny** (offspring).",
+      "Its principal structures are the **gonads** (**testes** or **ovaries**), which make **gametes** (**sperm** or **eggs**).",
+      "**Diploid (2n)** germ cells, **oogonia** or **spermatogonia**, divide and develop into **haploid (n)** gametes: eggs or sperm.",
+      "Sperm are made **constantly** in the testes; on average just **one egg per month** is made in the ovaries.",
+      "At **fertilization** a single sperm fuses with an egg to make a **zygote**, which can develop into progeny."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Gametes have to be haploid: when two of them fuse, the zygote gets back the full diploid set."
+    },
+    {
+     "type": "trick",
+     "text": "Oogonia make Ova (eggs); Spermatogonia make Sperm."
+    },
+    {
+     "type": "trap",
+     "text": "Germ cells are diploid (2n) and gametes are haploid (n) (Part 2, slide 3). Sperm are made constantly; eggs about once a month."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 3"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/gen_function.webp",
+     "slide": "none (original diagram)",
+     "alt": "Two rows: testes (gonads) hold diploid spermatogonia, which divide and develop into haploid sperm, made constantly; ovaries hold diploid oogonia, which become haploid eggs, about one a month. A sperm and an egg join at fertilization to make a zygote, which can develop into progeny."
+    }
+   ]
+  },
+  {
+   "id": "definesex",
+   "title": "Defining sex: some caveats",
+   "slides": "2",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/gen_definesex.webp",
+      "slide": "none (original diagram)",
+      "alt": "Four possible measures of sex: sex chromosomes, gonad or gamete identity, external genitalia, and secondary sex characteristics. A binary chart has two separate bars; a bimodal chart has two peaks with variation between them. Human sex characteristics are largely bimodal rather than binary, and sex is not the same as gender."
+     },
+     "title": "What do we measure?",
+     "bullets": [
+      "There is more than one way to define sex in humans: by **sex chromosomes**, by **gonad or gamete identity**, by **external genitalia**, or by **secondary sex characteristics**.",
+      "Human sex characteristics are **largely bimodal, rather than binary**: most people cluster around two typical patterns, with variation between and around them.",
+      "This raises the question of whether human sex itself is bimodal.",
+      "**Sex is not the same as gender** (or gender expression)."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The different measures usually line up, but not always, which is why this unit talks about the 'typical' male and female systems."
+    },
+    {
+     "type": "trap",
+     "text": "Binary means two separate categories with nothing between; bimodal means two peaks with variation between them (Part 2, slide 2). Sex and gender are different ideas."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 2"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/gen_definesex.webp",
+     "slide": "none (original diagram)",
+     "alt": "Four possible measures of sex: sex chromosomes, gonad or gamete identity, external genitalia, and secondary sex characteristics. A binary chart has two separate bars; a bimodal chart has two peaks with variation between them. Human sex characteristics are largely bimodal rather than binary, and sex is not the same as gender."
+    }
+   ]
+  },
+  {
+   "id": "male",
+   "title": "The typical male reproductive system",
+   "slides": "4",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/male_4.webp",
+      "slide": "slide 4",
+      "alt": "Side cutaway of the typical male pelvis: the testis in the scrotum with the epididymis, the ductus deferens running up to the seminal vesicle and ejaculatory duct, the prostate and bulbourethral glands around the urethra, the penis with erectile tissue, and the bladder, ureter, rectum, anus and pubic symphysis nearby."
+     },
+     "title": "Testes, scrotum, penis and urethra",
+     "bullets": [
+      "The **testes** make **sperm** and **testosterone**. They sit in the **scrotum**.",
+      "Inside, each testis is made of a series of **seminiferous tubules**.",
+      "A **smooth muscle layer** in the scrotum **contracts and relaxes** to regulate the testes' temperature and help **sperm production**.",
+      "The **penis** contains **erectile tissue** and works in **sperm delivery**; the **urethra** carries **semen** out of the body."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Sperm production works best at a carefully controlled temperature, so the scrotum adjusts how close the testes sit to the body."
+    },
+    {
+     "type": "trap",
+     "text": "The testes make BOTH sperm and testosterone (Part 2, slide 4). The urethra carries semen out; the ureter carries urine from kidney to bladder."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 4"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/male_4.webp",
+     "slide": "slide 4",
+     "alt": "Side cutaway of the typical male pelvis: the testis in the scrotum with the epididymis, the ductus deferens running up to the seminal vesicle and ejaculatory duct, the prostate and bulbourethral glands around the urethra, the penis with erectile tissue, and the bladder, ureter, rectum, anus and pubic symphysis nearby."
+    }
+   ]
+  },
+  {
+   "id": "semen",
+   "title": "Semen and the accessory glands",
+   "slides": "5",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/semen_5.webp",
+      "slide": "slide 5",
+      "alt": "Back view of the male reproductive organs and bladder: arrows trace sperm from the testis through the epididymis and ductus deferens, past the seminal vesicles, prostate gland and bulbourethral gland, into the urethra and out through the penis. One testis is cut open to show an uncoiled seminiferous tubule."
+     },
+     "title": "From tubule to ductus deferens",
+     "bullets": [
+      "The **seminiferous tubules** join into a coiled duct, the **epididymis**, which connects to the **ductus deferens** before it leaves the scrotum.",
+      "**Semen** is **sperm** plus **accessory gland secretions**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/reproductive/gen_spermpath.webp",
+      "slide": "none (original diagram)",
+      "alt": "Sperm move from the seminiferous tubules through the epididymis, ductus deferens and ejaculatory duct to the urethra. Seminal vesicles add seminal fluid with fructose and prostaglandins, the prostate adds alkaline fluid, and the bulbourethral glands add mucus before ejaculation. Semen is sperm plus these secretions."
+     },
+     "title": "What each gland adds",
+     "bullets": [
+      "The **seminal vesicles** make **seminal fluid**, which contains **fructose** and **prostaglandins**.",
+      "The **prostate gland** secretes an **alkaline fluid**.",
+      "The **bulbourethral glands** secrete **mucus** into the urethra **before ejaculation**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Path of sperm: Seminiferous tubules, Epididymis, Ductus deferens, (Ejaculatory duct), Urethra. 'SEDEU'."
+    },
+    {
+     "type": "trap",
+     "text": "Fructose and prostaglandins come from the seminal VESICLES, not the prostate; the prostate adds alkaline fluid (Part 2, slide 5)."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 5"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/semen_5.webp",
+     "slide": "slide 5",
+     "alt": "Back view of the male reproductive organs and bladder: arrows trace sperm from the testis through the epididymis and ductus deferens, past the seminal vesicles, prostate gland and bulbourethral gland, into the urethra and out through the penis. One testis is cut open to show an uncoiled seminiferous tubule."
+    },
+    {
+     "src": "img/reproductive/gen_spermpath.webp",
+     "slide": "none (original diagram)",
+     "alt": "Sperm move from the seminiferous tubules through the epididymis, ductus deferens and ejaculatory duct to the urethra. Seminal vesicles add seminal fluid with fructose and prostaglandins, the prostate adds alkaline fluid, and the bulbourethral glands add mucus before ejaculation. Semen is sperm plus these secretions."
+    }
+   ]
+  },
+  {
+   "id": "female",
+   "title": "The typical female reproductive system",
+   "slides": "6",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/female_6.webp",
+      "slide": "slide 6",
+      "alt": "Side section of the typical female pelvis: the ovary beside the fimbriae of the oviduct, the uterus, cervix and vagina, the urinary bladder and urethra in front, the rectum and anus behind, and outside the clitoris, labia minora and labia majora by the pubic bone."
+     },
+     "title": "Ovaries and the vulva",
+     "bullets": [
+      "The **ovaries** make **eggs**, **estrogen** and **progesterone**.",
+      "The external genitalia together are called the **vulva**: the paired **labia majora** and **labia minora**, the secretory **Skene glands**, and the external **clitoris**.",
+      "The **clitoris** contains **erectile tissue** and has an **extensive internal structure**.",
+      "The **urethral opening** lies between the external clitoris and the vaginal opening."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trap",
+     "text": "The ovaries make hormones (estrogen and progesterone) as well as eggs (Part 2, slide 6). The urethral opening is separate from the vaginal opening."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 6"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/female_6.webp",
+     "slide": "slide 6",
+     "alt": "Side section of the typical female pelvis: the ovary beside the fimbriae of the oviduct, the uterus, cervix and vagina, the urinary bladder and urethra in front, the rectum and anus behind, and outside the clitoris, labia minora and labia majora by the pubic bone."
+    }
+   ]
+  },
+  {
+   "id": "uterus",
+   "title": "The uterus and vagina",
+   "slides": "7",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/uterus_7.webp",
+      "slide": "slide 7",
+      "alt": "Front view of the internal organs: two ovaries with oviducts ending in fimbriae, the uterus with its inner endometrium and outer myometrium, and the cervical canal and cervix leading down into the vagina."
+     },
+     "title": "Oviducts, uterus, cervix and vagina",
+     "bullets": [
+      "The **oviducts** (fallopian tubes) carry **oocytes** from the ovaries to the **uterus**.",
+      "The uterus **receives and nourishes the developing embryo** during gestation. It has two layers:",
+      "the inner **endometrium** (blood vessels and connective tissue), where **embryo implantation** happens;",
+      "and the outer **myometrium**, smooth muscle that **contracts during delivery**.",
+      "The **vagina** (birth canal) receives sperm after ejaculation; the **cervix** separates it from the uterus."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "These layers come back in the placenta topics: the embryo implants into the endometrium, and the myometrium's contractions separate the placenta after birth."
+    },
+    {
+     "type": "trick",
+     "text": "ENDOmetrium = inside (the lining). MYOmetrium = muscle (myo- means muscle)."
+    },
+    {
+     "type": "trap",
+     "text": "Implantation happens in the endometrium, not the myometrium (Part 2, slide 7)."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 7"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/uterus_7.webp",
+     "slide": "slide 7",
+     "alt": "Front view of the internal organs: two ovaries with oviducts ending in fimbriae, the uterus with its inner endometrium and outer myometrium, and the cervical canal and cervix leading down into the vagina."
+    }
+   ]
+  },
+  {
+   "id": "breasts",
+   "title": "Breasts and mammary glands",
+   "slides": "8",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/breast_8.webp",
+      "slide": "slide 8",
+      "alt": "Side view of a breast: under the skin, fatty tissue surrounds milk-producing lobules whose ducts run to the nipple; connective tissue and the mammary gland lie in front of the chest muscle, ribs and lung."
+     },
+     "title": "Milk and the hormones that control it",
+     "bullets": [
+      "The **breasts** count as part of the reproductive system because they **nourish progeny**.",
+      "The internal **mammary glands** make **milk**, which is secreted from **lobules** into the **milk ducts** during lactation.",
+      "Most of the breast is **adipose (fat) tissue**.",
+      "**Estrogen** enlarges the mammary glands at puberty; **prolactin** stimulates **lactation** after delivery; **oxytocin** stimulates **milk ejection** during nursing."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "PROlactin PROduces milk; oxytocin lets it Out (ejection)."
+    },
+    {
+     "type": "trap",
+     "text": "Prolactin makes milk; oxytocin ejects it (Part 2, slide 8). Most of the breast is fat, not gland."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 8"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/breast_8.webp",
+     "slide": "slide 8",
+     "alt": "Side view of a breast: under the skin, fatty tissue surrounds milk-producing lobules whose ducts run to the nipple; connective tissue and the mammary gland lie in front of the chest muscle, ribs and lung."
+    }
+   ]
+  },
+  {
+   "id": "spermatogenesis",
+   "title": "Spermatogenesis",
+   "slides": "9-10",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/spermatogenesis_10.webp",
+      "slide": "slide 10",
+      "alt": "A testis cut across to show coiled seminiferous tubules, the epididymis and ductus deferens, and a close-up of a tubule wall: a diploid spermatogonium divides by mitosis, the primary spermatocyte goes through meiosis I and II to give haploid spermatids, and Sertoli cells hold them as they become immature sperm in the lumen."
+     },
+     "title": "From stem cell to spermatid",
+     "bullets": [
+      "**Spermatogonia** are **diploid (2n) stem cells** lining the outer edge of the seminiferous tubules. They divide several times.",
+      "The first division is **mitosis**: one daughter cell stays a stem cell, the other becomes a **primary spermatocyte**, still **diploid (2n)**.",
+      "The primary spermatocyte goes through **two rounds of meiosis**: meiosis I gives **two secondary spermatocytes** (haploid, n), and meiosis II gives **four spermatids**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/reproductive/gen_meiosis.webp",
+      "slide": "none (original diagram)",
+      "alt": "A diploid spermatogonium divides by mitosis: one daughter stays a stem cell, the other becomes a diploid primary spermatocyte. Meiosis I gives two haploid secondary spermatocytes, meiosis II gives four spermatids, and Sertoli cells nourish them as they become four sperm with an acrosome and flagellum."
+     },
+     "title": "Sertoli cells and mature sperm",
+     "bullets": [
+      "The haploid **spermatids** are surrounded and nourished by **Sertoli cells** as they become **mature sperm**.",
+      "Mature sperm are recognized by their **acrosome** and **flagellum**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Keeping one daughter of each mitosis as a stem cell is how the testes can make sperm constantly for decades."
+    },
+    {
+     "type": "trick",
+     "text": "1 primary spermatocyte, 2 secondary spermatocytes, 4 spermatids, 4 sperm."
+    },
+    {
+     "type": "trap",
+     "text": "Part 2, slide 9 labels the primary spermatocyte '(n)': that is a typo. Primary spermatocytes are diploid (2n); meiosis I is what halves the chromosome number, so secondary spermatocytes and spermatids are haploid (n)."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slides 9-10"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/spermatogenesis_10.webp",
+     "slide": "slide 10",
+     "alt": "A testis cut across to show coiled seminiferous tubules, the epididymis and ductus deferens, and a close-up of a tubule wall: a diploid spermatogonium divides by mitosis, the primary spermatocyte goes through meiosis I and II to give haploid spermatids, and Sertoli cells hold them as they become immature sperm in the lumen."
+    },
+    {
+     "src": "img/reproductive/gen_meiosis.webp",
+     "slide": "none (original diagram)",
+     "alt": "A diploid spermatogonium divides by mitosis: one daughter stays a stem cell, the other becomes a diploid primary spermatocyte. Meiosis I gives two haploid secondary spermatocytes, meiosis II gives four spermatids, and Sertoli cells nourish them as they become four sperm with an acrosome and flagellum."
+    }
+   ]
+  },
+  {
+   "id": "testosterone",
+   "title": "Testosterone and its feedback loop",
+   "slides": "11",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/testosterone_11.webp",
+      "slide": "slide 11",
+      "alt": "Numbered loop: 1 the hypothalamus secretes GnRH; 2 the anterior pituitary secretes LH and FSH; 3 interstitial cells make testosterone; 4 Sertoli cells make inhibin and stimulate sperm production; 5 testosterone stimulates sperm production; 6 testosterone inhibits GnRH and LH; 7 inhibin inhibits GnRH and FSH."
+     },
+     "title": "Leydig and Sertoli cells",
+     "bullets": [
+      "The steroid hormone **testosterone** is made by interstitial **Leydig cells**, which sit **between** the seminiferous tubules.",
+      "Testosterone **stimulates sperm production**, and its release is controlled by a **negative feedback loop**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/reproductive/gen_testosterone.webp",
+      "slide": "none (original diagram)",
+      "alt": "The hypothalamus releases GnRH and the anterior pituitary releases LH and FSH. LH acts on Leydig cells, which make testosterone; FSH acts on Sertoli cells, which support sperm and make inhibin. Both lead to sperm production. Red inhibition lines: testosterone inhibits GnRH and LH, and inhibin inhibits GnRH and FSH."
+     },
+     "title": "How the loop works",
+     "bullets": [
+      "When testosterone **falls**, the **hypothalamus** secretes **GnRH** (gonadotropin releasing hormone).",
+      "GnRH makes the **anterior pituitary** secrete **LH** and **FSH**.",
+      "**LH** stimulates **Leydig cells** to make and secrete testosterone; **FSH** enhances sperm formation by stimulating **Sertoli cells**.",
+      "Testosterone then inhibits GnRH and LH, and **inhibin** from Sertoli cells inhibits GnRH and FSH."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "LH goes to Leydig cells (both start with L); FSH goes to Sertoli cells, which help Sperm."
+    },
+    {
+     "type": "trap",
+     "text": "Leydig cells make testosterone; Sertoli cells nourish sperm (Part 2, slides 9 and 11). LH acts on Leydig cells, FSH on Sertoli cells: don't swap them."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 11 and its figure"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/testosterone_11.webp",
+     "slide": "slide 11",
+     "alt": "Numbered loop: 1 the hypothalamus secretes GnRH; 2 the anterior pituitary secretes LH and FSH; 3 interstitial cells make testosterone; 4 Sertoli cells make inhibin and stimulate sperm production; 5 testosterone stimulates sperm production; 6 testosterone inhibits GnRH and LH; 7 inhibin inhibits GnRH and FSH."
+    },
+    {
+     "src": "img/reproductive/gen_testosterone.webp",
+     "slide": "none (original diagram)",
+     "alt": "The hypothalamus releases GnRH and the anterior pituitary releases LH and FSH. LH acts on Leydig cells, which make testosterone; FSH acts on Sertoli cells, which support sperm and make inhibin. Both lead to sperm production. Red inhibition lines: testosterone inhibits GnRH and LH, and inhibin inhibits GnRH and FSH."
+    }
+   ]
+  },
+  {
+   "id": "menstrual",
+   "title": "The menstrual cycle",
+   "slides": "12",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/cycle_12.webp",
+      "slide": "slide 12",
+      "alt": "Four stacked panels over a 28-day cycle: pituitary FSH and LH with the LH surge at day 14, triggered by estrogen; the ovarian cycle with a growing follicle, ovulation and the corpus luteum; estrogen and progesterone curves; and the uterine lining shed in the menstrual phase, thickening in the proliferative phase and thickest in the secretory phase."
+     },
+     "title": "Two linked cycles",
+     "bullets": [
+      "The **menstrual cycle** is made of two linked cycles that typically last about **28 days**.",
+      "The **ovarian cycle**: the regular pattern of **oocyte growth, maturation and release** from the ovary.",
+      "The **uterine cycle**: a series of functional and structural changes in the **endometrium** of the uterus.",
+      "Both cycles are **hormonally regulated**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Ovarian cycle = the egg. Uterine cycle = the lining waiting for it."
+    },
+    {
+     "type": "trap",
+     "text": "The ovarian cycle happens in the ovary and the uterine cycle in the endometrium (Part 2, slide 12); they run at the same time, linked by hormones."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 12"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/cycle_12.webp",
+     "slide": "slide 12",
+     "alt": "Four stacked panels over a 28-day cycle: pituitary FSH and LH with the LH surge at day 14, triggered by estrogen; the ovarian cycle with a growing follicle, ovulation and the corpus luteum; estrogen and progesterone curves; and the uterine lining shed in the menstrual phase, thickening in the proliferative phase and thickest in the secretory phase."
+    }
+   ]
+  },
+  {
+   "id": "ovarian",
+   "title": "The ovarian cycle",
+   "slides": "13",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/ovarian_13.webp",
+      "slide": "slide 13",
+      "alt": "An ovary with numbered stages: 1 an immature follicle of a primary oocyte and granulosa cells; 2 FSH makes the granulosa cells divide; 3 a fluid-filled antrum forms and estrogen is made; 4 the mature follicle with a secondary oocyte and polar body; 5 ovulation, stimulated by LH; 6 the corpus luteum makes progesterone; 7 it degenerates without pregnancy."
+     },
+     "title": "Growing a follicle",
+     "bullets": [
+      "In the ovary, a **primary oocyte (2n)** surrounded by a layer of **granulosa cells** makes an immature **follicle**.",
+      "At the start of the cycle, **GnRH** from the hypothalamus increases **LH** and **FSH** release from the pituitary.",
+      "**FSH** makes the granulosa cells **divide and produce estrogen**, while a fluid-filled **antrum** forms in the follicle.",
+      "The primary oocyte then matures by completing **meiosis I**, which gives a **secondary oocyte (n)** and a **polar body**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The polar body takes half the chromosomes but almost none of the cytoplasm, so the oocyte keeps the food stores an embryo will need."
+    },
+    {
+     "type": "trap",
+     "text": "Part 2, slide 13 calls the primary oocyte 2n in one bullet and n in another: it is 2n. Completing meiosis I is what makes the haploid (n) secondary oocyte and polar body."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 13"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/ovarian_13.webp",
+     "slide": "slide 13",
+     "alt": "An ovary with numbered stages: 1 an immature follicle of a primary oocyte and granulosa cells; 2 FSH makes the granulosa cells divide; 3 a fluid-filled antrum forms and estrogen is made; 4 the mature follicle with a secondary oocyte and polar body; 5 ovulation, stimulated by LH; 6 the corpus luteum makes progesterone; 7 it degenerates without pregnancy."
+    }
+   ]
+  },
+  {
+   "id": "ovulation",
+   "title": "Ovulation and the corpus luteum",
+   "slides": "14",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/corpusluteum_14.webp",
+      "slide": "slide 14",
+      "alt": "The left side of the ovary picture: the follicle bursting to release the secondary oocyte (ovulation, stimulated by LH), then the corpus luteum, which makes progesterone and degenerates if pregnancy does not occur."
+     },
+     "title": "Release and what is left behind",
+     "bullets": [
+      "A **rapid rise in LH** midway through the ovarian cycle triggers **ovulation**: the mature follicle **ruptures** and releases the **secondary oocyte**.",
+      "The rest of the ruptured follicle becomes the **corpus luteum**, which makes **progesterone**; progesterone stimulates **endometrial remodelling**.",
+      "If pregnancy does not occur, the corpus luteum **degenerates** after several days.",
+      "Degeneration is **delayed by hCG** (human chorionic gonadotropin), secreted by the **placenta** of a developing embryo."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Keeping the corpus luteum alive keeps progesterone up, so the endometrium is not shed while an embryo is implanting."
+    },
+    {
+     "type": "trick",
+     "text": "Corpus luteum = 'yellow body': what's left of the follicle, now a progesterone factory."
+    },
+    {
+     "type": "trap",
+     "text": "What is released at ovulation is a SECONDARY oocyte, and it is LH (not FSH) that triggers it (Part 2, slide 14). hCG is made by the placenta, not the ovary."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 14"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/corpusluteum_14.webp",
+     "slide": "slide 14",
+     "alt": "The left side of the ovary picture: the follicle bursting to release the secondary oocyte (ovulation, stimulated by LH), then the corpus luteum, which makes progesterone and degenerates if pregnancy does not occur."
+    }
+   ]
+  },
+  {
+   "id": "uterine",
+   "title": "The uterine cycle",
+   "slides": "15",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/gen_uterine.webp",
+      "slide": "none (original diagram)",
+      "alt": "Three panels. Menstrual phase (days 1-5): estrogen and progesterone fall after the corpus luteum degenerates and the endometrium is shed. Proliferative phase (5-14): estrogen rises and the lining gets thicker, more vascular and glandular. Secretory phase (14-28): progesterone rises and glands make glycogen. Without implantation the cycle repeats."
+     },
+     "title": "Three phases",
+     "bullets": [
+      "The uterine cycle starts on the **first day of menstruation**.",
+      "**Menstrual phase**: estrogen and progesterone **fall** after the corpus luteum degenerates, so the endometrial lining is **shed** through the vagina (the menstrual period).",
+      "**Proliferative phase**: estrogen **rises** as a new follicle develops; the endometrium gets **thicker, more vascular and more glandular**.",
+      "**Secretory phase**: progesterone **rises**; uterine glands mature and make **glycogen** to support an implanted embryo.",
+      "If implantation does not occur, the cycle **repeats**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Menstrual = shed, Proliferative = build (estrogen), Secretory = feed (progesterone, glycogen)."
+    },
+    {
+     "type": "trap",
+     "text": "Estrogen drives the proliferative phase; progesterone drives the secretory phase (Part 2, slide 15). Day 1 of the cycle is the first day of menstruation."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 15"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/gen_uterine.webp",
+     "slide": "none (original diagram)",
+     "alt": "Three panels. Menstrual phase (days 1-5): estrogen and progesterone fall after the corpus luteum degenerates and the endometrium is shed. Proliferative phase (5-14): estrogen rises and the lining gets thicker, more vascular and glandular. Secretory phase (14-28): progesterone rises and glands make glycogen. Without implantation the cycle repeats."
+    }
+   ]
+  },
+  {
+   "id": "lhsurge",
+   "title": "The LH surge",
+   "slides": "16",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/gen_cycle.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation of a 28-day cycle with a day marker moving across: FSH and LH from the pituitary with the LH surge at day 14; estrogen peaking just before day 14 and progesterone rising after it; and the endometrium shed (days 1-5), thickening (5-14) and thickest (14-28). A caption explains each phase as the marker passes."
+     },
+     "title": "Estrogen flips from brake to accelerator",
+     "bullets": [
+      "For most of the cycle, **estrogen** and **progesterone** **inhibit** GnRH, FSH and LH release in the brain.",
+      "Just before mid-cycle, once the follicle has matured, **estrogen rises rapidly**, which briefly **stimulates** LH release instead of inhibiting it.",
+      "This **LH surge** triggers **ovulation**.",
+      "LH then falls as the **corpus luteum** secretes **progesterone**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "This brief switch to positive feedback times ovulation to the moment the follicle is ready."
+    },
+    {
+     "type": "trap",
+     "text": "Estrogen usually INHIBITS LH; only a rapid high rise just before mid-cycle briefly STIMULATES it (Part 2, slide 16)."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 16"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/gen_cycle.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation of a 28-day cycle with a day marker moving across: FSH and LH from the pituitary with the LH surge at day 14; estrogen peaking just before day 14 and progesterone rising after it; and the endometrium shed (days 1-5), thickening (5-14) and thickest (14-28). A caption explains each phase as the marker passes."
+    }
+   ]
+  },
+  {
+   "id": "gonads",
+   "title": "Where the reproductive organs come from",
+   "slides": "17",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/gonads_17.webp",
+      "slide": "slide 17",
+      "alt": "A tree of what the mesoderm beside the neural tube becomes: intermediate mesoderm gives the kidney and the gonads (marked with an arrow); chordamesoderm, paraxial mesoderm and lateral plate mesoderm give the notochord, head, somites and other body tissues."
+     },
+     "title": "Mesoderm, migrating germ cells and external genitalia",
+     "bullets": [
+      "The **gonads** come from paired regions of **intermediate mesoderm**.",
+      "The **germ cells** form **outside** the gonads. At first they are **bipotential** (able to become either sperm or eggs) and they differentiate after **migrating into** the gonads.",
+      "The **external genitalia** come from the **genital tubercle** and **labioscrotal folds**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The kidneys come from intermediate mesoderm too (see the urinary system), which is why the two systems develop side by side."
+    },
+    {
+     "type": "trap",
+     "text": "Germ cells are NOT made inside the gonads; they migrate in (Part 2, slide 17)."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 17 (Developmental Biology figure 19.1)"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/gonads_17.webp",
+     "slide": "slide 17",
+     "alt": "A tree of what the mesoderm beside the neural tube becomes: intermediate mesoderm gives the kidney and the gonads (marked with an arrow); chordamesoderm, paraxial mesoderm and lateral plate mesoderm give the notochord, head, somites and other body tissues."
+    }
+   ]
+  },
+  {
+   "id": "sexdet",
+   "title": "Sex determination",
+   "slides": "18",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/sexdet_18.webp",
+      "slide": "slide 18",
+      "alt": "A bipotential gonad with somatic cells and germ cells becomes a testis (with epididymis, rete testis and seminiferous tubules) that makes sperm when XY, or an ovary (with follicles and a secondary oocyte) that makes oocytes when XX."
+     },
+     "title": "Chromosomes and the bipotential gonad",
+     "bullets": [
+      "**Chromosomes** largely determine the sex of an animal embryo: in humans, **XY** individuals are typically male and **XX** individuals typically female.",
+      "**Aneuploidies** (unusual numbers) of the sex chromosomes are possible, for example 45,X; 47,XYY; 47,XXY; 47,XXX; 48,XXYY.",
+      "Ovarian development needs **at least two X chromosomes**, while the presence of a **Y chromosome** starts **testis** development.",
+      "The embryonic gonads are first **bipotential**: able to develop into either an ovary or a testis."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "The Y is the switch: Y present, testis; no Y, ovary (given two Xs)."
+    },
+    {
+     "type": "trap",
+     "text": "A Y chromosome starts testis development even with extra Xs (for example 47,XXY), and a single X (45,X) is not enough for typical ovarian development (Part 2, slide 18)."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 18"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/sexdet_18.webp",
+     "slide": "slide 18",
+     "alt": "A bipotential gonad with somatic cells and germ cells becomes a testis (with epididymis, rete testis and seminiferous tubules) that makes sperm when XY, or an ovary (with follicles and a secondary oocyte) that makes oocytes when XX."
+    }
+   ]
+  },
+  {
+   "id": "primary",
+   "title": "Primary sex determination",
+   "slides": "19",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/sry_19.webp",
+      "slide": "slide 19",
+      "alt": "From the bipotential genital ridge (Wt1, Sf1): in XY, Sry with Sf1 turns on Sox9, which keeps itself on and turns on Fgf9, AMH and other testis-forming genes, giving a testis. In XX, Wnt4 and Rspo1 raise beta-catenin and Foxl2, giving an ovary. Red bars show the two sides blocking each other."
+     },
+     "title": "The gene network",
+     "bullets": [
+      "**Primary sex determination** is whether the **gonad** becomes male (testis) or female (ovary).",
+      "The **SRY** gene (sex-determining region of the Y chromosome) encodes the **testis-determining factor**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/reproductive/gen_sry.webp",
+      "slide": "none (original diagram)",
+      "alt": "The bipotential gonad takes one of two paths. With SRY (on the Y chromosome), SRY activates SOX9 and a testis forms. Without SRY, SOX9 is inhibited and ovary development is promoted. SRY encodes the testis-determining factor."
+     },
+     "title": "SRY and SOX9",
+     "bullets": [
+      "SRY activates another gene, **SOX9** (SRY-box transcription factor 9), which promotes **testis development**.",
+      "When **SRY is absent**, **SOX9 is inhibited** and **ovary development** is promoted."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "SRY switches on SOX9; SOX9 builds the testis."
+    },
+    {
+     "type": "trap",
+     "text": "Primary sex determination is about the GONAD only (Part 2, slide 19). Without SRY, SOX9 is inhibited; it is not that the ovary needs SRY."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 19 (Developmental Biology figure 6.4)"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/sry_19.webp",
+     "slide": "slide 19",
+     "alt": "From the bipotential genital ridge (Wt1, Sf1): in XY, Sry with Sf1 turns on Sox9, which keeps itself on and turns on Fgf9, AMH and other testis-forming genes, giving a testis. In XX, Wnt4 and Rspo1 raise beta-catenin and Foxl2, giving an ovary. Red bars show the two sides blocking each other."
+    },
+    {
+     "src": "img/reproductive/gen_sry.webp",
+     "slide": "none (original diagram)",
+     "alt": "The bipotential gonad takes one of two paths. With SRY (on the Y chromosome), SRY activates SOX9 and a testis forms. Without SRY, SOX9 is inhibited and ovary development is promoted. SRY encodes the testis-determining factor."
+    }
+   ]
+  },
+  {
+   "id": "secondary",
+   "title": "Secondary sex determination",
+   "slides": "20",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/secondary_20.webp",
+      "slide": "slide 20",
+      "alt": "The sexually indifferent (bipotential) embryo: gonads, a Müllerian duct and a Wolffian duct on each side beside the mesonephros and metanephric kidney, all ending at the cloaca. Below, the early external genitalia with the genital tubercle and genital folds."
+     },
+     "title": "Hormones from the gonad shape the rest",
+     "bullets": [
+      "**Secondary sex determination** is the sexual phenotype **outside the gonads**: the **reproductive duct system** and the **external genitalia**.",
+      "It is governed by the **hormones** (testosterone or estrogen) made by the differentiated gonad.",
+      "The sexually indifferent embryo has pairs of **both** **Müllerian ducts** (which become the vagina, uterus, cervix and oviducts in an XX fetus) and **Wolffian ducts** (which become the epididymis and ductus deferens in an XY fetus).",
+      "The **urogenital sinus**, **labioscrotal folds** and **genital tubercle** also develop differently in response to the gonad's hormones."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Müllerian = Mother-type ducts (uterus); Wolffian = the other set (epididymis, ductus deferens)."
+    },
+    {
+     "type": "trap",
+     "text": "Every early embryo has BOTH duct pairs (Part 2, slide 20); one pair then degenerates. Secondary determination follows the gonad's hormones, not the chromosomes directly."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 20"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/secondary_20.webp",
+     "slide": "slide 20",
+     "alt": "The sexually indifferent (bipotential) embryo: gonads, a Müllerian duct and a Wolffian duct on each side beside the mesonephros and metanephric kidney, all ending at the cloaca. Below, the early external genitalia with the genital tubercle and genital folds."
+    }
+   ]
+  },
+  {
+   "id": "xy",
+   "title": "XY secondary sex determination",
+   "slides": "21",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/xy_21.webp",
+      "slide": "slide 21",
+      "alt": "From the bipotential stage, the XY path: testes form, the Müllerian ducts degenerate and the Wolffian ducts become the vas deferens (ductus deferens) with the epididymis. A second drawing shows the seminal vesicles, prostate, penis and scrotal swelling."
+     },
+     "title": "AMH and testosterone",
+     "bullets": [
+      "**Sertoli cells** make **AMH** (anti-Müllerian hormone), which makes the **Müllerian ducts degenerate**.",
+      "The **Wolffian ducts** persist and become the **epididymis**, **ductus deferens** and **seminal vesicles**.",
+      "**Leydig cells** make **testosterone**, which turns the **genital tubercle** into the **penis** and the **labioscrotal folds** into the **scrotum**.",
+      "Part of the **urogenital sinus** becomes the **prostate**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Two hormones, two jobs: AMH removes the Müllerian ducts; testosterone builds the male structures."
+    },
+    {
+     "type": "trap",
+     "text": "AMH comes from Sertoli cells and testosterone from Leydig cells (Part 2, slide 21). The prostate comes from the urogenital sinus, not the Wolffian ducts."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 21"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/xy_21.webp",
+     "slide": "slide 21",
+     "alt": "From the bipotential stage, the XY path: testes form, the Müllerian ducts degenerate and the Wolffian ducts become the vas deferens (ductus deferens) with the epididymis. A second drawing shows the seminal vesicles, prostate, penis and scrotal swelling."
+    }
+   ]
+  },
+  {
+   "id": "xx",
+   "title": "XX secondary sex determination",
+   "slides": "22",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/xx_22.webp",
+      "slide": "slide 22",
+      "alt": "From the bipotential stage, the XX path: ovaries form, the Wolffian ducts degenerate and the Müllerian ducts become the oviducts, uterus and vagina. A second drawing shows the clitoris, labia minora, vagina and labia majora."
+     },
+     "title": "No AMH, no testosterone",
+     "bullets": [
+      "Without AMH the **Müllerian ducts persist**, and with **estrogen** they form the **uterus**, **cervix**, **oviducts** and **upper vagina**.",
+      "Without testosterone the **Wolffian ducts degenerate**.",
+      "The **genital tubercle** becomes the **clitoris** and the **labioscrotal folds** become the **labia majora**.",
+      "Part of the **urogenital sinus** becomes the **Skene glands**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/reproductive/gen_ducts.webp",
+      "slide": "none (original diagram)",
+      "alt": "Typical XY vs XX: testis or ovary; AMH and testosterone, or neither with estrogen; Müllerian ducts degenerate, or form the uterus, cervix, oviducts and upper vagina; Wolffian ducts form the epididymis, ductus deferens and seminal vesicles, or degenerate; genital tubercle to penis or clitoris; labioscrotal folds to scrotum or labia majora; urogenital sinus to prostate or Skene glands."
+     },
+     "title": "Side by side",
+     "bullets": [
+      "The same embryonic parts give matching structures: genital tubercle to **penis or clitoris**, labioscrotal folds to **scrotum or labia majora**, urogenital sinus to **prostate or Skene glands**.",
+      "Which ducts stay depends on AMH (Müllerian ducts) and testosterone (Wolffian ducts)."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Matching origins explain why the penis and clitoris both contain erectile tissue."
+    },
+    {
+     "type": "trap",
+     "text": "The Müllerian ducts give only the UPPER vagina (Part 2, slide 22). Wolffian ducts degenerate because testosterone is absent, not because of estrogen."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 22"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/xx_22.webp",
+     "slide": "slide 22",
+     "alt": "From the bipotential stage, the XX path: ovaries form, the Wolffian ducts degenerate and the Müllerian ducts become the oviducts, uterus and vagina. A second drawing shows the clitoris, labia minora, vagina and labia majora."
+    },
+    {
+     "src": "img/reproductive/gen_ducts.webp",
+     "slide": "none (original diagram)",
+     "alt": "Typical XY vs XX: testis or ovary; AMH and testosterone, or neither with estrogen; Müllerian ducts degenerate, or form the uterus, cervix, oviducts and upper vagina; Wolffian ducts form the epididymis, ductus deferens and seminal vesicles, or degenerate; genital tubercle to penis or clitoris; labioscrotal folds to scrotum or labia majora; urogenital sinus to prostate or Skene glands."
+    }
+   ]
+  },
+  {
+   "id": "ais",
+   "title": "Androgen insensitivity syndrome",
+   "slides": "23",
+   "steps": [
+    {
+     "img": {
+      "src": "img/reproductive/ais_23.webp",
+      "slide": "slide 23",
+      "alt": "An androgen enters a cell and binds the androgen receptor, which drops a heat shock protein, enters the nucleus and binds the androgen response element to start transcription. Below, a male pelvis colour-codes structures that depend on testosterone (seminal vesicle, vas deferens, epididymis) or on dihydrotestosterone (prostate, penis, urethra)."
+     },
+     "title": "Testes, but no response to testosterone",
+     "bullets": [
+      "**Androgen insensitivity syndrome** is caused by a mutation in the gene for the **androgen receptor** protein, which binds testosterone.",
+      "It occurs in about **1 in 20,000** XY births.",
+      "**SRY** (on the Y chromosome) still causes **testes** to form, and they make **AMH**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/reproductive/gen_ais.webp",
+      "slide": "none (original diagram)",
+      "alt": "XY with SRY, so testes form. They make AMH, so the Müllerian ducts degenerate. They make testosterone, but the androgen receptor is mutated, so the Wolffian ducts cannot respond and degenerate too. Estrogen from the adrenal glands forms the vulva and lower vagina. About 1 in 20,000 XY births."
+     },
+     "title": "What develops",
+     "bullets": [
+      "The **Müllerian ducts degenerate** in response to AMH.",
+      "The **Wolffian ducts** then degenerate too, because they **cannot respond to testosterone**.",
+      "**Estrogen** made by the **adrenal glands** promotes the formation of the **vulva** and **lower vagina**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "It shows the two signals working separately: AMH still works, but testosterone's message is never received."
+    },
+    {
+     "type": "trap",
+     "text": "Testosterone IS made in androgen insensitivity syndrome; it is the receptor that fails (Part 2, slide 23). Both duct pairs end up degenerating: the Müllerian because of AMH, the Wolffian because they cannot respond."
+    }
+   ],
+   "sourceNotes": [
+    "Part 2, slide 23 (Developmental Biology figures 6.9, 6.10)"
+   ],
+   "images": [
+    {
+     "src": "img/reproductive/ais_23.webp",
+     "slide": "slide 23",
+     "alt": "An androgen enters a cell and binds the androgen receptor, which drops a heat shock protein, enters the nucleus and binds the androgen response element to start transcription. Below, a male pelvis colour-codes structures that depend on testosterone (seminal vesicle, vas deferens, epididymis) or on dihydrotestosterone (prostate, penis, urethra)."
+    },
+    {
+     "src": "img/reproductive/gen_ais.webp",
+     "slide": "none (original diagram)",
+     "alt": "XY with SRY, so testes form. They make AMH, so the Müllerian ducts degenerate. They make testosterone, but the androgen receptor is mutated, so the Wolffian ducts cannot respond and degenerate too. Estrogen from the adrenal glands forms the vulva and lower vagina. About 1 in 20,000 XY births."
+    }
+   ]
+  },
+  {
+   "id": "organ",
+   "title": "What the placenta is",
+   "slides": "placenta 1, 3",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/organ_1.webp",
+      "slide": "slide 1",
+      "alt": "A placenta drawn as a curved, crescent-shaped organ full of branching red and blue blood vessels, joined by a twisted umbilical cord to an embryo."
+     },
+     "title": "A temporary organ from two sources",
+     "bullets": [
+      "The **placenta** is a **transient** (temporary) **organ**: it is only there during pregnancy.",
+      "It is of **both fetal and maternal origin**: part of it is built by the embryo and part by the mother.",
+      "It is **necessary to maintain pregnancy** and for **normal embryonic development**.",
+      "The **umbilical cord** joins it to the embryo."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "An embryo cannot breathe, eat or get rid of waste on its own. The placenta does all of that for it, using the mother's blood."
+    },
+    {
+     "type": "trick",
+     "text": "Think of the placenta as the embryo's lungs, gut, kidneys, hormone gland and bodyguard, all in one temporary organ."
+    },
+    {
+     "type": "trap",
+     "text": "The placenta is not only the mother's tissue: it is of both fetal AND maternal origin (placenta slide 3). It is transient, not permanent."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slides 1 and 3"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/organ_1.webp",
+     "slide": "slide 1",
+     "alt": "A placenta drawn as a curved, crescent-shaped organ full of branching red and blue blood vessels, joined by a twisted umbilical cord to an embryo."
+    }
+   ]
+  },
+  {
+   "id": "functions",
+   "title": "What the placenta does",
+   "slides": "placenta 4",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/functions_4.webp",
+      "slide": "slide 4",
+      "alt": "The placenta and embryo in a circle with six jobs around them: gas exchange (O2 and CO2), nutrient transfer (food), waste excretion (a urea molecule), hormone production (steroid hormones), immune protection (a shield with antibodies), and maternal and fetal health (a pregnant woman)."
+     },
+     "title": "Six jobs",
+     "bullets": [
+      "**Gas exchange**: oxygen in, carbon dioxide out.",
+      "**Nutrient transfer** to the embryo and **waste excretion** from it.",
+      "**Hormone production**.",
+      "**Immune protection** of the fetus.",
+      "Supporting **maternal and fetal health**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "List what the embryo cannot do yet: breathe (gas exchange), eat (nutrients), get rid of waste (excretion), send signals (hormones), defend itself (immune protection)."
+    },
+    {
+     "type": "trap",
+     "text": "Hormone production is one of the placenta's jobs (placenta slide 4): it is an endocrine organ, not just a filter."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 4"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/functions_4.webp",
+     "slide": "slide 4",
+     "alt": "The placenta and embryo in a circle with six jobs around them: gas exchange (O2 and CO2), nutrient transfer (food), waste excretion (a urea molecule), hormone production (steroid hormones), immune protection (a shield with antibodies), and maternal and fetal health (a pregnant woman)."
+    }
+   ]
+  },
+  {
+   "id": "origins",
+   "title": "Where the placenta comes from",
+   "slides": "placenta 5",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/lineage_5.webp",
+      "slide": "slide 5",
+      "alt": "Early development from oocyte, zygote, 2-cell, 4-cell, 8-16 cell and 16-36 cell stages to the blastocyst. The blastocyst's inner cell mass leads to the epiblast, which gives endoderm, mesoderm and ectoderm; its trophectoderm leads to the cytotrophoblast, which gives extra-villous trophoblast and syncytiotrophoblast."
+     },
+     "title": "Two groups of cells in the blastocyst",
+     "bullets": [
+      "After fertilization the **zygote** divides (2 cells, 4 cells, 8-16 cells, 16-36 cells) and becomes a **blastocyst**.",
+      "The blastocyst has an **inner cell mass** and an outer layer, the **trophectoderm**.",
+      "The **inner cell mass** gives rise to the **epiblast** and the **embryo proper** (endoderm, mesoderm and ectoderm).",
+      "The **trophectoderm** gives rise to the **trophoblast lineages** of the placenta."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/gen_lineage.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation that builds a family tree. The zygote becomes a blastocyst. Its inner cell mass becomes the epiblast, then the embryo proper (ectoderm, mesoderm, endoderm). Its trophectoderm becomes cytotrophoblast, which gives the syncytiotrophoblast and the extravillous trophoblast (EVT). EVTs become endovascular EVTs (remodel spiral arteries) and interstitial EVTs (modulate immune cells)."
+     },
+     "title": "The trophoblast family tree",
+     "bullets": [
+      "Trophectoderm becomes **cytotrophoblast**.",
+      "Cytotrophoblast gives rise to the **syncytiotrophoblast** and the **extravillous trophoblast** (**EVT**).",
+      "Later, EVTs split into **endovascular** and **interstitial** EVTs."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/derivatives_5.webp",
+      "slide": "slide 5",
+      "alt": "Embryonic derivatives: the embryo, coloured beige, is what the epiblast makes; the placenta, coloured blue, is what the trophoblast makes."
+     },
+     "title": "Embryo or placenta?",
+     "bullets": [
+      "**Epiblast** makes the **embryo** itself.",
+      "**Trophoblast** makes the **placenta**.",
+      "Both come from the same blastocyst, so the trophoblast is **fetal** tissue."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "TROPHectoderm makes TROPHoblast: same start, and both mean 'placenta'. Inner cell mass is inside, so it makes the embryo inside."
+    },
+    {
+     "type": "trap",
+     "text": "The inner cell mass makes the embryo; the trophectoderm makes the placenta (placenta slide 5). The epiblast comes from the inner cell mass, not the trophectoderm."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 5"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/lineage_5.webp",
+     "slide": "slide 5",
+     "alt": "Early development from oocyte, zygote, 2-cell, 4-cell, 8-16 cell and 16-36 cell stages to the blastocyst. The blastocyst's inner cell mass leads to the epiblast, which gives endoderm, mesoderm and ectoderm; its trophectoderm leads to the cytotrophoblast, which gives extra-villous trophoblast and syncytiotrophoblast."
+    },
+    {
+     "src": "img/placenta/gen_lineage.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation that builds a family tree. The zygote becomes a blastocyst. Its inner cell mass becomes the epiblast, then the embryo proper (ectoderm, mesoderm, endoderm). Its trophectoderm becomes cytotrophoblast, which gives the syncytiotrophoblast and the extravillous trophoblast (EVT). EVTs become endovascular EVTs (remodel spiral arteries) and interstitial EVTs (modulate immune cells)."
+    },
+    {
+     "src": "img/placenta/derivatives_5.webp",
+     "slide": "slide 5",
+     "alt": "Embryonic derivatives: the embryo, coloured beige, is what the epiblast makes; the placenta, coloured blue, is what the trophoblast makes."
+    }
+   ],
+   "table": {
+    "title": "At a glance: the placenta's cells",
+    "head": [
+     "Cell type",
+     "Comes from",
+     "Main job"
+    ],
+    "rows": [
+     [
+      "Inner cell mass and epiblast",
+      "Blastocyst",
+      "Makes the embryo proper (ectoderm, mesoderm, endoderm)"
+     ],
+     [
+      "Trophectoderm",
+      "Blastocyst",
+      "Makes all the trophoblast of the placenta"
+     ],
+     [
+      "Cytotrophoblast",
+      "Trophectoderm",
+      "Gives rise to the syncytiotrophoblast and EVTs"
+     ],
+     [
+      "Syncytiotrophoblast",
+      "Cytotrophoblast",
+      "Invades the endometrium; barrier and exchange interface; makes hormones; lets IgG through"
+     ],
+     [
+      "Endovascular EVT",
+      "EVT, after EMT",
+      "Lines and remodels the maternal spiral arteries"
+     ],
+     [
+      "Interstitial EVT",
+      "EVT, after EMT",
+      "Spreads through the decidua; modulates maternal immune cells"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "implantation",
+   "title": "Implantation",
+   "slides": "placenta 6",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/implant_6.webp",
+      "slide": "slide 6",
+      "alt": "A small uterus diagram (ovary, uterus, endometrium, vagina) and three stages of a blastocyst at the uterine lumen sinking into the decidualizing endometrium. The embryo sits inside a ring of cytotrophoblast; the outer syncytiotrophoblast grows into the endometrium near uterine glands and capillaries, and spaces called lacunae open in it."
+     },
+     "title": "The blastocyst digs into the uterine lining",
+     "bullets": [
+      "The **blastocyst** reaches the **uterine lumen** and settles into the **decidualizing endometrium** (the uterine lining getting ready for pregnancy).",
+      "The **proliferating cytotrophoblast** cells give rise to the **syncytiotrophoblast** layer.",
+      "The syncytiotrophoblast **invades the uterine endometrium** to find the **maternal blood capillaries**.",
+      "Spaces called **lacunae** open up inside the syncytiotrophoblast."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The embryo needs the mother's blood supply, so the placenta's first job is to grow in and reach it."
+    },
+    {
+     "type": "trick",
+     "text": "Syncytio- means fused together: the syncytiotrophoblast is one big continuous layer made from many cytotrophoblast cells."
+    },
+    {
+     "type": "trap",
+     "text": "The syncytiotrophoblast comes FROM the cytotrophoblast (placenta slide 6), not the other way round. It is the syncytiotrophoblast that invades the endometrium first."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 6"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/implant_6.webp",
+     "slide": "slide 6",
+     "alt": "A small uterus diagram (ovary, uterus, endometrium, vagina) and three stages of a blastocyst at the uterine lumen sinking into the decidualizing endometrium. The embryo sits inside a ring of cytotrophoblast; the outer syncytiotrophoblast grows into the endometrium near uterine glands and capillaries, and spaces called lacunae open in it."
+    }
+   ]
+  },
+  {
+   "id": "evt",
+   "title": "Extravillous trophoblast",
+   "slides": "placenta 7",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/evt_7.webp",
+      "slide": "slide 7",
+      "alt": "Two later stages of the implanted embryo: primary villi grow out and extravillous trophoblast cells leave their tips. A close-up shows fetal mesoderm under the trophoblast, the syncytiotrophoblast, and extra-villous trophoblast cells moving toward a maternal spiral artery."
+     },
+     "title": "Breaking out to the spiral arteries",
+     "bullets": [
+      "The cytotrophoblast also gives rise to **extravillous trophoblast** cells (**EVTs**).",
+      "EVTs **break through the syncytium** (the syncytiotrophoblast layer) and **invade the maternal spiral arteries**.",
+      "At this stage the first **primary villi** grow out, with **fetal mesoderm** under the trophoblast."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Extra-villous means outside the villi: these cells leave the villi and travel into the mother's tissue."
+    },
+    {
+     "type": "trap",
+     "text": "EVTs come from the cytotrophoblast, and it is the EVTs, not the syncytiotrophoblast, that invade the spiral arteries (placenta slide 7)."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 7"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/evt_7.webp",
+     "slide": "slide 7",
+     "alt": "Two later stages of the implanted embryo: primary villi grow out and extravillous trophoblast cells leave their tips. A close-up shows fetal mesoderm under the trophoblast, the syncytiotrophoblast, and extra-villous trophoblast cells moving toward a maternal spiral artery."
+    }
+   ]
+  },
+  {
+   "id": "remodel",
+   "title": "Two kinds of EVT",
+   "slides": "placenta 8",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/anchoring_8.webp",
+      "slide": "slide 8",
+      "alt": "An anchoring villus touching the maternal decidua: fetal villous stroma with a fetal blood vessel, covered by villous cytotrophoblast and syncytiotrophoblast, in maternal blood in the intervillous space. At its tip, differentiating cytotrophoblast becomes interstitial EVTs (immune modulating) in the decidua and endovascular EVTs (vascular remodeling) lining a spiral artery."
+     },
+     "title": "EVTs change and specialize",
+     "bullets": [
+      "EVTs go through an **epithelial-to-mesenchymal transition** (**EMT**): they stop being tightly joined sheet cells and become cells that can move and invade.",
+      "They then differentiate into **endovascular EVTs** and **interstitial EVTs**.",
+      "**Endovascular EVTs** line the spiral arteries and carry out **vascular remodeling**.",
+      "**Interstitial EVTs** spread through the **maternal decidua** and are **immune modulating**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/site_8.webp",
+      "slide": "slide 8",
+      "alt": "The implanted embryo surrounded by tertiary villi. Colours mark trophoblast (blue), epiblast (orange) and maternal tissue (red). Trophoblast plugs sit in the maternal spiral arteries around the edge."
+     },
+     "title": "Tertiary villi and anchoring villi",
+     "bullets": [
+      "**Tertiary villi** now surround the embryo, and **trophoblast plugs** sit in the **spiral arteries**.",
+      "**Anchoring villi** attach the placenta to the maternal decidua.",
+      "Between the villi is the **intervillous space**, filled with **maternal blood**.",
+      "Each villus has **fetal villous stroma** with a **fetal blood vessel**, covered by **villous cytotrophoblast** and an outer **syncytiotrophoblast**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "ENDOvascular = inside the vessel: it remodels arteries. INTERstitial = in the tissue in between: it talks to immune cells."
+    },
+    {
+     "type": "trap",
+     "text": "Endovascular EVTs do vascular remodeling; interstitial EVTs do immune modulation (placenta slide 8). The EMT happens to EVTs, not to the syncytiotrophoblast."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 8"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/anchoring_8.webp",
+     "slide": "slide 8",
+     "alt": "An anchoring villus touching the maternal decidua: fetal villous stroma with a fetal blood vessel, covered by villous cytotrophoblast and syncytiotrophoblast, in maternal blood in the intervillous space. At its tip, differentiating cytotrophoblast becomes interstitial EVTs (immune modulating) in the decidua and endovascular EVTs (vascular remodeling) lining a spiral artery."
+    },
+    {
+     "src": "img/placenta/site_8.webp",
+     "slide": "slide 8",
+     "alt": "The implanted embryo surrounded by tertiary villi. Colours mark trophoblast (blue), epiblast (orange) and maternal tissue (red). Trophoblast plugs sit in the maternal spiral arteries around the edge."
+    }
+   ]
+  },
+  {
+   "id": "mature",
+   "title": "The mature placenta",
+   "slides": "placenta 9",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/mature_9.webp",
+      "slide": "slide 9",
+      "alt": "A fetus in the uterus with the placenta on the wall, then the placenta enlarged: chorionic villi branch from the chorionic plate into the maternal blood, with the maternal vasculature, maternal decidua and uterine myometrium beneath."
+     },
+     "title": "The big picture",
+     "bullets": [
+      "In the mature placenta, **chorionic villi** branch out from the **chorionic plate** (the fetal side).",
+      "The villi sit in **maternal blood** brought by the **maternal vasculature**.",
+      "Underneath are the **maternal decidua** and the **uterine myometrium** (the muscle of the uterus)."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/villus_9.webp",
+      "slide": "slide 9",
+      "alt": "A microscope image of fetal blood vessels inside trophoblast layers, and a drawing of one villus cut across: a fetal artery and fetal vein with fetal immune and stroma cells, wrapped in cytotrophoblast and an outer syncytiotrophoblast, surrounded by maternal blood from a maternal artery and vein."
+     },
+     "title": "Inside one villus",
+     "bullets": [
+      "A villus holds **fetal blood vessels** (a fetal artery and a fetal vein), with **fetal stroma cells** and **fetal immune cells**.",
+      "It is covered by **cytotrophoblast** and an outer **syncytiotrophoblast** layer.",
+      "The **syncytiotrophoblast** is the **barrier between maternal blood and fetal blood**: the **maternal-fetal exchange interface**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The mother's blood and the baby's blood do not mix directly. Everything has to cross the syncytiotrophoblast, which is why that layer controls exchange, hormones and immunity."
+    },
+    {
+     "type": "trap",
+     "text": "Maternal blood bathes the OUTSIDE of the villi; fetal blood is INSIDE them (placenta slide 9). The chorionic plate is the fetal side; the decidua and myometrium are the mother's."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 9"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/mature_9.webp",
+     "slide": "slide 9",
+     "alt": "A fetus in the uterus with the placenta on the wall, then the placenta enlarged: chorionic villi branch from the chorionic plate into the maternal blood, with the maternal vasculature, maternal decidua and uterine myometrium beneath."
+    },
+    {
+     "src": "img/placenta/villus_9.webp",
+     "slide": "slide 9",
+     "alt": "A microscope image of fetal blood vessels inside trophoblast layers, and a drawing of one villus cut across: a fetal artery and fetal vein with fetal immune and stroma cells, wrapped in cytotrophoblast and an outer syncytiotrophoblast, surrounded by maternal blood from a maternal artery and vein."
+    }
+   ]
+  },
+  {
+   "id": "exchange",
+   "title": "Exchange across the barrier",
+   "slides": "placenta 10",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/exchange_10.webp",
+      "slide": "slide 10",
+      "alt": "A villus in maternal blood. Oxygen from a maternal artery moves into the fetal blood, carbon dioxide moves out toward a maternal vein, food nutrients move in and a urea molecule moves out across the syncytiotrophoblast, some of it through transport proteins."
+     },
+     "title": "What crosses, and which way",
+     "bullets": [
+      "**Nutrients and oxygen** pass **to the embryo**.",
+      "**Waste and CO2** pass **back to the mother's circulation**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/gen_crossing.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation of the barrier between maternal blood and fetal blood. Passive diffusion: O2 moves to the fetus while CO2 and waste move back. Protein-facilitated diffusion: water, glucose, minerals, vitamins and amino acids pass through a carrier protein. Lipids cross both passively and through carriers. IgG antibodies cross inside a vesicle by receptor-mediated endocytosis."
+     },
+     "title": "How things cross",
+     "bullets": [
+      "**Respiratory gases** (O2 and CO2) and **waste products** cross by **passive diffusion**.",
+      "**Water, glucose, minerals, vitamins and amino acids** cross by **protein-facilitated diffusion** (through transport proteins).",
+      "**Lipids** cross by **both** passive and facilitated diffusion."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Small and simple (gases, waste) slip straight through. Building blocks (water, glucose, amino acids, vitamins, minerals) need a protein door. Lipids use both."
+    },
+    {
+     "type": "trap",
+     "text": "Glucose and amino acids use protein-FACILITATED diffusion, not plain passive diffusion (placenta slide 10). Lipids are the only group that uses both."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 10"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/exchange_10.webp",
+     "slide": "slide 10",
+     "alt": "A villus in maternal blood. Oxygen from a maternal artery moves into the fetal blood, carbon dioxide moves out toward a maternal vein, food nutrients move in and a urea molecule moves out across the syncytiotrophoblast, some of it through transport proteins."
+    },
+    {
+     "src": "img/placenta/gen_crossing.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation of the barrier between maternal blood and fetal blood. Passive diffusion: O2 moves to the fetus while CO2 and waste move back. Protein-facilitated diffusion: water, glucose, minerals, vitamins and amino acids pass through a carrier protein. Lipids cross both passively and through carriers. IgG antibodies cross inside a vesicle by receptor-mediated endocytosis."
+    }
+   ]
+  },
+  {
+   "id": "hormones",
+   "title": "The placenta as an endocrine organ",
+   "slides": "placenta 11",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/endocrine_11.webp",
+      "slide": "slide 11",
+      "alt": "A villus in maternal blood with arrows showing hCG and steroid hormones leaving the syncytiotrophoblast into the maternal blood."
+     },
+     "title": "Hormones from the syncytiotrophoblast",
+     "bullets": [
+      "The placenta is an **endocrine organ**: the **syncytiotrophoblast** makes hormones that **support pregnancy** and **change the mother's body**.",
+      "**hCG** (human chorionic gonadotropin) supports **trophoblast differentiation** and is the hormone **pregnancy tests** detect."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/gen_hormones.webp",
+      "slide": "none (original diagram)",
+      "alt": "Four boxes. hCG supports trophoblast differentiation and is what pregnancy tests detect. Progesterone in the mother's blood keeps the pregnancy going. Estrogens make her reproductive organs grow. Lactogen prepares her body for lactation and, in the fetus, regulates metabolism and guides development."
+     },
+     "title": "What each hormone does",
+     "bullets": [
+      "**Progesterone** (in the mother's blood) is the key hormone **critical to maintain pregnancy**.",
+      "**Estrogens** (in the mother's blood) promote **growth of the mother's reproductive organs**.",
+      "**Lactogen** in the mother's blood **prepares her body for lactation**; in the fetal blood it **regulates metabolism and instructs development**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "hCG = the pregnancy-test hormone. Progesterone = PRO-GESTation: it keeps the pregnancy going. Lactogen = lactation."
+    },
+    {
+     "type": "trap",
+     "text": "Lactogen acts on BOTH the mother (lactation) and the fetus (metabolism and development) (placenta slide 11). The syncytiotrophoblast, not the cytotrophoblast, makes these hormones."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 11"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/endocrine_11.webp",
+     "slide": "slide 11",
+     "alt": "A villus in maternal blood with arrows showing hCG and steroid hormones leaving the syncytiotrophoblast into the maternal blood."
+    },
+    {
+     "src": "img/placenta/gen_hormones.webp",
+     "slide": "none (original diagram)",
+     "alt": "Four boxes. hCG supports trophoblast differentiation and is what pregnancy tests detect. Progesterone in the mother's blood keeps the pregnancy going. Estrogens make her reproductive organs grow. Lactogen prepares her body for lactation and, in the fetus, regulates metabolism and guides development."
+    }
+   ]
+  },
+  {
+   "id": "immune",
+   "title": "Immune protection",
+   "slides": "placenta 12",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/barrier_12.webp",
+      "slide": "slide 12",
+      "alt": "A villus in maternal blood that contains pathogens, drug molecules and Y-shaped antibodies. A close-up shows antibodies carried across the syncytiotrophoblast inside vesicles, and a shield stands for immune protection."
+     },
+     "title": "A barrier that still lets antibodies through",
+     "bullets": [
+      "The placenta is a **physical barrier against pathogens and drugs**, and the trophoblast **actively exports foreign drugs**.",
+      "Some still get through to the fetal circulation, such as **Zika virus**, **alcohol** and **Toxoplasma gondii**.",
+      "Maternal antibodies (**IgG**) enter the syncytiotrophoblast by **receptor-mediated endocytosis** and go on into the **fetal blood**.",
+      "This gives the fetus **passive immunity**: protection from antibodies it did not make itself."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The fetus's own immune system is not ready yet, so borrowing the mother's antibodies protects it."
+    },
+    {
+     "type": "trick",
+     "text": "IgG: G for gestation, the antibody that crosses to the fetus."
+    },
+    {
+     "type": "trap",
+     "text": "The barrier is effective but not perfect: Zika virus, alcohol and Toxoplasma gondii can cross (placenta slide 12). IgG crosses by receptor-mediated endocytosis, not by simple diffusion."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 12"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/barrier_12.webp",
+     "slide": "slide 12",
+     "alt": "A villus in maternal blood that contains pathogens, drug molecules and Y-shaped antibodies. A close-up shows antibodies carried across the syncytiotrophoblast inside vesicles, and a shield stands for immune protection."
+    }
+   ]
+  },
+  {
+   "id": "tolerance",
+   "title": "Avoiding immune rejection",
+   "slides": "placenta 13",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/tolerance_13.webp",
+      "slide": "slide 13",
+      "alt": "A villus in maternal blood surrounded by maternal immune cells, with the syncytiotrophoblast releasing extracellular vesicles into the maternal blood."
+     },
+     "title": "Why rejection is a risk",
+     "bullets": [
+      "The fetal **trophoblast** is **antigenically distinct** from the mother's blood, so her immune system could treat it as foreign.",
+      "It avoids **immune rejection** by **modulating the maternal immune system**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/gen_tolerance.webp",
+      "slide": "none (original diagram)",
+      "alt": "Three ways the trophoblast avoids rejection: invasive EVTs talk to maternal immune cells and suppress them; the trophoblast shows non-classical, invariant surface antigens; the syncytiotrophoblast releases extracellular vesicles with proteins, DNA and signalling molecules. Together they give immune tolerance."
+     },
+     "title": "Three ways it calms the mother's immune system",
+     "bullets": [
+      "**Invasive EVTs** interact directly with **maternal immune cells** to **suppress their activation** and keep **immune tolerance**.",
+      "Trophoblast cells express **non-classical, invariant surface antigens** with adaptations that **prevent immune rejection**.",
+      "The syncytiotrophoblast releases **extracellular vesicles** into the mother's blood, carrying **proteins, DNA and signalling molecules** that modulate her immune cells."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Talk, disguise, message: EVTs talk to immune cells, special antigens disguise the trophoblast, and vesicles send messages."
+    },
+    {
+     "type": "trap",
+     "text": "The trophoblast does not hide by having no antigens. It shows special non-classical, invariant antigens (placenta slide 13)."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 13"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/tolerance_13.webp",
+     "slide": "slide 13",
+     "alt": "A villus in maternal blood surrounded by maternal immune cells, with the syncytiotrophoblast releasing extracellular vesicles into the maternal blood."
+    },
+    {
+     "src": "img/placenta/gen_tolerance.webp",
+     "slide": "none (original diagram)",
+     "alt": "Three ways the trophoblast avoids rejection: invasive EVTs talk to maternal immune cells and suppress them; the trophoblast shows non-classical, invariant surface antigens; the syncytiotrophoblast releases extracellular vesicles with proteins, DNA and signalling molecules. Together they give immune tolerance."
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Placental impact on maternal and fetal health",
+   "slides": "placenta 14",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/health_14.webp",
+      "slide": "slide 14",
+      "alt": "A pregnant woman with her heart and the fetus highlighted, and arrows showing hormones, vesicles and other molecules from the placenta affecting both her cardiovascular system and the fetus."
+     },
+     "title": "Mother and baby both depend on it",
+     "bullets": [
+      "A healthy placenta is required for **maternal cardiovascular health** and **normal embryonic development**.",
+      "For the mother, placental dysfunction can cause **preeclampsia** and **hypertension**. Women with placental complications are **predisposed to cardiovascular disease later in life**.",
+      "For the baby it can cause **fetal growth restriction**, **spontaneous preterm birth**, **stillbirth**, **neurodevelopmental defects**, **fetal heart defects** and **long-term metabolic and cardiovascular risk**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Mother: heart and blood pressure (preeclampsia, hypertension, heart disease later). Baby: growth, timing of birth, brain and heart."
+    },
+    {
+     "type": "trap",
+     "text": "The effects on the mother can last long after pregnancy: a higher risk of cardiovascular disease later in life (placenta slide 14)."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 14"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/health_14.webp",
+     "slide": "slide 14",
+     "alt": "A pregnant woman with her heart and the fetus highlighted, and arrows showing hormones, vesicles and other molecules from the placenta affecting both her cardiovascular system and the fetus."
+    }
+   ]
+  },
+  {
+   "id": "abnormal",
+   "title": "Placental abnormalities",
+   "slides": "placenta 15",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/positions_15.webp",
+      "slide": "slide 15",
+      "alt": "Seven sketches of a uterus with the placenta in different places: healthy anterior and posterior; low-positioned low-lying and previa (low over the opening of the uterus); and overly invasive accreta, increta and percreta reaching further and further into the wall."
+     },
+     "title": "Wrong place: a low-positioned placenta",
+     "bullets": [
+      "A healthy placenta can sit on the **anterior** (front) or **posterior** (back) wall of the uterus.",
+      "If it **doesn't migrate normally** during pregnancy it can be **low-positioned**: **low-lying** or **previa**.",
+      "This raises the risk of **preterm delivery** and **blood loss**, and **placenta previa** needs a **caesarean delivery**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/gen_invasion.webp",
+      "slide": "none (original diagram)",
+      "alt": "Four slices of uterine wall: decidua on top, myometrium muscle below, outside the uterus at the bottom. A healthy placenta's villi stay in the decidua; accreta reaches the myometrium; increta grows deep into the myometrium; percreta goes through the wall. These raise the risk of life-threatening bleeding at delivery and can require a hysterectomy."
+     },
+     "title": "Too deep: an overly invasive placenta",
+     "bullets": [
+      "**Accreta**, **increta** and **percreta** happen when trophoblast is **abnormally invasive** and goes **too far into the myometrium**, sometimes **outside the uterus**.",
+      "They raise the risk of **life-threatening hemorrhage** during delivery and can require a **hysterectomy** (removing the uterus)."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Accreta, Increta, Percreta: Attaches, goes Into, Perforates. Each goes deeper than the one before."
+    },
+    {
+     "type": "trap",
+     "text": "Previa is about POSITION (too low); accreta, increta and percreta are about how DEEP the trophoblast invades (placenta slide 15). Previa needs a caesarean; overly invasive placentas risk hemorrhage and hysterectomy."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 15"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/positions_15.webp",
+     "slide": "slide 15",
+     "alt": "Seven sketches of a uterus with the placenta in different places: healthy anterior and posterior; low-positioned low-lying and previa (low over the opening of the uterus); and overly invasive accreta, increta and percreta reaching further and further into the wall."
+    },
+    {
+     "src": "img/placenta/gen_invasion.webp",
+     "slide": "none (original diagram)",
+     "alt": "Four slices of uterine wall: decidua on top, myometrium muscle below, outside the uterus at the bottom. A healthy placenta's villi stay in the decidua; accreta reaches the myometrium; increta grows deep into the myometrium; percreta goes through the wall. These raise the risk of life-threatening bleeding at delivery and can require a hysterectomy."
+    }
+   ]
+  },
+  {
+   "id": "delivery",
+   "title": "Delivering the placenta",
+   "slides": "placenta 16",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/delivery_16.webp",
+      "slide": "slide 16",
+      "alt": "Four uteruses: two show healthy separation of the placenta after delivery, one shows the placenta coming away too early (abruption) with the fetus still inside, and one shows the placenta still attached too late (retention) after the baby is born."
+     },
+     "title": "Separation after the baby",
+     "bullets": [
+      "After the baby is delivered, the placenta **separates at the decidualized endometrium** because of **myometrial contractions**.",
+      "The contractions **compress the mother's blood vessels**, while **local signalling** brings **clotting factors** into circulation."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/gen_delivery.webp",
+      "slide": "none (original diagram)",
+      "alt": "Myometrium contractions make the placenta separate at the decidualized endometrium. The contractions squeeze the mother's blood vessels and local signals bring clotting factors, so bleeding is controlled. A timeline marks too early (abruption), on time (healthy) and too late (retention); abruption or retention can cause stillbirth, maternal hemorrhage and uterine infection."
+     },
+     "title": "When the timing goes wrong",
+     "bullets": [
+      "**Placental abruption**: the placenta separates **too early**.",
+      "**Placental retention**: it separates **too late**.",
+      "Either can cause **stillbirth**, **maternal hemorrhage** and **uterine infection**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "Abruption is abrupt: too early. Retention means it is retained: too late."
+    },
+    {
+     "type": "trap",
+     "text": "The placenta separates at the decidualized endometrium (placenta slide 16). Bleeding is controlled by contractions squeezing the vessels together with clotting factors."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 16"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/delivery_16.webp",
+     "slide": "slide 16",
+     "alt": "Four uteruses: two show healthy separation of the placenta after delivery, one shows the placenta coming away too early (abruption) with the fetus still inside, and one shows the placenta still attached too late (retention) after the baby is born."
+    },
+    {
+     "src": "img/placenta/gen_delivery.webp",
+     "slide": "none (original diagram)",
+     "alt": "Myometrium contractions make the placenta separate at the decidualized endometrium. The contractions squeeze the mother's blood vessels and local signals bring clotting factors, so bleeding is controlled. A timeline marks too early (abruption), on time (healthy) and too late (retention); abruption or retention can cause stillbirth, maternal hemorrhage and uterine infection."
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "title": "How can we study the human placenta?",
+   "slides": "placenta 17",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/rock_17.webp",
+      "slide": "slide 17",
+      "alt": "An old black-and-white photograph of patients lying in beds in a hospital ward in the mid-1900s."
+     },
+     "title": "A dark example from history",
+     "bullets": [
+      "Very early human pregnancy is hard to study directly.",
+      "**John Rock's 'Boston Egg Hunt'** is an example of an **unethical historical experiment**: very early human embryos were collected from women having surgery in Boston in the mid-1900s."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/stemcells_17.webp",
+      "slide": "slide 17",
+      "alt": "Human trophoblast stem cells can be grown from a blastocyst or from villous cytotrophoblast. With EGF and Wnt turned up and TGF-beta, HDAC and ROCK turned down they keep renewing, and they can become extravillous cytotrophoblast or syncytiotrophoblast. A microscope image shows the cells growing in a dish."
+     },
+     "title": "Human trophoblast stem cells",
+     "bullets": [
+      "Today researchers grow **human trophoblast stem cells** for **in vitro** experiments (in a dish).",
+      "The stem cells can be derived from a **blastocyst** or from the **cytotrophoblast** of the villi.",
+      "Signals such as **EGF and Wnt** (turned up) and **TGF-beta, HDAC and ROCK** (turned down) keep them as stem cells.",
+      "They can be turned into **extravillous cytotrophoblast** or **syncytiotrophoblast**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Lab-grown trophoblast stem cells let scientists study how the human placenta forms without taking embryos from pregnancies."
+    },
+    {
+     "type": "trap",
+     "text": "In vitro means in a dish. Trophoblast stem cells are human cells; mice are a separate, whole-animal model (placenta slides 17-18)."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 17"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/rock_17.webp",
+     "slide": "slide 17",
+     "alt": "An old black-and-white photograph of patients lying in beds in a hospital ward in the mid-1900s."
+    },
+    {
+     "src": "img/placenta/stemcells_17.webp",
+     "slide": "slide 17",
+     "alt": "Human trophoblast stem cells can be grown from a blastocyst or from villous cytotrophoblast. With EGF and Wnt turned up and TGF-beta, HDAC and ROCK turned down they keep renewing, and they can become extravillous cytotrophoblast or syncytiotrophoblast. A microscope image shows the cells growing in a dish."
+    }
+   ]
+  },
+  {
+   "id": "mouse",
+   "title": "Mouse models",
+   "slides": "placenta 18",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/mouse_18.webp",
+      "slide": "slide 18",
+      "alt": "A mouse embryo at day 14.5 attached to its placenta, and a drawing of the mouse placenta in layers: the decidua (Dec), the junctional zone (JZ) with trophoblast giant cells, spongiotrophoblast and glycogen trophoblast, and the labyrinth (Lab)."
+     },
+     "title": "Why study mice?",
+     "bullets": [
+      "Many aspects of **human placenta development and function are conserved** in other mammals, such as the **mouse**.",
+      "Studying **model organisms** gives important insights into human development.",
+      "The mouse placenta has layers: the **decidua**, a **junctional zone** (trophoblast giant cells, spongiotrophoblast and glycogen trophoblast) and the **labyrinth**, where exchange happens."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/interhaemal_18.webp",
+      "slide": "slide 18",
+      "alt": "The mouse interhaemal barrier (placental exchange surface), from fetal to maternal blood space: endothelial cell, basement membrane, syncytiotrophoblast layers II and I, then a sinusoidal trophoblast giant cell facing the maternal blood. Labels point to nucleated fetal red blood cells, maternal red blood cells, lipid inclusions, gap junctions and microvilli."
+     },
+     "title": "The mouse exchange surface",
+     "bullets": [
+      "The **interhaemal barrier** is the mouse placenta's exchange surface between fetal and maternal blood.",
+      "From the fetal side: **fetal blood space**, **endothelial cell**, **basement membrane**, two syncytiotrophoblast layers (**SynT-II** and **SynT-I**), then **sinusoidal trophoblast giant cells** facing the **maternal blood space**.",
+      "The mouse barrier has **two** syncytiotrophoblast layers; in the human, one syncytiotrophoblast layer separates the two bloods."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "trick",
+     "text": "The mouse labyrinth is like the human villi: the place where the two blood supplies meet across a barrier."
+    },
+    {
+     "type": "trap",
+     "text": "The mouse barrier has TWO syncytiotrophoblast layers, SynT-I and SynT-II (placenta slide 18); the human exchange barrier is a single syncytiotrophoblast layer (placenta slide 9)."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 18"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/mouse_18.webp",
+     "slide": "slide 18",
+     "alt": "A mouse embryo at day 14.5 attached to its placenta, and a drawing of the mouse placenta in layers: the decidua (Dec), the junctional zone (JZ) with trophoblast giant cells, spongiotrophoblast and glycogen trophoblast, and the labyrinth (Lab)."
+    },
+    {
+     "src": "img/placenta/interhaemal_18.webp",
+     "slide": "slide 18",
+     "alt": "The mouse interhaemal barrier (placental exchange surface), from fetal to maternal blood space: endothelial cell, basement membrane, syncytiotrophoblast layers II and I, then a sinusoidal trophoblast giant cell facing the maternal blood. Labels point to nucleated fetal red blood cells, maternal red blood cells, lipid inclusions, gap junctions and microvilli."
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "title": "Placental abnormalities cause heart defects",
+   "slides": "placenta 19",
+   "steps": [
+    {
+     "img": {
+      "src": "img/placenta/atp11a_19.webp",
+      "slide": "slide 19",
+      "alt": "Mouse placentas from a normal (WT) embryo and an Atp11a mutant. In the mutant, the labyrinth's layers, stained for MCT1 and MCT4, look irregular, with enlarged spaces marked by arrows and an asterisk."
+     },
+     "title": "A faulty placenta",
+     "bullets": [
+      "When a mouse is missing the gene **Atp11a**, its placenta's **labyrinth** (the exchange layer) looks abnormal: irregular layers with enlarged spaces."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/cko_19.webp",
+      "slide": "slide 19",
+      "alt": "Two mouse experiments. cKO-E, with the gene turned off in the embryo, has a normal-looking embryo and heart. cKO-T, with the gene turned off in the trophoblast, has a smaller, paler embryo and an arrowhead marking a heart defect."
+     },
+     "title": "Placenta or embryo?",
+     "bullets": [
+      "Researchers turned a gene off **only in the embryo** (**cKO-E**) or **only in the trophoblast** (**cKO-T**).",
+      "The cKO-E embryos looked normal. The cKO-T embryos were smaller and paler, with a **heart defect**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/placenta/gen_knockout.webp",
+      "slide": "none (original diagram)",
+      "alt": "cKO-E: the gene is turned off only in the embryo and the heart forms normally. cKO-T: the gene is turned off only in the trophoblast and the embryo has a heart defect. So the heart defect is placentally induced."
+     },
+     "title": "What the experiment shows",
+     "bullets": [
+      "A defect or loss of gene expression **in the placenta**, and not in the embryo proper, is **enough to cause congenital heart defects** in the embryo.",
+      "The heart defect is **placentally induced**."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The heart and the placenta develop at the same time, so a placenta that cannot do its job can derail heart development."
+    },
+    {
+     "type": "trap",
+     "text": "The gene was lost only in the placenta, yet the EMBRYO's heart was affected (placenta slide 19). cKO-T = turned off in the trophoblast; cKO-E = turned off in the embryo."
+    }
+   ],
+   "sourceNotes": [
+    "Placenta slide 19"
+   ],
+   "images": [
+    {
+     "src": "img/placenta/atp11a_19.webp",
+     "slide": "slide 19",
+     "alt": "Mouse placentas from a normal (WT) embryo and an Atp11a mutant. In the mutant, the labyrinth's layers, stained for MCT1 and MCT4, look irregular, with enlarged spaces marked by arrows and an asterisk."
+    },
+    {
+     "src": "img/placenta/cko_19.webp",
+     "slide": "slide 19",
+     "alt": "Two mouse experiments. cKO-E, with the gene turned off in the embryo, has a normal-looking embryo and heart. cKO-T, with the gene turned off in the trophoblast, has a smaller, paler embryo and an arrowhead marking a heart defect."
+    },
+    {
+     "src": "img/placenta/gen_knockout.webp",
+     "slide": "none (original diagram)",
+     "alt": "cKO-E: the gene is turned off only in the embryo and the heart forms normally. cKO-T: the gene is turned off only in the trophoblast and the embryo has a heart defect. So the heart defect is placentally induced."
+    }
+   ]
+  }
+ ],
+ "table": {
+  "title": "At a glance: reproductive hormones",
+  "head": [
+   "Hormone",
+   "Made by",
+   "Main jobs"
+  ],
+  "rows": [
+   [
+    "GnRH",
+    "Hypothalamus",
+    "Makes the anterior pituitary release LH and FSH"
+   ],
+   [
+    "LH",
+    "Anterior pituitary",
+    "Leydig cells make testosterone; its surge triggers ovulation"
+   ],
+   [
+    "FSH",
+    "Anterior pituitary",
+    "Sertoli cells: sperm formation; granulosa cells divide and make estrogen"
+   ],
+   [
+    "Testosterone",
+    "Leydig cells",
+    "Sperm production; in the embryo keeps the Wolffian ducts and forms the penis and scrotum"
+   ],
+   [
+    "Inhibin",
+    "Sertoli cells",
+    "Inhibits GnRH and FSH"
+   ],
+   [
+    "Estrogen",
+    "Granulosa cells (ovaries)",
+    "Proliferative phase; triggers the LH surge; enlarges the mammary glands at puberty"
+   ],
+   [
+    "Progesterone",
+    "Corpus luteum",
+    "Endometrial remodelling; secretory phase"
+   ],
+   [
+    "hCG",
+    "Placenta",
+    "Delays the corpus luteum's degeneration; detected in pregnancy tests"
+   ],
+   [
+    "AMH",
+    "Sertoli cells (embryo)",
+    "Makes the Müllerian ducts degenerate"
+   ],
+   [
+    "Prolactin / oxytocin",
+    "Pituitary",
+    "Lactation / milk ejection"
+   ]
+  ]
+ },
+ "cards": [
+  {
+   "id": "rp-c1",
+   "front": "Gonads",
+   "gloss": true,
+   "back": "The principal reproductive structures, the testes or ovaries; they make gametes.",
+   "short": "Testes or ovaries",
+   "src": "Part 2, slide 3"
+  },
+  {
+   "id": "rp-c2",
+   "front": "Gametes",
+   "gloss": true,
+   "back": "Haploid (n) sex cells: sperm or eggs.",
+   "short": "Sperm or eggs",
+   "src": "Part 2, slide 3"
+  },
+  {
+   "id": "rp-c3",
+   "front": "Zygote",
+   "gloss": true,
+   "back": "The cell made when a single sperm fuses with an egg at fertilization; it can develop into progeny.",
+   "short": "Sperm + egg",
+   "src": "Part 2, slide 3"
+  },
+  {
+   "id": "rp-c4",
+   "front": "How often are sperm and eggs made?",
+   "gloss": false,
+   "back": "Sperm constantly in the testes; on average one egg per month in the ovaries.",
+   "short": "Constantly vs about 1 a month",
+   "src": "Part 2, slide 3"
+  },
+  {
+   "id": "rp-c5",
+   "front": "Ways to define sex",
+   "gloss": false,
+   "back": "By sex chromosomes, gonad or gamete identity, external genitalia, or secondary sex characteristics. Human sex characteristics are largely bimodal rather than binary, and sex is not the same as gender.",
+   "short": "Four possible measures",
+   "src": "Part 2, slide 2"
+  },
+  {
+   "id": "rp-c6",
+   "front": "Seminiferous tubules",
+   "gloss": true,
+   "back": "The coiled tubules that make up the inside of the testes, where sperm are made.",
+   "short": "Where sperm are made",
+   "src": "Part 2, slide 4"
+  },
+  {
+   "id": "rp-c7",
+   "front": "Scrotum",
+   "gloss": true,
+   "back": "Holds the testes; its smooth muscle layer contracts and relaxes to regulate temperature and help sperm production.",
+   "short": "Temperature control for the testes",
+   "src": "Part 2, slide 4"
+  },
+  {
+   "id": "rp-c8",
+   "front": "Epididymis",
+   "gloss": true,
+   "back": "The coiled duct the seminiferous tubules join into; it connects to the ductus deferens.",
+   "short": "Coiled duct after the tubules",
+   "src": "Part 2, slide 5"
+  },
+  {
+   "id": "rp-c9",
+   "front": "Ductus deferens",
+   "gloss": true,
+   "back": "The duct that carries sperm on from the epididymis and out of the scrotum.",
+   "short": "Epididymis onward",
+   "src": "Part 2, slide 5"
+  },
+  {
+   "id": "rp-c10",
+   "front": "Semen",
+   "gloss": true,
+   "back": "Sperm plus accessory gland secretions; the urethra carries it out of the body.",
+   "short": "Sperm + gland fluids",
+   "src": "Part 2, slide 4-5"
+  },
+  {
+   "id": "rp-c11",
+   "front": "Seminal vesicles",
+   "gloss": true,
+   "back": "Glands that make seminal fluid, which contains fructose and prostaglandins.",
+   "short": "Fructose + prostaglandins",
+   "src": "Part 2, slide 5"
+  },
+  {
+   "id": "rp-c12",
+   "front": "Prostate gland",
+   "gloss": true,
+   "back": "Secretes an alkaline fluid into semen.",
+   "short": "Alkaline fluid",
+   "src": "Part 2, slide 5"
+  },
+  {
+   "id": "rp-c13",
+   "front": "Bulbourethral glands",
+   "gloss": true,
+   "back": "Secrete mucus into the urethra before ejaculation.",
+   "short": "Mucus before ejaculation",
+   "src": "Part 2, slide 5"
+  },
+  {
+   "id": "rp-c14",
+   "front": "Vulva",
+   "gloss": true,
+   "back": "The external genitalia: the labia majora and labia minora, the Skene glands and the external clitoris.",
+   "short": "External genitalia",
+   "src": "Part 2, slide 6"
+  },
+  {
+   "id": "rp-c15",
+   "front": "Clitoris",
+   "gloss": true,
+   "back": "Contains erectile tissue and has an extensive internal structure.",
+   "short": "Erectile tissue",
+   "src": "Part 2, slide 6"
+  },
+  {
+   "id": "rp-c16",
+   "front": "Oviducts",
+   "gloss": true,
+   "back": "The fallopian tubes: they carry oocytes from the ovaries to the uterus.",
+   "short": "Ovary to uterus",
+   "src": "Part 2, slide 7"
+  },
+  {
+   "id": "rp-c17",
+   "front": "Endometrium",
+   "gloss": true,
+   "back": "The inner layer of the uterus, with blood vessels and connective tissue; the embryo implants here.",
+   "short": "Inner lining; implantation",
+   "src": "Part 2, slide 7"
+  },
+  {
+   "id": "rp-c18",
+   "front": "Cervix",
+   "gloss": true,
+   "back": "Separates the vagina from the uterus.",
+   "short": "Between uterus and vagina",
+   "src": "Part 2, slide 7"
+  },
+  {
+   "id": "rp-c19",
+   "front": "Mammary glands",
+   "gloss": true,
+   "back": "Glands inside the breast that make milk, secreted from lobules into the milk ducts during lactation.",
+   "short": "Make milk",
+   "src": "Part 2, slide 8"
+  },
+  {
+   "id": "rp-c20",
+   "front": "Which hormones control the breasts?",
+   "gloss": false,
+   "back": "Estrogen enlarges the mammary glands at puberty; prolactin stimulates lactation after delivery; oxytocin stimulates milk ejection.",
+   "short": "Estrogen, prolactin, oxytocin",
+   "src": "Part 2, slide 8"
+  },
+  {
+   "id": "rp-c21",
+   "front": "Spermatogonia",
+   "gloss": true,
+   "back": "Diploid stem cells on the outer edge of the seminiferous tubules; they divide to make sperm.",
+   "short": "Sperm stem cells (2n)",
+   "src": "Part 2, slide 9"
+  },
+  {
+   "id": "rp-c22",
+   "front": "Steps of spermatogenesis",
+   "gloss": false,
+   "back": "Spermatogonium divides by mitosis; the primary spermatocyte (2n) goes through meiosis I to give 2 secondary spermatocytes (n), then meiosis II to give 4 spermatids, which mature into sperm.",
+   "short": "1, 2, 4, then 4 sperm",
+   "src": "Part 2, slide 9-10"
+  },
+  {
+   "id": "rp-c23",
+   "front": "Sertoli cells",
+   "gloss": true,
+   "back": "Cells in the seminiferous tubules that surround and nourish developing spermatids; FSH stimulates them; they make inhibin, and AMH in the embryo.",
+   "short": "Nurse cells; inhibin, AMH",
+   "src": "Part 2, slide 9, 11, 21"
+  },
+  {
+   "id": "rp-c24",
+   "front": "Acrosome",
+   "gloss": true,
+   "back": "Structure on the head of a mature sperm; with the flagellum it identifies mature sperm.",
+   "short": "Mature sperm head",
+   "src": "Part 2, slide 9"
+  },
+  {
+   "id": "rp-c25",
+   "front": "Leydig cells",
+   "gloss": true,
+   "back": "Interstitial cells between the seminiferous tubules that make testosterone when stimulated by LH.",
+   "short": "Make testosterone",
+   "src": "Part 2, slide 11"
+  },
+  {
+   "id": "rp-c26",
+   "front": "GnRH",
+   "gloss": true,
+   "back": "Gonadotropin releasing hormone from the hypothalamus; it makes the anterior pituitary release LH and FSH.",
+   "short": "Starts the LH/FSH cascade",
+   "src": "Part 2, slide 11"
+  },
+  {
+   "id": "rp-c27",
+   "front": "Inhibin",
+   "gloss": true,
+   "back": "Made by Sertoli cells; it inhibits the secretion of GnRH and FSH.",
+   "short": "Brake on FSH",
+   "src": "Part 2, slide 11"
+  },
+  {
+   "id": "rp-c28",
+   "front": "Menstrual cycle",
+   "gloss": true,
+   "back": "Two linked, hormonally regulated cycles, ovarian and uterine, that typically last about 28 days.",
+   "short": "Ovarian + uterine, about 28 days",
+   "src": "Part 2, slide 12"
+  },
+  {
+   "id": "rp-c29",
+   "front": "Follicle",
+   "gloss": true,
+   "back": "A primary oocyte surrounded by granulosa cells; it grows, matures and releases the oocyte.",
+   "short": "Oocyte + granulosa cells",
+   "src": "Part 2, slide 13"
+  },
+  {
+   "id": "rp-c30",
+   "front": "Granulosa cells",
+   "gloss": true,
+   "back": "Cells around the oocyte in a follicle; FSH makes them divide and produce estrogen.",
+   "short": "Make estrogen",
+   "src": "Part 2, slide 13"
+  },
+  {
+   "id": "rp-c31",
+   "front": "Antrum",
+   "gloss": true,
+   "back": "The fluid-filled space that forms inside a developing follicle.",
+   "short": "Fluid space in the follicle",
+   "src": "Part 2, slide 13"
+  },
+  {
+   "id": "rp-c32",
+   "front": "Polar body",
+   "gloss": true,
+   "back": "The small cell made alongside the secondary oocyte when the primary oocyte completes meiosis I.",
+   "short": "By-product of meiosis I",
+   "src": "Part 2, slide 13"
+  },
+  {
+   "id": "rp-c33",
+   "front": "Ovulation",
+   "gloss": true,
+   "back": "Release of the secondary oocyte when the mature follicle ruptures; triggered by a rapid rise in LH.",
+   "short": "Follicle ruptures",
+   "src": "Part 2, slide 14"
+  },
+  {
+   "id": "rp-c34",
+   "front": "Corpus luteum",
+   "gloss": true,
+   "back": "What remains of the ruptured follicle; it makes progesterone and degenerates after several days unless hCG from the placenta delays it.",
+   "short": "Makes progesterone",
+   "src": "Part 2, slide 14"
+  },
+  {
+   "id": "rp-c35",
+   "front": "Three phases of the uterine cycle",
+   "gloss": false,
+   "back": "Menstrual (lining shed as hormones fall), proliferative (estrogen thickens the lining), secretory (progesterone; glands make glycogen).",
+   "short": "Shed, build, feed",
+   "src": "Part 2, slide 15"
+  },
+  {
+   "id": "rp-c36",
+   "front": "LH surge",
+   "gloss": true,
+   "back": "A rapid rise in LH just before mid-cycle, caused when a quick rise in estrogen briefly stimulates LH release; it triggers ovulation.",
+   "short": "Triggers ovulation",
+   "src": "Part 2, slide 16"
+  },
+  {
+   "id": "rp-c37",
+   "front": "Bipotential",
+   "gloss": true,
+   "back": "Able to develop either way: the early gonads (ovary or testis) and the early germ cells (sperm or egg).",
+   "short": "Can go either way",
+   "src": "Part 2, slide 17-18"
+  },
+  {
+   "id": "rp-c38",
+   "front": "Genital tubercle",
+   "gloss": true,
+   "back": "Embryonic structure that becomes the penis (with testosterone) or the clitoris.",
+   "short": "Penis or clitoris",
+   "src": "Part 2, slide 17, 21-22"
+  },
+  {
+   "id": "rp-c39",
+   "front": "Labioscrotal folds",
+   "gloss": true,
+   "back": "Embryonic folds that become the scrotum (with testosterone) or the labia majora.",
+   "short": "Scrotum or labia majora",
+   "src": "Part 2, slide 17, 21-22"
+  },
+  {
+   "id": "rp-c40",
+   "front": "Aneuploidy",
+   "gloss": true,
+   "back": "An unusual number of chromosomes, for example 45,X or 47,XXY.",
+   "short": "Extra or missing chromosome",
+   "src": "Part 2, slide 18"
+  },
+  {
+   "id": "rp-c41",
+   "front": "SRY",
+   "gloss": true,
+   "back": "Gene on the Y chromosome (sex-determining region of the Y) that encodes the testis-determining factor and activates SOX9.",
+   "short": "Testis switch",
+   "src": "Part 2, slide 19"
+  },
+  {
+   "id": "rp-c42",
+   "front": "SOX9",
+   "gloss": true,
+   "back": "Gene activated by SRY that promotes testis development; it is inhibited when SRY is absent.",
+   "short": "Builds the testis",
+   "src": "Part 2, slide 19"
+  },
+  {
+   "id": "rp-c43",
+   "front": "Primary vs secondary sex determination",
+   "gloss": false,
+   "back": "Primary: whether the gonad becomes a testis or an ovary. Secondary: the phenotype outside the gonads (ducts and external genitalia), set by the gonad's hormones.",
+   "short": "Gonad vs everything else",
+   "src": "Part 2, slide 19-20"
+  },
+  {
+   "id": "rp-c44",
+   "front": "Müllerian ducts",
+   "gloss": true,
+   "back": "Embryonic ducts that become the uterus, cervix, oviducts and upper vagina; AMH makes them degenerate.",
+   "short": "Become the uterus",
+   "src": "Part 2, slide 20-22"
+  },
+  {
+   "id": "rp-c45",
+   "front": "Wolffian ducts",
+   "gloss": true,
+   "back": "Embryonic ducts that become the epididymis, ductus deferens and seminal vesicles; they degenerate without testosterone.",
+   "short": "Become the ductus deferens",
+   "src": "Part 2, slide 20-22"
+  },
+  {
+   "id": "rp-c46",
+   "front": "AMH",
+   "gloss": true,
+   "back": "Anti-Müllerian hormone, made by Sertoli cells; it makes the Müllerian ducts degenerate.",
+   "short": "Removes Müllerian ducts",
+   "src": "Part 2, slide 21"
+  },
+  {
+   "id": "rp-c47",
+   "front": "Urogenital sinus",
+   "gloss": true,
+   "back": "Embryonic structure; part of it becomes the prostate (XY) or the Skene glands (XX).",
+   "short": "Prostate or Skene glands",
+   "src": "Part 2, slide 20-22"
+  },
+  {
+   "id": "rp-c48",
+   "front": "Androgen insensitivity syndrome",
+   "gloss": true,
+   "back": "A mutation in the androgen receptor gene: testes form and make AMH and testosterone, but cells cannot respond to testosterone. About 1 in 20,000 XY births.",
+   "short": "Cannot respond to testosterone",
+   "src": "Part 2, slide 23"
+  },
+  {
+   "id": "pl-c1",
+   "front": "Placenta",
+   "gloss": true,
+   "back": "A transient organ of both fetal and maternal origin, needed to maintain pregnancy and for normal embryonic development.",
+   "short": "Temporary organ, fetal + maternal",
+   "src": "Placenta slide 3"
+  },
+  {
+   "id": "pl-c2",
+   "front": "The placenta's six functions",
+   "gloss": false,
+   "back": "Gas exchange, nutrient transfer, waste excretion, hormone production, immune protection, and maternal and fetal health.",
+   "short": "Gas, nutrients, waste, hormones, immunity, health",
+   "src": "Placenta slide 4"
+  },
+  {
+   "id": "pl-c3",
+   "front": "Blastocyst",
+   "gloss": true,
+   "back": "Early embryo with an inner cell mass and an outer trophectoderm.",
+   "short": "Inner cell mass + trophectoderm",
+   "src": "Placenta slide 5"
+  },
+  {
+   "id": "pl-c4",
+   "front": "Inner cell mass",
+   "gloss": true,
+   "back": "The part of the blastocyst that gives rise to the epiblast and the embryo proper.",
+   "short": "Makes the embryo",
+   "src": "Placenta slide 5"
+  },
+  {
+   "id": "pl-c5",
+   "front": "Epiblast",
+   "gloss": true,
+   "back": "Comes from the inner cell mass and gives the embryo proper: endoderm, mesoderm and ectoderm.",
+   "short": "Makes the 3 germ layers",
+   "src": "Placenta slide 5"
+  },
+  {
+   "id": "pl-c6",
+   "front": "Trophectoderm",
+   "gloss": true,
+   "back": "The outer layer of the blastocyst; gives rise to the trophoblast lineages of the placenta.",
+   "short": "Makes the placenta's trophoblast",
+   "src": "Placenta slide 5"
+  },
+  {
+   "id": "pl-c7",
+   "front": "Cytotrophoblast",
+   "gloss": true,
+   "back": "Trophoblast cells that proliferate and give rise to the syncytiotrophoblast and the extravillous trophoblast.",
+   "short": "Parent of syncytio and EVTs",
+   "src": "Placenta slide 5-7"
+  },
+  {
+   "id": "pl-c8",
+   "front": "Syncytiotrophoblast",
+   "gloss": true,
+   "back": "The layer made from cytotrophoblast. It invades the endometrium, forms the barrier between maternal and fetal blood, and makes the placental hormones.",
+   "short": "Barrier + hormones",
+   "src": "Placenta slide 6, 9, 11"
+  },
+  {
+   "id": "pl-c9",
+   "front": "Extravillous trophoblast (EVT)",
+   "gloss": true,
+   "back": "Cells from the cytotrophoblast that break through the syncytium and invade the maternal spiral arteries.",
+   "short": "Invade spiral arteries",
+   "src": "Placenta slide 7"
+  },
+  {
+   "id": "pl-c10",
+   "front": "Decidualizing endometrium",
+   "gloss": true,
+   "back": "The uterine lining as it gets ready for pregnancy; the blastocyst implants into it.",
+   "short": "Lining ready for implantation",
+   "src": "Placenta slide 6"
+  },
+  {
+   "id": "pl-c11",
+   "front": "Human trophoblast stem cells",
+   "gloss": true,
+   "back": "Stem cells grown in vitro from a blastocyst or from villous cytotrophoblast; they can become extravillous cytotrophoblast or syncytiotrophoblast.",
+   "short": "Lab-grown trophoblast",
+   "src": "Placenta slide 17"
+  },
+  {
+   "id": "pl-c12",
+   "front": "Spiral arteries",
+   "gloss": true,
+   "back": "The mother's arteries in the uterine wall that EVTs invade and remodel.",
+   "short": "EVT targets",
+   "src": "Placenta slide 7-8"
+  },
+  {
+   "id": "pl-c13",
+   "front": "Epithelial-to-mesenchymal transition (EMT)",
+   "gloss": true,
+   "back": "The change EVTs go through before they become endovascular or interstitial EVTs: they become cells that can move and invade.",
+   "short": "Lets EVTs invade",
+   "src": "Placenta slide 8"
+  },
+  {
+   "id": "pl-c14",
+   "front": "Endovascular EVT",
+   "gloss": true,
+   "back": "An EVT that lines the spiral arteries and carries out vascular remodeling.",
+   "short": "Remodels arteries",
+   "src": "Placenta slide 8"
+  },
+  {
+   "id": "pl-c15",
+   "front": "Interstitial EVT",
+   "gloss": true,
+   "back": "An EVT that spreads through the maternal decidua and modulates the immune system.",
+   "short": "Immune modulating",
+   "src": "Placenta slide 8"
+  },
+  {
+   "id": "pl-c16",
+   "front": "Anchoring villus",
+   "gloss": true,
+   "back": "A villus that attaches the placenta to the maternal decidua; EVTs grow out from its tip.",
+   "short": "Holds placenta to decidua",
+   "src": "Placenta slide 8"
+  },
+  {
+   "id": "pl-c17",
+   "front": "Intervillous space",
+   "gloss": true,
+   "back": "The space between the villi, filled with maternal blood.",
+   "short": "Maternal blood pool",
+   "src": "Placenta slide 8-9"
+  },
+  {
+   "id": "pl-c18",
+   "front": "Tertiary villi",
+   "gloss": true,
+   "back": "Villi around the implanted embryo that hold fetal blood vessels in their stroma.",
+   "short": "Villi with fetal vessels",
+   "src": "Placenta slide 8"
+  },
+  {
+   "id": "pl-c19",
+   "front": "Interhaemal barrier",
+   "gloss": true,
+   "back": "The mouse placenta's exchange surface: endothelium, basement membrane, two syncytiotrophoblast layers and sinusoidal trophoblast giant cells.",
+   "short": "Mouse exchange surface",
+   "src": "Placenta slide 18"
+  },
+  {
+   "id": "pl-c20",
+   "front": "Chorionic villi",
+   "gloss": true,
+   "back": "The branching projections of the placenta that hold fetal blood vessels and are bathed in maternal blood.",
+   "short": "Branching exchange units",
+   "src": "Placenta slide 9"
+  },
+  {
+   "id": "pl-c21",
+   "front": "Chorionic plate",
+   "gloss": true,
+   "back": "The fetal side of the placenta that the chorionic villi branch from.",
+   "short": "Villi branch from here",
+   "src": "Placenta slide 9"
+  },
+  {
+   "id": "pl-c22",
+   "front": "Maternal-fetal exchange interface",
+   "gloss": true,
+   "back": "The syncytiotrophoblast layer that separates maternal blood from fetal blood and lets material pass between them.",
+   "short": "The syncytio barrier",
+   "src": "Placenta slide 9"
+  },
+  {
+   "id": "pl-c23",
+   "front": "Uterine myometrium",
+   "gloss": true,
+   "back": "The muscle layer of the uterus, beneath the decidua. Its contractions separate the placenta after birth.",
+   "short": "Uterine muscle",
+   "src": "Placenta slide 9, 16"
+  },
+  {
+   "id": "pl-c24",
+   "front": "What crosses the placenta by passive diffusion?",
+   "gloss": false,
+   "back": "Respiratory gases (O2 and CO2) and waste products.",
+   "short": "Gases and waste",
+   "src": "Placenta slide 10"
+  },
+  {
+   "id": "pl-c25",
+   "front": "What crosses by protein-facilitated diffusion?",
+   "gloss": false,
+   "back": "Water, glucose, minerals, vitamins and amino acids.",
+   "short": "Water, glucose, minerals, vitamins, amino acids",
+   "src": "Placenta slide 10"
+  },
+  {
+   "id": "pl-c26",
+   "front": "How do lipids cross the placenta?",
+   "gloss": false,
+   "back": "By both passive and facilitated diffusion.",
+   "short": "Both ways",
+   "src": "Placenta slide 10"
+  },
+  {
+   "id": "pl-c27",
+   "front": "hCG",
+   "gloss": true,
+   "back": "Human chorionic gonadotropin: supports trophoblast differentiation and is the hormone pregnancy tests detect.",
+   "short": "Pregnancy-test hormone",
+   "src": "Placenta slide 11"
+  },
+  {
+   "id": "pl-c28",
+   "front": "Progesterone",
+   "gloss": true,
+   "back": "Placental hormone in the mother's blood that is critical to maintain pregnancy.",
+   "short": "Keeps pregnancy going",
+   "src": "Placenta slide 11"
+  },
+  {
+   "id": "pl-c29",
+   "front": "Estrogens",
+   "gloss": true,
+   "back": "Placental hormones in the mother's blood that promote growth of her reproductive organs.",
+   "short": "Grow reproductive organs",
+   "src": "Placenta slide 11"
+  },
+  {
+   "id": "pl-c30",
+   "front": "Lactogen",
+   "gloss": true,
+   "back": "Placental hormone. In the mother: prepares the body for lactation. In the fetus: regulates metabolism and instructs development.",
+   "short": "Lactation + fetal metabolism",
+   "src": "Placenta slide 11"
+  },
+  {
+   "id": "pl-c31",
+   "front": "How do maternal antibodies reach the fetus?",
+   "gloss": false,
+   "back": "IgG enters the syncytiotrophoblast by receptor-mediated endocytosis and passes into the fetal blood, giving passive immunity.",
+   "short": "IgG by endocytosis",
+   "src": "Placenta slide 12"
+  },
+  {
+   "id": "pl-c32",
+   "front": "Passive immunity",
+   "gloss": true,
+   "back": "Protection from antibodies made by someone else; here, the mother's IgG passed to the fetus across the placenta.",
+   "short": "Borrowed antibodies",
+   "src": "Placenta slide 12"
+  },
+  {
+   "id": "pl-c33",
+   "front": "What can still cross the placental barrier?",
+   "gloss": false,
+   "back": "Some pathogens and drugs, such as Zika virus, alcohol and Toxoplasma gondii.",
+   "short": "Zika, alcohol, Toxoplasma",
+   "src": "Placenta slide 12"
+  },
+  {
+   "id": "pl-c34",
+   "front": "Extracellular vesicles",
+   "gloss": true,
+   "back": "Packages the syncytiotrophoblast releases into maternal blood, carrying proteins, DNA and signalling molecules that modulate maternal immune cells.",
+   "short": "Immune messages",
+   "src": "Placenta slide 13"
+  },
+  {
+   "id": "pl-c35",
+   "front": "How does the trophoblast avoid rejection?",
+   "gloss": false,
+   "back": "Invasive EVTs suppress maternal immune cells; trophoblast shows non-classical, invariant antigens; the syncytiotrophoblast releases extracellular vesicles.",
+   "short": "EVTs, antigens, vesicles",
+   "src": "Placenta slide 13"
+  },
+  {
+   "id": "pl-c36",
+   "front": "Preeclampsia",
+   "gloss": true,
+   "back": "A pregnancy complication with high blood pressure in the mother; placental dysfunction can cause it.",
+   "short": "Placenta-linked high blood pressure",
+   "src": "Placenta slide 14"
+  },
+  {
+   "id": "pl-c37",
+   "front": "Placenta previa",
+   "gloss": true,
+   "back": "A low-positioned placenta that did not migrate normally; it raises the risk of preterm delivery and blood loss and needs a caesarean delivery.",
+   "short": "Too low; caesarean",
+   "src": "Placenta slide 15"
+  },
+  {
+   "id": "pl-c38",
+   "front": "Accreta, increta and percreta",
+   "gloss": false,
+   "back": "Overly invasive placentas: trophoblast goes too far into the myometrium, sometimes outside the uterus. Risk of life-threatening hemorrhage; may need a hysterectomy.",
+   "short": "Too deep",
+   "src": "Placenta slide 15"
+  },
+  {
+   "id": "pl-c39",
+   "front": "Placental abruption vs retention",
+   "gloss": false,
+   "back": "Abruption: the placenta separates too early. Retention: it separates too late. Both can cause stillbirth, hemorrhage and uterine infection.",
+   "short": "Too early vs too late",
+   "src": "Placenta slide 16"
+  },
+  {
+   "id": "pl-c40",
+   "front": "Placentally induced heart defect",
+   "gloss": true,
+   "back": "A congenital heart defect caused by loss of gene expression in the placenta alone, not in the embryo proper.",
+   "short": "Placenta causes heart defect",
+   "src": "Placenta slide 19"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "rp-1",
+   "q": "What is the primary function of the human reproductive system?",
+   "options": [
+    "Filtering the blood",
+    "Producing progeny",
+    "Making digestive enzymes",
+    "Regulating body temperature",
+    "Making red blood cells"
+   ],
+   "answer": 1,
+   "why": "Its primary function is the production of progeny. The gonads make the gametes that fuse to make a zygote.",
+   "source": "Part 2, slide 3"
+  },
+  {
+   "id": "rp-2",
+   "q": "Which statement about germ cells and gametes is correct?",
+   "options": [
+    "Haploid germ cells develop into diploid gametes",
+    "Diploid germ cells (oogonia or spermatogonia) develop into haploid gametes",
+    "Gametes are diploid",
+    "Oogonia develop into sperm",
+    "Spermatogonia develop into eggs"
+   ],
+   "answer": 1,
+   "why": "Diploid (2n) oogonia and spermatogonia divide and develop into haploid (n) eggs and sperm.",
+   "source": "Part 2, slide 3"
+  },
+  {
+   "id": "rp-3",
+   "q": "How often are gametes produced?",
+   "options": [
+    "Sperm about once a month, eggs constantly",
+    "Both constantly",
+    "Sperm constantly, and on average about one egg per month",
+    "Both about once a month",
+    "Neither is produced after puberty"
+   ],
+   "answer": 2,
+   "why": "Sperm are made constantly in the testes, while on average just one egg per month is made in the ovaries.",
+   "source": "Part 2, slide 3"
+  },
+  {
+   "id": "rp-4",
+   "q": "Which of these is NOT one of the possible ways of defining sex in humans?",
+   "options": [
+    "Sex chromosomes",
+    "Gonad or gamete identity",
+    "External genitalia",
+    "Secondary sex characteristics",
+    "Blood type"
+   ],
+   "answer": 4,
+   "why": "The four measures raised are sex chromosomes, gonad or gamete identity, external genitalia and secondary sex characteristics. Blood type is not one of them.",
+   "source": "Part 2, slide 2"
+  },
+  {
+   "id": "rp-5",
+   "q": "How are human sex characteristics best described?",
+   "options": [
+    "Strictly binary",
+    "Largely bimodal, rather than binary",
+    "Completely random",
+    "Identical in everyone",
+    "The same thing as gender"
+   ],
+   "answer": 1,
+   "why": "Human sex characteristics are largely bimodal rather than binary, and sex is not equivalent to gender.",
+   "source": "Part 2, slide 2",
+   "img": {
+    "src": "img/reproductive/gen_definesex.webp",
+    "alt": "Four possible measures of sex: sex chromosomes, gonad or gamete identity, external genitalia, and secondary sex characteristics. A binary chart has two separate bars; a bimodal chart has two peaks with variation between them. Human sex characteristics are largely bimodal rather than binary, and sex is not the same as gender."
+   }
+  },
+  {
+   "id": "rp-6",
+   "q": "What do the testes produce?",
+   "options": [
+    "Eggs and estrogen",
+    "Sperm and testosterone",
+    "Only seminal fluid",
+    "Mucus and alkaline fluid",
+    "Milk"
+   ],
+   "answer": 1,
+   "why": "The testes produce sperm and testosterone and are housed in the scrotum.",
+   "source": "Part 2, slide 4"
+  },
+  {
+   "id": "rp-7",
+   "q": "What does the smooth muscle layer of the scrotum do?",
+   "options": [
+    "Pushes urine out of the bladder",
+    "Contracts and relaxes to regulate temperature and help sperm production",
+    "Makes testosterone",
+    "Stores mature sperm",
+    "Makes fructose"
+   ],
+   "answer": 1,
+   "why": "A smooth muscle layer in the scrotum contracts and relaxes to regulate the internal temperature and facilitate sperm production.",
+   "source": "Part 2, slide 4"
+  },
+  {
+   "id": "rp-8",
+   "q": "Which glands make seminal fluid containing fructose and prostaglandins?",
+   "options": [
+    "The prostate gland",
+    "The bulbourethral glands",
+    "The seminal vesicles",
+    "The testes",
+    "The Skene glands"
+   ],
+   "answer": 2,
+   "why": "The seminal vesicles make seminal fluid with fructose and prostaglandins. The prostate adds alkaline fluid and the bulbourethral glands add mucus.",
+   "source": "Part 2, slide 5"
+  },
+  {
+   "id": "rp-9",
+   "q": "What does the prostate gland secrete?",
+   "options": [
+    "Mucus",
+    "Alkaline fluid",
+    "Fructose",
+    "Testosterone",
+    "Milk"
+   ],
+   "answer": 1,
+   "why": "The prostate gland secretes an alkaline fluid into semen.",
+   "source": "Part 2, slide 5"
+  },
+  {
+   "id": "rp-10",
+   "q": "Which order is correct for sperm leaving the testis?",
+   "options": [
+    "Epididymis, seminiferous tubules, ductus deferens",
+    "Seminiferous tubules, epididymis, ductus deferens",
+    "Ductus deferens, epididymis, seminiferous tubules",
+    "Urethra, epididymis, ductus deferens",
+    "Seminiferous tubules, urethra, epididymis"
+   ],
+   "answer": 1,
+   "why": "The seminiferous tubules join into the coiled epididymis, which connects to the ductus deferens before it leaves the scrotum.",
+   "source": "Part 2, slide 5",
+   "img": {
+    "src": "img/reproductive/semen_5.webp",
+    "alt": "Back view of the male reproductive organs and bladder: arrows trace sperm from the testis through the epididymis and ductus deferens, past the seminal vesicles, prostate gland and bulbourethral gland, into the urethra and out through the penis. One testis is cut open to show an uncoiled seminiferous tubule."
+   }
+  },
+  {
+   "id": "rp-11",
+   "q": "What do the ovaries produce?",
+   "options": [
+    "Sperm and testosterone",
+    "Eggs, estrogen and progesterone",
+    "Milk and oxytocin",
+    "Only hCG",
+    "AMH"
+   ],
+   "answer": 1,
+   "why": "The ovaries produce eggs, estrogen and progesterone.",
+   "source": "Part 2, slide 6"
+  },
+  {
+   "id": "rp-12",
+   "q": "In which layer of the uterus does the embryo implant?",
+   "options": [
+    "Myometrium",
+    "Endometrium",
+    "Cervix",
+    "Oviduct",
+    "Fimbriae"
+   ],
+   "answer": 1,
+   "why": "The inner endometrium, with blood vessels and connective tissue, is where embryo implantation occurs. The outer myometrium is smooth muscle that contracts during delivery.",
+   "source": "Part 2, slide 7"
+  },
+  {
+   "id": "rp-13",
+   "q": "Look at the internal organs. What separates the vagina from the uterus?",
+   "options": [
+    "The oviduct",
+    "The cervix",
+    "The endometrium",
+    "The fimbriae",
+    "The labia minora"
+   ],
+   "answer": 1,
+   "why": "The vagina (birth canal) is separated from the uterus by the cervix.",
+   "source": "Part 2, slide 7",
+   "img": {
+    "src": "img/reproductive/uterus_7.webp",
+    "alt": "Front view of the internal organs: two ovaries with oviducts ending in fimbriae, the uterus with its inner endometrium and outer myometrium, and the cervical canal and cervix leading down into the vagina."
+   }
+  },
+  {
+   "id": "rp-14",
+   "q": "Which hormone stimulates milk ejection during nursing?",
+   "options": [
+    "Estrogen",
+    "Prolactin",
+    "Oxytocin",
+    "Progesterone",
+    "Testosterone"
+   ],
+   "answer": 2,
+   "why": "Oxytocin stimulates milk ejection. Prolactin stimulates lactation after delivery, and estrogen enlarges the mammary glands at puberty.",
+   "source": "Part 2, slide 8"
+  },
+  {
+   "id": "rp-15",
+   "q": "In spermatogenesis, what is the first division of a spermatogonium?",
+   "options": [
+    "Meiosis I",
+    "Meiosis II",
+    "Mitosis, in which one daughter stays a stem cell",
+    "Fertilization",
+    "Binary fission"
+   ],
+   "answer": 2,
+   "why": "The first division is mitotic: one daughter stays a stem cell and the other becomes a primary spermatocyte, which then goes through two rounds of meiosis.",
+   "source": "Part 2, slide 9"
+  },
+  {
+   "id": "rp-16",
+   "q": "How many spermatids come from one primary spermatocyte?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Eight"
+   ],
+   "answer": 3,
+   "why": "Meiosis I gives two secondary spermatocytes and meiosis II gives four spermatids.",
+   "source": "Part 2, slide 9-10",
+   "img": {
+    "src": "img/reproductive/gen_meiosis.webp",
+    "alt": "A diploid spermatogonium divides by mitosis: one daughter stays a stem cell, the other becomes a diploid primary spermatocyte. Meiosis I gives two haploid secondary spermatocytes, meiosis II gives four spermatids, and Sertoli cells nourish them as they become four sperm with an acrosome and flagellum."
+   }
+  },
+  {
+   "id": "rp-17",
+   "q": "Which statement about chromosome number in spermatogenesis is correct?",
+   "options": [
+    "Spermatogonia are haploid",
+    "Primary spermatocytes are diploid (2n) and meiosis I makes the haploid secondary spermatocytes",
+    "Primary spermatocytes are haploid (n)",
+    "Spermatids are diploid",
+    "Mitosis halves the chromosome number"
+   ],
+   "answer": 1,
+   "why": "Spermatogonia and primary spermatocytes are diploid; meiosis I halves the chromosome number, so secondary spermatocytes and spermatids are haploid.",
+   "source": "Part 2, slide 9-10"
+  },
+  {
+   "id": "rp-18",
+   "q": "Which cells surround and nourish developing spermatids?",
+   "options": [
+    "Leydig cells",
+    "Sertoli cells",
+    "Granulosa cells",
+    "Oogonia",
+    "Red blood cells"
+   ],
+   "answer": 1,
+   "why": "Sertoli cells surround and nourish the spermatids as they become mature sperm with an acrosome and flagellum.",
+   "source": "Part 2, slide 9"
+  },
+  {
+   "id": "rp-19",
+   "q": "Which cells make testosterone?",
+   "options": [
+    "Sertoli cells",
+    "Leydig (interstitial) cells",
+    "Granulosa cells",
+    "Spermatids",
+    "Cells of the epididymis"
+   ],
+   "answer": 1,
+   "why": "Testosterone is made by interstitial Leydig cells located between the seminiferous tubules.",
+   "source": "Part 2, slide 11"
+  },
+  {
+   "id": "rp-20",
+   "q": "Testosterone levels fall. What happens first?",
+   "options": [
+    "The hypothalamus secretes GnRH",
+    "Sertoli cells stop working",
+    "LH secretion falls",
+    "The prostate secretes more fluid",
+    "Inhibin rises"
+   ],
+   "answer": 0,
+   "why": "As testosterone falls, the hypothalamus secretes GnRH, which makes the anterior pituitary release LH and FSH; LH then stimulates Leydig cells. This is negative feedback.",
+   "source": "Part 2, slide 11",
+   "img": {
+    "src": "img/reproductive/gen_testosterone.webp",
+    "alt": "The hypothalamus releases GnRH and the anterior pituitary releases LH and FSH. LH acts on Leydig cells, which make testosterone; FSH acts on Sertoli cells, which support sperm and make inhibin. Both lead to sperm production. Red inhibition lines: testosterone inhibits GnRH and LH, and inhibin inhibits GnRH and FSH."
+   }
+  },
+  {
+   "id": "rp-21",
+   "q": "What does FSH do in the testes?",
+   "options": [
+    "Stimulates Leydig cells to make testosterone",
+    "Enhances sperm formation by stimulating Sertoli cells",
+    "Triggers ovulation",
+    "Makes the scrotum contract",
+    "Inhibits GnRH"
+   ],
+   "answer": 1,
+   "why": "FSH stimulates Sertoli cells, enhancing sperm formation. LH is the hormone that stimulates Leydig cells.",
+   "source": "Part 2, slide 11"
+  },
+  {
+   "id": "rp-22",
+   "q": "Which two linked cycles make up the menstrual cycle?",
+   "options": [
+    "Cardiac and respiratory",
+    "Ovarian and uterine",
+    "Mitotic and meiotic",
+    "Hepatic and renal",
+    "Lunar and solar"
+   ],
+   "answer": 1,
+   "why": "The ovarian cycle (oocyte growth, maturation and release) and the uterine cycle (changes in the endometrium), lasting about 28 days.",
+   "source": "Part 2, slide 12"
+  },
+  {
+   "id": "rp-23",
+   "q": "What does FSH make granulosa cells do?",
+   "options": [
+    "Release the oocyte",
+    "Divide and produce estrogen",
+    "Produce progesterone",
+    "Degenerate",
+    "Make hCG"
+   ],
+   "answer": 1,
+   "why": "FSH stimulates the granulosa cells to divide and produce estrogen while a fluid-filled antrum forms.",
+   "source": "Part 2, slide 13"
+  },
+  {
+   "id": "rp-24",
+   "q": "When the primary oocyte completes meiosis I, what does it give?",
+   "options": [
+    "Two spermatids",
+    "A secondary oocyte and a polar body",
+    "A corpus luteum",
+    "Four eggs",
+    "A zygote"
+   ],
+   "answer": 1,
+   "why": "Completing meiosis I gives a haploid secondary oocyte and a polar body.",
+   "source": "Part 2, slide 13",
+   "img": {
+    "src": "img/reproductive/ovarian_13.webp",
+    "alt": "An ovary with numbered stages: 1 an immature follicle of a primary oocyte and granulosa cells; 2 FSH makes the granulosa cells divide; 3 a fluid-filled antrum forms and estrogen is made; 4 the mature follicle with a secondary oocyte and polar body; 5 ovulation, stimulated by LH; 6 the corpus luteum makes progesterone; 7 it degenerates without pregnancy."
+   }
+  },
+  {
+   "id": "rp-25",
+   "q": "What triggers ovulation?",
+   "options": [
+    "A fall in estrogen",
+    "A rapid rise in LH",
+    "hCG from the placenta",
+    "Prolactin",
+    "Oxytocin"
+   ],
+   "answer": 1,
+   "why": "A rapid rise in LH midway through the cycle makes the mature follicle rupture and release the secondary oocyte.",
+   "source": "Part 2, slide 14"
+  },
+  {
+   "id": "rp-26",
+   "q": "After ovulation, what becomes the corpus luteum, and what does it make?",
+   "options": [
+    "The secondary oocyte; estrogen",
+    "The rest of the ruptured follicle; progesterone",
+    "The endometrium; glycogen",
+    "The polar body; LH",
+    "The cervix; mucus"
+   ],
+   "answer": 1,
+   "why": "The remainder of the ruptured follicle becomes the corpus luteum, which makes progesterone to stimulate endometrial remodelling.",
+   "source": "Part 2, slide 14",
+   "img": {
+    "src": "img/reproductive/corpusluteum_14.webp",
+    "alt": "The left side of the ovary picture: the follicle bursting to release the secondary oocyte (ovulation, stimulated by LH), then the corpus luteum, which makes progesterone and degenerates if pregnancy does not occur."
+   }
+  },
+  {
+   "id": "rp-27",
+   "q": "In a pregnancy, what delays the degeneration of the corpus luteum?",
+   "options": [
+    "FSH",
+    "hCG secreted by the placenta",
+    "Oxytocin",
+    "AMH",
+    "Testosterone"
+   ],
+   "answer": 1,
+   "why": "hCG (human chorionic gonadotropin), secreted by the placenta of the developing embryo, delays the corpus luteum's degeneration.",
+   "source": "Part 2, slide 14"
+  },
+  {
+   "id": "rp-28",
+   "q": "In which phase of the uterine cycle does progesterone rise and the glands make glycogen?",
+   "options": [
+    "Menstrual",
+    "Proliferative",
+    "Secretory",
+    "Ovulatory",
+    "Follicular"
+   ],
+   "answer": 2,
+   "why": "In the secretory phase progesterone rises; the uterine glands mature and make glycogen to support an implanted embryo.",
+   "source": "Part 2, slide 15"
+  },
+  {
+   "id": "rp-29",
+   "q": "What causes the endometrial lining to be shed in the menstrual phase?",
+   "options": [
+    "A rise in LH",
+    "A fall in estrogen and progesterone after the corpus luteum degenerates",
+    "A rise in hCG",
+    "Rising FSH",
+    "Implantation"
+   ],
+   "answer": 1,
+   "why": "When the corpus luteum degenerates, estrogen and progesterone fall and the lining is shed and excreted through the vagina.",
+   "source": "Part 2, slide 15"
+  },
+  {
+   "id": "rp-30",
+   "q": "Why does LH surge just before the middle of the cycle?",
+   "options": [
+    "Progesterone peaks",
+    "Estrogen rises rapidly and briefly stimulates, rather than inhibits, LH release",
+    "The corpus luteum degenerates",
+    "The placenta releases hCG",
+    "GnRH release stops"
+   ],
+   "answer": 1,
+   "why": "For most of the cycle estrogen and progesterone inhibit GnRH, FSH and LH, but a rapid estrogen rise once the follicle has matured briefly stimulates LH release.",
+   "source": "Part 2, slide 16",
+   "img": {
+    "src": "img/reproductive/gen_cycle.webp",
+    "alt": "Animation of a 28-day cycle with a day marker moving across: FSH and LH from the pituitary with the LH surge at day 14; estrogen peaking just before day 14 and progesterone rising after it; and the endometrium shed (days 1-5), thickening (5-14) and thickest (14-28). A caption explains each phase as the marker passes."
+   }
+  },
+  {
+   "id": "rp-31",
+   "q": "What do the gonads develop from?",
+   "options": [
+    "Ectoderm",
+    "Paired regions of intermediate mesoderm",
+    "The neural tube",
+    "Endoderm of the gut",
+    "Lateral plate mesoderm"
+   ],
+   "answer": 1,
+   "why": "The gonads come from paired regions of intermediate mesoderm.",
+   "source": "Part 2, slide 17",
+   "img": {
+    "src": "img/reproductive/gonads_17.webp",
+    "alt": "A tree of what the mesoderm beside the neural tube becomes: intermediate mesoderm gives the kidney and the gonads (marked with an arrow); chordamesoderm, paraxial mesoderm and lateral plate mesoderm give the notochord, head, somites and other body tissues."
+   }
+  },
+  {
+   "id": "rp-32",
+   "q": "Which statement about the embryo's germ cells is correct?",
+   "options": [
+    "They form inside the gonads",
+    "They form outside the gonads, are bipotential, and differentiate after migrating in",
+    "They can only become sperm",
+    "They come from the placenta",
+    "They are made after birth"
+   ],
+   "answer": 1,
+   "why": "Germ cells form outside the gonads, are initially bipotential (able to become sperm or eggs), and differentiate after migrating into the gonads.",
+   "source": "Part 2, slide 17"
+  },
+  {
+   "id": "rp-33",
+   "q": "What does the presence of a Y chromosome do in the embryo?",
+   "options": [
+    "Starts ovary development",
+    "Starts testis development",
+    "Has no effect on the gonads",
+    "Doubles the X chromosomes",
+    "Removes the gonads"
+   ],
+   "answer": 1,
+   "why": "The presence of a Y chromosome initiates testis development, while ovarian development requires at least two X chromosomes.",
+   "source": "Part 2, slide 18"
+  },
+  {
+   "id": "rp-34",
+   "q": "What does the SRY gene do?",
+   "options": [
+    "Encodes the testis-determining factor and activates SOX9",
+    "Inhibits SOX9",
+    "Makes estrogen",
+    "Is found on the X chromosome",
+    "Makes the Müllerian ducts grow"
+   ],
+   "answer": 0,
+   "why": "SRY, on the Y chromosome, encodes the testis-determining factor and activates SOX9, which promotes testis development. Without SRY, SOX9 is inhibited.",
+   "source": "Part 2, slide 19",
+   "img": {
+    "src": "img/reproductive/gen_sry.webp",
+    "alt": "The bipotential gonad takes one of two paths. With SRY (on the Y chromosome), SRY activates SOX9 and a testis forms. Without SRY, SOX9 is inhibited and ovary development is promoted. SRY encodes the testis-determining factor."
+   }
+  },
+  {
+   "id": "rp-35",
+   "q": "What is primary sex determination?",
+   "options": [
+    "The development of the external genitalia",
+    "The determination of the gonad as testis or ovary",
+    "Puberty",
+    "Gender identity",
+    "Breast development"
+   ],
+   "answer": 1,
+   "why": "Primary sex determination is the determination of the gonad as male or female. Secondary sex determination is everything outside the gonads.",
+   "source": "Part 2, slide 19"
+  },
+  {
+   "id": "rp-36",
+   "q": "What happens to the Müllerian ducts in a typical XY embryo?",
+   "options": [
+    "They become the uterus",
+    "They degenerate because Sertoli cells make AMH",
+    "They become the epididymis",
+    "They become the prostate",
+    "They stay without change"
+   ],
+   "answer": 1,
+   "why": "Sertoli cells make AMH (anti-Müllerian hormone), which makes the Müllerian ducts degenerate.",
+   "source": "Part 2, slide 21",
+   "img": {
+    "src": "img/reproductive/xy_21.webp",
+    "alt": "From the bipotential stage, the XY path: testes form, the Müllerian ducts degenerate and the Wolffian ducts become the vas deferens (ductus deferens) with the epididymis. A second drawing shows the seminal vesicles, prostate, penis and scrotal swelling."
+   }
+  },
+  {
+   "id": "rp-37",
+   "q": "What do the Wolffian ducts become in a typical XY embryo?",
+   "options": [
+    "The uterus and oviducts",
+    "The epididymis, ductus deferens and seminal vesicles",
+    "The prostate and urethra",
+    "The penis and scrotum",
+    "The ovaries"
+   ],
+   "answer": 1,
+   "why": "The persisting Wolffian ducts become the epididymis, ductus deferens and seminal vesicles.",
+   "source": "Part 2, slide 21"
+  },
+  {
+   "id": "rp-38",
+   "q": "In a typical XX embryo, what does the genital tubercle become?",
+   "options": [
+    "The penis",
+    "The clitoris",
+    "The labia majora",
+    "The Skene glands",
+    "The cervix"
+   ],
+   "answer": 1,
+   "why": "The genital tubercle becomes the clitoris (penis in XY), while the labioscrotal folds become the labia majora.",
+   "source": "Part 2, slide 22",
+   "img": {
+    "src": "img/reproductive/gen_ducts.webp",
+    "alt": "Typical XY vs XX: testis or ovary; AMH and testosterone, or neither with estrogen; Müllerian ducts degenerate, or form the uterus, cervix, oviducts and upper vagina; Wolffian ducts form the epididymis, ductus deferens and seminal vesicles, or degenerate; genital tubercle to penis or clitoris; labioscrotal folds to scrotum or labia majora; urogenital sinus to prostate or Skene glands."
+   }
+  },
+  {
+   "id": "rp-39",
+   "q": "In androgen insensitivity syndrome, why do the Müllerian ducts degenerate?",
+   "options": [
+    "Testosterone acts on them",
+    "SRY makes testes form, and the testes make AMH",
+    "There is no estrogen",
+    "The adrenal glands remove them",
+    "They never form at all"
+   ],
+   "answer": 1,
+   "why": "SRY on the Y chromosome causes testis formation, the testes make AMH, and the Müllerian ducts degenerate; the Wolffian ducts then degenerate because they cannot respond to testosterone.",
+   "source": "Part 2, slide 23"
+  },
+  {
+   "id": "rp-40",
+   "q": "In androgen insensitivity syndrome, where does the estrogen that forms the vulva and lower vagina come from?",
+   "options": [
+    "The ovaries",
+    "The adrenal glands",
+    "The placenta",
+    "The Sertoli cells",
+    "The pituitary"
+   ],
+   "answer": 1,
+   "why": "Estrogen made by the adrenal glands promotes the formation of the vulva and lower vagina.",
+   "source": "Part 2, slide 23",
+   "img": {
+    "src": "img/reproductive/gen_ais.webp",
+    "alt": "XY with SRY, so testes form. They make AMH, so the Müllerian ducts degenerate. They make testosterone, but the androgen receptor is mutated, so the Wolffian ducts cannot respond and degenerate too. Estrogen from the adrenal glands forms the vulva and lower vagina. About 1 in 20,000 XY births."
+   }
+  },
+  {
+   "id": "pl-1",
+   "q": "What kind of organ is the placenta?",
+   "options": [
+    "A permanent organ made only by the mother",
+    "A transient organ of both fetal and maternal origin",
+    "Part of the embryo proper made by the epiblast",
+    "A gland whose only job is making hormones",
+    "The muscle layer of the uterus"
+   ],
+   "answer": 1,
+   "why": "The placenta is transient (temporary) and of both fetal and maternal origin. It is needed to maintain pregnancy and for normal embryonic development.",
+   "source": "Placenta slide 3"
+  },
+  {
+   "id": "pl-2",
+   "q": "Which of these is NOT one of the placenta's functions?",
+   "options": [
+    "Gas exchange",
+    "Nutrient transfer",
+    "Waste excretion",
+    "Immune protection",
+    "Digesting the mother's food"
+   ],
+   "answer": 4,
+   "why": "The placenta's functions are gas exchange, nutrient transfer, waste excretion, hormone production, immune protection, and maternal and fetal health. It does not digest food.",
+   "source": "Placenta slide 4"
+  },
+  {
+   "id": "pl-3",
+   "q": "Which part of the blastocyst gives rise to the trophoblast of the placenta?",
+   "options": [
+    "Inner cell mass",
+    "Epiblast",
+    "Trophectoderm",
+    "Mesoderm",
+    "Zygote nucleus"
+   ],
+   "answer": 2,
+   "why": "The trophectoderm gives rise to the trophoblast lineages in the placenta. The inner cell mass gives rise to the epiblast and the embryo proper.",
+   "source": "Placenta slide 5"
+  },
+  {
+   "id": "pl-4",
+   "q": "What does the epiblast give rise to?",
+   "options": [
+    "The syncytiotrophoblast",
+    "The embryo proper: endoderm, mesoderm and ectoderm",
+    "The extravillous trophoblast",
+    "The maternal decidua",
+    "The trophectoderm"
+   ],
+   "answer": 1,
+   "why": "The inner cell mass gives the epiblast, and the epiblast gives the embryo proper with its three germ layers.",
+   "source": "Placenta slide 5"
+  },
+  {
+   "id": "pl-5",
+   "q": "Which cells give rise to both the syncytiotrophoblast and the extravillous trophoblast?",
+   "options": [
+    "Cytotrophoblast",
+    "Epiblast",
+    "Inner cell mass",
+    "Maternal decidua",
+    "Endovascular EVTs"
+   ],
+   "answer": 0,
+   "why": "The trophectoderm becomes cytotrophoblast, which gives rise to both the syncytiotrophoblast and the extravillous trophoblast.",
+   "source": "Placenta slide 5-7",
+   "img": {
+    "src": "img/placenta/gen_lineage.webp",
+    "alt": "Animation that builds a family tree. The zygote becomes a blastocyst. Its inner cell mass becomes the epiblast, then the embryo proper (ectoderm, mesoderm, endoderm). Its trophectoderm becomes cytotrophoblast, which gives the syncytiotrophoblast and the extravillous trophoblast (EVT). EVTs become endovascular EVTs (remodel spiral arteries) and interstitial EVTs (modulate immune cells)."
+   }
+  },
+  {
+   "id": "pl-6",
+   "q": "During implantation, what does the syncytiotrophoblast do?",
+   "options": [
+    "It forms the embryo's heart",
+    "It invades the uterine endometrium to find maternal blood capillaries",
+    "It turns back into the inner cell mass",
+    "It forms the umbilical cord",
+    "It makes the uterine glands"
+   ],
+   "answer": 1,
+   "why": "The proliferating cytotrophoblast gives rise to the syncytiotrophoblast, which invades the uterine endometrium to find the maternal blood capillaries.",
+   "source": "Placenta slide 6",
+   "img": {
+    "src": "img/placenta/implant_6.webp",
+    "alt": "A small uterus diagram (ovary, uterus, endometrium, vagina) and three stages of a blastocyst at the uterine lumen sinking into the decidualizing endometrium. The embryo sits inside a ring of cytotrophoblast; the outer syncytiotrophoblast grows into the endometrium near uterine glands and capillaries, and spaces called lacunae open in it."
+   }
+  },
+  {
+   "id": "pl-7",
+   "q": "Where does the syncytiotrophoblast come from?",
+   "options": [
+    "The proliferating cytotrophoblast cells",
+    "The epiblast",
+    "The mother's endometrium",
+    "The extravillous trophoblast",
+    "The uterine glands"
+   ],
+   "answer": 0,
+   "why": "The proliferating cytotrophoblast cells give rise to the syncytiotrophoblast layer.",
+   "source": "Placenta slide 6"
+  },
+  {
+   "id": "pl-8",
+   "q": "What do extravillous trophoblast cells (EVTs) invade?",
+   "options": [
+    "The fetal heart",
+    "The maternal spiral arteries",
+    "The umbilical vein",
+    "The fetal villous stroma",
+    "The amniotic fluid"
+   ],
+   "answer": 1,
+   "why": "EVTs break through the syncytium and invade the maternal spiral arteries.",
+   "source": "Placenta slide 7"
+  },
+  {
+   "id": "pl-9",
+   "q": "What change do EVTs go through before they become endovascular and interstitial EVTs?",
+   "options": [
+    "They fuse into a syncytium",
+    "An epithelial-to-mesenchymal transition",
+    "Receptor-mediated endocytosis",
+    "Decidualization",
+    "Meiosis"
+   ],
+   "answer": 1,
+   "why": "EVTs undergo an epithelial-to-mesenchymal transition, which lets them move and invade, and then differentiate into endovascular and interstitial EVTs.",
+   "source": "Placenta slide 8"
+  },
+  {
+   "id": "pl-10",
+   "q": "Which pairing of EVT type and job is correct?",
+   "options": [
+    "Endovascular EVTs: immune modulating",
+    "Interstitial EVTs: vascular remodeling",
+    "Endovascular EVTs: vascular remodeling; interstitial EVTs: immune modulating",
+    "Both kinds only make hormones",
+    "Both kinds stay inside the villi"
+   ],
+   "answer": 2,
+   "why": "Endovascular EVTs line the spiral arteries and do vascular remodeling. Interstitial EVTs spread through the decidua and modulate the immune system.",
+   "source": "Placenta slide 8"
+  },
+  {
+   "id": "pl-11",
+   "q": "Look at the anchoring villus. What fills the intervillous space around the villus?",
+   "options": [
+    "Fetal blood",
+    "Maternal blood",
+    "Amniotic fluid",
+    "Fetal villous stroma",
+    "Air"
+   ],
+   "answer": 1,
+   "why": "The intervillous space is filled with maternal blood. Fetal blood stays inside the fetal blood vessels in the villous stroma.",
+   "source": "Placenta slide 8",
+   "img": {
+    "src": "img/placenta/anchoring_8.webp",
+    "alt": "An anchoring villus touching the maternal decidua: fetal villous stroma with a fetal blood vessel, covered by villous cytotrophoblast and syncytiotrophoblast, in maternal blood in the intervillous space. At its tip, differentiating cytotrophoblast becomes interstitial EVTs (immune modulating) in the decidua and endovascular EVTs (vascular remodeling) lining a spiral artery."
+   }
+  },
+  {
+   "id": "pl-12",
+   "q": "In the mature placenta, what is the barrier between maternal blood and fetal blood?",
+   "options": [
+    "The chorionic plate",
+    "The myometrium",
+    "The syncytiotrophoblast layer",
+    "The epiblast",
+    "The umbilical cord"
+   ],
+   "answer": 2,
+   "why": "The syncytiotrophoblast layer is the barrier between maternal and fetal blood: the maternal-fetal exchange interface.",
+   "source": "Placenta slide 9"
+  },
+  {
+   "id": "pl-13",
+   "q": "In a chorionic villus, where is the fetal blood?",
+   "options": [
+    "Outside the villus, in the intervillous space",
+    "Inside the villus, in fetal blood vessels",
+    "In the maternal decidua",
+    "In the myometrium",
+    "Mixed freely with the maternal blood"
+   ],
+   "answer": 1,
+   "why": "Fetal arteries and veins run inside the villus; maternal blood bathes the outside. The two bloods do not mix.",
+   "source": "Placenta slide 9",
+   "img": {
+    "src": "img/placenta/villus_9.webp",
+    "alt": "A microscope image of fetal blood vessels inside trophoblast layers, and a drawing of one villus cut across: a fetal artery and fetal vein with fetal immune and stroma cells, wrapped in cytotrophoblast and an outer syncytiotrophoblast, surrounded by maternal blood from a maternal artery and vein."
+   }
+  },
+  {
+   "id": "pl-14",
+   "q": "Look at the mature placenta. Which structure do the chorionic villi branch from?",
+   "options": [
+    "The uterine myometrium",
+    "The maternal decidua",
+    "The chorionic plate",
+    "The maternal vasculature",
+    "A spiral artery"
+   ],
+   "answer": 2,
+   "why": "The chorionic villi branch from the chorionic plate, the fetal side of the placenta. The decidua and myometrium are the mother's tissues.",
+   "source": "Placenta slide 9",
+   "img": {
+    "src": "img/placenta/mature_9.webp",
+    "alt": "A fetus in the uterus with the placenta on the wall, then the placenta enlarged: chorionic villi branch from the chorionic plate into the maternal blood, with the maternal vasculature, maternal decidua and uterine myometrium beneath."
+   }
+  },
+  {
+   "id": "pl-15",
+   "q": "How do respiratory gases and waste products cross the syncytiotrophoblast?",
+   "options": [
+    "Protein-facilitated diffusion",
+    "Passive diffusion",
+    "Receptor-mediated endocytosis",
+    "They cannot cross",
+    "Only through the umbilical cord"
+   ],
+   "answer": 1,
+   "why": "Respiratory gases and waste products pass through the syncytiotrophoblast barrier by passive diffusion.",
+   "source": "Placenta slide 10"
+  },
+  {
+   "id": "pl-16",
+   "q": "Which substances cross by protein-facilitated diffusion?",
+   "options": [
+    "Oxygen and carbon dioxide",
+    "Water, glucose, minerals, vitamins and amino acids",
+    "Only lipids",
+    "IgG antibodies",
+    "Maternal red blood cells"
+   ],
+   "answer": 1,
+   "why": "Water, glucose, minerals, vitamins and amino acids pass the barrier by protein-facilitated diffusion.",
+   "source": "Placenta slide 10"
+  },
+  {
+   "id": "pl-17",
+   "q": "How do lipids cross the placental barrier?",
+   "options": [
+    "Only by passive diffusion",
+    "Only by facilitated diffusion",
+    "By both passive and facilitated diffusion",
+    "By receptor-mediated endocytosis",
+    "They cannot cross"
+   ],
+   "answer": 2,
+   "why": "Lipids pass through by both passive and facilitated diffusion.",
+   "source": "Placenta slide 10"
+  },
+  {
+   "id": "pl-18",
+   "q": "Which describes the direction of exchange correctly?",
+   "options": [
+    "Oxygen and nutrients to the embryo; CO2 and waste back to the mother",
+    "Oxygen to the mother; CO2 to the embryo",
+    "Waste to the embryo; nutrients to the mother",
+    "Nothing moves from the embryo to the mother",
+    "Maternal blood flows into the fetal vessels"
+   ],
+   "answer": 0,
+   "why": "The exchange interface transfers nutrients and oxygen to the embryo, and waste and CO2 back to the mother's circulation.",
+   "source": "Placenta slide 10",
+   "img": {
+    "src": "img/placenta/exchange_10.webp",
+    "alt": "A villus in maternal blood. Oxygen from a maternal artery moves into the fetal blood, carbon dioxide moves out toward a maternal vein, food nutrients move in and a urea molecule moves out across the syncytiotrophoblast, some of it through transport proteins."
+   }
+  },
+  {
+   "id": "pl-19",
+   "q": "Which hormone is detected in pregnancy tests?",
+   "options": [
+    "Progesterone",
+    "Estrogen",
+    "Lactogen",
+    "hCG (human chorionic gonadotropin)",
+    "Insulin"
+   ],
+   "answer": 3,
+   "why": "hCG supports trophoblast differentiation and is the hormone detected in pregnancy tests.",
+   "source": "Placenta slide 11"
+  },
+  {
+   "id": "pl-20",
+   "q": "Which placental hormone is critical to maintain pregnancy?",
+   "options": [
+    "hCG",
+    "Progesterone",
+    "Lactogen",
+    "Aldosterone",
+    "ADH"
+   ],
+   "answer": 1,
+   "why": "Progesterone in the mother's circulation is the key hormone critical to maintain pregnancy.",
+   "source": "Placenta slide 11"
+  },
+  {
+   "id": "pl-21",
+   "q": "Which statement about lactogen is correct?",
+   "options": [
+    "It only acts on the fetus.",
+    "It makes the mother's reproductive organs grow.",
+    "It prepares the mother for lactation and regulates fetal metabolism and development.",
+    "It is the hormone pregnancy tests detect.",
+    "It is made by the epiblast."
+   ],
+   "answer": 2,
+   "why": "In the mother's blood lactogen prepares the body for lactation; in the fetal blood it regulates metabolism and instructs development.",
+   "source": "Placenta slide 11"
+  },
+  {
+   "id": "pl-22",
+   "q": "Which layer of the placenta makes its hormones?",
+   "options": [
+    "The syncytiotrophoblast",
+    "The cytotrophoblast",
+    "The maternal decidua",
+    "The myometrium",
+    "The fetal stroma"
+   ],
+   "answer": 0,
+   "why": "The placenta is an endocrine organ: its syncytiotrophoblast layer produces the hormones.",
+   "source": "Placenta slide 11"
+  },
+  {
+   "id": "pl-23",
+   "q": "How do the mother's IgG antibodies reach the fetus?",
+   "options": [
+    "By passive diffusion through gaps",
+    "The fetus makes them itself",
+    "By receptor-mediated endocytosis into the syncytiotrophoblast, then into the fetal blood",
+    "Through the umbilical artery straight from the mother's heart",
+    "They never reach the fetus"
+   ],
+   "answer": 2,
+   "why": "Maternal IgG enters the syncytiotrophoblast by receptor-mediated endocytosis and then the fetal blood, giving passive immunity.",
+   "source": "Placenta slide 12"
+  },
+  {
+   "id": "pl-24",
+   "q": "Which of these can still pass through the placental barrier to the fetus?",
+   "options": [
+    "Zika virus, alcohol and Toxoplasma gondii",
+    "Only oxygen",
+    "No pathogen or drug ever",
+    "Maternal red blood cells",
+    "Only the mother's white blood cells"
+   ],
+   "answer": 0,
+   "why": "The trophoblast is an effective barrier and exports foreign drugs, but some things still reach the fetus, such as Zika virus, alcohol and Toxoplasma gondii.",
+   "source": "Placenta slide 12"
+  },
+  {
+   "id": "pl-25",
+   "q": "Why does the fetal trophoblast risk being rejected by the mother?",
+   "options": [
+    "It is antigenically distinct from the mother",
+    "It has no cells",
+    "It is made by the mother",
+    "It contains maternal antibodies",
+    "It lies outside the uterus"
+   ],
+   "answer": 0,
+   "why": "The fetal trophoblast is antigenically distinct from the mother's blood, so it avoids rejection by modulating her immune system.",
+   "source": "Placenta slide 13"
+  },
+  {
+   "id": "pl-26",
+   "q": "Which is NOT one of the ways the trophoblast avoids immune rejection?",
+   "options": [
+    "Invasive EVTs suppress the activation of maternal immune cells",
+    "Trophoblast expresses non-classical, invariant surface antigens",
+    "The syncytiotrophoblast releases extracellular vesicles into maternal blood",
+    "The trophoblast destroys all the mother's immune cells",
+    "The trophoblast modulates the maternal immune system"
+   ],
+   "answer": 3,
+   "why": "The trophoblast calms the mother's immune system (EVT contact, special antigens, extracellular vesicles); it does not destroy her immune cells.",
+   "source": "Placenta slide 13",
+   "img": {
+    "src": "img/placenta/gen_tolerance.webp",
+    "alt": "Three ways the trophoblast avoids rejection: invasive EVTs talk to maternal immune cells and suppress them; the trophoblast shows non-classical, invariant surface antigens; the syncytiotrophoblast releases extracellular vesicles with proteins, DNA and signalling molecules. Together they give immune tolerance."
+   }
+  },
+  {
+   "id": "pl-27",
+   "q": "A woman had placental complications during her pregnancy. What is she predisposed to later in life?",
+   "options": [
+    "Kidney stones",
+    "Cardiovascular disease",
+    "Type 1 diabetes",
+    "Osteoporosis",
+    "Asthma"
+   ],
+   "answer": 1,
+   "why": "Placental dysfunction can cause preeclampsia and hypertension, and women with placental complications are predisposed to cardiovascular disease later in life.",
+   "source": "Placenta slide 14"
+  },
+  {
+   "id": "pl-28",
+   "q": "What is placenta previa?",
+   "options": [
+    "A placenta that separates too early",
+    "A low-positioned placenta that needs a caesarean delivery",
+    "A placenta that invades outside the uterus",
+    "A placenta that is retained after delivery",
+    "A healthy placenta on the anterior wall"
+   ],
+   "answer": 1,
+   "why": "Previa is a low-positioned placenta that did not migrate normally. It raises the risk of preterm delivery and blood loss and needs a caesarean delivery.",
+   "source": "Placenta slide 15",
+   "img": {
+    "src": "img/placenta/positions_15.webp",
+    "alt": "Seven sketches of a uterus with the placenta in different places: healthy anterior and posterior; low-positioned low-lying and previa (low over the opening of the uterus); and overly invasive accreta, increta and percreta reaching further and further into the wall."
+   }
+  },
+  {
+   "id": "pl-29",
+   "q": "Which describes placenta percreta?",
+   "options": [
+    "The placenta separates too early",
+    "The placenta sits on the posterior wall",
+    "Trophoblast invades through the myometrium, sometimes outside the uterus",
+    "The placenta stays in the decidua",
+    "The placenta is low-lying"
+   ],
+   "answer": 2,
+   "why": "Accreta, increta and percreta are overly invasive placentas; percreta goes furthest, sometimes outside the uterus. They risk life-threatening hemorrhage and can require a hysterectomy.",
+   "source": "Placenta slide 15",
+   "img": {
+    "src": "img/placenta/gen_invasion.webp",
+    "alt": "Four slices of uterine wall: decidua on top, myometrium muscle below, outside the uterus at the bottom. A healthy placenta's villi stay in the decidua; accreta reaches the myometrium; increta grows deep into the myometrium; percreta goes through the wall. These raise the risk of life-threatening bleeding at delivery and can require a hysterectomy."
+   }
+  },
+  {
+   "id": "pl-30",
+   "q": "What makes the placenta separate after the baby is born?",
+   "options": [
+    "The fetal heartbeat",
+    "Myometrial contractions",
+    "A burst of hCG",
+    "IgG antibodies",
+    "Lactogen"
+   ],
+   "answer": 1,
+   "why": "After delivery, the placenta separates at the decidualized endometrium because of myometrial contractions, which also compress the mother's blood vessels.",
+   "source": "Placenta slide 16"
+  },
+  {
+   "id": "pl-31",
+   "q": "What is placental abruption?",
+   "options": [
+    "The placenta separates too early",
+    "The placenta separates too late",
+    "The placenta invades too deeply",
+    "The placenta is low-lying",
+    "The placenta makes too much hCG"
+   ],
+   "answer": 0,
+   "why": "Abruption is separation too early; retention is separation too late. Both can cause stillbirth, maternal hemorrhage and uterine infection.",
+   "source": "Placenta slide 16"
+  },
+  {
+   "id": "pl-32",
+   "q": "What can human trophoblast stem cells grown in vitro become?",
+   "options": [
+    "Red blood cells",
+    "Extravillous cytotrophoblast or syncytiotrophoblast",
+    "Epiblast and ectoderm",
+    "Uterine myometrium",
+    "Maternal immune cells"
+   ],
+   "answer": 1,
+   "why": "Human trophoblast stem cells, derived from a blastocyst or villous cytotrophoblast, can be turned into extravillous cytotrophoblast or syncytiotrophoblast.",
+   "source": "Placenta slide 17",
+   "img": {
+    "src": "img/placenta/stemcells_17.webp",
+    "alt": "Human trophoblast stem cells can be grown from a blastocyst or from villous cytotrophoblast. With EGF and Wnt turned up and TGF-beta, HDAC and ROCK turned down they keep renewing, and they can become extravillous cytotrophoblast or syncytiotrophoblast. A microscope image shows the cells growing in a dish."
+   }
+  },
+  {
+   "id": "pl-33",
+   "q": "Why are mice used to study the human placenta?",
+   "options": [
+    "Mouse and human placentas are identical in every way",
+    "Many aspects of placenta development and function are conserved in mammals such as the mouse",
+    "Mice have no placenta, so they are a control",
+    "Mouse placentas make human hCG",
+    "Studying human cells is never allowed"
+   ],
+   "answer": 1,
+   "why": "Many aspects of human placenta development and function are conserved in other mammals such as the mouse, so model organisms give insights into human development.",
+   "source": "Placenta slide 18"
+  },
+  {
+   "id": "pl-34",
+   "q": "In a mouse experiment, a gene was turned off only in the trophoblast (cKO-T). What happened to the embryo?",
+   "options": [
+    "Nothing happened to the embryo",
+    "The embryo developed a congenital heart defect",
+    "The placenta grew larger and healthier",
+    "Only the mother's heart was affected",
+    "The embryo developed normally but the placenta disappeared"
+   ],
+   "answer": 1,
+   "why": "Loss of gene expression in the placenta, and not in the embryo proper, was enough to cause a congenital heart defect: the defect is placentally induced.",
+   "source": "Placenta slide 19",
+   "img": {
+    "src": "img/placenta/gen_knockout.webp",
+    "alt": "cKO-E: the gene is turned off only in the embryo and the heart forms normally. cKO-T: the gene is turned off only in the trophoblast and the embryo has a heart defect. So the heart defect is placentally induced."
+   }
+  }
+ ],
+ "games": [
+  "match"
+ ],
+ "order": [
+  {
+   "title": "The path of sperm",
+   "prompt": "Put the structures in order, from where sperm are made to where they leave the body.",
+   "why": "Sperm are made in the seminiferous tubules, pass into the coiled epididymis and the ductus deferens, then the ejaculatory duct, and leave through the urethra.",
+   "topLabel": "End: leaves the body",
+   "bottomLabel": "Start: inside the testis",
+   "layers": [
+    {
+     "name": "Seminiferous tubules",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Epididymis",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "Ductus deferens",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Ejaculatory duct",
+     "color": "#b45309"
+    },
+    {
+     "name": "Urethra",
+     "color": "#a16207"
+    }
+   ]
+  },
+  {
+   "title": "Making sperm",
+   "prompt": "Put the cells in order, from stem cell to sperm.",
+   "why": "A spermatogonium divides by mitosis to give a primary spermatocyte, meiosis I gives secondary spermatocytes, meiosis II gives spermatids, and Sertoli cells nourish them as they become sperm.",
+   "topLabel": "End",
+   "bottomLabel": "Start",
+   "layers": [
+    {
+     "name": "Spermatogonium (2n)",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Primary spermatocyte (2n)",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "Secondary spermatocytes (n)",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Spermatids (n)",
+     "color": "#b45309"
+    },
+    {
+     "name": "Mature sperm",
+     "color": "#a16207"
+    }
+   ]
+  },
+  {
+   "title": "The ovarian cycle",
+   "prompt": "Put the events in order, from an immature follicle to the end of the cycle.",
+   "why": "FSH makes granulosa cells divide and make estrogen, an antrum forms, meiosis I gives the secondary oocyte and polar body, the LH surge triggers ovulation, the corpus luteum makes progesterone, and without pregnancy it degenerates.",
+   "topLabel": "End",
+   "bottomLabel": "Start",
+   "layers": [
+    {
+     "name": "Immature follicle: primary oocyte and granulosa cells",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "FSH: granulosa cells divide and make estrogen",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "A fluid-filled antrum forms",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Meiosis I: secondary oocyte and polar body",
+     "color": "#b45309"
+    },
+    {
+     "name": "LH surge: ovulation",
+     "color": "#a16207"
+    },
+    {
+     "name": "Corpus luteum makes progesterone",
+     "color": "#15803d"
+    },
+    {
+     "name": "No pregnancy: corpus luteum degenerates",
+     "color": "#0f766e"
+    }
+   ]
+  },
+  {
+   "title": "The uterine cycle",
+   "prompt": "Put the phases in order, starting on day 1.",
+   "why": "Day 1 is the first day of menstruation; the proliferative phase builds the lining under estrogen; ovulation comes at mid-cycle; the secretory phase follows under progesterone.",
+   "topLabel": "Day 28",
+   "bottomLabel": "Day 1",
+   "layers": [
+    {
+     "name": "Menstrual phase: lining shed",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Proliferative phase: estrogen thickens the lining",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "Ovulation",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Secretory phase: progesterone, glands make glycogen",
+     "color": "#b45309"
+    }
+   ]
+  },
+  {
+   "title": "The testosterone loop",
+   "prompt": "Put the steps of the feedback loop in order, starting when testosterone falls.",
+   "why": "Low testosterone lets the hypothalamus release GnRH, the anterior pituitary releases LH and FSH, LH makes Leydig cells produce testosterone, and rising testosterone then inhibits GnRH and LH.",
+   "topLabel": "End",
+   "bottomLabel": "Start",
+   "layers": [
+    {
+     "name": "Testosterone falls",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Hypothalamus releases GnRH",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "Anterior pituitary releases LH and FSH",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Leydig cells make testosterone",
+     "color": "#b45309"
+    },
+    {
+     "name": "Testosterone inhibits GnRH and LH",
+     "color": "#a16207"
+    }
+   ]
+  },
+  {
+   "title": "From egg to blastocyst",
+   "prompt": "Put the stages in order, from the egg to the blastocyst.",
+   "why": "The oocyte is fertilized to make a zygote, which divides into 2, 4, 8-16 and 16-36 cells and becomes a blastocyst with an inner cell mass and a trophectoderm.",
+   "topLabel": "End",
+   "bottomLabel": "Start",
+   "layers": [
+    {
+     "name": "Oocyte",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Zygote",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "2 cells",
+     "color": "#c2410c"
+    },
+    {
+     "name": "4 cells",
+     "color": "#b45309"
+    },
+    {
+     "name": "8-16 cells",
+     "color": "#a16207"
+    },
+    {
+     "name": "16-36 cells",
+     "color": "#15803d"
+    },
+    {
+     "name": "Blastocyst",
+     "color": "#0f766e"
+    }
+   ]
+  },
+  {
+   "title": "Building the placenta",
+   "prompt": "Put the events in order, from implantation to remodeled arteries.",
+   "why": "The blastocyst settles into the decidualizing endometrium; cytotrophoblast makes the syncytiotrophoblast, which invades to find maternal capillaries; cytotrophoblast also makes EVTs, which break through the syncytium, go through an epithelial-to-mesenchymal transition and become endovascular EVTs that remodel the spiral arteries.",
+   "topLabel": "End",
+   "bottomLabel": "Start",
+   "layers": [
+    {
+     "name": "Blastocyst settles into the decidualizing endometrium",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Cytotrophoblast gives rise to the syncytiotrophoblast",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "Syncytiotrophoblast invades toward maternal capillaries",
+     "color": "#c2410c"
+    },
+    {
+     "name": "EVTs break through the syncytium",
+     "color": "#b45309"
+    },
+    {
+     "name": "EVTs go through an epithelial-to-mesenchymal transition",
+     "color": "#a16207"
+    },
+    {
+     "name": "Endovascular EVTs remodel the spiral arteries",
+     "color": "#15803d"
+    }
+   ]
+  },
+  {
+   "title": "How deep?",
+   "prompt": "Order the placentas from least to most invasive.",
+   "why": "A healthy placenta stays in the decidua. Accreta reaches the myometrium, increta grows deep into it, and percreta goes right through the wall, sometimes outside the uterus.",
+   "topLabel": "Most invasive",
+   "bottomLabel": "Least invasive",
+   "layers": [
+    {
+     "name": "Healthy placenta",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Accreta",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "Increta",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Percreta",
+     "color": "#b45309"
+    }
+   ]
+  },
+  {
+   "title": "The mouse exchange barrier",
+   "prompt": "Put the layers in order, from fetal blood to maternal blood.",
+   "why": "Fetal blood is inside an endothelial cell on a basement membrane, then come two syncytiotrophoblast layers (SynT-II then SynT-I), then sinusoidal trophoblast giant cells facing the maternal blood.",
+   "topLabel": "Maternal side",
+   "bottomLabel": "Fetal side",
+   "layers": [
+    {
+     "name": "Fetal blood space",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "Endothelial cell",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "Basement membrane",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Syncytiotrophoblast II",
+     "color": "#b45309"
+    },
+    {
+     "name": "Syncytiotrophoblast I",
+     "color": "#a16207"
+    },
+    {
+     "name": "Sinusoidal trophoblast giant cell",
+     "color": "#15803d"
+    },
+    {
+     "name": "Maternal blood space",
+     "color": "#0f766e"
+    }
+   ]
+  },
+  {
+   "title": "Delivering the placenta",
+   "prompt": "Put the events in order, starting with the birth of the baby.",
+   "why": "After the baby is delivered, the myometrium contracts, the placenta separates at the decidualized endometrium, and the contractions plus clotting factors control the bleeding.",
+   "topLabel": "End",
+   "bottomLabel": "Start",
+   "layers": [
+    {
+     "name": "The baby is delivered",
+     "color": "#7f1d1d"
+    },
+    {
+     "name": "The myometrium contracts",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "The placenta separates at the decidualized endometrium",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Squeezed vessels and clotting factors control bleeding",
+     "color": "#b45309"
+    }
+   ]
+  }
+ ],
+ "sort": [
+  {
+   "title": "Müllerian or Wolffian?",
+   "prompt": "Sort each structure by the embryonic duct it comes from.",
+   "buckets": [
+    "Müllerian ducts",
+    "Wolffian ducts"
+   ],
+   "items": [
+    {
+     "text": "Uterus",
+     "b": 0
+    },
+    {
+     "text": "Cervix",
+     "b": 0
+    },
+    {
+     "text": "Oviducts",
+     "b": 0
+    },
+    {
+     "text": "Upper vagina",
+     "b": 0
+    },
+    {
+     "text": "Epididymis",
+     "b": 1
+    },
+    {
+     "text": "Ductus deferens",
+     "b": 1
+    },
+    {
+     "text": "Seminal vesicles",
+     "b": 1
+    }
+   ],
+   "why": "The Müllerian ducts become the uterus, cervix, oviducts and upper vagina; the Wolffian ducts become the epididymis, ductus deferens and seminal vesicles."
+  },
+  {
+   "title": "Which reproductive hormone?",
+   "prompt": "Match each job to its hormone.",
+   "buckets": [
+    "GnRH",
+    "LH",
+    "FSH",
+    "Testosterone",
+    "Progesterone"
+   ],
+   "items": [
+    {
+     "text": "Released by the hypothalamus",
+     "b": 0
+    },
+    {
+     "text": "Its surge triggers ovulation",
+     "b": 1
+    },
+    {
+     "text": "Stimulates Leydig cells",
+     "b": 1
+    },
+    {
+     "text": "Stimulates Sertoli cells",
+     "b": 2
+    },
+    {
+     "text": "Makes granulosa cells divide",
+     "b": 2
+    },
+    {
+     "text": "Made by Leydig cells",
+     "b": 3
+    },
+    {
+     "text": "Made by the corpus luteum",
+     "b": 4
+    },
+    {
+     "text": "Drives the secretory phase",
+     "b": 4
+    }
+   ],
+   "why": "GnRH from the hypothalamus releases LH and FSH. LH acts on Leydig cells and its surge triggers ovulation; FSH acts on Sertoli and granulosa cells; Leydig cells make testosterone; the corpus luteum makes progesterone, which drives the secretory phase."
+  },
+  {
+   "title": "Typical XY or XX development?",
+   "prompt": "Sort each outcome into the typical XY or XX path.",
+   "buckets": [
+    "Typical XY",
+    "Typical XX"
+   ],
+   "items": [
+    {
+     "text": "Penis",
+     "b": 0
+    },
+    {
+     "text": "Scrotum",
+     "b": 0
+    },
+    {
+     "text": "Prostate",
+     "b": 0
+    },
+    {
+     "text": "AMH is made",
+     "b": 0
+    },
+    {
+     "text": "Müllerian ducts degenerate",
+     "b": 0
+    },
+    {
+     "text": "Clitoris",
+     "b": 1
+    },
+    {
+     "text": "Labia majora",
+     "b": 1
+    },
+    {
+     "text": "Skene glands",
+     "b": 1
+    },
+    {
+     "text": "Uterus",
+     "b": 1
+    },
+    {
+     "text": "Wolffian ducts degenerate",
+     "b": 1
+    }
+   ],
+   "why": "With a testis, AMH removes the Müllerian ducts and testosterone makes the penis, scrotum and prostate. With an ovary, the Müllerian ducts form the uterus, the Wolffian ducts degenerate, and the same tissues become the clitoris, labia majora and Skene glands."
+  },
+  {
+   "title": "Which gland or organ?",
+   "prompt": "Sort each product or feature by where it comes from.",
+   "buckets": [
+    "Seminal vesicles",
+    "Prostate gland",
+    "Bulbourethral glands",
+    "Testes"
+   ],
+   "items": [
+    {
+     "text": "Fructose and prostaglandins",
+     "b": 0
+    },
+    {
+     "text": "Seminal fluid",
+     "b": 0
+    },
+    {
+     "text": "Alkaline fluid",
+     "b": 1
+    },
+    {
+     "text": "Mucus before ejaculation",
+     "b": 2
+    },
+    {
+     "text": "Sperm and testosterone",
+     "b": 3
+    },
+    {
+     "text": "Seminiferous tubules",
+     "b": 3
+    }
+   ],
+   "why": "Seminal vesicles make seminal fluid with fructose and prostaglandins; the prostate makes alkaline fluid; the bulbourethral glands add mucus; the testes, made of seminiferous tubules, make sperm and testosterone."
+  },
+  {
+   "title": "Embryo or placenta?",
+   "prompt": "Sort each cell group by what it becomes.",
+   "buckets": [
+    "Becomes the embryo",
+    "Becomes the placenta"
+   ],
+   "items": [
+    {
+     "text": "Inner cell mass",
+     "b": 0
+    },
+    {
+     "text": "Epiblast",
+     "b": 0
+    },
+    {
+     "text": "Ectoderm",
+     "b": 0
+    },
+    {
+     "text": "Mesoderm",
+     "b": 0
+    },
+    {
+     "text": "Endoderm",
+     "b": 0
+    },
+    {
+     "text": "Trophectoderm",
+     "b": 1
+    },
+    {
+     "text": "Cytotrophoblast",
+     "b": 1
+    },
+    {
+     "text": "Syncytiotrophoblast",
+     "b": 1
+    },
+    {
+     "text": "Extravillous trophoblast",
+     "b": 1
+    }
+   ],
+   "why": "The inner cell mass makes the epiblast and the embryo proper with its three germ layers. The trophectoderm makes the cytotrophoblast, which gives the syncytiotrophoblast and extravillous trophoblast of the placenta."
+  },
+  {
+   "title": "How does it cross?",
+   "prompt": "Sort each substance by how it crosses the syncytiotrophoblast.",
+   "buckets": [
+    "Passive diffusion",
+    "Protein-facilitated diffusion",
+    "Receptor-mediated endocytosis"
+   ],
+   "items": [
+    {
+     "text": "Oxygen",
+     "b": 0
+    },
+    {
+     "text": "Carbon dioxide",
+     "b": 0
+    },
+    {
+     "text": "Waste products",
+     "b": 0
+    },
+    {
+     "text": "Glucose",
+     "b": 1
+    },
+    {
+     "text": "Amino acids",
+     "b": 1
+    },
+    {
+     "text": "Water",
+     "b": 1
+    },
+    {
+     "text": "Vitamins",
+     "b": 1
+    },
+    {
+     "text": "Minerals",
+     "b": 1
+    },
+    {
+     "text": "IgG antibodies",
+     "b": 2
+    }
+   ],
+   "why": "Gases and waste cross by passive diffusion; water, glucose, minerals, vitamins and amino acids by protein-facilitated diffusion; IgG by receptor-mediated endocytosis. (Lipids use both kinds of diffusion.)"
+  },
+  {
+   "title": "Which hormone?",
+   "prompt": "Match each job to the placental hormone that does it.",
+   "buckets": [
+    "hCG",
+    "Progesterone",
+    "Estrogens",
+    "Lactogen"
+   ],
+   "items": [
+    {
+     "text": "Detected in pregnancy tests",
+     "b": 0
+    },
+    {
+     "text": "Supports trophoblast differentiation",
+     "b": 0
+    },
+    {
+     "text": "Critical to maintain pregnancy",
+     "b": 1
+    },
+    {
+     "text": "Grows the mother's reproductive organs",
+     "b": 2
+    },
+    {
+     "text": "Prepares the body for lactation",
+     "b": 3
+    },
+    {
+     "text": "Regulates fetal metabolism",
+     "b": 3
+    },
+    {
+     "text": "Instructs fetal development",
+     "b": 3
+    }
+   ],
+   "why": "hCG supports trophoblast differentiation and shows up in pregnancy tests; progesterone maintains pregnancy; estrogens grow the reproductive organs; lactogen prepares for lactation and acts on fetal metabolism and development."
+  },
+  {
+   "title": "What went wrong?",
+   "prompt": "Sort each problem by its kind.",
+   "buckets": [
+    "Wrong position",
+    "Too invasive",
+    "Wrong timing at delivery"
+   ],
+   "items": [
+    {
+     "text": "Low-lying placenta",
+     "b": 0
+    },
+    {
+     "text": "Placenta previa",
+     "b": 0
+    },
+    {
+     "text": "Accreta",
+     "b": 1
+    },
+    {
+     "text": "Increta",
+     "b": 1
+    },
+    {
+     "text": "Percreta",
+     "b": 1
+    },
+    {
+     "text": "Abruption",
+     "b": 2
+    },
+    {
+     "text": "Retention",
+     "b": 2
+    }
+   ],
+   "why": "Low-lying and previa placentas are in the wrong place; accreta, increta and percreta invade too deeply; abruption (too early) and retention (too late) are problems with separation at delivery."
+  },
+  {
+   "title": "Mother or baby?",
+   "prompt": "Sort each effect of placental dysfunction by who it affects.",
+   "buckets": [
+    "The mother",
+    "The fetus"
+   ],
+   "items": [
+    {
+     "text": "Preeclampsia",
+     "b": 0
+    },
+    {
+     "text": "Hypertension",
+     "b": 0
+    },
+    {
+     "text": "Cardiovascular disease later in life",
+     "b": 0
+    },
+    {
+     "text": "Fetal growth restriction",
+     "b": 1
+    },
+    {
+     "text": "Spontaneous preterm birth",
+     "b": 1
+    },
+    {
+     "text": "Stillbirth",
+     "b": 1
+    },
+    {
+     "text": "Neurodevelopmental defects",
+     "b": 1
+    },
+    {
+     "text": "Heart defects",
+     "b": 1
+    }
+   ],
+   "why": "For the mother: preeclampsia, hypertension and a raised risk of cardiovascular disease later in life. For the fetus: growth restriction, preterm birth, stillbirth, neurodevelopmental and heart defects."
+  }
+ ],
+ "calc": []
+}

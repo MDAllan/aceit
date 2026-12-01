@@ -2516,6 +2516,118 @@
     "src": "img/groundwater/karst_stages_56.webp",
     "alt": "Three block diagrams of limestone beside a river valley: dissolution near the water table, then the river cuts down and the caves drain, then roofs collapse to make sinkholes."
    }
+  },
+  {
+   "id": "gw-31",
+   "q": "Water rises to 85 m in well A and to 70 m in well B, which is 300 m away along the flow path. What is the hydraulic gradient, and which way does the groundwater flow?",
+   "options": [
+    "0.05, from B toward A",
+    "0.005, from A toward B",
+    "0.05, from A toward B",
+    "15, from A toward B",
+    "0.5, from B toward A"
+   ],
+   "answer": 2,
+   "why": "HG = (85 − 70) ÷ 300 = 15 ÷ 300 = 0.05. Groundwater always flows from high to low hydraulic head, so it flows from A (85 m) toward B (70 m).",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gw-32",
+   "q": "A clay layer has a higher porosity than the sand below it, yet a well screened in the clay yields almost no water. What best explains this?",
+   "options": [
+    "The clay's pores are filled with air, not water",
+    "Porosity is always lower in clay than in sand",
+    "Water flows only through secondary porosity",
+    "The clay sits above the water table, so it is unsaturated by definition",
+    "The clay's tiny pores are poorly connected, so its permeability is low"
+   ],
+   "answer": 4,
+   "why": "Porosity is how much water a material holds; permeability is how easily water flows, which depends on how well pores connect. A material can hold a lot of water but let it through very slowly.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gw-33",
+   "q": "A gas station's underground tank leaks on a hillside above a river valley. Which water well is most at risk from the contaminant plume?",
+   "options": [
+    "A well downhill, between the tank and the river",
+    "A well farther uphill, near the top of the ridge",
+    "A well across the ridge, in the next valley over",
+    "All wells equally, because plumes spread evenly in every direction",
+    "None, because groundwater filters out petroleum completely"
+   ],
+   "answer": 0,
+   "why": "The water table is a subdued replica of the land, so groundwater flows from the hill (recharge area) toward the valley (discharge area). The plume travels in the flow direction and is most concentrated near the source.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gw-34",
+   "q": "Which of these is NOT a problem caused by pumping groundwater faster than it is replaced?",
+   "options": [
+    "Land subsidence as pores collapse",
+    "Saltwater intrusion into coastal wells",
+    "Nearby wells starting to flow at the surface without a pump",
+    "A reversed gradient that pulls septic waste toward a well",
+    "Swamps and streams drying up as the water table falls"
+   ],
+   "answer": 2,
+   "why": "Overpumping lowers the water table and hydraulic head, so it causes depletion, reversed flow, saltwater intrusion and subsidence. A well flows without a pump only when it taps a pressurized (artesian) aquifer; pumping reduces that pressure.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gw-35",
+   "q": "After decades of heavy pumping, a farming valley has sunk several metres. If pumping stops and the water table recovers, what happens to the land surface?",
+   "options": [
+    "It rises back to its original height within a few years",
+    "It stays sunk, because the collapsed pores do not reopen",
+    "It rises higher than before, because extra water is stored",
+    "It keeps sinking at the same rate, because recovery has no effect",
+    "It turns into karst, because the water dissolves the sediment"
+   ],
+   "answer": 1,
+   "why": "Water in pores holds the grains apart. Once it is removed, grains compress and pores collapse, and this subsidence is irreversible.",
+   "source": "admin-only: final exam challenge set"
+  },
+  {
+   "id": "gw-36",
+   "q": "The water table...?",
+   "options": [
+    "is about double the size of a card table",
+    "is a surface at constant distance from the centre of the Earth",
+    "is not affected by pumping from a surface well",
+    "is often found in casinos",
+    "intersects the land surface at rivers and lakes"
+   ],
+   "answer": 4,
+   "why": "The water table is the top of the saturated zone. It is not flat: it follows the land surface in a subdued way, and where it meets the ground surface you find rivers, lakes and springs. Pumping a well lowers it into a cone of depression.",
+   "source": "admin-only: 2026 final exam examples, question 2"
+  },
+  {
+   "id": "gw-37",
+   "q": "Permeability is the term used to describe...?",
+   "options": [
+    "the rate at which water may flow through a rock",
+    "the proportion of empty space within a rock",
+    "how much water is within a rock",
+    "the salinity of water in a rock",
+    "whether a rock may hold water and oil or not"
+   ],
+   "answer": 0,
+   "why": "Permeability is how easily (how fast) water can flow through a rock, which depends on how well the pores connect. The proportion of empty space is porosity, a different property.",
+   "source": "admin-only: 2026 final exam examples, question 3"
+  },
+  {
+   "id": "gw-38",
+   "q": "Unusual landscapes created by dissolving limestone rocks are called...?",
+   "options": [
+    "Tolkienian",
+    "quaint",
+    "cryptic",
+    "kant",
+    "karst"
+   ],
+   "answer": 4,
+   "why": "Karst landscapes form where groundwater dissolves limestone, leaving caves, sinkholes, disappearing streams and towers.",
+   "source": "admin-only: 2026 final exam examples, question 8"
   }
  ],
  "games": [

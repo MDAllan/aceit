@@ -594,6 +594,30 @@ const CALC = {
       wrong: uniq(ans, [`${num(R)} years`, `${num(R * use)} years`, `${num(yrs * 2)} years`, `${num(yrs / 2)} years`, `${num(yrs * 10)} years`]),
       why: `Lifetime = reserves / amount used per year = ${num(R)} / ${use} = ${yrs} years, if use stays the same.` };
   },
+  "gla-sealevel"() {
+    const w = rnd([3.6, 7.2, 18, 27, 36, 54]), rise = w / 360 * 1000, ice = +(w / 0.9).toFixed(1), ans = `${num(rise)} m`;
+    if (Math.random() < 0.5) {
+      return { q: `Melting land ice releases ${num(w)} million km^3 of water. Spread over an ocean area of about 360 million km^2, about how much would sea level rise?`, ans,
+        wrong: uniq(ans, [`${num(rise / 10)} m`, `${num(rise * 10)} m`, `${num(w * 360)} m`, `${num(rise / 1000)} m`, `${num(rise * 2)} m`]),
+        why: `Rise = water volume / ocean area = ${num(w)} million km^3 / 360 million km^2 = ${num(w / 360)} km = ${num(rise)} m.` };
+    }
+    return { q: `An ice sheet of ${num(ice)} million km^3 melts. Ice is about 0.9 times as dense as water, so it makes about ${num(w)} million km^3 of water. Spread over about 360 million km^2 of ocean, sea level rises by about:`, ans,
+      wrong: uniq(ans, [`${num(ice / 360 * 1000)} m`, `${num(rise / 10)} m`, `${num(rise * 10)} m`, `${num(rise / 1000)} m`, `${num(rise * 2)} m`]),
+      why: `Use the water volume, not the ice volume: ${num(w)} million km^3 / 360 million km^2 = ${num(w / 360)} km = ${num(rise)} m. (36 million km^3 of water gives about 100 m, close to how much lower the sea was in the last ice age.)` };
+  },
+  "gla-cycles"() {
+    const cyc = rnd([["precession (axis wobble)", 23000], ["obliquity (tilt)", 41000], ["eccentricity (orbit shape)", 100000]]), n = rnd([2, 3, 4, 5, 6, 8, 10]), span = cyc[1] * n;
+    if (Math.random() < 0.5) {
+      const ans = `${n} cycles`;
+      return { q: `The ${cyc[0]} cycle repeats about every ${num(cyc[1])} years. How many full cycles fit in ${num(span)} years?`, ans,
+        wrong: uniq(ans, [`${n * 2} cycles`, `${n + 1} cycles`, `${n - 1} cycles`, `${n * 10} cycles`, `${n + 2} cycles`]),
+        why: `Number of cycles = time span / period = ${num(span)} / ${num(cyc[1])} = ${n}.` };
+    }
+    const ans = `${num(span)} years`;
+    return { q: `How long do ${n} full ${cyc[0]} cycles take, if one cycle lasts about ${num(cyc[1])} years?`, ans,
+      wrong: uniq(ans, [`${num(span / 10)} years`, `${num(span * 10)} years`, `${num(cyc[1] * (n + 1))} years`, `${num(cyc[1] * (n - 1))} years`, `${num(cyc[1] / n)} years`]),
+      why: `Time = number of cycles x period = ${n} x ${num(cyc[1])} = ${num(span)} years.` };
+  },
   "moon-resonance"() {
     const v = rnd([0, 1, 2, 3]);
     if (v === 0) {
@@ -703,6 +727,8 @@ const HINTS = {
   "gw-travel": "Time = distance / speed. Keep the units the same: metres and metres per day give days.",
   "res-barrels": "1 barrel (bbl) of oil = 42 gallons = 159 litres.",
   "res-lifetime": "Lifetime (years) = calculated reserves / amount used each year.",
+  "gla-sealevel": "Sea-level rise = volume of water added / ocean area. Use the water volume (ice x 0.9), and turn km into m (x 1000).",
+  "gla-cycles": "Number of cycles = time span / period. Precession 23,000 years, obliquity 41,000 years, eccentricity 100,000 years.",
   "moon-resonance": "In the same time: Io 4 orbits, Europa 2, Ganymede 1 (about 7 days). Inner moons orbit faster.",
   "jov-gas": "Captured gas = total mass - seed mass (about 10 Earth masses). Divide each part by the total to get a percent.",
   "jov-spin": "Equator speed = circumference / period. Circumference grows with radius, so speed ratio = radius ratio x (24 h / period).",
