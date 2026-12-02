@@ -171,15 +171,17 @@ test = {"id": "t7", "title": "Practice Test 3: Telescopes to Planetary Geology",
 e["tests"] = [t for t in e["tests"] if t["id"] != "t7"] + [test]
 save("content/exams-astr207.json", e)
 
-for unit in PRE:
+# 2026-12-01: Q8 (Saturn vs Uranus) and Q20 (Callisto) moved to the Ch 11 unit, Q9 (comets) to the Ch 12 unit; ids unchanged
+MOVED = {8: "jovian", 9: "smallbodies", 20: "jovian"}
+for unit in list(PRE) + sorted(set(MOVED.values())):
     p = f"content/{unit}.json"; d = load(p)
     have = {q["id"] for q in d["quiz"]}
     for i, (u, q, o, a, w) in enumerate(Q, 1):
-        nid = f"{PRE[unit]}-x7-{i}"
-        if u == unit and nid not in have:
+        nid = f"{PRE[u]}-x7-{i}"
+        if MOVED.get(i, u) == unit and nid not in have:
             d["quiz"].append({"id": nid, "q": q, "options": o, "answer": a, "why": w, "source": f"Owner's Practice Test 3 (Q{i})"})
     cids = {c["id"] for c in d["cards"]}
-    for k, (front, back, short) in enumerate(CARDS[unit], 1):
+    for k, (front, back, short) in enumerate(CARDS.get(unit, []), 1):
         cid = f"{PRE[unit]}-pt3c{k}"
         if cid not in cids:
             d["cards"].append({"id": cid, "front": front, "back": back, "short": short, "src": "Owner's Practice Test 3"})

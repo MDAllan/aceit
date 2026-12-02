@@ -70,7 +70,7 @@ export function lectureTopics(lec) {
     const slides = String(s.slides || ""), review = new Set();
     for (const m of slides.matchAll(/\(([^)]*)\)/g)) if (/review|clicker/i.test(m[1])) for (const n of slideNumbers(m[1])) review.add(n);
     const text = [s.title, ...(s.bullets || []), ...(s.steps || []).flatMap((t) => [t.title, ...(t.bullets || [])])].join(" ");
-    return { id: s.id, words: words(text), title: words(s.title), slides: slideNumbers(slides), review, practice: PRACTICE_TOPIC.test(s.id) || /clicker/i.test(slides), obj: null };
+    return { id: s.id, words: words(text), title: words(s.title), slides: slideNumbers(slides), review, practice: PRACTICE_TOPIC.test(s.id) || /clicker/i.test(slides), goal: s.goal, obj: null };
   });
   const objectives = (lec.learningObjectives || []).filter((o) => o && o.id && o.text).map((o) => ({ id: o.id, words: words(o.text) }));
   const df = new Map();
@@ -103,9 +103,10 @@ export function lectureTopics(lec) {
   const kept = path.reduce((t, k, i) => t + fit[i][k], 0), free = fit.reduce((t, r) => t + Math.max(...r), 0);
   const freeUsed = new Set(fit.filter((r) => Math.max(...r) > 0).map((r) => r.indexOf(Math.max(...r)))).size;
   const inOrder = kept >= 0.85 * free && new Set(path).size >= Math.floor(0.75 * freeUsed);
+  const named = new Set(objectives.map((o) => o.id));
   topics.forEach((t, i) => {
     const r = fit[i], best = r.indexOf(Math.max(...r));
-    t.obj = objectives[inOrder ? path[i] : r[best] > 0 ? best : path[i]].id;
+    t.obj = named.has(t.goal) ? t.goal : objectives[inOrder ? path[i] : r[best] > 0 ? best : path[i]].id; // a topic may name its objective ("goal")
   });
   return { topics, similarity, inOrder: free ? kept / free : 1 };
 }

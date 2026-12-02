@@ -1,11 +1,11 @@
 {
  "id": "atmospheres",
- "title": "Atmospheric Basics",
- "chapter": "Ch 10.1",
+ "title": "Planetary Atmospheres, Weather and Climate",
+ "chapter": "Ch 10.1–10.2",
  "icon": "🌤️",
  "color": "#7c3aed",
- "slideFile": "Ch10.1_pt1.pdf; Ch10.1_pt2.pdf; Ch10.1_pt3.pdf",
- "intro": "Every world with enough gravity wraps itself in gas. Find out what an atmosphere is and what it does, compare the very different air of Mercury, Venus, Earth, the Moon and Mars, and meet the trace gases that warm a planet through the greenhouse effect. Then learn to measure pressure, see why air thins with height and why warm air rises, how planets gain and lose their gas, how sunlight ionizes, breaks, scatters and warms the air (and why the sky is blue), and finish with the layers of Earth's atmosphere, why only Earth has a stratosphere, and how the magnetosphere shields us and lights the auroras.",
+ "slideFile": "Ch10.1_pt1.pdf; Ch10.1_pt2.pdf; Ch10.1_pt3.pdf; Ch10.1_pt4.pdf; Ch10.2.pdf",
+ "intro": "Every world with enough gravity wraps itself in gas. Find out what an atmosphere is and what it does, compare the very different air of Mercury, Venus, Earth, the Moon and Mars, and see how pressure, sunlight and altitude shape it. Then learn what sets a planet's temperature and how the greenhouse effect really works, what drives wind and weather on a spinning planet, and which slow changes can shift a whole planet's climate.",
  "learningObjectives": [
   {
    "id": "goal-01",
@@ -18,6 +18,18 @@
   {
    "id": "goal-03",
    "text": "Why do atmospheric properties vary with altitude?"
+  },
+  {
+   "id": "goal-04",
+   "text": "What creates wind and weather?"
+  },
+  {
+   "id": "goal-05",
+   "text": "What factors can cause long-term climate change?"
+  },
+  {
+   "id": "goal-06",
+   "text": "How does a planet gain or lose atmospheric gases?"
   }
  ],
  "sections": [
@@ -25,6 +37,7 @@
    "id": "what",
    "title": "What an atmosphere is",
    "slides": "Ch10.1 pt1: slides 1-3, 6",
+   "goal": "goal-01",
    "steps": [
     {
      "img": {
@@ -32,10 +45,10 @@
       "slide": "slide 1 (Ch10.1 pt1)",
       "alt": "A deep blue sky with long wisps of white cloud above a flat blue sea."
      },
-     "title": "A blanket of gas held by gravity",
+     "title": "A layer of gas held by gravity",
      "bullets": [
       "An **atmosphere** is a layer of gas that surrounds a world and is held onto it by **gravity**.",
-      "Three questions run through this unit: what an atmosphere is, how the **greenhouse effect** warms a planet, and why the air changes with altitude."
+      "Six questions run through this unit: what an atmosphere is, how a planet gains and loses gas, how the greenhouse effect warms a planet, why the air changes with altitude, what creates wind and weather, and what can change a planet's climate over the long term."
      ]
     },
     {
@@ -83,7 +96,7 @@
     },
     {
      "type": "trick",
-     "text": "Think of an atmosphere as a gas blanket tucked in by gravity."
+     "text": "An atmosphere is gas on a gravity leash: the weaker the gravity, the looser the leash and the more gas wanders off into space."
     },
     {
      "type": "trap",
@@ -121,6 +134,7 @@
    "id": "effects",
    "title": "What an atmosphere does",
    "slides": "Ch10.1 pt1: slide 7",
+   "goal": "goal-01",
    "steps": [
     {
      "img": {
@@ -168,6 +182,7 @@
    "id": "worlds",
    "title": "Atmospheres of the terrestrial worlds",
    "slides": "Ch10.1 pt1: slides 4, 8-11",
+   "goal": "goal-01",
    "steps": [
     {
      "img": {
@@ -377,6 +392,7 @@
    "id": "trace",
    "title": "Trace gases and greenhouse gases",
    "slides": "Ch10.1 pt1: slides 12-14",
+   "goal": "goal-02",
    "steps": [
     {
      "img": {
@@ -387,37 +403,8 @@
      "title": "Small amounts that matter",
      "bullets": [
       "Earth's air holds many gases in trace amounts: water vapour (H₂O), carbon dioxide (CO₂), ozone (O₃), pollutants and noble gases.",
-      "The **greenhouse gases** include **CO₂, H₂O, CH₄ (methane) and O₃ (ozone)**. They absorb and re-emit infrared radiation, which warms the planet through the greenhouse effect.",
+      "The **greenhouse gases** include **CO₂, H₂O, CH₄ (methane) and O₃ (ozone)**. They absorb infrared radiation and re-emit it, sending part of it back toward the surface, which warms the planet through the greenhouse effect.",
       "Some trace gases are pollutants but not greenhouse gases (carbon monoxide, sulfur dioxide). Ozone, methane and halocarbons are both."
-     ]
-    },
-    {
-     "img": {
-      "src": "img/atmospheres/gen_greenhouse.webp",
-      "slide": "none (original diagram)",
-      "alt": "Animation: yellow visible sunlight passes through the air and warms the ground; the ground gives off red infrared waves; greenhouse gas molecules absorb the infrared and send some of it back down, so the surface stays warmer."
-     },
-     "title": "How the greenhouse effect works",
-     "bullets": [
-      "Visible sunlight passes through the air and warms the ground.",
-      "The warm ground gives off **infrared** light.",
-      "Greenhouse gas molecules absorb that infrared and re-emit it in all directions, some back down, so the surface ends up warmer than it would be without them.",
-      "Think of a **blanket**: it adds no heat of its own, it just slows the escape of heat. The energy still leaves to space in the end, only less directly."
-     ]
-    },
-    {
-     "img": {
-      "src": "img/atmospheres/gen_warming.webp",
-      "slide": "none (original diagram)",
-      "alt": "Bar chart of average surface temperature without and with the greenhouse effect: Venus -40 vs 470 degrees Celsius (510 degrees warmer), Earth -16 vs 15 (31 warmer), Mars -56 vs -50 (6 warmer). Mercury and the Moon get no greenhouse warming."
-     },
-     "title": "How much warmer?",
-     "bullets": [
-      "Without greenhouse gases, a world's average temperature would depend only on its **distance from the Sun** and its **reflectivity** (how much sunlight it bounces away).",
-      "**Earth** would average about **-16 °C** instead of **15 °C**: 31 °C of greenhouse warming, which keeps most water liquid.",
-      "**Venus** would be about **-40 °C** (its bright clouds reflect most sunlight) but is really about **470 °C**: over 500 °C of warming from its thick CO₂ air.",
-      "**Mars** gains only about **6 °C** (-56 to -50 °C) because its CO₂ air is so thin. **Mercury and the Moon** have no greenhouse warming at all.",
-      "N₂ and O₂ make up most of Earth's air but barely absorb infrared: molecules with just two atoms have few ways to vibrate and spin."
      ]
     },
     {
@@ -449,7 +436,7 @@
    "boxes": [
     {
      "type": "why",
-     "text": "Greenhouse gases let visible sunlight in but slow the escape of infrared heat, like a blanket that lets light through."
+     "text": "Greenhouse gases are only a tiny part of the air, but they are the gases that absorb and re-emit infrared. Nitrogen and oxygen, the bulk of the air, barely interact with it."
     },
     {
      "type": "trick",
@@ -462,24 +449,13 @@
    ],
    "sourceNotes": [
     "Ch10.1 pt1 slides 12-14",
-    "Original animation of the greenhouse effect follows the slide statement that these gases absorb and re-emit infrared",
-    "'How much warmer?' step, blanket analogy and the bar chart follow the textbook (section 10.1, Table 10.2); the chart is an original drawing of those numbers"
+    "The greenhouse mechanism and the 'no greenhouse' numbers moved to the pt4 sections (greenhouse, nogreenhouse) so they follow the instructor's explanation."
    ],
    "images": [
     {
      "src": "img/atmospheres/gases_table_p1-12.webp",
      "slide": "slide 12 (Ch10.1 pt1)",
      "alt": "Table of trace gases in Earth's air with their amount, whether each is a pollutant and whether it is a greenhouse gas: carbon dioxide 420 ppm, water vapour 0 to 4%, ozone 1 ppm, methane 2 ppm, carbon monoxide 0.1 ppm, sulfur dioxide 1 ppb, halocarbons 1 ppb and noble gases 20 ppm."
-    },
-    {
-     "src": "img/atmospheres/gen_greenhouse.webp",
-     "slide": "none (original diagram)",
-     "alt": "Animation: yellow visible sunlight passes through the air and warms the ground; the ground gives off red infrared waves; greenhouse gas molecules absorb the infrared and send some of it back down, so the surface stays warmer."
-    },
-    {
-     "src": "img/atmospheres/gen_warming.webp",
-     "slide": "none (original diagram)",
-     "alt": "Bar chart of average surface temperature without and with the greenhouse effect: Venus -40 vs 470 degrees Celsius (510 degrees warmer), Earth -16 vs 15 (31 warmer), Mars -56 vs -50 (6 warmer). Mercury and the Moon get no greenhouse warming."
     },
     {
      "src": "img/atmospheres/clouds_p1-13.webp",
@@ -497,6 +473,7 @@
    "id": "pressure",
    "title": "Pressure and its units",
    "slides": "Ch10.1 pt2: slide 1",
+   "goal": "goal-01",
    "steps": [
     {
      "img": {
@@ -578,6 +555,7 @@
    "id": "airpressure",
    "title": "Air pressure and altitude",
    "slides": "Ch10.1 pt2: slides 2-5",
+   "goal": "goal-01",
    "steps": [
     {
      "img": {
@@ -665,6 +643,7 @@
    "id": "gaslaw",
    "title": "The ideal gas law and convection",
    "slides": "Ch10.1 pt2: slide 6",
+   "goal": "goal-01",
    "steps": [
     {
      "img": {
@@ -726,7 +705,8 @@
   {
    "id": "gainloss",
    "title": "How planets gain and lose atmospheres",
-   "slides": "Ch10.1 pt2: slides 7-8",
+   "slides": "Ch10.1 pt2: slides 7-8; Book 10.2, pp. 291-292",
+   "goal": "goal-06",
    "steps": [
     {
      "img": {
@@ -778,6 +758,18 @@
       "Gains: outgassing, evaporation and sublimation, impacts of particles and photons, life and people.",
       "Losses: thermal escape, solar wind, large impacts, chemical reactions, condensation."
      ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_escape_factors.webp",
+      "slide": "none (original diagram)",
+      "alt": "Three cards: small worlds have low escape velocity; worlds near the Sun have hotter, faster gas; light gases such as hydrogen and helium escape far more easily than carbon dioxide, nitrogen or oxygen. Below: the rocky planets lost their hydrogen and helium but Venus, Earth and Mars kept heavier gases from volcanoes."
+     },
+     "title": "Who loses gas most easily?",
+     "bullets": [
+      "Thermal escape is strongest on **small** worlds (low escape velocity), worlds **close to the Sun** (hotter, faster gas) and for **light gases** such as hydrogen and helium.",
+      "All the rocky planets are small and warm enough to lose hydrogen and helium, so none kept those gases from the solar nebula. Venus, Earth and Mars held on to the heavier gases released later by outgassing."
+     ]
     }
    ],
    "bullets": [],
@@ -819,6 +811,11 @@
      "src": "img/atmospheres/gen_gain_loss.webp",
      "slide": "none (original diagram)",
      "alt": "Two lists. Ways to gain gas: outgassing from volcanoes, evaporation and sublimation, impacts of particles and photons, and living things and people on Earth. Ways to lose gas: thermal escape, the solar wind, large impacts, chemical reactions with the surface and condensation onto the surface."
+    },
+    {
+     "src": "img/atmhistory/gen_escape_factors.webp",
+     "slide": "none (original diagram)",
+     "alt": "Three cards: small worlds have low escape velocity; worlds near the Sun have hotter, faster gas; light gases such as hydrogen and helium escape far more easily than carbon dioxide, nitrogen or oxygen. Below: the rocky planets lost their hydrogen and helium but Venus, Earth and Mars kept heavier gases from volcanoes."
     }
    ]
   },
@@ -826,6 +823,7 @@
    "id": "sunlight",
    "title": "How sunlight affects an atmosphere",
    "slides": "Ch10.1 pt3: slides 1-2",
+   "goal": "goal-02",
    "steps": [
     {
      "img": {
@@ -880,6 +878,7 @@
    "id": "bluesky",
    "title": "Why the sky is blue and sunsets are red",
    "slides": "Ch10.1 pt3: slide 3",
+   "goal": "goal-03",
    "steps": [
     {
      "img": {
@@ -957,6 +956,7 @@
    "id": "layers",
    "title": "Earth's atmospheric layers",
    "slides": "Ch10.1 pt3: slides 4-7; pt1 slide 5",
+   "goal": "goal-03",
    "steps": [
     {
      "img": {
@@ -1106,6 +1106,7 @@
    "id": "planets",
    "title": "Layers on other planets",
    "slides": "Ch10.1 pt3: slide 8",
+   "goal": "goal-03",
    "steps": [
     {
      "img": {
@@ -1152,6 +1153,7 @@
    "id": "magnetosphere",
    "title": "The magnetosphere and auroras",
    "slides": "Ch10.1 pt3: slide 9",
+   "goal": "goal-03",
    "steps": [
     {
      "img": {
@@ -1206,6 +1208,1071 @@
      "src": "img/atmospheres/aurora_p3-9.webp",
      "slide": "slide 9 (Ch10.1 pt3)",
      "alt": "Green aurora curtains glowing over a dark forest under a starry sky."
+    }
+   ]
+  },
+  {
+   "id": "temperature",
+   "title": "What sets a planet's temperature",
+   "slides": "Ch10.1 pt4: slides 1, 8; Book 10.1, p. 281",
+   "goal": "goal-02",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmospheres/campfire_p4-1.webp",
+      "slide": "slide 1 (Ch10.1 pt4)",
+      "alt": "People sitting around a campfire roasting marshmallows on sticks. Those whose hands are closest to the flames get the most heat, like planets closest to the Sun."
+     },
+     "title": "Distance from the Sun comes first",
+     "bullets": [
+      "**Distance from the Sun** is the main factor in a planet's temperature. The closer a planet is, the more intense the sunlight it receives, just as you feel more heat sitting closer to a campfire.",
+      "Sunlight is the only significant energy source for a rocky planet's surface; heat escaping from the interior has very little effect on surface temperature."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/gen_day_night.webp",
+      "slide": "none (original diagram)",
+      "alt": "Bars of daytime and nighttime surface temperature. Mercury: night -175 °C, day 425 °C, a swing of 600 °C. Moon: night -175 °C, day 125 °C, a swing of 300 °C. Both turn slowly and have almost no air to carry heat to the night side."
+     },
+     "title": "Rotation rate and axial tilt",
+     "bullets": [
+      "A planet's **rotation rate** affects how different its **day and night** temperatures are. A long day gives the sunlit side a long time to heat up and the dark side a long time to cool down.",
+      "Mercury (about 425 °C by day, -175 °C at night) and the Moon (about 125 °C by day, -175 °C at night) turn slowly and have almost no air, so their day-night swings are enormous.",
+      "A planet's **axial tilt** affects how different its **winter and summer** temperatures are: more tilt, more extreme seasons."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/gen_temp_factors.webp",
+      "slide": "none (original diagram)",
+      "alt": "Five labelled cards: 1. distance from the Sun, the main factor; 2. rotation rate, which sets day-night differences; 3. axial tilt, which sets summer-winter differences; 4. atmosphere thickness, which sets the strength of the greenhouse effect; 5. albedo, the fraction of sunlight reflected (higher means cooler)."
+     },
+     "title": "Five factors in all",
+     "bullets": [
+      "Putting it together, a world's temperature depends on its **distance from the Sun**, its **axial tilt**, its **rotation rate**, its **atmosphere thickness** and its **albedo**.",
+      "Distance and albedo decide how much sunlight is absorbed; atmosphere thickness decides how strong the greenhouse effect is; rotation and tilt decide how the warmth is shared out between day and night and between seasons."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Sunlight is the energy source, so anything that changes how much sunlight a planet absorbs (distance, albedo) or how quickly its surface can lose that energy again (the greenhouse effect) changes its temperature."
+    },
+    {
+     "type": "trick",
+     "text": "D-R-T-A-A: Distance, Rotation, Tilt, Atmosphere, Albedo. Distance is the big one."
+    },
+    {
+     "type": "trap",
+     "text": "Distance is the MAIN factor (pt4 slide 1). Rotation changes the day-night DIFFERENCE and tilt the winter-summer DIFFERENCE (pt4 slide 1). The length of a planet's year (orbital period) is not one of the factors (Practice Test 4 Q10, atm-x8-10). Day/night values for Mercury and the Moon come from the table on pt4 slide 6."
+    }
+   ],
+   "images": [
+    {
+     "src": "img/atmospheres/campfire_p4-1.webp",
+     "slide": "slide 1 (Ch10.1 pt4)",
+     "alt": "People sitting around a campfire roasting marshmallows on sticks. Those whose hands are closest to the flames get the most heat, like planets closest to the Sun."
+    },
+    {
+     "src": "img/atmospheres/gen_day_night.webp",
+     "slide": "none (original diagram)",
+     "alt": "Bars of daytime and nighttime surface temperature. Mercury: night -175 °C, day 425 °C, a swing of 600 °C. Moon: night -175 °C, day 125 °C, a swing of 300 °C. Both turn slowly and have almost no air to carry heat to the night side."
+    },
+    {
+     "src": "img/atmospheres/gen_temp_factors.webp",
+     "slide": "none (original diagram)",
+     "alt": "Five labelled cards: 1. distance from the Sun, the main factor; 2. rotation rate, which sets day-night differences; 3. axial tilt, which sets summer-winter differences; 4. atmosphere thickness, which sets the strength of the greenhouse effect; 5. albedo, the fraction of sunlight reflected (higher means cooler)."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.1 pt4 slides 1 and 8",
+    "Day and night temperatures of Mercury and the Moon: the table on pt4 slide 6 (book Table 10.2); 'sunlight is the only significant energy source': book 10.1, p. 281",
+    "Original diagrams: five temperature factors; day-night swings"
+   ]
+  },
+  {
+   "id": "albedo",
+   "title": "Atmosphere thickness and albedo",
+   "slides": "Ch10.1 pt4: slides 2, 6; Book 10.1, p. 281",
+   "goal": "goal-02",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmospheres/worlds_p1-4.webp",
+      "slide": "slide 4 (Ch10.1 pt1)",
+      "alt": "Mercury, Venus, Earth, the Moon and Mars above a view of each surface, with the mass of each atmosphere: Mercury and the Moon about 10^4 kg, Venus 5 x 10^20 kg, Earth 5 x 10^18 kg and Mars 2.5 x 10^16 kg."
+     },
+     "title": "Thicker air, stronger greenhouse effect",
+     "bullets": [
+      "**Atmosphere thickness** determines how strong the greenhouse effect is.",
+      "Venus's thick carbon dioxide air gives a huge greenhouse effect, Earth's moderate air a moderate one, and Mars's thin air only a weak one. Mercury and the Moon, with almost no air, have none."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/icy_planet_p4-2.webp",
+      "slide": "slide 2 (Ch10.1 pt4)",
+      "alt": "A planet almost entirely covered in white ice and snow, half lit by the Sun against black space. Its bright surface reflects most of the sunlight that reaches it."
+     },
+     "title": "Albedo: how much sunlight bounces off",
+     "bullets": [
+      "A planet's reflectivity, or **albedo**, is the **fraction of incoming sunlight it reflects**.",
+      "Bodies with a **high albedo** reflect more sunlight and absorb less, which leads to **cooler** temperatures.",
+      "An ice-covered planet like this one reflects most of the sunlight that reaches it."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/snowfield_p4-2.webp",
+      "slide": "slide 2 (Ch10.1 pt4)",
+      "alt": "A flat, bright white snowfield stretching to the horizon under a pale blue sky. Fresh snow reflects most of the sunlight that falls on it."
+     },
+     "title": "Bright surfaces stay cool",
+     "bullets": [
+      "Clouds, snow and ice reflect **more than 70%** of the light that hits them; dark rocks typically reflect **less than about 20%**.",
+      "Try it: in bright sunshine, a hand under a black shirt warms faster than a hand under a white shirt, because the black cloth absorbs more of the light."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/gen_albedo_bars.webp",
+      "slide": "none (original diagram)",
+      "alt": "Bars of the fraction of sunlight each world reflects: Venus 75% (bright clouds), Earth 29%, Mars 16%, Mercury 12%, Moon 12%. Boxes note that clouds, snow and ice reflect more than 70% of light, while dark rock typically reflects less than about 20%."
+     },
+     "title": "Albedo of the rocky worlds",
+     "bullets": [
+      "Venus reflects about **75%** of the sunlight that reaches it (its bright clouds), Earth about **29%**, Mars **16%**, and Mercury and the Moon only **12%**.",
+      "That is why Venus, although closer to the Sun, would actually be colder than Earth if neither had a greenhouse effect."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Reflected sunlight never warms anything. Only the sunlight a planet absorbs heats its surface, so the more it reflects, the cooler it is."
+    },
+    {
+     "type": "trick",
+     "text": "High albedo = bright and cold (fresh snow). Low albedo = dark and warm (a black shirt, an asphalt road)."
+    },
+    {
+     "type": "trap",
+     "text": "High albedo means COOLER, not warmer (pt4 slide 2). Albedo is the fraction REFLECTED, not absorbed. Atmosphere thickness sets the greenhouse strength; it is a separate factor from albedo, although clouds raise albedo too. Reflectivity values: pt4 slide 6 table."
+    }
+   ],
+   "images": [
+    {
+     "src": "img/atmospheres/worlds_p1-4.webp",
+     "slide": "slide 4 (Ch10.1 pt1)",
+     "alt": "Mercury, Venus, Earth, the Moon and Mars above a view of each surface, with the mass of each atmosphere: Mercury and the Moon about 10^4 kg, Venus 5 x 10^20 kg, Earth 5 x 10^18 kg and Mars 2.5 x 10^16 kg."
+    },
+    {
+     "src": "img/atmospheres/icy_planet_p4-2.webp",
+     "slide": "slide 2 (Ch10.1 pt4)",
+     "alt": "A planet almost entirely covered in white ice and snow, half lit by the Sun against black space. Its bright surface reflects most of the sunlight that reaches it."
+    },
+    {
+     "src": "img/atmospheres/snowfield_p4-2.webp",
+     "slide": "slide 2 (Ch10.1 pt4)",
+     "alt": "A flat, bright white snowfield stretching to the horizon under a pale blue sky. Fresh snow reflects most of the sunlight that falls on it."
+    },
+    {
+     "src": "img/atmospheres/gen_albedo_bars.webp",
+     "slide": "none (original diagram)",
+     "alt": "Bars of the fraction of sunlight each world reflects: Venus 75% (bright clouds), Earth 29%, Mars 16%, Mercury 12%, Moon 12%. Boxes note that clouds, snow and ice reflect more than 70% of light, while dark rock typically reflects less than about 20%."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.1 pt4 slides 2 and 6",
+    "Clouds/snow/ice over 70%, dark rock under 20%, and the black-shirt test: book 10.1, p. 281",
+    "Original diagram: albedo bars from the pt4 slide 6 table; first step reuses the pt1 slide 4 atmosphere-mass picture"
+   ]
+  },
+  {
+   "id": "greenhouse",
+   "title": "How the greenhouse effect really works",
+   "slides": "Ch10.1 pt4: slides 3-5, 8",
+   "goal": "goal-02",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmospheres/gh_wrong_p4-3.webp",
+      "slide": "slide 3 (Ch10.1 pt4)",
+      "alt": "A diagram marked WRONG: yellow sunlight reaches the ground, and red infrared arrows zigzag from molecule to molecule in the air as if the air slowed them down and warmed the ground. A note says air warming does happen but is not the reason for the greenhouse effect."
+     },
+     "title": "Explanations that get it wrong",
+     "bullets": [
+      "Many popular explanations of the greenhouse effect are wrong, even in well-known references.",
+      "The atmosphere does **not** noticeably slow down the escape of infrared photons. Photons travel at the speed of light, so any delay is negligible.",
+      "Air warmed by absorbing infrared does **not** noticeably heat the planet's surface. The air does warm up, but that is not what causes the greenhouse effect.",
+      "Greenhouse gases do **not** 'trap' heat the way a greenhouse does. (A glass greenhouse stays warm mainly by stopping warm air from rising and drifting away.)"
+     ]
+    },
+    {
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/gh_step1_p4-4.webp",
+        "slide": "slide 4 (Ch10.1 pt4)",
+        "alt": "No greenhouse gases: a yellow sunlight arrow hits the ground and three red infrared arrows go straight up and away. The ground is labelled Temp: -16 °C."
+       },
+       "title": "No greenhouse gases: about -16 °C"
+      },
+      {
+       "img": {
+        "src": "img/atmospheres/gh_steps23_p4-4.webp",
+        "slide": "slide 4 (Ch10.1 pt4)",
+        "alt": "With greenhouse gases: sunlight hits the ground and three red infrared arrows rise to a cloud labelled GH gases. Arrows leave the cloud in different directions, one up to space and two back down toward the ground, labelled Temp: getting warmer."
+       },
+       "title": "Add greenhouse gases: getting warmer"
+      },
+      {
+       "img": {
+        "src": "img/atmospheres/gen_greenhouse.webp",
+        "slide": "none (original diagram)",
+        "alt": "Animation: yellow visible sunlight passes through the air and warms the ground; the ground gives off red infrared waves; greenhouse gas molecules absorb the infrared and send some of it back down, so the surface stays warmer."
+       },
+       "title": "Original diagram"
+      }
+     ],
+     "title": "Steps 1 to 3: some infrared comes back",
+     "bullets": [
+      "**1.** Sunlight strikes the surface and warms it. The surface gives off thermal (**infrared**) radiation.",
+      "**2.** Any greenhouse gases in the atmosphere **absorb** these infrared photons and **re-emit** them in **random directions**.",
+      "**3.** Depending on how much greenhouse gas there is, a fraction of the infrared photons escape the planet, while the others end up travelling **back toward the surface**."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/gh_steps45_p4-5.webp",
+      "slide": "slide 5 (Ch10.1 pt4)",
+      "alt": "The new balance: many red infrared arrows rise from the ground to a cloud labelled GH gases, which sends several arrows back down and three up to space. The ground is labelled Temp: +15 °C."
+     },
+     "title": "Steps 4 and 5: a new, warmer balance",
+     "bullets": [
+      "**4.** A surface that emits a photon and then absorbs it again is the same as a surface that never emitted it. So the surface can no longer **cool as quickly** as the Sun heats it up.",
+      "**5.** The surface temperature **rises until the net energy lost** in photons matches the energy arriving in sunlight. For Earth, that takes the surface from about -16 °C to about +15 °C."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/gen_gh_photons.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation of two panels with the same sunlight. Left, no greenhouse gases: red infrared photons rise from the ground and all escape; the surface stays at -16 °C. Right, with greenhouse gases: photons reaching the gas layer are re-emitted in random directions, some back to the ground, and the surface warms to +15 °C as more photons leave it."
+     },
+     "title": "The whole picture",
+     "bullets": [
+      "Without greenhouse gases, every infrared photon leaves, so the surface settles at a cold balance.",
+      "With them, part of the outgoing infrared is sent back down. The surface warms, and a warmer surface gives off more infrared, until what finally escapes equals the sunlight absorbed.",
+      "In short, the greenhouse effect is the surface getting hotter because greenhouse gases absorb a portion of its infrared radiation and re-emit it back down. More greenhouse gas sends more back, so the final temperature is higher."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Energy in must equal energy out. Every photon sent back down is energy the surface gets to keep, so the surface must heat up, and glow more brightly in infrared, before enough energy escapes to balance the incoming sunlight."
+    },
+    {
+     "type": "trick",
+     "text": "Absorb, re-emit, return: a photon that comes back counts as never sent, so the surface warms until 'out' equals 'in'."
+    },
+    {
+     "type": "trap",
+     "text": "The instructor marks the usual explanation, 'including the textbook', WRONG (pt4 slide 3): greenhouse gases do not noticeably slow infrared photons (speed of light), warmed air does not noticeably heat the ground, and the gases do not 'trap' heat like a greenhouse or a blanket. The book (10.1, pp. 280-281) uses the 'slows the escape' / blanket wording. Answer with the instructor's version: absorb and re-emit a portion back down; the surface warms until net loss equals sunlight in (pt4 slides 4-5, 8). Owner's Practice Test 4 Q15 (atm-x8-15 and exam t8) is keyed to the 'absorb and re-emit a portion back towards Earth' option, the instructor's wording (rekeyed 2026-12-01; the owner gave no key for that test)."
+    }
+   ],
+   "images": [
+    {
+     "src": "img/atmospheres/gh_wrong_p4-3.webp",
+     "slide": "slide 3 (Ch10.1 pt4)",
+     "alt": "A diagram marked WRONG: yellow sunlight reaches the ground, and red infrared arrows zigzag from molecule to molecule in the air as if the air slowed them down and warmed the ground. A note says air warming does happen but is not the reason for the greenhouse effect."
+    },
+    {
+     "src": "img/atmospheres/gh_step1_p4-4.webp",
+     "slide": "slide 4 (Ch10.1 pt4)",
+     "alt": "No greenhouse gases: a yellow sunlight arrow hits the ground and three red infrared arrows go straight up and away. The ground is labelled Temp: -16 °C."
+    },
+    {
+     "src": "img/atmospheres/gh_steps23_p4-4.webp",
+     "slide": "slide 4 (Ch10.1 pt4)",
+     "alt": "With greenhouse gases: sunlight hits the ground and three red infrared arrows rise to a cloud labelled GH gases. Arrows leave the cloud in different directions, one up to space and two back down toward the ground, labelled Temp: getting warmer."
+    },
+    {
+     "src": "img/atmospheres/gen_greenhouse.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation: yellow visible sunlight passes through the air and warms the ground; the ground gives off red infrared waves; greenhouse gas molecules absorb the infrared and send some of it back down, so the surface stays warmer."
+    },
+    {
+     "src": "img/atmospheres/gh_steps45_p4-5.webp",
+     "slide": "slide 5 (Ch10.1 pt4)",
+     "alt": "The new balance: many red infrared arrows rise from the ground to a cloud labelled GH gases, which sends several arrows back down and three up to space. The ground is labelled Temp: +15 °C."
+    },
+    {
+     "src": "img/atmospheres/gen_gh_photons.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation of two panels with the same sunlight. Left, no greenhouse gases: red infrared photons rise from the ground and all escape; the surface stays at -16 °C. Right, with greenhouse gases: photons reaching the gas layer are re-emitted in random directions, some back to the ground, and the surface warms to +15 °C as more photons leave it."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.1 pt4 slides 3-5 and 8 (the instructor's explanation, which rejects the book's 'slows the escape' / blanket wording)",
+    "The note that a glass greenhouse works by stopping warm air rising: book 10.1, p. 281",
+    "Original animation: two panels of infrared photons, -16 °C vs +15 °C"
+   ]
+  },
+  {
+   "id": "nogreenhouse",
+   "title": "\"No greenhouse\" temperatures",
+   "slides": "Ch10.1 pt4: slide 6; Book 10.1, Table 10.2",
+   "goal": "goal-02",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmospheres/nogh_table_p4-6.webp",
+      "slide": "slide 6 (Ch10.1 pt4)",
+      "alt": "Table of the greenhouse effect on the terrestrial worlds: distance from the Sun, reflectivity, no-greenhouse temperature, actual temperature and greenhouse warming. Mercury 12%, 163 °C; Venus 75%, -40 °C vs 470 °C, +510 °C; Earth 29%, -16 °C vs 15 °C, +31 °C; Moon 12%, -2 °C; Mars 16%, -56 °C vs -50 °C, +6 °C."
+     },
+     "title": "How much the greenhouse effect adds",
+     "bullets": [
+      "A world's **'no greenhouse' temperature** is the average temperature it would have with no greenhouse warming. It depends only on its **distance from the Sun** and its **reflectivity**.",
+      "**Venus** would be **510 °C colder** without the greenhouse effect: about -40 °C instead of about 470 °C.",
+      "**Earth** would be **31 °C colder**: about -16 °C instead of 15 °C, so it would be **below freezing on average**, too cold for liquid water to flow and life to flourish."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/gen_warming.webp",
+      "slide": "none (original diagram)",
+      "alt": "Bar chart of average surface temperature without and with the greenhouse effect: Venus -40 vs 470 degrees Celsius (510 degrees warmer), Earth -16 vs 15 (31 warmer), Mars -56 vs -50 (6 warmer). Mercury and the Moon get no greenhouse warming."
+     },
+     "title": "Comparing the rocky worlds",
+     "bullets": [
+      "**Mars** gains only about **6 °C** (-56 °C to -50 °C) because its carbon dioxide air is so thin. **Mercury and the Moon** have no greenhouse warming at all; their 'no greenhouse' temperatures lie between their day and night temperatures.",
+      "Venus's 'no greenhouse' temperature (-40 °C) is lower than Earth's (-16 °C) even though Venus is closer to the Sun, because its bright clouds reflect about 75% of the sunlight.",
+      "N₂ and O₂ make up most of Earth's air but barely absorb infrared: molecules with just two atoms have few ways to vibrate and spin. Earth's 31 °C of warming comes from trace gases such as water vapour and CO₂."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "More greenhouse gas means more warming: thin-air Mars gains about 6 °C, Earth about 31 °C and thick-air Venus about 510 °C."
+    },
+    {
+     "type": "trick",
+     "text": "Earth: minus 16 becomes plus 15, so 31 degrees of help. Venus: minus 40 becomes 470, so 510 degrees."
+    },
+    {
+     "type": "trap",
+     "text": "Venus's NO-greenhouse temperature is colder than Earth's (-40 vs -16 °C) because of its 75% reflectivity, not its distance (pt4 slide 6; Table 10.2 footnote). Greenhouse warming = actual minus 'no greenhouse': Earth 31 °C, Venus 510 °C, Mars 6 °C, Mercury and the Moon 0 °C."
+    }
+   ],
+   "images": [
+    {
+     "src": "img/atmospheres/nogh_table_p4-6.webp",
+     "slide": "slide 6 (Ch10.1 pt4)",
+     "alt": "Table of the greenhouse effect on the terrestrial worlds: distance from the Sun, reflectivity, no-greenhouse temperature, actual temperature and greenhouse warming. Mercury 12%, 163 °C; Venus 75%, -40 °C vs 470 °C, +510 °C; Earth 29%, -16 °C vs 15 °C, +31 °C; Moon 12%, -2 °C; Mars 16%, -56 °C vs -50 °C, +6 °C."
+    },
+    {
+     "src": "img/atmospheres/gen_warming.webp",
+     "slide": "none (original diagram)",
+     "alt": "Bar chart of average surface temperature without and with the greenhouse effect: Venus -40 vs 470 degrees Celsius (510 degrees warmer), Earth -16 vs 15 (31 warmer), Mars -56 vs -50 (6 warmer). Mercury and the Moon get no greenhouse warming."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.1 pt4 slide 6 (book Table 10.2 as shown on the slide)",
+    "Mars, Mercury/Moon, Venus reflectivity and the N2/O2 note: book 10.1, pp. 281-282",
+    "Original bar chart of the same numbers"
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather versus climate",
+   "slides": "Ch10.2: slides 1-2; Book 10.2, p. 286",
+   "goal": "goal-04",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmhistory/gen_weather_climate.webp",
+      "slide": "none (original diagram)",
+      "alt": "A wiggly blue line of temperature over many years, labelled weather: the ever-changing mix of wind, clouds, temperature and pressure, with a flat red line through it labelled climate: the average of weather over many years. A note asks whether a few dry years are random weather or the start of a drier climate."
+     },
+     "title": "Two time scales",
+     "bullets": [
+      "**Weather** is the state of the atmosphere at a specific place and time, described by temperature, humidity, cloud cover, wind speed and so on. It changes constantly, making one day hotter, cloudier or stormier than another.",
+      "Predicting weather is difficult, and it gets harder the further into the future you look.",
+      "**Climate** is the long-term average of weather. It is more stable and predictable, because it is shaped by permanent local and global features. A cold desert can still get the odd snowfall; its climate is still cold and dry.",
+      "Climates do change naturally, but usually slowly: over decades, centuries or thousands of years. Over a human lifetime the two can be hard to separate: a drought of a few years might be random weather or the first sign of a drier climate."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmospheres/hurricane_c102-1.webp",
+      "slide": "slide 1 (Ch10.2)",
+      "alt": "A hurricane seen from orbit: a huge spiral of white cloud bands wrapped around a small, clear eye, over blue ocean and nearby land."
+     },
+     "title": "What drives weather",
+     "bullets": [
+      "Wind, rain and the rest are all powered by **energy in the atmosphere**, so only a world with an atmosphere can have weather.",
+      "Earth has the most varied weather of the rocky planets, so it is the main example for how weather works.",
+      "Weather is so complex that local forecasts are reliable only about a week ahead, yet Earth as a whole shows clear, regular wind patterns.",
+      "Storms such as this hurricane show how much energy weather can carry."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Telling weather from climate matters most for judging whether people are changing the climate: one hot summer is weather, a decades-long trend is climate."
+    },
+    {
+     "type": "trick",
+     "text": "Weather is your mood today; climate is your personality."
+    },
+    {
+     "type": "trap",
+     "text": "Climate is NOT 'the weather in a place'; it is the AVERAGE of weather over many years (Book 10.2, p. 286). A single cold day says nothing about climate."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.2 slides 1-2",
+    "Book 10.2, p. 286"
+   ],
+   "images": [
+    {
+     "src": "img/atmhistory/gen_weather_climate.webp",
+     "slide": "none (original diagram)",
+     "alt": "A wiggly blue line of temperature over many years, labelled weather: the ever-changing mix of wind, clouds, temperature and pressure, with a flat red line through it labelled climate: the average of weather over many years. A note asks whether a few dry years are random weather or the start of a drier climate."
+    },
+    {
+     "src": "img/atmospheres/hurricane_c102-1.webp",
+     "slide": "slide 1 (Ch10.2)",
+     "alt": "A hurricane seen from orbit: a huge spiral of white cloud bands wrapped around a small, clear eye, over blue ocean and nearby land."
+    }
+   ]
+  },
+  {
+   "id": "cells",
+   "title": "Heating and circulation cells",
+   "slides": "Ch10.2: slide 5; Book 10.2, pp. 286-287",
+   "goal": "goal-04",
+   "steps": [
+    {
+     "title": "Warm air rises at the equator",
+     "bullets": [
+      "Two things shape global winds: **atmospheric heating** and **planetary rotation**.",
+      "The equator receives more solar heat than the poles. **Warmer air rises at the equator** and flows toward the poles high up; **cooler air descends at the poles** and flows back toward the equator along the surface.",
+      "If Earth did not rotate, this convection would make **two large circulation cells**, one per hemisphere, with winds blowing **north-south**. The real cells reach only a few kilometres above the ground."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/cells_norotation_c102-5.webp",
+        "slide": "slide 5 (Ch10.2)",
+        "alt": "A non-rotating Earth wrapped in two huge loops of air, one Northern Hemisphere and one Southern Hemisphere circulation cell. Air rises at the equator, flows toward each pole high up, sinks at the poles and returns along the surface. Not to scale."
+       },
+       "title": "Without rotation: one cell per hemisphere"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_hadley.webp",
+        "slide": "none (original diagram)",
+        "alt": "Animation: a globe lit by the Sun from the right with one large loop of air in each hemisphere. Dots ride the loops: warm air rises at the equator and flows toward the poles high up, then cool polar air sinks and returns to the equator along the surface. The loops are drawn much taller than the few kilometres they really are."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_heat_transport.webp",
+      "slide": "none (original diagram)",
+      "alt": "Venus, Earth and Mars, each with an equator thermometer and a pole thermometer. On Venus both read hot because thick air carries heat to the poles; on Earth the pole is cooler but warmed by circulation; on Mars the thin air carries little heat and the pole is far colder than the equator."
+     },
+     "title": "Cells carry heat poleward",
+     "bullets": [
+      "Circulation cells move heat upward and from the equator toward the poles, so Earth's poles are much warmer than they would be without them.",
+      "**Venus**: the dense air carries so much heat that the equator and the poles are almost the same temperature.",
+      "**Mars**: the thin air carries very little heat, so the poles stay much colder than the equator."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Thicker air holds and carries more thermal energy, so the same circulation evens out temperatures far better on Venus than on Mars."
+    },
+    {
+     "type": "trick",
+     "text": "Hot air goes up and out to the poles; cold air comes down and back to the equator: a conveyor belt for heat."
+    },
+    {
+     "type": "trap",
+     "text": "Without rotation there would be ONE cell per hemisphere, not three (Book 10.2, p. 287, Figure 10.13); rotation is what splits Earth's cells."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.2 slide 5",
+    "Book 10.2, pp. 286-287 ('Atmospheric Heating and Circulation Cells')",
+    "Original diagrams: single-cell circulation animation; heat transport on Venus, Earth and Mars"
+   ],
+   "images": [
+    {
+     "src": "img/atmospheres/cells_norotation_c102-5.webp",
+     "slide": "slide 5 (Ch10.2)",
+     "alt": "A non-rotating Earth wrapped in two huge loops of air, one Northern Hemisphere and one Southern Hemisphere circulation cell. Air rises at the equator, flows toward each pole high up, sinks at the poles and returns along the surface. Not to scale."
+    },
+    {
+     "src": "img/atmhistory/gen_hadley.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation: a globe lit by the Sun from the right with one large loop of air in each hemisphere. Dots ride the loops: warm air rises at the equator and flows toward the poles high up, then cool polar air sinks and returns to the equator along the surface. The loops are drawn much taller than the few kilometres they really are."
+    },
+    {
+     "src": "img/atmhistory/gen_heat_transport.webp",
+     "slide": "none (original diagram)",
+     "alt": "Venus, Earth and Mars, each with an equator thermometer and a pole thermometer. On Venus both read hot because thick air carries heat to the poles; on Earth the pole is cooler but warmed by circulation; on Mars the thin air carries little heat and the pole is far colder than the equator."
+    }
+   ]
+  },
+  {
+   "id": "coriolis",
+   "title": "Rotation and the Coriolis effect",
+   "slides": "Ch10.2: slide 4; Book 10.2, pp. 287-288",
+   "goal": "goal-04",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmhistory/gen_merry_go_round.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation of a merry-go-round seen from above, turning counterclockwise. A red ball rolled inward from the edge and a blue ball rolled outward from near the centre both curve to the right of the dashed lines they were aimed along. Notes: the inward ball starts with the faster outer speed and gets ahead; the outward ball starts slow and lags; spinning the other way, both would veer left."
+     },
+     "title": "The merry-go-round",
+     "bullets": [
+      "On a spinning merry-go-round the outer edge moves faster than the middle, because it has farther to go each turn.",
+      "Roll a ball inward from the edge: it keeps its fast edge speed, gets ahead of the slower inner parts and veers to the **right** (for counterclockwise spin).",
+      "Roll it outward from near the centre: it starts slow, falls behind the faster outer parts and **also** veers right. On a clockwise merry-go-round both would veer left.",
+      "This sideways drift is the **Coriolis effect**."
+     ]
+    },
+    {
+     "title": "On the rotating Earth",
+     "bullets": [
+      "The Coriolis effect comes from the **different rotation speeds of different latitudes**: the equator circles Earth's axis faster than places near the poles.",
+      "Air moving **toward the poles** gets ahead of the surface beneath it and travels **east**. Air moving **toward the equator** falls behind the surface and travels **west**.",
+      "Either way, moving air turns to its **right in the Northern Hemisphere** and to its **left in the Southern Hemisphere**."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/coriolis_globe_c102-4.webp",
+        "slide": "slide 4 (Ch10.2)",
+        "alt": "Earth spinning (arrow at the North Pole) with two low-pressure centres marked L. Air flowing into the northern low curves so the storm turns counterclockwise; the southern one turns clockwise. A dotted red line marks the equator."
+       },
+       "title": "Storms around lows turn opposite ways in the two hemispheres"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_coriolis_earth.webp",
+        "slide": "none (original diagram)",
+        "alt": "A globe with curved arrows. In the Northern Hemisphere, air moving north and air moving south both bend to their right; in the Southern Hemisphere they bend to their left. Notes explain that the equator circles the axis faster than the poles and that the effect matters only over hundreds of kilometres."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_low_pressure.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation of two storms, each around a low-pressure centre marked L. Arrows spiral inward. In the Northern Hemisphere the spiral turns counterclockwise; in the Southern Hemisphere it turns clockwise."
+     },
+     "title": "Why storms spin",
+     "bullets": [
+      "Uneven heating creates areas of slightly high (H) and low (L) pressure. Storms form around lows, which pull in air from all around.",
+      "The Coriolis effect turns the inflowing air, so storms swirl **counterclockwise in the north** and **clockwise in the south**.",
+      "This spin around a low can be very stable, so a storm can last days or weeks while it is carried across the globe."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_drain_scale.webp",
+      "slide": "none (original diagram)",
+      "alt": "Left: a hurricane hundreds of kilometres across whose spin is set by the Coriolis effect. Right: a small sink drain under a metre across, where the Coriolis effect is far too weak; the bowl's shape and how the water started moving decide which way it swirls."
+     },
+     "title": "The draining-sink myth",
+     "bullets": [
+      "Hurricanes really do spin opposite ways in the two hemispheres, but sinks and toilets do not drain 'backward' south of the equator.",
+      "The Coriolis effect matters only when material moves much closer to or farther from the rotation axis, over **hundreds of kilometres**. For a drain it is negligible; the bowl's shape and how the water started moving decide."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Nothing pushes the air sideways: it keeps the speed it started with while the ground underneath moves at a different speed, so it drifts relative to the ground."
+    },
+    {
+     "type": "trick",
+     "text": "North: Right. South: Left. ('NR, SL' - Northern Right, Southern Left.)"
+    },
+    {
+     "type": "trap",
+     "text": "Air bends right in the NORTHERN Hemisphere whether it moves north or south (Book 10.2, p. 287). Northern lows spin COUNTERclockwise even though the air turns right (Figure 10.15). The Coriolis effect does not decide how a toilet flushes (Common Misconceptions, p. 288)."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.2 slide 4",
+    "Book 10.2, pp. 287-288 ('Rotation and the Coriolis Effect'; Common Misconceptions: toilets in the Southern Hemisphere)",
+    "Original diagrams: merry-go-round animation, Coriolis on Earth, low-pressure spiral animation, drain scale"
+   ],
+   "images": [
+    {
+     "src": "img/atmhistory/gen_merry_go_round.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation of a merry-go-round seen from above, turning counterclockwise. A red ball rolled inward from the edge and a blue ball rolled outward from near the centre both curve to the right of the dashed lines they were aimed along. Notes: the inward ball starts with the faster outer speed and gets ahead; the outward ball starts slow and lags; spinning the other way, both would veer left."
+    },
+    {
+     "src": "img/atmospheres/coriolis_globe_c102-4.webp",
+     "slide": "slide 4 (Ch10.2)",
+     "alt": "Earth spinning (arrow at the North Pole) with two low-pressure centres marked L. Air flowing into the northern low curves so the storm turns counterclockwise; the southern one turns clockwise. A dotted red line marks the equator."
+    },
+    {
+     "src": "img/atmhistory/gen_coriolis_earth.webp",
+     "slide": "none (original diagram)",
+     "alt": "A globe with curved arrows. In the Northern Hemisphere, air moving north and air moving south both bend to their right; in the Southern Hemisphere they bend to their left. Notes explain that the equator circles the axis faster than the poles and that the effect matters only over hundreds of kilometres."
+    },
+    {
+     "src": "img/atmhistory/gen_low_pressure.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation of two storms, each around a low-pressure centre marked L. Arrows spiral inward. In the Northern Hemisphere the spiral turns counterclockwise; in the Southern Hemisphere it turns clockwise."
+    },
+    {
+     "src": "img/atmhistory/gen_drain_scale.webp",
+     "slide": "none (original diagram)",
+     "alt": "Left: a hurricane hundreds of kilometres across whose spin is set by the Coriolis effect. Right: a small sink drain under a metre across, where the Coriolis effect is far too weak; the bowl's shape and how the water started moving decide which way it swirls."
+    }
+   ]
+  },
+  {
+   "id": "winds",
+   "title": "Three cells and Earth's wind belts",
+   "slides": "Ch10.2: slides 3, 6-7; Book 10.2, pp. 286-289",
+   "goal": "goal-04",
+   "steps": [
+    {
+     "title": "Each big cell splits into three",
+     "bullets": [
+      "On the rotating Earth, the Coriolis effect deflects the north-south winds into **pure eastward** ones at about **30° N and S**.",
+      "This breaks off the cells nearest the equator, called the **Hadley cells**, and creates another two pairs of cells whose air currents **lock together like gears**: three cells per hemisphere, six in all.",
+      "Air flowing from the poles along the ground would have to travel about 10,000 km to reach the equator; long before then the Coriolis effect has turned it sideways."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/cells_rotation_c102-6.webp",
+        "slide": "slide 6 (Ch10.2)",
+        "alt": "The rotating Earth wrapped in six loops of air, three Northern Hemisphere and three Southern Hemisphere circulation cells, each turning the opposite way to its neighbour like interlocking gears. Not to scale."
+       },
+       "title": "With rotation: three cells per hemisphere"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_three_cells.webp",
+        "slide": "none (original diagram)",
+        "alt": "A globe with three loops of circulating air in each hemisphere, split at about 30 and 60 degrees latitude. Labels: high latitudes 60-90 degrees, winds blow east to west; mid-latitudes 30-60 degrees, winds blow west to east; near the equator 0-30 degrees, winds blow east to west. The Coriolis effect turns north-south flow into east-west winds."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    },
+    {
+     "title": "The wind belts",
+     "bullets": [
+      "Winds blow in different directions at different latitudes: **tropical easterlies** (the **trade winds**) blow from east to west, the **westerlies** at temperate latitudes blow from west to east, and the **polar easterlies** blow from east to west.",
+      "In the cells nearest the equator and the poles, surface air flows toward the equator and is turned into winds that blow **east to west**.",
+      "In the mid-latitude cells, surface air flows toward the poles and is turned into winds that blow **west to east**. That is why storms usually hit the west coast of North America first and then move east.",
+      "In short, rotation turns north-south flow into east-west winds."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/wind_belts_c102-3.webp",
+        "slide": "slide 3 (Ch10.2)",
+        "alt": "Earth with white arrows showing the surface winds: near the equator (red line) and near the poles the arrows point west (east-to-west winds), while at middle latitudes they point east (west-to-east winds)."
+       },
+       "title": "Winds blow different ways at different latitudes"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_wind_belts.webp",
+        "slide": "none (original diagram)",
+        "alt": "Animation of a flat map striped by latitude with moving arrows: east-to-west winds near the equator and at high latitudes, west-to-east winds at mid-latitudes in both hemispheres. A storm cloud drifts eastward across the northern mid-latitudes, like storms crossing North America toward the east coast."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_coriolis_planets.webp",
+      "slide": "none (original diagram)",
+      "alt": "Venus, Earth, Mars and a striped Jupiter side by side. Venus spins very slowly, so its Coriolis effect is very weak and it has two big cells; Earth's is strong enough to split each cell into three; small Mars has a weak effect; huge, fast Jupiter has many smaller cells."
+     },
+     "title": "Coriolis on other planets",
+     "bullets": [
+      "The splitting of Earth's air currents into **six circulation cells** is a product of Earth's **rotation speed and size**. The Coriolis effect works on every planet: **larger size** and **faster rotation** both make it stronger.",
+      "Only Earth, among the rocky planets, has a Coriolis effect strong enough to split its two big cells. **Venus** has a very weak effect because it spins so slowly; **Mars** has a weak one because it is small.",
+      "**Jupiter's** weather is also driven by the Coriolis effect. Its faster rotation and much larger size give it **many more** opposing jet streams and air currents than Earth."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "The mid-latitude cell is turned by its neighbours like a middle gear, so its surface air runs poleward, the opposite way to the other two cells, and the Coriolis effect turns it eastward."
+    },
+    {
+     "type": "trick",
+     "text": "Equator and poles: 'Easterlies' at both ends. The middle is the odd one out: west to east."
+    },
+    {
+     "type": "trap",
+     "text": "Mid-latitude winds blow FROM west TO east; equatorial and high-latitude winds blow east to west (Book 10.2, Figure 10.12). Mars's weak Coriolis effect comes from its small size, Venus's from its slow spin (p. 289). The slides call only the equatorial cells the 'Hadley' cells (Ch10.2 slide 6); the book uses the name for the single big cell of a non-rotating planet."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.2 slides 3, 6-7 (slide 7's two pictures repeat slides 3 and 6 and are not shown twice)",
+    "Book 10.2, pp. 286-289 (Global Wind Patterns; Coriolis strength on other planets)",
+    "Original diagrams: three-cell globe, wind belt animation, planet comparison"
+   ],
+   "images": [
+    {
+     "src": "img/atmospheres/cells_rotation_c102-6.webp",
+     "slide": "slide 6 (Ch10.2)",
+     "alt": "The rotating Earth wrapped in six loops of air, three Northern Hemisphere and three Southern Hemisphere circulation cells, each turning the opposite way to its neighbour like interlocking gears. Not to scale."
+    },
+    {
+     "src": "img/atmhistory/gen_three_cells.webp",
+     "slide": "none (original diagram)",
+     "alt": "A globe with three loops of circulating air in each hemisphere, split at about 30 and 60 degrees latitude. Labels: high latitudes 60-90 degrees, winds blow east to west; mid-latitudes 30-60 degrees, winds blow west to east; near the equator 0-30 degrees, winds blow east to west. The Coriolis effect turns north-south flow into east-west winds."
+    },
+    {
+     "src": "img/atmospheres/wind_belts_c102-3.webp",
+     "slide": "slide 3 (Ch10.2)",
+     "alt": "Earth with white arrows showing the surface winds: near the equator (red line) and near the poles the arrows point west (east-to-west winds), while at middle latitudes they point east (west-to-east winds)."
+    },
+    {
+     "src": "img/atmhistory/gen_wind_belts.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation of a flat map striped by latitude with moving arrows: east-to-west winds near the equator and at high latitudes, west-to-east winds at mid-latitudes in both hemispheres. A storm cloud drifts eastward across the northern mid-latitudes, like storms crossing North America toward the east coast."
+    },
+    {
+     "src": "img/atmhistory/gen_coriolis_planets.webp",
+     "slide": "none (original diagram)",
+     "alt": "Venus, Earth, Mars and a striped Jupiter side by side. Venus spins very slowly, so its Coriolis effect is very weak and it has two big cells; Earth's is strong enough to split each cell into three; small Mars has a weak effect; huge, fast Jupiter has many smaller cells."
+    }
+   ]
+  },
+  {
+   "id": "clouds",
+   "title": "Clouds, rain and forecasts",
+   "slides": "Book 10.2, pp. 289-290",
+   "goal": "goal-04",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmhistory/gen_water_cycle.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation: vapour rises from the ocean, a cloud forms high above a mountain, and drops grow and fall as rain on the land. Labels: 1, water evaporates; 2, convection carries the vapour up to cooler air; 3, it condenses into droplets or ice flakes, a cloud; 4, drops grow larger; 5, too heavy to stay up, they fall as rain, snow or hail."
+     },
+     "title": "From vapour to rain",
+     "bullets": [
+      "Rain, snow and hail together are **precipitation**, and precipitation needs clouds.",
+      "Clouds are tiny droplets of liquid water or flakes of ice, made when **water vapour condenses**.",
+      "The cycle: water evaporates from the surface; **convection** lifts the vapour to high, cold parts of the troposphere; it condenses into a cloud; the drops or flakes grow; when updrafts can no longer hold them up they fall as rain, snow or hail.",
+      "Wind forced up over mountains can also lift air high enough to make clouds."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_clouds_balance.webp",
+      "slide": "none (original diagram)",
+      "alt": "Sunlight bouncing off the top of a cloud back to space, and infrared arrows from the ground going up into the cloud and back down. Labels: cooling, clouds reflect sunlight; warming, clouds are made of greenhouse molecules that hold in infrared heat."
+     },
+     "title": "Clouds cool and warm",
+     "bullets": [
+      "Clouds are made from minor ingredients of the air, yet they have big effects.",
+      "They **reflect sunlight** back to space, which cools the surface, but they are also made of **greenhouse molecules**, which warm it."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_rain_deserts.webp",
+      "slide": "none (original diagram)",
+      "alt": "A green globe with a dark green rainy band at the equator and sandy bands at about 25 degrees north and south. Notes: the equator gets the most sunlight and convection, so lots of rain and jungles; the cells carry the dried-out air away and it sinks at 20-30 degrees, making deserts; summer afternoon convection brings thunderstorms."
+     },
+     "title": "Jungles and deserts",
+     "bullets": [
+      "Stronger convection means more clouds and rain. That is why thunderstorms are common on summer afternoons, when the sun-warmed ground drives strong convection.",
+      "The equator gets the most sunlight, the most convection and the most rain: lush jungles.",
+      "The rain wrings the moisture out of the air, and the circulation cells carry that dried air away from the equator, leaving little rain for latitudes of **20-30° north or south**: deserts."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/atmhistory/gen_chaos.webp",
+      "slide": "none (original diagram)",
+      "alt": "Animation of a graph over 30 days with two forecast lines, blue and red, that start almost the same, stay together for the first few days and then wander completely apart by a month. A grey band marks the long-term average, which stays predictable: climate models remain reliable even when weather cannot be forecast."
+     },
+     "title": "Why forecasts fail after about a week",
+     "bullets": [
+      "A forecast needs the current state of the weather (the **initial conditions**) and the physical laws for how it changes. Scientists run a computer 'model world' with both.",
+      "Change the starting wind speed slightly over Brazil and tomorrow's New York forecast barely changes, but next month's may be completely different. This extreme sensitivity is the **butterfly effect**, the hallmark of a **chaotic system** described by nonlinear equations.",
+      "Chaotic does not mean random: weather is 'predictably unpredictable'. Because **climate** is the long-term average, the chaos averages out, so climate models can be trusted far beyond the week or so that weather forecasts last."
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Rising air cools; cool air holds less vapour, so it condenses. Anything that lifts air (convection or mountains) makes clouds."
+    },
+    {
+     "type": "trick",
+     "text": "Evaporate, Elevate, Condense, Grow, Fall."
+    },
+    {
+     "type": "trap",
+     "text": "Unpredictable weather does NOT make climate predictions unreliable: climate is an average, so the chaos averages out (Book 10.2, Special Topic, p. 289). Deserts at 20-30° are caused by dry air from the circulation cells, not by distance from the Sun (p. 290)."
+    }
+   ],
+   "sourceNotes": [
+    "Book 10.2, pp. 289-290 ('Clouds and Precipitation'; Figure 10.17; Special Topic 'Weather and Chaos')",
+    "Original diagrams: water cycle animation, clouds' two effects, jungles and deserts, forecast divergence animation"
+   ],
+   "images": [
+    {
+     "src": "img/atmhistory/gen_water_cycle.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation: vapour rises from the ocean, a cloud forms high above a mountain, and drops grow and fall as rain on the land. Labels: 1, water evaporates; 2, convection carries the vapour up to cooler air; 3, it condenses into droplets or ice flakes, a cloud; 4, drops grow larger; 5, too heavy to stay up, they fall as rain, snow or hail."
+    },
+    {
+     "src": "img/atmhistory/gen_clouds_balance.webp",
+     "slide": "none (original diagram)",
+     "alt": "Sunlight bouncing off the top of a cloud back to space, and infrared arrows from the ground going up into the cloud and back down. Labels: cooling, clouds reflect sunlight; warming, clouds are made of greenhouse molecules that hold in infrared heat."
+    },
+    {
+     "src": "img/atmhistory/gen_rain_deserts.webp",
+     "slide": "none (original diagram)",
+     "alt": "A green globe with a dark green rainy band at the equator and sandy bands at about 25 degrees north and south. Notes: the equator gets the most sunlight and convection, so lots of rain and jungles; the cells carry the dried-out air away and it sinks at 20-30 degrees, making deserts; summer afternoon convection brings thunderstorms."
+    },
+    {
+     "src": "img/atmhistory/gen_chaos.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation of a graph over 30 days with two forecast lines, blue and red, that start almost the same, stay together for the first few days and then wander completely apart by a month. A grey band marks the long-term average, which stays predictable: climate models remain reliable even when weather cannot be forecast."
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "title": "Four causes of long-term climate change",
+   "slides": "Ch10.2: slides 8-11; Book 10.2, pp. 290-291",
+   "goal": "goal-05",
+   "steps": [
+    {
+     "img": {
+      "src": "img/atmhistory/gen_four_factors.webp",
+      "slide": "none (original diagram)",
+      "alt": "Four cards: 1, the Sun's luminosity rises about 10% per billion years; 2, changes in axial tilt between 22° and 25° make seasons more or less extreme; 3, changes in albedo from ice, clouds or volcanic dust; 4, more greenhouse gas sends more of the surface's infrared back down and warms a planet, less cools it."
+     },
+     "title": "The four factors",
+     "bullets": [
+      "Long-term climate change on a planet can be caused by changes in four things: **the Sun's luminosity**, **axial tilt**, **albedo** (reflectivity) and **greenhouse gas content**.",
+      "More than one can act at the same time."
+     ]
+    },
+    {
+     "title": "Solar brightening",
+     "bullets": [
+      "The Sun's luminosity is **very gradually increasing** with time: about **+10% per billion years**. That slowly increases the sunlight every planet receives.",
+      "The effect is noticeable only over **tens of millions of years** or more, and other factors can easily overwhelm it.",
+      "Brightening alone would make every planet warmer now than in the past, yet Mars and Earth were both warmer at times long ago, so other factors must matter too."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/sun_earth_c102-8.webp",
+        "slide": "slide 8 (Ch10.2)",
+        "alt": "The glowing edge of the Sun on the left sends wavy yellow rays of sunlight across to a small Earth on the right."
+       },
+       "title": "Sunlight reaching Earth"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_solar_brightening.webp",
+        "slide": "none (original diagram)",
+        "alt": "Three Suns growing slightly larger from left to right: today 100%, in 1 billion years about 110%, in 2 billion years about 120%. The Sun's luminosity rises about 10% every billion years; a note says each planet slowly receives more sunlight, far too slowly to notice over less than tens of millions of years."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    },
+    {
+     "title": "Changes in axis tilt",
+     "bullets": [
+      "**Greater tilt** produces more extreme seasons, while **lesser tilt** keeps seasonal differences milder. Small gravitational tugs from other bodies in the solar system make Earth's tilt (about **23.5°** now) vary between **22° and 25°** over thousands to millions of years.",
+      "**More tilt**: more extreme seasons. Warmer summers stop ice building up, so the planet reflects less and warms overall.",
+      "**Less tilt**: milder seasons; ice can build up and the planet cools. Times of smaller tilt match Earth's ice ages over the past few million years.",
+      "These cyclic changes in tilt and orbit are called **Milankovitch cycles**. Mars probably has far larger swings."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/tilt_c102-9.webp",
+        "slide": "slide 9 (Ch10.2)",
+        "alt": "Top: Earth orbiting the Sun with its axis tilted. Bottom: Earth's axis tilted 23.5° from upright relative to the plane of its orbit, with dashed lines showing the tilt can range between 22° and 25°."
+       },
+       "title": "Earth's tilt varies between 22° and 25°"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_axis_tilt.webp",
+        "slide": "none (original diagram)",
+        "alt": "Animation: Earth's tilted axis rocks slowly back and forth while a label counts between 22 and 25 degrees (today about 23.5). Cards: more tilt brings hotter summers and colder winters and less ice, so warmer overall; less tilt lets ice build up, cooler, matching past ice ages; these Milankovitch cycles come from small gravity tugs."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    },
+    {
+     "title": "Changes in reflectivity",
+     "bullets": [
+      "**Higher albedo results in a cooler planet**: a planet that reflects more sunlight absorbs less.",
+      "Volcanic eruptions release tiny dust particles called **aerosols** that reflect sunlight; cooling can last years if they reach the stratosphere. Growing ice caps and more clouds also raise reflectivity (though clouds add greenhouse warming too).",
+      "People change reflectivity both ways: smog and deforestation raise it, while roads, cities and the loss of Arctic sea ice lower it (water reflects much less sunlight than ice). The net direction and size are not yet certain."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/albedo_change_c102-10.webp",
+        "slide": "slide 10 (Ch10.2)",
+        "alt": "Sunlight travels from the Sun on the left to Earth on the right, and part of it bounces off Earth back into space as a reflected yellow ray."
+       },
+       "title": "Part of the sunlight is reflected back to space"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_reflectivity.webp",
+        "slide": "none (original diagram)",
+        "alt": "Four cards. Reflect more and cool: ice and snow, more clouds, volcanic dust. Reflect less and warm: open water where sea ice was, shrinking ice caps. People raise reflectivity with smog and by cutting forests. People lower it with roads and cities and by melting Arctic sea ice."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    },
+    {
+     "title": "Changes in greenhouse gases",
+     "bullets": [
+      "Probably the **most important** factor: **more greenhouse gases result in a warmer planet**, because more of the surface's infrared is sent back down; fewer greenhouse gases mean a cooler planet.",
+      "Enough warming can vaporize more water, adding gas and raising the air pressure. Enough cooling can freeze gases out, lowering the pressure.",
+      "Changes in greenhouse gases seem to have had the biggest effect on the long-term climates of Venus, Earth and Mars."
+     ],
+     "figures": [
+      {
+       "img": {
+        "src": "img/atmospheres/gh_change_c102-10.webp",
+        "slide": "slide 10 (Ch10.2)",
+        "alt": "Earth surrounded by a glowing blue layer of air, with wiggly reddish infrared rays leaving the surface and zigzagging back and forth in the air around it."
+       },
+       "title": "Infrared from the surface sent back and forth by greenhouse gases"
+      },
+      {
+       "img": {
+        "src": "img/atmhistory/gen_greenhouse_change.webp",
+        "slide": "none (original diagram)",
+        "alt": "Two rows of linked boxes. Top, in red: more greenhouse gas, the planet warms, more water vaporizes into the air, air pressure rises. Bottom, in blue: less greenhouse gas, the planet cools, some gases freeze out, air pressure may drop."
+       },
+       "title": "Original diagram"
+      }
+     ]
+    }
+   ],
+   "bullets": [],
+   "boxes": [
+    {
+     "type": "why",
+     "text": "Every factor works by changing the planet's energy balance: how much sunlight arrives, how much of it is absorbed, or how much of the surface's infrared finally escapes to space."
+    },
+    {
+     "type": "trick",
+     "text": "S-T-R-G: Sun, Tilt, Reflectivity, Greenhouse."
+    },
+    {
+     "type": "trap",
+     "text": "Greater tilt makes the planet WARMER overall (less ice), not colder (Book 10.2, p. 291). Solar brightening is far too slow to explain changes over centuries (p. 290). The slides give about +10% per billion years (Ch10.2 slide 8); the book says the Sun is about 30% brighter than when the solar system was young. Deforestation INCREASES reflectivity; cities DECREASE it (p. 291)."
+    }
+   ],
+   "sourceNotes": [
+    "Ch10.2 slides 8-11 (the Sun's luminosity +10% per billion years follows slide 8; the book says about 30% brighter than when young)",
+    "Book 10.2, pp. 290-291",
+    "Original diagrams: four factors and solar brightening (redrawn to match the slides), tilt animation, reflectivity cards, greenhouse change chains"
+   ],
+   "images": [
+    {
+     "src": "img/atmhistory/gen_four_factors.webp",
+     "slide": "none (original diagram)",
+     "alt": "Four cards: 1, the Sun's luminosity rises about 10% per billion years; 2, changes in axial tilt between 22° and 25° make seasons more or less extreme; 3, changes in albedo from ice, clouds or volcanic dust; 4, more greenhouse gas sends more of the surface's infrared back down and warms a planet, less cools it."
+    },
+    {
+     "src": "img/atmospheres/sun_earth_c102-8.webp",
+     "slide": "slide 8 (Ch10.2)",
+     "alt": "The glowing edge of the Sun on the left sends wavy yellow rays of sunlight across to a small Earth on the right."
+    },
+    {
+     "src": "img/atmhistory/gen_solar_brightening.webp",
+     "slide": "none (original diagram)",
+     "alt": "Three Suns growing slightly larger from left to right: today 100%, in 1 billion years about 110%, in 2 billion years about 120%. The Sun's luminosity rises about 10% every billion years; a note says each planet slowly receives more sunlight, far too slowly to notice over less than tens of millions of years."
+    },
+    {
+     "src": "img/atmospheres/tilt_c102-9.webp",
+     "slide": "slide 9 (Ch10.2)",
+     "alt": "Top: Earth orbiting the Sun with its axis tilted. Bottom: Earth's axis tilted 23.5° from upright relative to the plane of its orbit, with dashed lines showing the tilt can range between 22° and 25°."
+    },
+    {
+     "src": "img/atmhistory/gen_axis_tilt.webp",
+     "slide": "none (original diagram)",
+     "alt": "Animation: Earth's tilted axis rocks slowly back and forth while a label counts between 22 and 25 degrees (today about 23.5). Cards: more tilt brings hotter summers and colder winters and less ice, so warmer overall; less tilt lets ice build up, cooler, matching past ice ages; these Milankovitch cycles come from small gravity tugs."
+    },
+    {
+     "src": "img/atmospheres/albedo_change_c102-10.webp",
+     "slide": "slide 10 (Ch10.2)",
+     "alt": "Sunlight travels from the Sun on the left to Earth on the right, and part of it bounces off Earth back into space as a reflected yellow ray."
+    },
+    {
+     "src": "img/atmhistory/gen_reflectivity.webp",
+     "slide": "none (original diagram)",
+     "alt": "Four cards. Reflect more and cool: ice and snow, more clouds, volcanic dust. Reflect less and warm: open water where sea ice was, shrinking ice caps. People raise reflectivity with smog and by cutting forests. People lower it with roads and cities and by melting Arctic sea ice."
+    },
+    {
+     "src": "img/atmospheres/gh_change_c102-10.webp",
+     "slide": "slide 10 (Ch10.2)",
+     "alt": "Earth surrounded by a glowing blue layer of air, with wiggly reddish infrared rays leaving the surface and zigzagging back and forth in the air around it."
+    },
+    {
+     "src": "img/atmhistory/gen_greenhouse_change.webp",
+     "slide": "none (original diagram)",
+     "alt": "Two rows of linked boxes. Top, in red: more greenhouse gas, the planet warms, more water vaporizes into the air, air pressure rises. Bottom, in blue: less greenhouse gas, the planet cools, some gases freeze out, air pressure may drop."
     }
    ]
   }
@@ -1271,9 +2338,9 @@
   {
    "id": "atm-c4",
    "front": "Albedo",
-   "back": "How much light a surface or planet reflects. Together with heat transport and the greenhouse effect it helps set a world's temperature.",
-   "short": "Fraction of light reflected",
-   "src": "Ch10.1 pt1 slide 7"
+   "back": "The fraction of incoming sunlight a planet or surface reflects. A high albedo means more sunlight reflected, less absorbed, and a cooler planet.",
+   "short": "Fraction of sunlight reflected",
+   "src": "Ch10.1 pt4 slide 2"
   },
   {
    "id": "atm-c5",
@@ -1336,9 +2403,9 @@
   {
    "id": "atm-c13",
    "front": "Greenhouse effect",
-   "back": "Warming of a planet's surface because greenhouse gases absorb infrared light given off by the ground and re-emit some of it back down.",
-   "short": "Infrared trapped, surface warms",
-   "src": "Ch10.1 pt1 slide 12"
+   "back": "A planet's surface getting hotter because greenhouse gases absorb the infrared the surface gives off and re-emit it in random directions, sending a portion back down, so the surface cannot cool as fast as the Sun heats it.",
+   "short": "Infrared re-emitted back down",
+   "src": "Ch10.1 pt4 slides 4-5, 8"
   },
   {
    "id": "atm-c14",
@@ -1540,7 +2607,215 @@
    "front": "\"No greenhouse\" temperature",
    "back": "The average temperature a world would have with no greenhouse warming, set only by its distance from the Sun and its reflectivity. Earth: -16 °C instead of 15 °C.",
    "short": "Temp from distance + reflectivity only",
-   "src": "Ch10.1 textbook Table 10.2"
+   "src": "Ch10.1 pt4 slide 6"
+  },
+  {
+   "id": "ah-c1",
+   "front": "Weather",
+   "back": "The ever-changing mix of wind, clouds, temperature and pressure from day to day.",
+   "short": "Day-to-day conditions",
+   "src": "Book 10.2, p. 286"
+  },
+  {
+   "id": "ah-c2",
+   "front": "Climate",
+   "back": "The average of weather over many years.",
+   "short": "Long-term average weather",
+   "src": "Book 10.2, p. 286"
+  },
+  {
+   "id": "ah-c3",
+   "front": "Circulation cell",
+   "back": "A huge loop of air: warm air rises at the equator and flows poleward high up; cool air sinks and returns along the surface. Without rotation each hemisphere would have one; Earth has three.",
+   "short": "Loop of air carrying heat poleward",
+   "src": "Book 10.2, p. 287"
+  },
+  {
+   "id": "ah-c4",
+   "front": "Coriolis effect",
+   "back": "The sideways drift of moving air on a rotating planet: to the right in the Northern Hemisphere and to the left in the Southern.",
+   "short": "Rotation bends moving air",
+   "src": "Book 10.2, p. 287"
+  },
+  {
+   "id": "ah-c5",
+   "front": "Which way do Northern Hemisphere storms spin?",
+   "gloss": false,
+   "back": "Counterclockwise around a low-pressure centre (clockwise in the Southern Hemisphere).",
+   "short": "Counterclockwise",
+   "src": "Book 10.2, p. 287"
+  },
+  {
+   "id": "ah-c6",
+   "front": "Mid-latitude winds",
+   "back": "Surface winds between about 30° and 60° latitude, blowing west to east because the surface air there flows poleward.",
+   "short": "Blow west to east",
+   "src": "Book 10.2, p. 288"
+  },
+  {
+   "id": "ah-c7",
+   "front": "How many circulation cells per hemisphere on Earth?",
+   "gloss": false,
+   "back": "Three. The Coriolis effect splits the single cell that a non-rotating Earth would have.",
+   "short": "Three",
+   "src": "Book 10.2, p. 288"
+  },
+  {
+   "id": "ah-c8",
+   "front": "What makes the Coriolis effect stronger?",
+   "gloss": false,
+   "back": "Larger planet size and faster rotation. Venus's is very weak (slow spin); Mars's is weak (small size).",
+   "short": "Bigger and faster spin",
+   "src": "Book 10.2, p. 289"
+  },
+  {
+   "id": "ah-c9",
+   "front": "Precipitation",
+   "back": "Rain, snow and hail. It needs clouds, which form when water vapour condenses.",
+   "short": "Rain, snow, hail",
+   "src": "Book 10.2, p. 289"
+  },
+  {
+   "id": "ah-c10",
+   "front": "Butterfly effect",
+   "back": "Extreme sensitivity of a chaotic system to its starting conditions: a tiny change can make a long-range forecast completely different.",
+   "short": "Tiny change, big difference later",
+   "src": "Book 10.2, p. 289"
+  },
+  {
+   "id": "ah-c11",
+   "front": "Why are there deserts at 20-30° latitude?",
+   "gloss": false,
+   "back": "Equatorial rain wrings the moisture out of the air, and the circulation cells carry that dry air to 20-30° where it sinks.",
+   "short": "Dried air from the cells sinks there",
+   "src": "Book 10.2, p. 290"
+  },
+  {
+   "id": "ah-c12",
+   "front": "Solar brightening",
+   "back": "The Sun's very gradual brightening with age, about 10% per billion years, which slowly raises the sunlight every planet receives.",
+   "short": "About +10% per billion years",
+   "src": "Ch10.2 slide 8"
+  },
+  {
+   "id": "ah-c13",
+   "front": "Milankovitch cycles",
+   "back": "Slow, repeating changes in Earth's axis tilt and orbit that help trigger ice ages.",
+   "short": "Tilt and orbit cycles",
+   "src": "Book 10.2, p. 291"
+  },
+  {
+   "id": "ah-c14",
+   "front": "Aerosols",
+   "back": "Microscopic particles, for example from volcanic eruptions, that reflect sunlight and cool a planet.",
+   "short": "Tiny particles that reflect sunlight",
+   "src": "Book 10.2, p. 291"
+  },
+  {
+   "id": "ah-c16",
+   "front": "Surface ejection",
+   "back": "Atoms knocked off a surface by micrometeorites, solar wind particles and solar photons; matters only on nearly airless worlds.",
+   "short": "Tiny impacts knock atoms loose",
+   "src": "Book 10.2, p. 292"
+  },
+  {
+   "id": "ah-c17",
+   "front": "Solar wind stripping",
+   "back": "Permanent loss of gas swept into space by solar wind particles, on worlds without a protective magnetosphere.",
+   "short": "Solar wind sweeps gas away",
+   "src": "Book 10.2, p. 292"
+  },
+  {
+   "id": "atm-c42",
+   "front": "Five factors that set a world's temperature",
+   "back": "Distance from the Sun (the main one), axial tilt, rotation rate, atmosphere thickness and albedo.",
+   "short": "Distance, tilt, rotation, air, albedo",
+   "src": "Ch10.1 pt4 slides 1, 8",
+   "gloss": false
+  },
+  {
+   "id": "atm-c43",
+   "front": "What does a planet's rotation rate affect?",
+   "back": "How different its day and night temperatures are. Axial tilt affects how different winter and summer are.",
+   "short": "Day-night temperature difference",
+   "src": "Ch10.1 pt4 slide 1",
+   "gloss": false
+  },
+  {
+   "id": "atm-c44",
+   "front": "What does atmosphere thickness decide?",
+   "back": "How strong the greenhouse effect is: thick air (Venus) gives strong warming, thin air (Mars) only weak warming.",
+   "short": "Strength of the greenhouse effect",
+   "src": "Ch10.1 pt4 slide 2",
+   "gloss": false
+  },
+  {
+   "id": "atm-c45",
+   "front": "Does the atmosphere noticeably slow escaping infrared photons?",
+   "back": "No: photons travel at the speed of light. Greenhouse gases warm the surface by re-emitting part of its infrared back down.",
+   "short": "No: it sends some back down",
+   "src": "Ch10.1 pt4 slide 3",
+   "gloss": false
+  },
+  {
+   "id": "atm-c46",
+   "front": "Why does the surface warm when infrared comes back?",
+   "back": "A photon emitted and then reabsorbed is as if it was never emitted, so the surface cannot cool as fast as the Sun heats it. It warms until the net photon energy lost equals the sunlight coming in.",
+   "short": "It can't cool as fast; warms to a new balance",
+   "src": "Ch10.1 pt4 slide 5",
+   "gloss": false
+  },
+  {
+   "id": "atm-c47",
+   "front": "Greenhouse warming of Venus, Earth and Mars",
+   "back": "Venus about 510 °C, Earth about 31 °C, Mars about 6 °C. Mercury and the Moon get none.",
+   "short": "510, 31 and 6 °C",
+   "src": "Ch10.1 pt4 slide 6",
+   "gloss": false
+  },
+  {
+   "id": "atm-c48",
+   "front": "Trade winds",
+   "back": "The tropical easterlies: surface winds at tropical latitudes that blow from east to west.",
+   "short": "Tropical easterlies, east to west",
+   "src": "Ch10.2 slide 3"
+  },
+  {
+   "id": "atm-c49",
+   "front": "Polar easterlies",
+   "back": "Surface winds at polar latitudes that blow from east to west.",
+   "short": "Polar winds, east to west",
+   "src": "Ch10.2 slide 3"
+  },
+  {
+   "id": "atm-c50",
+   "front": "Hadley cells",
+   "back": "The circulation cells nearest the equator. The Coriolis effect breaks them off at about 30° N and S, leaving three cells per hemisphere that lock together like gears.",
+   "short": "Equatorial circulation cells",
+   "src": "Ch10.2 slide 6"
+  },
+  {
+   "id": "atm-c51",
+   "front": "Why does Earth have six circulation cells?",
+   "back": "Because of its rotation speed and size. Jupiter, bigger and faster-spinning, has many more opposing jet streams and air currents.",
+   "short": "Earth's spin rate and size",
+   "src": "Ch10.2 slide 7",
+   "gloss": false
+  },
+  {
+   "id": "atm-c52",
+   "front": "Four causes of long-term climate change",
+   "back": "Changes in the Sun's luminosity, axial tilt, albedo and greenhouse gas content.",
+   "short": "Sun, tilt, albedo, greenhouse gas",
+   "src": "Ch10.2 slides 8-11",
+   "gloss": false
+  },
+  {
+   "id": "atm-c53",
+   "front": "Earth's tilt range",
+   "back": "About 22° to 25° (now 23.5°), changed by small gravitational tugs from other bodies in the solar system.",
+   "short": "22° to 25°",
+   "src": "Ch10.2 slide 9"
   }
  ],
  "quiz": [
@@ -2012,7 +3287,7 @@
    ],
    "answer": 3,
    "why": "Without greenhouse warming, temperature depends only on distance and reflectivity. Venus's clouds reflect about 75% of sunlight, so it absorbs less than Earth. Its real 470 °C comes from a huge greenhouse effect.",
-   "source": "Ch10.1 textbook section 10.1, Table 10.2",
+   "source": "Ch10.1 pt4 slide 6 (Table 10.2)",
    "img": {
     "src": "img/atmospheres/gen_warming.webp",
     "alt": "Bar chart of average surface temperature without and with the greenhouse effect: Venus -40 vs 470 degrees Celsius (510 degrees warmer), Earth -16 vs 15 (31 warmer), Mars -56 vs -50 (6 warmer). Mercury and the Moon get no greenhouse warming."
@@ -2059,6 +3334,19 @@
    "answer": 3,
    "why": "Venus has about 5 x 10^20 kg of air and Mars about 2.5 x 10^16 kg. 5 x 10^20 / 2.5 x 10^16 = 2 x 10^4, so about 10,000 times.",
    "source": "Owner's Practice Test 4 (Q3)"
+  },
+  {
+   "id": "ah-x8-4",
+   "q": "Which of the following best describes the nature and origin of the atmospheres of the Moon and Mercury?",
+   "options": [
+    "They have thin atmospheres produced by outgassing, but still have the layers of a troposphere, thermosphere, and exosphere.",
+    "They have thin exospheres only, with gas coming from impacts of subatomic particles and photons.",
+    "They have only small amounts of gas, all of which is left over from outgassing long ago.",
+    "They have thin tropospheres only, with gas coming from vaporization."
+   ],
+   "answer": 1,
+   "why": "The Moon and Mercury have only extremely thin exospheres. Their gas is knocked off the surface by micrometeorites, solar wind particles and high-energy solar photons (surface ejection).",
+   "source": "Owner's Practice Test 4 (Q4)"
   },
   {
    "id": "atm-x8-5",
@@ -2204,8 +3492,8 @@
     "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases absorb and re-emit a portion of this light back towards Earth, causing it to heat up further.",
     "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases absorb this light, heating up the atmosphere, which conducts thermal energy to the surface, increasing its temperature, too."
    ],
-   "answer": 1,
-   "why": "Greenhouse gases absorb infrared and re-emit it in random directions, which slows the escape of heat, like a blanket that adds no heat of its own. The 'roof stops convection' idea is how a real greenhouse works, not a planet. The re-emit option is close, but it implies the gases add heat rather than slow its escape; check which wording your instructor uses.",
+   "answer": 2,
+   "why": "Greenhouse gases absorb the surface's infrared light and re-emit it in random directions, so part of it heads back down and is absorbed by the surface again. The surface then cannot cool as fast as sunlight heats it, so it warms until the energy it loses matches the sunlight it receives. 'Slowing the escape' is a common but wrong explanation: the light still leaves at the speed of light. A real greenhouse works by stopping convection, and air warmed by infrared does not noticeably heat the ground.",
    "source": "Owner's Practice Test 4 (Q15)"
   },
   {
@@ -2275,6 +3563,455 @@
    "answer": 1,
    "why": "Convection needs warm air below cooler air, so the warm air can rise. In the troposphere it gets colder with height; in the stratosphere it gets warmer, so rising air stops.",
    "source": "Owner's Practice Test 4 (Q20)"
+  },
+  {
+   "id": "ah-1",
+   "q": "If Earth did not rotate, how would air circulate between the equator and the poles?",
+   "options": [
+    "Winds would blow only east to west at every latitude",
+    "One large cell per hemisphere: air rises at the poles and sinks at the equator",
+    "Three cells per hemisphere, as it does today",
+    "Air would not circulate, because rotation is what moves it",
+    "One large cell per hemisphere: air rises at the equator and sinks at the poles"
+   ],
+   "answer": 4,
+   "why": "Heating alone drives warm equatorial air up and poleward, and cool polar air down and back along the surface: one cell per hemisphere. Rotation (the Coriolis effect) is what splits each one into three.",
+   "source": "Book 10.2, p. 287 (Figure 10.13)",
+   "img": {
+    "src": "img/atmhistory/gen_hadley.webp",
+    "alt": "Animation: a globe lit by the Sun from the right with one large loop of air in each hemisphere. Dots ride the loops: warm air rises at the equator and flows toward the poles high up, then cool polar air sinks and returns to the equator along the surface. The loops are drawn much taller than the few kilometres they really are."
+   }
+  },
+  {
+   "id": "ah-2",
+   "q": "Which statement about the Coriolis effect is NOT correct?",
+   "options": [
+    "It decides which way water swirls down a sink",
+    "It is stronger on larger, faster-rotating planets",
+    "It makes moving air turn right in the Northern Hemisphere",
+    "It splits Earth's circulation into three cells per hemisphere",
+    "It makes storms spin opposite ways in the two hemispheres"
+   ],
+   "answer": 0,
+   "why": "The Coriolis effect matters only when material moves hundreds of kilometres toward or away from the rotation axis. For a sink it is negligible; the bowl's shape and the water's starting motion decide.",
+   "source": "Book 10.2, pp. 287-289 (Common Misconceptions, p. 288)",
+   "img": {
+    "src": "img/atmhistory/gen_drain_scale.webp",
+    "alt": "Left: a hurricane hundreds of kilometres across whose spin is set by the Coriolis effect. Right: a small sink drain under a metre across, where the Coriolis effect is far too weak; the bowl's shape and how the water started moving decide which way it swirls."
+   }
+  },
+  {
+   "id": "ah-3",
+   "q": "You are in the Northern Hemisphere and launch a long-range missile at a target 5,000 km due north. To hit it you should aim:",
+   "options": [
+    "Directly at the target",
+    "Somewhat to the left (west)",
+    "Somewhat to the right (east)",
+    "Higher, but straight at the target",
+    "It depends on the time of day"
+   ],
+   "answer": 1,
+   "why": "Moving away from the equator, the missile keeps its faster eastward speed and gets ahead of the ground, curving to the right (east). Aiming somewhat left makes up for it.",
+   "source": "Book 10.2, pp. 287-288 (Think About It)"
+  },
+  {
+   "id": "ah-4",
+   "q": "Why do surface winds at mid-latitudes (30-60°) blow from west to east?",
+   "options": [
+    "Earth's magnetic field pushes the air eastward",
+    "Surface air there flows toward the equator and is turned eastward",
+    "The Sun heats the western side of continents first",
+    "Mountain ranges steer the winds eastward",
+    "Surface air there flows poleward, and the Coriolis effect turns it eastward"
+   ],
+   "answer": 4,
+   "why": "In the mid-latitude cells the surface air moves toward the poles; the Coriolis effect diverts it into eastward winds. In the cells nearest the equator and the poles the surface air flows toward the equator and becomes westward winds.",
+   "source": "Book 10.2, p. 288",
+   "img": {
+    "src": "img/atmhistory/gen_three_cells.webp",
+    "alt": "A globe with three loops of circulating air in each hemisphere, split at about 30 and 60 degrees latitude. Labels: high latitudes 60-90 degrees, winds blow east to west; mid-latitudes 30-60 degrees, winds blow west to east; near the equator 0-30 degrees, winds blow east to west. The Coriolis effect turns north-south flow into east-west winds."
+   }
+  },
+  {
+   "id": "ah-5",
+   "q": "Earth has rainforests near the equator and deserts near 20-30° latitude mainly because:",
+   "options": [
+    "Strong equatorial convection rains out the moisture and the cells carry the dry air to 20-30°",
+    "The equator is closest to the Sun all year",
+    "Winds at 20-30° blow straight from the poles",
+    "The deserts lie in the rain shadow of the jungles' trees",
+    "The oceans are warmer at 20-30° than at the equator"
+   ],
+   "answer": 0,
+   "why": "More sunlight at the equator drives more convection and rain. That rain depletes the air of moisture, and the circulation cells carry it away to 20-30°, where little is left to fall.",
+   "source": "Book 10.2, p. 290",
+   "img": {
+    "src": "img/atmhistory/gen_rain_deserts.webp",
+    "alt": "A green globe with a dark green rainy band at the equator and sandy bands at about 25 degrees north and south. Notes: the equator gets the most sunlight and convection, so lots of rain and jungles; the cells carry the dried-out air away and it sinks at 20-30 degrees, making deserts; summer afternoon convection brings thunderstorms."
+   }
+  },
+  {
+   "id": "ah-6",
+   "q": "Weather can be forecast only about a week ahead, yet climate models give reliable long-term predictions. Why?",
+   "options": [
+    "Climate models use completely different physical laws",
+    "Climate is an average, and the chaotic details average out",
+    "Climate never changes, so it is easy to predict",
+    "Weather forecasts use too few computers",
+    "The butterfly effect only applies to climate, not weather"
+   ],
+   "answer": 1,
+   "why": "Weather is chaotic: tiny changes in starting conditions grow over time (the butterfly effect). Climate is the long-term average of weather, so those unpredictable details tend to cancel out.",
+   "source": "Book 10.2, p. 289 (Special Topic: Weather and Chaos)",
+   "img": {
+    "src": "img/atmhistory/gen_chaos.webp",
+    "alt": "Animation of a graph over 30 days with two forecast lines, blue and red, that start almost the same, stay together for the first few days and then wander completely apart by a month. A grey band marks the long-term average, which stays predictable: climate models remain reliable even when weather cannot be forecast."
+   }
+  },
+  {
+   "id": "ah-7",
+   "q": "Which change would tend to make Earth WARMER?",
+   "options": [
+    "Ice caps growing larger",
+    "Volcanic aerosols reaching the stratosphere",
+    "More smog particles in the air",
+    "Arctic sea ice melting into open water",
+    "Cutting down large areas of forest"
+   ],
+   "answer": 3,
+   "why": "Open water reflects much less sunlight than ice, so Earth absorbs more and warms. Growing ice, aerosols, smog and deforestation all raise reflectivity and tend to cool.",
+   "source": "Book 10.2, p. 291",
+   "img": {
+    "src": "img/atmhistory/gen_reflectivity.webp",
+    "alt": "Four cards. Reflect more and cool: ice and snow, more clouds, volcanic dust. Reflect less and warm: open water where sea ice was, shrinking ice caps. People raise reflectivity with smog and by cutting forests. People lower it with roads and cities and by melting Arctic sea ice."
+   }
+  },
+  {
+   "id": "ah-8",
+   "q": "Suppose Earth's axis tilt increased from 23.5° to 25°. The most likely result would be:",
+   "options": [
+    "Milder seasons and more ice, so a cooler Earth",
+    "More extreme seasons and less ice, so a slightly warmer Earth",
+    "No change, because tilt does not affect climate",
+    "Shorter years",
+    "A runaway greenhouse effect"
+   ],
+   "answer": 1,
+   "why": "Greater tilt means warmer summers and colder winters. The extra summer warmth keeps ice from building up, which lowers reflectivity and warms the planet overall.",
+   "source": "Book 10.2, pp. 290-291",
+   "img": {
+    "src": "img/atmhistory/gen_axis_tilt.webp",
+    "alt": "Animation: Earth's tilted axis rocks slowly back and forth while a label counts between 22 and 25 degrees (today about 23.5). Cards: more tilt brings hotter summers and colder winters and less ice, so warmer overall; less tilt lets ice build up, cooler, matching past ice ages; these Milankovitch cycles come from small gravity tugs."
+   }
+  },
+  {
+   "id": "ah-9",
+   "q": "Which pair of processes removes gas from an atmosphere PERMANENTLY?",
+   "options": [
+    "Thermal escape and solar wind stripping",
+    "Condensation and chemical reactions",
+    "Outgassing and vaporization",
+    "Condensation and thermal escape",
+    "Chemical reactions and solar wind stripping"
+   ],
+   "answer": 0,
+   "why": "Thermal escape and solar wind stripping send gas into space. Condensation and chemical reactions only move gas to the surface or interior, and could be reversed if conditions change.",
+   "source": "Book 10.2, p. 292 (Figure 10.21)",
+   "img": {
+    "src": "img/atmhistory/gen_gas_losses.webp",
+    "alt": "Four cards in two columns. Can be undone: condensation, gas falling back as rain, snow or frost such as dry ice on Mars; chemical reactions, gas locked into rock or metal like rust. Permanent: thermal escape, fast particles reaching escape velocity; solar wind stripping where there is no magnetosphere."
+   }
+  },
+  {
+   "id": "ah-x8-21",
+   "q": "Which of the following describes a primary role of global circulation cells in a planet's atmosphere?",
+   "options": [
+    "They create severe weather such as thunderstorms.",
+    "They cause air to be diverted into hurricane-like swirls.",
+    "They transport heat from the equator toward the poles.",
+    "They keep the poles cold enough to have polar caps."
+   ],
+   "answer": 2,
+   "why": "Circulation cells carry heat from the warm equator toward the cooler poles: warm air rises at the equator, moves poleward high up, cools, sinks and flows back near the surface.",
+   "source": "Owner's Practice Test 4 (Q21)"
+  },
+  {
+   "id": "ah-x8-22",
+   "q": "What is the Coriolis effect?",
+   "options": [
+    "A law of physics that explains why toilets flush the opposite way in Australia.",
+    "An effect involving straight-line motion being perceived as curved because the observer is rotating.",
+    "An effect that involves objects' trajectories curving on the surface of the Earth due to the atmosphere.",
+    "An effect that involves airborne spinning objects curving their trajectories in the direction of their rotation."
+   ],
+   "answer": 1,
+   "why": "On a rotating surface (a merry-go-round or a spinning planet), something moving in a straight line appears to curve to an observer turning with the surface.",
+   "source": "Owner's Practice Test 4 (Q22)"
+  },
+  {
+   "id": "ah-x8-23",
+   "q": "Which of the following is not caused by the Coriolis effect on Earth?",
+   "options": [
+    "Hurricanes swirl in opposite directions in the Northern and Southern hemispheres.",
+    "Water going down a drain swirls in opposite directions in the Northern and Southern hemispheres.",
+    "Air or objects moving northward in the Northern Hemisphere are deflected to the east.",
+    "Earth's global circulation cells are split into three separate cells in each hemisphere."
+   ],
+   "answer": 1,
+   "why": "The Coriolis effect only matters over large distances. A sink or toilet is far too small, so its swirl is set by its shape and how the water entered, not by hemisphere.",
+   "source": "Owner's Practice Test 4 (Q23)"
+  },
+  {
+   "id": "ah-x8-24",
+   "q": "Venus experiences the Coriolis effect, but it is much weaker compared to Earth. Which of the following explains why this is the case?",
+   "options": [
+    "Venus has a much thicker atmosphere",
+    "Venus is much hotter",
+    "Venus rotates much slower",
+    "Venus rotates backwards relative to its orbit",
+    "Venus is smaller than Earth"
+   ],
+   "answer": 2,
+   "why": "The Coriolis effect comes from rotation. Venus turns once in about 243 Earth days, so the effect is weak and its circulation cells are not split up.",
+   "source": "Owner's Practice Test 4 (Q24)"
+  },
+  {
+   "id": "atm-32",
+   "q": "Which factor is the MAIN one in setting a planet's temperature?",
+   "options": [
+    "Its rotation rate",
+    "Its axial tilt",
+    "Its distance from the Sun",
+    "The length of its year",
+    "The strength of its magnetic field"
+   ],
+   "answer": 2,
+   "why": "Distance from the Sun is the main factor: closer planets receive more intense sunlight. Rotation rate and tilt change the day-night and winter-summer differences; the length of the year and the magnetic field are not on the list.",
+   "source": "Ch10.1 pt4 slide 1"
+  },
+  {
+   "id": "atm-33",
+   "q": "A planet's rotation slows down until one day lasts several Earth months. Which change is most likely?",
+   "options": [
+    "A much bigger difference between summer and winter",
+    "A much stronger greenhouse effect",
+    "A much higher albedo",
+    "No change in its temperatures at all",
+    "A much bigger difference between day and night temperatures"
+   ],
+   "answer": 4,
+   "why": "Rotation rate sets the day-night temperature difference: a long day lets the sunlit side bake and the dark side freeze, as on Mercury and the Moon. Seasons depend on axial tilt, not rotation.",
+   "source": "Ch10.1 pt4 slide 1"
+  },
+  {
+   "id": "atm-34",
+   "q": "Two planets orbit at the same distance and have identical atmospheres. Planet A is covered in fresh snow; planet B in dark rock. Which is true?",
+   "options": [
+    "A has the higher albedo, so it is warmer",
+    "A has the higher albedo, so it is cooler",
+    "B has the higher albedo, so it is cooler",
+    "They have the same albedo, so the same temperature",
+    "B reflects more sunlight, so it is warmer"
+   ],
+   "answer": 1,
+   "why": "Snow reflects more than 70% of sunlight; dark rock less than about 20%. Albedo is the fraction reflected, and a higher albedo means less sunlight absorbed, so planet A is cooler.",
+   "source": "Ch10.1 pt4 slide 2"
+  },
+  {
+   "id": "atm-35",
+   "q": "Which statement correctly describes how greenhouse gases warm a planet's surface?",
+   "options": [
+    "They noticeably slow infrared photons on their way out to space",
+    "They warm the air, and the warm air then heats the ground",
+    "They trap warm air near the ground, like the glass roof of a greenhouse",
+    "They absorb the surface's infrared and re-emit it in random directions, sending a fraction back down",
+    "They absorb visible sunlight before it can reach the ground"
+   ],
+   "answer": 3,
+   "why": "Greenhouse gases absorb infrared photons from the surface and re-emit them in random directions, so some head back down. Photons move at the speed of light, so they are not noticeably slowed; warm air does not noticeably heat the ground; and a glass greenhouse works by stopping warm air from rising.",
+   "source": "Ch10.1 pt4 slides 3-4, 8"
+  },
+  {
+   "id": "atm-36",
+   "q": "Which of the following is NOT part of how the greenhouse effect warms a planet's surface?",
+   "options": [
+    "Warm air heating the ground by contact",
+    "The surface emitting infrared radiation",
+    "Greenhouse gases absorbing infrared photons",
+    "Photons re-emitted in random directions",
+    "Some photons travelling back to the surface"
+   ],
+   "answer": 0,
+   "why": "Air warmed by infrared does warm up, but it does not noticeably heat the surface, so it is not the reason for the greenhouse effect. The other four are the real steps.",
+   "source": "Ch10.1 pt4 slides 3-4"
+  },
+  {
+   "id": "atm-37",
+   "q": "Why does the surface get warmer when greenhouse gases send some of its infrared photons back down?",
+   "options": [
+    "The returning photons carry more energy than the ones that left",
+    "The returning photons turn into visible light, which heats the ground better",
+    "A photon emitted and then reabsorbed is as if it was never emitted, so the surface cannot cool as fast as the Sun heats it",
+    "The greenhouse gases add energy of their own to each photon",
+    "The photons are held up in the air so long that heat piles up there"
+   ],
+   "answer": 2,
+   "why": "Emitting a photon and then reabsorbing it leaves the surface no cooler. With part of its infrared coming back, the surface cannot shed energy as fast as sunlight adds it, so its temperature rises.",
+   "source": "Ch10.1 pt4 slide 5"
+  },
+  {
+   "id": "atm-38",
+   "q": "After greenhouse gases are added to a planet's air, when does its surface temperature stop rising?",
+   "options": [
+    "When every infrared photon is trapped in the atmosphere",
+    "When the air becomes as hot as the surface",
+    "When no more infrared photons can escape to space",
+    "It never stops: the planet keeps warming forever",
+    "When the net energy lost in infrared photons equals the energy arriving in sunlight"
+   ],
+   "answer": 4,
+   "why": "The warmer surface gives off more infrared. The temperature climbs until the net photon energy lost matches the incoming sunlight, then stays steady. Photons still escape; it is a balance, not a trap.",
+   "source": "Ch10.1 pt4 slide 5"
+  },
+  {
+   "id": "atm-39",
+   "q": "Earth's 'no greenhouse' temperature is about -16 °C and its actual average about 15 °C. Venus's are about -40 °C and 470 °C. Venus's greenhouse warming is roughly how many times Earth's?",
+   "options": [
+    "About 2 times",
+    "About 16 times",
+    "About 4 times",
+    "About 30 times",
+    "About 100 times"
+   ],
+   "answer": 1,
+   "why": "Earth gains 15 - (-16) = 31 °C; Venus gains 470 - (-40) = 510 °C. 510 / 31 is about 16.",
+   "source": "Ch10.1 pt4 slide 6"
+  },
+  {
+   "id": "atm-40",
+   "q": "Which statement about 'no greenhouse' temperatures is NOT correct?",
+   "options": [
+    "Venus would be about 510 °C colder without the greenhouse effect",
+    "A world's 'no greenhouse' temperature depends on its distance from the Sun and its reflectivity",
+    "Mars gets only about 6 °C of greenhouse warming because its air is thin",
+    "Without the greenhouse effect, Earth would average above freezing",
+    "Mercury and the Moon get no greenhouse warming"
+   ],
+   "answer": 3,
+   "why": "Without the greenhouse effect Earth would average about -16 °C, below freezing; the greenhouse effect makes it 31 °C warmer. The other statements are true.",
+   "source": "Ch10.1 pt4 slide 6"
+  },
+  {
+   "id": "atm-41",
+   "q": "Which statement best describes the difference between weather and climate?",
+   "options": [
+    "Weather is the atmosphere's state at a place and time; climate is the long-term average, which is more stable and predictable",
+    "Weather is the long-term average; climate is the day-to-day conditions",
+    "Weather is set by permanent global features; climate changes hour by hour",
+    "Climate is harder to predict than weather because it covers more years",
+    "They are the same thing measured with different instruments"
+   ],
+   "answer": 0,
+   "why": "Weather is the state of the atmosphere at a specific place and time and is hard to predict far ahead. Climate is the long-term average of weather, more stable and predictable because permanent local and global features shape it.",
+   "source": "Ch10.2 slide 2"
+  },
+  {
+   "id": "atm-42",
+   "q": "A sailor crossing the tropics rides the steady surface winds called the trade winds. Which way do they blow?",
+   "options": [
+    "From west to east",
+    "Only from north to south",
+    "From east to west",
+    "Straight upward, with convection",
+    "They reverse direction every day"
+   ],
+   "answer": 2,
+   "why": "The trade winds are the tropical easterlies, blowing from east to west. The westerlies at temperate latitudes blow west to east, and the polar easterlies east to west again.",
+   "source": "Ch10.2 slide 3"
+  },
+  {
+   "id": "atm-43",
+   "q": "Air in the Northern Hemisphere moves from 20° N toward 50° N. Relative to the ground, how is it deflected?",
+   "options": [
+    "Toward the west, because it falls behind the surface",
+    "Toward the east, because the solar wind pushes it",
+    "Not at all: the Coriolis effect acts only at the equator",
+    "Back toward the equator, where it came from",
+    "Toward the east, because it gets ahead of the slower-moving surface"
+   ],
+   "answer": 4,
+   "why": "Lower latitudes rotate faster. Air moving toward the pole keeps its faster eastward speed, gets ahead of the ground beneath it and travels east (to its right in the Northern Hemisphere).",
+   "source": "Ch10.2 slide 4"
+  },
+  {
+   "id": "atm-44",
+   "q": "Which change would turn Earth's six circulation cells into just two (one per hemisphere)?",
+   "options": [
+    "Removing all greenhouse gases",
+    "Stopping Earth's rotation",
+    "Tilting Earth's axis to 25°",
+    "Making the Sun 10% brighter",
+    "Raising Earth's albedo"
+   ],
+   "answer": 1,
+   "why": "Without rotation there is no Coriolis effect, and convection alone makes one large north-south cell per hemisphere. Rotation is what breaks off the Hadley cells and makes three per hemisphere.",
+   "source": "Ch10.2 slides 5-6"
+  },
+  {
+   "id": "atm-45",
+   "q": "Why does Jupiter have many more opposing jet streams and air currents than Earth?",
+   "options": [
+    "It is farther from the Sun, so it is colder",
+    "Its air is mostly hydrogen and helium",
+    "It has a much stronger magnetic field",
+    "It is larger and rotates faster, so its Coriolis effect is stronger",
+    "It reflects more sunlight than Earth does"
+   ],
+   "answer": 3,
+   "why": "The number of circulation cells is a product of a planet's rotation speed and size. Jupiter is far bigger and spins faster, so the Coriolis effect splits its circulation into many more bands.",
+   "source": "Ch10.2 slide 7"
+  },
+  {
+   "id": "atm-46",
+   "q": "Which of these is NOT one of the four causes of long-term climate change?",
+   "options": [
+    "A change in the planet's rotation rate",
+    "A change in the Sun's luminosity",
+    "A change in axial tilt",
+    "A change in albedo",
+    "A change in greenhouse gas content"
+   ],
+   "answer": 0,
+   "why": "The four causes are changes in the Sun's luminosity, axial tilt, albedo and greenhouse gas content. Rotation rate affects the day-night temperature difference, but it is not on the list.",
+   "source": "Ch10.2 slides 8-11"
+  },
+  {
+   "id": "atm-47",
+   "q": "The Sun's luminosity rises by about 10% per billion years. About how much brighter will it be 2 billion years from now than today?",
+   "options": [
+    "About 2% brighter",
+    "About 10% brighter",
+    "About 20% brighter",
+    "About 50% brighter",
+    "About twice as bright"
+   ],
+   "answer": 2,
+   "why": "About 10% per billion years for 2 billion years gives about 20% (1.1 x 1.1 = 1.21, about 21%). The change is very gradual.",
+   "source": "Ch10.2 slide 8"
+  },
+  {
+   "id": "atm-48",
+   "q": "Which pair of changes would BOTH tend to cool a planet?",
+   "options": [
+    "More greenhouse gas and a higher albedo",
+    "Less greenhouse gas and a lower albedo",
+    "More greenhouse gas and a lower albedo",
+    "A brighter Sun and a lower albedo",
+    "Less greenhouse gas and a higher albedo"
+   ],
+   "answer": 4,
+   "why": "More greenhouse gas means a warmer planet and a higher albedo means a cooler one. So less greenhouse gas and more reflection both cool it.",
+   "source": "Ch10.2 slide 10"
   }
  ],
  "games": [
@@ -2359,29 +4096,87 @@
   {
    "title": "The greenhouse effect, step by step",
    "prompt": "Put the steps in order, first at the bottom.",
-   "why": "Visible sunlight passes through the air, warms the ground, the ground gives off infrared, greenhouse gases absorb it and re-emit some back down, and the surface ends up warmer.",
+   "why": "Sunlight warms the surface; the surface emits infrared; greenhouse gases absorb it and re-emit it in random directions; some escapes and the rest heads back down; the surface can no longer cool as fast as the Sun heats it; it warms until the infrared lost equals the sunlight absorbed.",
    "topLabel": "Last",
    "bottomLabel": "First",
    "layers": [
     {
-     "name": "Visible sunlight passes through the air",
+     "name": "Sunlight strikes the surface and warms it",
      "color": "#ca8a04"
     },
     {
-     "name": "The ground warms up",
+     "name": "The surface emits infrared photons",
      "color": "#ea580c"
     },
     {
-     "name": "The ground gives off infrared",
+     "name": "Greenhouse gases absorb and re-emit them in random directions",
      "color": "#dc2626"
     },
     {
-     "name": "Greenhouse gases absorb and re-emit it",
+     "name": "Some escape; the rest head back to the surface",
+     "color": "#b91c1c"
+    },
+    {
+     "name": "The surface can't cool as fast as the Sun heats it",
      "color": "#9f1239"
     },
     {
-     "name": "The surface stays warmer",
+     "name": "It warms until infrared lost equals sunlight absorbed",
      "color": "#7f1d1d"
+    }
+   ]
+  },
+  {
+   "title": "From vapour to rain",
+   "prompt": "Put the steps of making rain in order, first at the bottom.",
+   "why": "Water evaporates, convection lifts the vapour to cooler air, it condenses into a cloud, the drops grow, and they fall as rain, snow or hail.",
+   "topLabel": "Last",
+   "bottomLabel": "First",
+   "layers": [
+    {
+     "name": "Water evaporates from the surface",
+     "color": "#60a5fa"
+    },
+    {
+     "name": "Convection carries the vapour up to cooler air",
+     "color": "#3b82f6"
+    },
+    {
+     "name": "Vapour condenses into droplets: a cloud",
+     "color": "#2563eb"
+    },
+    {
+     "name": "Drops and flakes grow larger",
+     "color": "#1d4ed8"
+    },
+    {
+     "name": "Rain, snow or hail falls",
+     "color": "#1e3a8a"
+    }
+   ]
+  },
+  {
+   "title": "Thicker atmospheres",
+   "prompt": "Order the worlds by how much air they have, least at the bottom.",
+   "why": "The Moon and Mercury have only a thin exosphere; Mars's pressure is under 1% of Earth's; Venus's is about 90 times Earth's.",
+   "topLabel": "Most air",
+   "bottomLabel": "Least air",
+   "layers": [
+    {
+     "name": "Moon (exosphere only)",
+     "color": "#9ca3af"
+    },
+    {
+     "name": "Mars (under 1% of Earth's pressure)",
+     "color": "#c2410c"
+    },
+    {
+     "name": "Earth (1 atmosphere)",
+     "color": "#2563eb"
+    },
+    {
+     "name": "Venus (about 90 times Earth's)",
+     "color": "#ca8a04"
     }
    ]
   }
@@ -2545,6 +4340,88 @@
     }
    ],
    "why": "Weather and cooling with height belong to the troposphere; ozone and the knee to the stratosphere (only on Earth); the ionosphere and auroras to the thermosphere; the faint edge where particles escape is the exosphere."
+  },
+  {
+   "title": "Reflect more or reflect less?",
+   "prompt": "Sort each change by its effect on a planet's reflectivity.",
+   "buckets": [
+    "Raises reflectivity (cooling)",
+    "Lowers reflectivity (warming)"
+   ],
+   "items": [
+    {
+     "text": "Ice caps growing",
+     "b": 0
+    },
+    {
+     "text": "Volcanic aerosols",
+     "b": 0
+    },
+    {
+     "text": "Smog particles",
+     "b": 0
+    },
+    {
+     "text": "Cutting down forests",
+     "b": 0
+    },
+    {
+     "text": "Roads and cities",
+     "b": 1
+    },
+    {
+     "text": "Arctic sea ice melting",
+     "b": 1
+    },
+    {
+     "text": "Ice caps shrinking",
+     "b": 1
+    }
+   ],
+   "why": "Ice, aerosols, smog and cleared land reflect more sunlight. Dark roads, cities and open water where ice used to be reflect less."
+  },
+  {
+   "title": "Warmer or cooler?",
+   "prompt": "Sort each change by whether it tends to warm or cool a planet.",
+   "buckets": [
+    "Tends to warm",
+    "Tends to cool"
+   ],
+   "items": [
+    {
+     "text": "More greenhouse gas",
+     "b": 0
+    },
+    {
+     "text": "The Sun's luminosity rising",
+     "b": 0
+    },
+    {
+     "text": "Lower albedo",
+     "b": 0
+    },
+    {
+     "text": "Moving closer to the Sun",
+     "b": 0
+    },
+    {
+     "text": "Less greenhouse gas",
+     "b": 1
+    },
+    {
+     "text": "Higher albedo",
+     "b": 1
+    },
+    {
+     "text": "Fresh snow and ice spreading",
+     "b": 1
+    },
+    {
+     "text": "Moving farther from the Sun",
+     "b": 1
+    }
+   ],
+   "why": "More greenhouse gas, a brighter Sun, a darker (lower-albedo) surface and a closer orbit all warm a planet. Less greenhouse gas, a higher albedo (snow, ice, clouds) and a farther orbit cool it."
   }
  ],
  "calc": [
@@ -2552,8 +4429,11 @@
   "atm-units"
  ],
  "sourceNotes": [
-  "Notes follow the three Ch10.1 decks in order (pt1 what an atmosphere is and the terrestrial atmospheres; pt2 pressure, gaining and losing gas; pt3 sunlight, layers, other planets and the magnetosphere).",
-  "Slide typos corrected in student text: 'Kpc' and 'kpc' mean kPa (pt2 slides 1, 4); '1 Pa = 101,325 Pa' means 1 atm = 101,325 Pa (pt2 slide 1).",
-  "Original diagrams (gen_*): effects of atmospheres, pressure units, gain and loss, layer summary, greenhouse animation, density and convection animation. No book figures are used."
+  "Notes follow the Ch10.1 decks in order (pt1 what an atmosphere is and the terrestrial atmospheres; pt2 pressure, gaining and losing gas; pt3 sunlight, layers, other planets and the magnetosphere; pt4 what sets a planet's temperature, albedo and the greenhouse effect), then the Ch10.2 deck (weather, global winds, the Coriolis effect, circulation cells and long-term climate change), filled out with The Cosmic Perspective (10th ed.) sections 10.1-10.2, paraphrased.",
+  "Greenhouse effect: the instructor's pt4 slides 3-5 reject the book's explanation (greenhouse gases 'slow the escape' of infrared, blanket analogy, 10.1 pp. 280-281). Student notes, cards, quizzes and the order game follow the instructor: gases absorb and re-emit infrared in random directions, part returns, the surface warms until net loss equals sunlight in. Owner's Practice Test 4 Q15 (atm-x8-15, and t8 in exams-astr207.json) was rekeyed on 2026-12-01 to the 'absorb and re-emit a portion back towards Earth' option to match the instructor; the owner gave no key for that test, the old key came from the book.",
+  "Slide figures: every picture on Ch10.1 pt1-pt4 and Ch10.2 is used except Ch10.2 slide 7, whose two pictures repeat slides 3 and 6. pt4 slide 6 is the book's Table 10.2 as shown on the slide. Slide typos corrected in student text: 'Kpc' and 'kpc' mean kPa (pt2 slides 1, 4); '1 Pa = 101,325 Pa' means 1 atm = 101,325 Pa (pt2 slide 1).",
+  "Original diagrams (gen_*), drawn with _src/diagram_kit.py: effects of atmospheres, pressure units, gain and loss, layer summary, greenhouse animations, density and convection, temperature factors, day-night swings, albedo bars and all 10.2 diagrams. gen_four_factors and gen_solar_brightening were redrawn (_src/make_ch10_diagrams.py) to match the slides. No book figures are copied.",
+  "Slide vs book: the Sun brightens about 10% per billion years (Ch10.2 slide 8; notes follow this) while the book says it is about 30% brighter than when the solar system was young; the slides call only the equatorial cells 'Hadley' cells (Ch10.2 slide 6), the book uses the name for the single cell of a non-rotating planet.",
+  "Only the assigned sections 10.1 and 10.2 are covered. Sections 10.3-10.6 (the Moon and Mercury, Mars, Venus, Earth's unique atmosphere) were removed on 2026-12-01."
  ]
 }

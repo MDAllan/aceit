@@ -49,6 +49,9 @@ for sj in subjects:
         leak(w + " title", d.get("title")); leak(w + " intro", d.get("intro", ""))
         sids = [s["id"] for s in d["sections"]]
         if len(set(sids)) != len(sids): bad(w, "duplicate section ids")
+        goal_ids = {o.get("id") for o in objectives if isinstance(o, dict)} if isinstance(objectives, list) else set()
+        for s in d["sections"]:
+            if "goal" in s and s["goal"] not in goal_ids: bad(f"{w}/{s['id']}", f"goal {s['goal']!r} is not one of the learning objectives")
         for s in d["sections"]:
             leak(f"{w}/{s['id']} title", s["title"])
             for im in s.get("images", []): img_ok(f"{w}/{s['id']}", im)

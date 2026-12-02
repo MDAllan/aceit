@@ -77,6 +77,9 @@ const byId = new Map(twelve.map((l) => [l.id, l]));
   const lec = makeUnit(0); const plan = lectureTopics(lec);
   ok(questionWeight({ id: "x", source: "admin-only: final exam challenge set" }, null) === 3 && questionWeight({ id: "y", source: "Slide 3" }, topicOf({ source: "Slide 3", q: "", options: [] }, plan)) === 1, "exam and challenge sources weigh more than ordinary questions");
   ok(questionWeight({ id: "z", source: "Slide 2" }, null, new Set(["z"])) === 3, "questions picked for an exam-style practice test weigh more");
+  const named = makeUnit(0); named.sections[0].goal = "goal-04"; named.sections[1].goal = "goal-99";
+  const t = lectureTopics(named).topics;
+  ok(t[0].obj === "goal-04" && t[1].obj === "goal-02", "a topic that names its learning objective keeps it; an unknown name is ignored");
 }
 // the real ERTH 209 course
 {

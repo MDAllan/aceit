@@ -67,8 +67,8 @@ Q = [  # (unit, question, options, answer index, why)
   ["Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases in the troposphere act like the roof of a greenhouse, preventing convection from transporting the warm, infrared-heated air away from the surface, raising the surface temperature.",
    "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases slow down the escape of infrared radiation, so the surface temperature builds up.",
    "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases absorb and re-emit a portion of this light back towards Earth, causing it to heat up further.",
-   "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases absorb this light, heating up the atmosphere, which conducts thermal energy to the surface, increasing its temperature, too."], 1,
-  "Greenhouse gases absorb infrared and re-emit it in random directions, which slows the escape of heat, like a blanket that adds no heat of its own. The 'roof stops convection' idea is how a real greenhouse works, not a planet. The re-emit option is close, but it implies the gases add heat rather than slow its escape; check which wording your instructor uses."),
+   "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases absorb this light, heating up the atmosphere, which conducts thermal energy to the surface, increasing its temperature, too."], 2,
+  "Greenhouse gases absorb the surface's infrared light and re-emit it in random directions, so part of it heads back down and is absorbed by the surface again. The surface then cannot cool as fast as sunlight heats it, so it warms until the energy it loses matches the sunlight it receives. 'Slowing the escape' is a common but wrong explanation: the light still leaves at the speed of light. A real greenhouse works by stopping convection, and air warmed by infrared does not noticeably heat the ground."),
  ("atmospheres", "Which of the following lists the layers of a generic planetary atmosphere in the correct order from lowest to highest altitude?",
   ["stratosphere, thermosphere, troposphere, exosphere", "troposphere, stratosphere, thermosphere, exosphere",
    "troposphere, stratosphere, exosphere, thermosphere", "exosphere, troposphere, stratosphere, thermosphere",
@@ -334,12 +334,15 @@ e["tests"] = [t for t in e["tests"] if t["id"] != "t8"] + [{"id": "t8", "title":
 save("content/exams-astr207.json", e)
 print("t8:", len(qs), "questions")
 
+# since 2026-12-01 each chapter is one unit: 10.2 lives in atmospheres, 11.2 in jovian, 12.4-12.5 in smallbodies
+# (question ids keep their old prefixes so students' progress carries over)
+FILE = {"atmhistory": "atmospheres", "moons": "jovian", "kuiper": "smallbodies"}
 if "--units" in sys.argv:
-    for unit, pre in PRE.items():
-        p = f"content/{unit}.json"; d = load(p)
+    for name in sorted({FILE.get(u, u) for u in PRE}):
+        p = f"content/{name}.json"; d = load(p)
         d["quiz"] = [q for q in d["quiz"] if "-x8-" not in q["id"]]
         for i, (u, q, o, a, w) in enumerate(Q, 1):
-            if u == unit:
-                d["quiz"].append({"id": f"{pre}-x8-{i}", "q": q, "options": o, "answer": a, "why": w, "source": f"Owner's Practice Test 4 (Q{i})"})
+            if FILE.get(u, u) == name:
+                d["quiz"].append({"id": f"{PRE[u]}-x8-{i}", "q": q, "options": o, "answer": a, "why": w, "source": f"Owner's Practice Test 4 (Q{i})"})
         save(p, d)
-        print(unit, "quiz", len(d["quiz"]))
+        print(name, "quiz", len(d["quiz"]))
