@@ -5,7 +5,7 @@ Nothing was deleted: every item below is still a flashcard. "Converted" cards ar
 
 | Class | Glossary terms now | Converted | Removed from glossary |
 |---|---|---|---|
-| ERTH 209 | 524 | 14 | 121 |
+| ERTH 209 | 583 | 14 | 127 |
 | ASTR 207 | 524 | 0 | 228 |
 | BIOL 305 | 190 | 38 | 290 |
 
@@ -71,7 +71,7 @@ Nothing was deleted: every item below is still a flashcard. "Converted" cards ar
 
 ## Removed from the glossary (still flashcards)
 
-### ERTH 209 (121)
+### ERTH 209 (127)
 
 - Name three probes of Earth's interior (interior)
 - Density of crust, mantle, core (interior)
@@ -194,6 +194,12 @@ Nothing was deleted: every item below is still a flashcard. "Converted" cards ar
 - Short-term climate drivers (globalchange)
 - Why do ice ages raise 18O/16O in sea water? (globalchange)
 - Who is at risk from a 1-2 m sea-level rise? (globalchange)
+- How much of Earth is ocean? (oceans)
+- Why are ocean basins low? (oceans)
+- Sediment thickness on the sea floor (oceans)
+- Salts left by evaporating sea water (oceans)
+- Spring and neap tides (oceans)
+- Swash and backwash (oceans)
 
 ### ASTR 207 (228)
 
