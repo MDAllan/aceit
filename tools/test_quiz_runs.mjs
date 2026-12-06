@@ -39,5 +39,15 @@ ok(merged.quizRuns.run.answers.q1 === 1 && merged.quizRuns.other.questionIds.len
 const completed = S.mergeProgress({ quizRuns: { run: { ...newer, completed: true, updatedAt: "2026-03-01T00:00:00.000Z" } } }, { quizRuns: { run: newer } });
 ok(completed.quizRuns.run.completed, "completion status survives progress synchronization");
 
+// the × beside an unfinished quiz deletes it for good, even when an older (or wrongly dated) copy comes back from the account or another device
+const cloud = JSON.parse(memory["erth209:progress:v1"]);
+cloud.quizRuns["practice:biol305:all:2"].updatedAt = S.quizRun("practice:biol305:all:2").updatedAt = new Date(Date.now() + 3600e3).toISOString();
+S.removeQuizRun("practice:biol305:all:2");
+const local = JSON.parse(memory["erth209:progress:v1"]);
+for (const [name, m] of [["opening the app again", S.mergeProgress(local, cloud)], ["another device", S.mergeProgress(cloud, local)]])
+  ok(m.quizRuns["practice:biol305:all:2"].completed && !m.quizRuns["practice:biol305:all:2"].questionIds, `a deleted quiz stays deleted: ${name}`);
+S.saveQuizRun("practice:biol305:all:2", active);
+ok(!S.quizRun("practice:biol305:all:2").completed, "the same quiz can be started again after it was deleted");
+
 if (fails) process.exit(1);
 console.log("quiz run tests passed");

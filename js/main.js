@@ -211,10 +211,12 @@ async function boot() {
 }
 
 // both bars shrink while the page scrolls down and grow back when it scrolls up (CSS reads data-bars on the root element)
+let barsHeld = false; // set by a page that moves the scroll position itself (the notes' Back and Next): that move is not the reader scrolling
 function initBars() {
   const root = document.documentElement; let last = scrollY, ticking = false;
   const update = () => {
     ticking = false; const y = Math.max(0, scrollY), dy = y - last;
+    if (barsHeld) { barsHeld = false; last = y; return; }
     if (y < 24) { root.dataset.bars = ""; last = y; return; }
     const atEnd = y + innerHeight >= root.scrollHeight - 2; // the bounce at the very bottom is not "scrolling up"
     if (dy > 8) { root.dataset.bars = "compact"; last = y; } else if (dy < -8 && !atEnd) { root.dataset.bars = ""; last = y; } else if (Math.abs(dy) > 8) last = y;
@@ -586,7 +588,6 @@ function viewHome(v) {
 }
 
 function viewSubject(v, id) {
-  const dismissedRunPrompts = new Set();
   const sj = SUBJECTS.find((x) => x.id === id);
   if (!sj) return viewHome(v);
   v.style.setProperty("--c", sj.color);
@@ -668,10 +669,10 @@ function viewSubject(v, id) {
           h(".row", { style: "flex-wrap:nowrap;margin-bottom:6px" }, h(".symtile", { style: `width:44px;height:44px;--tc:${sj.color}` }, "\u{1F4DD}"), h("div", h("b", t.title), h(".src", { style: "margin:0" }, `${questionCount} questions`))),
           t.blurb ? h("p", { style: "margin:4px 0 10px;color:var(--mute);font-size:.9rem" }, t.blurb) : "",
           h(".row",
-            activeRun && !activeRun.completed && !dismissedRunPrompts.has(runKey)
+            activeRun && !activeRun.completed
               ? h(".row", { style: "gap:4px" },
                 h("button.btn.sm", { style: `--c:${sj.color}`, onclick: (event) => run(t, false, event.currentTarget, true) }, "Continue"),
-                h("button.btn.alt.sm", { style: "min-width:28px;min-height:28px;padding:2px 7px", title: "Dismiss continue prompt", "aria-label": "Dismiss continue prompt", onclick: (event) => { dismissedRunPrompts.add(runKey); event.currentTarget.parentElement.remove(); } }, "×"))
+                removeRunBtn(runKey, t.title, (button) => button.parentElement.remove()))
               : "",
             h("button.btn.sm", { style: `--c:${sj.color}`, onclick: (event) => run(t, false, event.currentTarget) }, "Start in order"),
             h("button.btn.alt.sm", { onclick: (event) => run(t, true, event.currentTarget) }, "Shuffled")));
@@ -737,59 +738,85 @@ function lightbox(im) {
   const lb = h(".lightbox", { onclick: () => lb.remove() }, h("button.chip.x", { "aria-label": "Close" }, ic("x", 18), "Close"), pic(im));
   document.body.append(lb);
 }
-// One box: a picture and its own explanation. Changing the picture (1/3, 2/3...) changes the text with it.
-function stepper(sec, X, lectureId) {
+// The parts of a topic: each is a picture with its own explanation (some have several diagrams for one explanation). The bar at the bottom of the
+// notes moves through them. On a phone the explanation is under the picture; on a wide screen it is beside it and the picture stays in view.
+// rest: what belongs to the whole topic, shown after the explanation.
+function stepper(sec, X, lectureId, rest) {
   const sourceSteps = sec.steps?.length ? sec.steps : (sec.images?.length ? sec.images.map((im) => ({ img: im, bullets: [] })) : []);
   const steps = X ? sourceSteps : inlineCourseFigures(lectureId, sourceSteps);
-  if (!steps.length) return "";
   if (X && !sec.steps?.length) X = null; // pictures that are only a list of images (no steps) are not edited
-  let i = 0, dir = 1;
-  const figureIndexes = new Map();
-  const wrap = h(".stepper");
-  const draw = () => {
-    const st = steps[i], figures = st.figures?.length ? st.figures : st.img ? [{ img: st.img, title: st.title }] : [];
-    let figureIndex = figureIndexes.get(i) || 0;
-    const n = steps.length;
-    const go = (d) => { dir = d; i = (i + d + n) % n; draw(); };
-    const figure = figures[figureIndex];
-    const im = figure?.img;
-    const fig = im ? h(".fig",
-      h("button.figbtn", { "aria-label": X?.pic ? "Edit picture" : "Enlarge picture", onclick: () => (X?.pic ? X.pic(st, draw) : lightbox(im)) }, pic({ ...im, alt: im.alt || figure.title || sec.title }, { loading: "lazy" }), h("span.zoom", ic(X?.pic ? "pencil" : "zoom", 14), X?.pic ? "Edit" : "Enlarge"))) : X?.addPic ? X.addPic(st, draw) : "";
-    // one step control row in the same place for every step (never laid over a picture, where it hid labels)
-    const stepNav = n > 1 ? h(".stepnav",
-      h("button.chip", { "aria-label": "Previous step", onclick: () => go(-1) }, ic("left", 16), "Back"),
-      h(".stepdots", { "aria-label": `Step ${i + 1} of ${n}` }, steps.map((_, k) => h("i" + (k === i ? ".on" : ""))), h("span.src", `${i + 1} / ${n}`)),
-      h("button.chip", { "aria-label": "Next step", onclick: () => go(1) }, "Next", ic("right", 16))) : "";
-    const txt = X ? X.stepText(st, draw, dir < 0) : h(".steptxt" + (dir < 0 ? ".back" : ""),
+  const figuresOf = (st) => (st.figures?.length ? st.figures : st.img ? [{ img: st.img, title: st.title }] : []);
+  const stops = () => steps.flatMap((st, i) => Array.from({ length: figuresOf(st).length || 1 }, (_, f) => [i, f])); // every picture is one stop
+  let at = 0, dir = 1;
+  const figcol = h(".figcol"), txt = h("div"), el = h(".split", figcol, h(".txtcol", txt, rest));
+  const draw = (sameText) => {
+    const list = stops(); at = Math.max(0, Math.min(at, list.length - 1));
+    if (!list.length) { el.classList.add("nofig"); return; }
+    const [i, f] = list[at], st = steps[i], figures = figuresOf(st), figure = figures[f], im = figure?.img, redraw = () => draw();
+    el.classList.toggle("nofig", !im);
+    const caption = figures.length > 1 ? `Diagram ${f + 1} of ${figures.length}${figure.title ? " · " + figure.title : ""}` : figure?.title && figure.title !== st.title ? figure.title : "";
+    figcol.replaceChildren(
+      im ? h(".fig", h("button.figbtn", { "aria-label": X?.pic ? "Edit picture" : "Enlarge picture", onclick: () => (X?.pic ? X.pic(st, redraw) : lightbox(im)) }, pic({ ...im, alt: im.alt || figure.title || sec.title }), h("span.zoom", ic(X?.pic ? "pencil" : "zoom", 14), X?.pic ? "Edit" : "Enlarge"))) : X?.addPic ? X.addPic(st, redraw) : "",
+      caption ? h(".src", caption) : "", S.canSeeRefs() && im?.slide ? h(".src.admin", "Slide " + im.slide) : "");
+    if (sameText !== true) txt.replaceChildren(X ? X.stepText(st, redraw, dir < 0) : h(".steptxt" + (dir < 0 ? ".back" : ""),
       st.title ? h("h3", md(st.title)) : "",
-      (st.bullets || []).length ? h("ul.pts", st.bullets.map((x) => h("li", md(x)))) : "");
-    const gallery = figures.length > 1 ? h(".figure-gallery",
-      h(".row", { style: "justify-content:space-between;margin:6px 0" },
-        h("button.chip", { "aria-label": "Previous diagram", onclick: () => { figureIndex = (figureIndex + figures.length - 1) % figures.length; figureIndexes.set(i, figureIndex); draw(); } }, ic("left", 14), "Diagram"),
-        h(".src", `${figureIndex + 1} of ${figures.length} · ${figures[figureIndex].title || "Instructor slide figure"}`),
-        h("button.chip", { "aria-label": "Next diagram", onclick: () => { figureIndex = (figureIndex + 1) % figures.length; figureIndexes.set(i, figureIndex); draw(); } }, "Diagram", ic("right", 14)))) : "";
-    wrap.replaceChildren(fig,
-      gallery,
-      figures.length === 1 && figure.title ? h(".src", figure.title) : "",
-      stepNav,
-      txt, S.canSeeRefs() && im?.slide ? h(".src.admin", "Slide " + im.slide) : "");
+      (st.bullets || []).length ? h("ul.pts", st.bullets.map((x) => h("li", md(x)))) : ""));
+    const after = list[at + 1]; if (after) preload(figuresOf(steps[after[0]])[after[1]]?.img);
   };
   draw();
-  return wrap;
+  return {
+    el, at: () => at, count: () => stops().length,
+    go(d) { const list = stops(), to = list[at + d]; if (!to) return false; const same = to[0] === list[at][0]; at += d; dir = d; draw(same); return true; },
+    end() { at = stops().length - 1; draw(); },
+  };
 }
+const preload = (im) => { if (im?.src) pic(im); }; // the next picture is ready before Next is tapped, so the text under it does not jump
 const pageIdx = {};
 function notes(b, l) {
   const pages = [...l.sections];
   if (!pages.length && !l.table) return b.append(h(".card", { style: "margin-top:10px" }, h("p", { style: "margin:0" }, "There are no notes in this lecture yet.")));
   if (l.table) pages.push({ id: "_glance", title: l.table.title || "At a glance", slides: "", bullets: [], boxes: [], table: l.table, glance: true });
-  let i = Math.min(pageIdx[l.id] || 0, pages.length - 1), dir = 1;
+  let i = Math.min(pageIdx[l.id] || 0, pages.length - 1), dir = 1, parts;
+  const last = pages.length - 1, wrap = b.parentElement;
   const readSet = () => S.progress().read[l.id] || {};
+  wrap?.classList.add("reading"); // the notes may use more of a wide screen
+
+  // One bar, always in the same place above the menu: Next goes to the next picture, then to the next topic, so nobody scrolls up to find a button.
+  const atEnd = () => i === last && parts.at() >= parts.count() - 1;
+  const next = () => { if (parts.go(1)) { paintBar(); land(); } else if (i < last) { go(i + 1); land(); } };
+  const prev = () => { if (parts.go(-1)) { paintBar(); land(); } else if (i > 0) { go(i - 1, true); land(); } };
+  const finish = () => { S.markRead(l.id, pages[i].id); location.hash = `#/l/${l.id}/cards`; };
+  const backBtn = h("button.btn.alt", { onclick: prev }, ic("left", 18), "Back"), nextBtn = h("button.btn", { onclick: () => (atEnd() ? finish() : next()) });
+  const where = h(".where", { "aria-live": "polite" });
+  const paintBar = () => {
+    const n = parts.count(), end = atEnd();
+    backBtn.disabled = i === 0 && parts.at() <= 0;
+    nextBtn.classList.toggle("ok", end); nextBtn.replaceChildren(end ? "Cards" : "Next", ic("right", 18));
+    if (end) nextBtn.setAttribute("aria-label", "Practice cards"); else nextBtn.removeAttribute("aria-label");
+    where.replaceChildren(n > 1 ? h("b", { "data-parts": n }, `${parts.at() + 1} of ${n}`) : "", h("span", `Topic ${i + 1} of ${pages.length}`));
+  };
+  const head = h("div"), slot = h(".notes-slot");
+  // puts the topic (or, when a long introduction is above it, the picture) right under the Notes/Cards/Quiz/Games row
+  const land = () => {
+    const root = document.documentElement; root.dataset.bars = "compact"; barsHeld = true;
+    const el = i === 0 && parts.at() > 0 ? parts.el : slot.firstElementChild, above = parseFloat(getComputedStyle(root).getPropertyValue("--bar-h")) + (wrap?.querySelector(".tabs")?.offsetHeight || 0);
+    window.scrollTo(0, el.getBoundingClientRect().top + scrollY - above);
+  };
+  const go = (k, toEnd) => {
+    if (k < 0 || k > last) return;
+    if (!pages[i].glance && !readSet()[pages[i].id]) floatXP("+3 XP");
+    if (!pages[i].glance) S.markRead(l.id, pages[i].id);
+    dir = k > i ? 1 : -1; i = k; draw(); if (toEnd) { parts.end(); paintBar(); }
+    if (i === last && pages.every((q) => q.glance || readSet()[q.id])) confetti(60);
+  };
+  const quickCheck = () => {
+    window.__next = window.__prev = null; wrap?.classList.remove("reading");
+    runQuiz(b, pickQuestions(l.subject, [l], 5), "Quick check", l.color, () => { b.replaceChildren(); notes(b, l); }, { biol305: l.subject === "biol305" });
+  };
   const draw = () => {
     pageIdx[l.id] = i;
     const p = pages[i], refs = S.canSeeRefs(), X = E.forPage(l, p, draw); // X: the admin edit mode tools for this topic (null for everyone else)
-    const sel = h("select", { "aria-label": "Jump to topic", onchange: (e) => go(+e.target.value) }, pages.map((q, k) => h("option", { value: k, selected: k === i }, `${k + 1}. ${q.title}`)));
-    const go = (k, d) => { if (k < 0 || k >= pages.length) return; if (!pages[i].glance && !readSet()[pages[i].id]) floatXP("+3 XP"); if (!pages[i].glance) S.markRead(l.id, pages[i].id); dir = d ?? (k > i ? 1 : -1); i = k; draw(); if (i === pages.length - 1 && pages.every((q) => q.glance || readSet()[q.id])) { confetti(60); } window.scrollTo({ top: 0, behavior: "smooth" }); };
-    window.__next = () => go(i + 1); window.__prev = () => go(i - 1);
+    const sel = h("select", { "aria-label": "Jump to topic", onchange: (e) => { go(+e.target.value); land(); } }, pages.map((q, k) => h("option", { value: k, selected: k === i }, `${k + 1}. ${q.title}`)));
     const boxes = (p.boxes || []).filter((x) => x.type !== "trap" || refs);
     const objectives = l.learningObjectives || [];
     const objectiveCount = objectives.filter((o) => S.objectiveDone(l.id, o.id)).length;
@@ -801,28 +828,32 @@ function notes(b, l) {
       } });
       return h("label.check.learning-objective", input, h("span", md(o.text)));
     })) : "";
-    b.replaceChildren(
-      h(".pager", h("button.arrow", { "aria-label": "Previous topic", disabled: i === 0, onclick: () => go(i - 1) }, ic("left", 22)), h(".mid", sel), h("button.arrow", { "aria-label": "Next topic", disabled: i === pages.length - 1, onclick: () => go(i + 1) }, ic("right", 22))),
-      h(".dots", pages.map((q, k) => h("i" + (k === i ? ".on" : readSet()[q.id] ? ".done" : "")))),
+    parts = stepper(p, X, l.id, [
+      l.subject === "erth209" ? geologyVisual(l.id, p) : "",
+      X ? X.bullets() : (p.bullets || []).length ? h("ul.pts", p.bullets.map((x) => h("li", md(x)))) : "",
+      boxes.map((x) => acc(x.type, ic(BOX[x.type][0], 18), BOX[x.type][1], X ? X.box(x) : md(x.text), !!X)),
+    ]);
+    head.replaceChildren(
+      h(".pager", h("button.arrow", { "aria-label": "Previous topic", disabled: i === 0, onclick: () => go(i - 1) }, ic("left", 22)), h(".mid", sel), h("button.arrow", { "aria-label": "Next topic", disabled: i === last, onclick: () => go(i + 1) }, ic("right", 22))),
+      h(".dots", pages.map((q, k) => h("i" + (k === i ? ".on" : readSet()[q.id] ? ".done" : "")))));
+    slot.replaceChildren(
       h(".card.page" + (dir < 0 ? ".back" : ""),
         h("h2", X ? X.title() : p.title, refs && p.slides ? h("span.refchip", "Slides " + p.slides) : "", p.custom && !p.own ? h("span.pill.mute", { style: "font-size:.7rem" }, "Your instructor") : "", p.draft ? h("span.pill.bad", { style: "font-size:.7rem" }, "Draft") : ""),
         X && i === 0 ? X.intro() : i === 0 && l.intro ? h("p", { style: "color:var(--mute);margin:0 0 6px" }, md(l.intro)) : "",
-        stepper(p, X, l.id),
-        l.subject === "erth209" ? geologyVisual(l.id, p) : "",
-        X ? X.bullets() : (p.bullets || []).length ? h("ul.pts", p.bullets.map((x) => h("li", md(x)))) : "",
-        boxes.map((x) => acc(x.type, ic(BOX[x.type][0], 18), BOX[x.type][1], X ? X.box(x) : md(x.text), !!X)),
+        parts.el,
         p.table ? (p.glance ? table(p.table) : acc("cmp", ic("chart", 18), "Compare table", table(p.table), false)) : "",
         objectives.length ? acc("objectives", ic("check", 18), h("span", "Learning objectives ", objectiveCountLabel), objectiveList, false) : "",
         X ? X.pageTools() : "",
         refs && p.sourceNotes ? h(".src.admin", "Source: " + p.sourceNotes.join(" · ")) : "",
       ),
-      h(".row", { style: "justify-content:space-between;margin-top:12px" },
-        h("button.btn.alt", { disabled: i === 0, onclick: () => go(i - 1) }, ic("left", 18), "Back"),
-        i === pages.length - 1 && l.quiz?.length >= 5 ? h("button.btn.alt", { onclick: () => { const qs = pickQuestions(l.subject, [l], 5); runQuiz(b, qs, "Quick check", l.color, () => { b.replaceChildren(); notes(b, l); }, { biol305: l.subject === "biol305" }); } }, "\u26A1 Quick check") : "",
-        i === pages.length - 1 ? h("button.btn.ok", { onclick: () => { S.markRead(l.id, pages[i].id); location.hash = `#/l/${l.id}/cards`; } }, "Practice cards", ic("right", 18)) : h("button.btn", { onclick: () => go(i + 1) }, "Next", ic("right", 18))),
+      i === last && l.quiz?.length >= 5 ? h(".row", { style: "justify-content:center;margin-top:12px" }, h("button.btn.alt", { onclick: quickCheck }, "⚡ Quick check")) : "",
     );
+    paintBar();
+    preload(pages[i + 1]?.steps?.[0]?.img);
   };
+  window.__next = next; window.__prev = prev;
   draw();
+  b.append(h(".notes", head, slot, h(".notebar", { role: "group", "aria-label": "Move through the notes" }, backBtn, where, nextBtn)));
 }
 
 /* ----- flashcards ----- */
@@ -893,11 +924,15 @@ function quizMenu(b, l) {
     status ? h("p.src", status) : "",
     h(".row",
       activeRun && !activeRun.completed
-        ? h("button.btn", { onclick: () => resumeQuizRun(b, runKey, qs, back, { biol305: l.subject === "biol305", courseId: l.subject }) }, "Continue")
+        ? h(".row", { style: "gap:4px" }, h("button.btn", { onclick: () => resumeQuizRun(b, runKey, qs, back, { biol305: l.subject === "biol305", courseId: l.subject }) }, "Continue"), removeRunBtn(runKey, l.title, back))
         : "",
       h("button.btn", { onclick: () => runQuiz(b, pickQuestions(l.subject, [l], QUIZ_SIZE), l.title, l.color, back, opts) }, activeRun && !activeRun.completed ? "Start new quiz" : "Start quiz"),
       h("button.btn.alt", { disabled: !wrong.length, onclick: () => runQuiz(b, wrong.slice(), "Review mistakes", l.color, back, { biol305: l.subject === "biol305", courseId: l.subject, runKey: `review:${l.id}` }) }, `Review mistakes (${wrong.length})`))));
 }
+// the × beside Continue: the unfinished quiz is deleted for good (the answers already given still count)
+const removeRunBtn = (runKey, title, done) => h("button.btn.alt.sm", { style: "min-width:40px;padding:2px 7px", title: "Delete this unfinished quiz", "aria-label": `Delete unfinished quiz: ${title}`, onclick: (event) => {
+  S.removeQuizRun(runKey); done(event.currentTarget); toast("Unfinished quiz deleted.");
+} }, ic("x", 16));
 function resumeQuizRun(b, runKey, availableQuestions, back, options = {}) {
   const saved = S.quizRun(runKey);
   if (!saved || saved.completed) return false;
@@ -1025,7 +1060,6 @@ function viewAllCards(v, startMode) {
 
 function viewPractice(v) {
   const cls = clsOf(); let sel = null;
-  const dismissedRunPrompts = new Set();
   const draw = () => {
     const LS = pool_(), all = LS.flatMap((l) => (l.quiz || []).map((q) => ({ ...q, lec: l.id })));
     const tests = practiceTestsOf(cls.id);
@@ -1034,21 +1068,14 @@ function viewPractice(v) {
       h("p", { style: "margin-top:6px" }, SHORT_QUIZ)));
     const activeRuns = Object.entries(S.progress().quizRuns || {})
       .filter(([key, run]) => run.courseId === cls.id && !run.completed && /^(practice|exam):/.test(key))
-      .filter(([key]) => !dismissedRunPrompts.has(key))
       .sort((a, b) => Date.parse(b[1].updatedAt || "") - Date.parse(a[1].updatedAt || ""));
     if (activeRuns.length) {
       const rows = activeRuns.map(([runKey, run]) => h(".row.resume-row", { style: "justify-content:space-between;margin-top:8px" },
         h("span", run.title),
         h(".row", { style: "gap:4px" },
             h("button.btn.sm", { onclick: () => resumeQuizRun(v, runKey, resumable, draw, { biol305: cls.id === "biol305", courseId: cls.id }) }, "Continue"),
-            h("button.btn.alt.sm", { style: "min-width:28px;min-height:28px;padding:2px 7px", title: "Dismiss continue prompt", "aria-label": "Dismiss continue prompt", onclick: (event) => {
-              dismissedRunPrompts.add(runKey);
-              const row = event.currentTarget.closest(".resume-row");
-              row.remove();
-              if (!resumeCard.querySelector(".resume-row")) resumeCard.remove();
-            } }, "×"))));
-      const resumeCard = h(".card", h("h2", "Continue where you left off"), rows);
-      v.append(resumeCard);
+            removeRunBtn(runKey, run.title, draw))));
+      v.append(h(".card", h("h2", "Continue where you left off"), rows));
     }
     const pool = sel ? all.filter((q) => sel.has(q.lec)) : all;
     const status = quizStatus(pool);
@@ -1059,7 +1086,7 @@ function viewPractice(v) {
           const scope = sel ? [...sel].sort().join(",") : "all";
           const runKey = `practice:${cls.id}:${scope}:${n}`, saved = S.quizRun(runKey);
           return [
-            saved && !saved.completed && !dismissedRunPrompts.has(runKey)
+            saved && !saved.completed
               ? h("button.btn", { style: "--c:var(--blue)", onclick: () => resumeQuizRun(v, runKey, all, draw, { exam: true, courseId: cls.id, biol305: cls.id === "biol305" }) }, "Continue")
               : "",
             h("button.btn.alt", { onclick: () => {

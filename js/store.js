@@ -429,6 +429,13 @@ export function saveQuizRun(id, run) {
   (data.quizRuns ||= {})[id] = { ...run, updatedAt: new Date().toISOString() };
   save();
 }
+// Deletes an unfinished quiz for good. A small marker stays in its place, newer than the quiz: without it the copy saved online or on another
+// device would bring the quiz back the next time progress is merged.
+export function removeQuizRun(id) {
+  const old = Date.parse(data.quizRuns?.[id]?.updatedAt || "") || 0;
+  (data.quizRuns ||= {})[id] = { completed: true, removed: true, updatedAt: new Date(Math.max(Date.now(), old + 1)).toISOString() };
+  save();
+}
 export function markRead(lec, sec) { (data.read[lec] ||= {})[sec] = 1; save(true); }
 export const objectiveDone = (lec, objective) => !!data.objectives?.[lec]?.[objective];
 export function setObjective(lec, objective, checked) { (data.objectives[lec] ||= {})[objective] = !!checked; save(); }

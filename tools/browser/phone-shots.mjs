@@ -142,7 +142,7 @@ await p.ctx.close();
 {
   const db2 = { v2: true, profile: prof(), classes: [klass()], roles: [], progress: { cards: {}, quiz: {}, read: {}, games: {}, days: {}, prefs: { firstSeen: new Date().toISOString().slice(0, 10), badgeSchema: 2, badgeTiers: {}, lvl: 1 }, sr: {}, stats: { gamesPlayed: 1 } } };
   const q = await open(db2, "#/l/motion/notes");
-  await q.evaluate(() => [...document.querySelectorAll("button")].find((x) => x.textContent.trim().startsWith("Next") && !x.disabled).click()); await wait(1600);
+  await q.evaluate(() => document.querySelector("button[aria-label='Next topic']").click()); await wait(1600);
   await shot(q, "13d_celebration");
   const cele = await q.evaluate(() => document.querySelector("[role=alertdialog]")?.innerText.replace(/\n+/g, " | ") || "");
   console.log("   celebration:", cele);
