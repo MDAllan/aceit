@@ -34,10 +34,13 @@ export function balancedQuestionSample(questions, count, shuffle, required = () 
    objectives in the order the topics teach them). An objective counts as more important when more of
    the unit teaches it (topics and questions) and, most of all, when the instructor's own questions test it: review and clicker
    questions, exam examples, challenge items and questions picked for the class's practice tests.
-   Picking then goes round the units (weakest units first, otherwise in a fresh random order each time): every round takes each
-   unit's next most important objective and, inside it, its most important question, preferring questions the student has not
-   answered yet or got wrong last time. So 10 questions are the top objective of 10 units, and 30 questions cover every unit's
-   top objective before any unit gets a second one. */
+   That gives every unit one fixed ranking from most to least important (rankedQuestions): the best question of each objective,
+   top objective first, then each objective's second best, and so on, going round the objective's topics too. A set takes the
+   next questions down that ranking, so with 30 questions three sets of 10 are the top 10, the next 10 and the last 10. Several
+   units together go rank by rank (weakest units first): 10 questions are the top question of 10 units.
+   What a student got right stays away while there are others left to ask; when too few are left to fill a set, the most
+   important passed ones fill it up. Once everything has been passed the ranking starts again. Missed questions may come back, the most important first, but fill at most MISSED_SHARE of a set
+   while there are still new ones. All of this is worked out from the saved answers (progress.quiz), so nothing extra is stored. */
 
 const STOP = new Set(("about above after again against also among another because been before being below between both cannot could does doing down during each either else from further have having here into itself just like made make many more most much must only other over same should since some such than that their them then there these they this those through under until very were what when where which while whom whose will with within would your following true false describe explain identify understand compare define list name").split(" "));
 export function words(text) {
@@ -136,46 +139,61 @@ export function questionWeight(q, topic, examIds = new Set()) {
   return 1;
 }
 
-// 2: never answered or wrong last time, 1: answered right once, 0: answered right most of the time
-const needOf = (h) => (!h || !h.attempts || h.last === false ? 2 : h.attempts >= 2 && h.correct / h.attempts >= 0.8 ? 0 : 1);
+// a fixed, well mixed order for questions that are otherwise equal (the same on every visit and every device)
+const mix = (id) => { let x = 2166136261; for (const c of String(id)) x = Math.imul(x ^ c.codePointAt(0), 16777619); x = Math.imul(x ^ (x >>> 15), 2246822507); return (x ^ (x >>> 13)) >>> 0; };
+
+// one unit's questions from most to least important, going round its objectives: [{ q, weight }]
+export function rankedQuestions(lec, examIds = new Set()) {
+  const quiz = (lec.quiz || []).filter((q) => q && q.id && Array.isArray(q.options));
+  if (!quiz.length) return [];
+  const plan = lectureTopics(lec), objectives = new Map();
+  for (const raw of quiz) {
+    const q = { ...raw, lec: lec.id }, topic = topicOf(q, plan), key = topic ? topic.obj : "all";
+    if (!objectives.has(key)) objectives.set(key, { items: [], topics: new Set(), important: 0 });
+    const o = objectives.get(key), weight = questionWeight(q, topic, examIds);
+    o.items.push({ q, weight, topic: topic?.id || "", mix: mix(q.id) });
+    if (topic) o.topics.add(topic.id);
+    if (weight > 1) o.important++;
+  }
+  const list = [...objectives.values()];
+  for (const o of list) {
+    o.score = o.items.length + 2 * o.topics.size + 6 * o.important;
+    o.items.sort((a, b) => b.weight - a.weight || a.mix - b.mix);
+    const seen = new Map(); // the how-manieth question of its topic: every topic gets a turn before any topic gets a second one
+    for (const it of o.items) { const k = it.weight + ":" + it.topic; it.turn = seen.get(k) || 0; seen.set(k, it.turn + 1); }
+    o.items.sort((a, b) => b.weight - a.weight || a.turn - b.turn || a.mix - b.mix);
+  }
+  list.sort((a, b) => b.score - a.score);
+  const out = [];
+  for (let k = 0; out.length < quiz.length; k++) for (const o of list) if (o.items[k]) out.push({ q: o.items[k].q, weight: o.items[k].weight });
+  return out;
+}
+
+const MISSED_SHARE = 0.3;
+const missed = (h) => h?.last === false;
+const passes = (h) => (h?.last === true ? Math.max(1, h.correct || 0) : h?.correct || 0);
+
+// where a student stands with these questions. round: how often every one of them has been passed; left: how many are
+// still to be passed (all of them again once everything has been passed)
+export function questionsLeft(questions, history = {}) {
+  const round = questions.length ? Math.min(...questions.map((q) => passes(history[q.id]))) : 0;
+  return { round, left: round ? questions.length : questions.filter((q) => !passes(history[q.id]) || missed(history[q.id])).length };
+}
 
 export function importantQuestionSample(lectures, count, { shuffle, random = Math.random, history = {}, examIds = new Set(), unitNeed = () => 0 } = {}) {
-  const units = [];
-  for (const lec of lectures) {
-    const quiz = (lec.quiz || []).filter((q) => q && q.id && Array.isArray(q.options));
-    if (!quiz.length) continue;
-    const plan = lectureTopics(lec), objectives = new Map();
-    for (const raw of quiz) {
-      const q = { ...raw, lec: lec.id }, topic = topicOf(q, plan), key = topic ? topic.obj : "all";
-      if (!objectives.has(key)) objectives.set(key, { key, items: [], topics: new Set(), important: 0 });
-      const o = objectives.get(key), weight = questionWeight(q, topic, examIds);
-      o.items.push({ q, weight, need: needOf(history[q.id]), tie: random() });
-      if (topic) o.topics.add(topic.id);
-      if (weight > 1) o.important++;
-    }
-    const list = [...objectives.values()].map((o) => ({ ...o, score: o.items.length + 2 * o.topics.size + 6 * o.important + random() }));
-    for (const o of list) o.items.sort((a, b) => b.weight - a.weight || b.need - a.need || a.tie - b.tie);
-    list.sort((a, b) => b.score - a.score);
-    units.push({ lec, objectives: list, next: 0, need: unitNeed(lec) });
-  }
-  // weakest units first (in steps of 25 so small differences don't matter), random order otherwise
-  const order = shuffle(units).sort((a, b) => Math.floor(b.need / 25) - Math.floor(a.need / 25));
-  const take = (u) => {
-    for (let k = 0; k < u.objectives.length; k++) {
-      const o = u.objectives[(u.next + k) % u.objectives.length];
-      if (o.items.length) { u.next = (u.next + k + 1) % u.objectives.length; return o.items.shift().q; }
-    }
-    return null;
-  };
-  const picked = [];
-  while (picked.length < count) {
-    let added = false;
-    for (const u of order) {
-      if (picked.length >= count) break;
-      const q = take(u);
-      if (q) { picked.push(q); added = true; }
-    }
-    if (!added) break;
-  }
-  return shuffle(picked);
+  const pool = lectures.flatMap((lec) => {
+    const need = Math.floor(unitNeed(lec) / 25), tie = random(); // weakest units first (in steps of 25 so small differences don't matter)
+    return rankedQuestions(lec, examIds).map((x, rank) => ({ ...x, rank, need, tie, h: history[x.q.id] }));
+  });
+  if (count >= pool.length) return shuffle(pool.map((x) => x.q)); // everything was asked for
+  const byRank = (a, b) => a.rank - b.rank || b.need - a.need || a.tie - b.tie;
+  pool.sort(byRank);
+  const { round } = questionsLeft(pool.map((x) => x.q), history);
+  const again = pool.filter((x) => missed(x.h)).sort((a, b) => b.weight - a.weight || byRank(a, b));
+  const fresh = pool.filter((x) => !missed(x.h) && passes(x.h) === round);
+  const back = Math.min(again.length, Math.max(Math.ceil(count * MISSED_SHARE), count - fresh.length));
+  const picked = [...again.slice(0, back), ...fresh.slice(0, count - back)];
+  if (picked.length < count) // too few left: a set is never short, the most important passed ones fill it (the least repeated of them first)
+    picked.push(...pool.filter((x) => !missed(x.h) && passes(x.h) > round).sort((a, b) => b.weight - a.weight || passes(a.h) - passes(b.h) || byRank(a, b)).slice(0, count - picked.length));
+  return picked.sort(byRank).map((x) => x.q); // most important first
 }

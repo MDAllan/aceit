@@ -20,7 +20,7 @@ import { loadBadgeConfig, evaluateBadges, badgesSection, celebrate } from "./bad
 import { inlineCourseFigures, needsPublishedFigures, stripSvgFigures } from "./lecture-source.js";
 import { geologyVisual } from "./geology-visuals.js";
 import { prepareOptions } from "./quiz-options.js";
-import { balancedQuestionSample, importantQuestionSample } from "./practice-questions.js";
+import { balancedQuestionSample, importantQuestionSample, questionsLeft } from "./practice-questions.js";
 import { viewSurvey } from "./survey.js";
 import { applyFixes } from "./fixes-core.js";
 import { lookForCourse } from "./classlook.js";
@@ -294,7 +294,7 @@ async function route() {
   if (page === "l" || page === "play") { const lx = LECS.find((z) => z.id === parts[1]); if (lx && S.hasAccess(lx.subject)) need.push(lx); }
   else if (["cards", "practice", "progress", "search", "glossary"].includes(page)) need.push(...pool_());
   else if (page === "admin" && !S.isV2()) need.push(...LECS); // legacy: the older admin screen needs every lecture
-  const exSj = page === "s" ? parts[1] : page === "practice" ? clsOf()?.id : null; // the Practice tab also reads the practice tests
+  const exSj = page === "s" ? parts[1] : page === "practice" ? clsOf()?.id : page === "l" ? need[0]?.subject : null; // quizzes and the Practice tab read the practice tests to know which questions matter most
   if (need.some((l) => !l._full || stale(l)) || (exSj && !(exSj in EXAMS))) {
     const t = setTimeout(() => { if (my === routeSeq) app.replaceChildren(h("p.boot", "Loading...")); }, 180);
     try { await Promise.all([...need.map(loadFull), exSj ? loadExams(exSj) : null]); } catch { clearTimeout(t); app.replaceChildren(h("p.boot", "Couldn't load this page. Check your connection and try again.")); return; }
@@ -690,6 +690,15 @@ const BIOL_PRACTICE = { intro: "Topic-focused practice drawn from BIOL 305 quizz
 ] };
 const practiceTestsOf = (cid) => (cid === "biol305" ? BIOL_PRACTICE : EXAMS[cid])?.tests || [];
 const EXAM_STYLE = /\b(final|midterm|exam|challenge|quiz \d+)\b/i;
+// exam-style sets (final, midterm, challenge, quiz) mark the questions that matter most
+const examIdsOf = (cid) => new Set(practiceTestsOf(cid).filter((t) => EXAM_STYLE.test(t.title)).flatMap((t) => t.questionIds || []));
+const pickQuestions = (cid, lectures, n) => importantQuestionSample(lectures, n, { shuffle, history: S.progress().quiz || {}, examIds: examIdsOf(cid), unitNeed: (l) => 100 - S.mastery(l) });
+function quizStatus(questions) {
+  const total = questions.length, { round, left } = questionsLeft(questions, S.progress().quiz || {});
+  return round ? "You've passed them all, so it starts again from the most important." : left < total ? `${total - left} passed, ${left} to go.` : "";
+}
+const QUIZ_SIZE = 10; // a lecture's quiz; the Practice tab is for longer ones
+const SHORT_QUIZ = "You get the most important questions first, from different topics. Next time you get new ones, and ones you missed can come back.";
 
 /* ---------- lecture ---------- */
 const TABS = [["notes", "notes", "Notes"], ["cards", "cards", "Cards"], ["quiz", "quiz", "Quiz"], ["games", "games", "Games"]];
@@ -809,7 +818,7 @@ function notes(b, l) {
       ),
       h(".row", { style: "justify-content:space-between;margin-top:12px" },
         h("button.btn.alt", { disabled: i === 0, onclick: () => go(i - 1) }, ic("left", 18), "Back"),
-        i === pages.length - 1 && l.quiz?.length >= 5 ? h("button.btn.alt", { onclick: () => { const qs = shuffle(l.quiz.slice()).slice(0, 5); runQuiz(b, qs, "Quick check", l.color, () => { b.replaceChildren(); notes(b, l); }, { biol305: l.subject === "biol305" }); } }, "\u26A1 Quick check") : "",
+        i === pages.length - 1 && l.quiz?.length >= 5 ? h("button.btn.alt", { onclick: () => { const qs = pickQuestions(l.subject, [l], 5); runQuiz(b, qs, "Quick check", l.color, () => { b.replaceChildren(); notes(b, l); }, { biol305: l.subject === "biol305" }); } }, "\u26A1 Quick check") : "",
         i === pages.length - 1 ? h("button.btn.ok", { onclick: () => { S.markRead(l.id, pages[i].id); location.hash = `#/l/${l.id}/cards`; } }, "Practice cards", ic("right", 18)) : h("button.btn", { onclick: () => go(i + 1) }, "Next", ic("right", 18))),
     );
   };
@@ -878,12 +887,15 @@ function quizMenu(b, l) {
   const pr = S.progress().quiz, wrong = qs.filter((q) => pr[q.id]?.last === false).sort((x, y) => (pr[y.id]?.conf === "sure") - (pr[x.id]?.conf === "sure"));
   const runKey = `quiz:${l.id}`, activeRun = S.quizRun(runKey);
   const back = () => { b.replaceChildren(); quizMenu(b, l); };
-  b.append(h(".card", h("h2", "Quiz: " + l.title), h("p", `${qs.length} questions in exam style. You get instant feedback and an explanation for every answer.`),
+  const opts = { biol305: l.subject === "biol305", courseId: l.subject, runKey }, long = qs.length > QUIZ_SIZE, status = quizStatus(qs);
+  b.append(h(".card", h("h2", "Quiz: " + l.title), h("p", `${qs.length} questions in exam style${long ? `, ${QUIZ_SIZE} at a time` : ""}. You get instant feedback and an explanation for every answer.`),
+    long ? h("p.src", SHORT_QUIZ + " For a longer quiz, use the Practice tab.") : "",
+    status ? h("p.src", status) : "",
     h(".row",
       activeRun && !activeRun.completed
         ? h("button.btn", { onclick: () => resumeQuizRun(b, runKey, qs, back, { biol305: l.subject === "biol305", courseId: l.subject }) }, "Continue")
         : "",
-      h("button.btn", { onclick: () => runQuiz(b, shuffle(qs.slice()), l.title, l.color, back, { biol305: l.subject === "biol305", courseId: l.subject, runKey }) }, activeRun && !activeRun.completed ? "Start new quiz" : "Start quiz"),
+      h("button.btn", { onclick: () => runQuiz(b, pickQuestions(l.subject, [l], QUIZ_SIZE), l.title, l.color, back, opts) }, activeRun && !activeRun.completed ? "Start new quiz" : "Start quiz"),
       h("button.btn.alt", { disabled: !wrong.length, onclick: () => runQuiz(b, wrong.slice(), "Review mistakes", l.color, back, { biol305: l.subject === "biol305", courseId: l.subject, runKey: `review:${l.id}` }) }, `Review mistakes (${wrong.length})`))));
 }
 function resumeQuizRun(b, runKey, availableQuestions, back, options = {}) {
@@ -1016,11 +1028,10 @@ function viewPractice(v) {
   const dismissedRunPrompts = new Set();
   const draw = () => {
     const LS = pool_(), all = LS.flatMap((l) => (l.quiz || []).map((q) => ({ ...q, lec: l.id })));
-    const tests = practiceTestsOf(cls.id); // exam-style sets (final, midterm, challenge, quiz) mark the questions that matter most
-    const examIds = new Set(tests.filter((t) => EXAM_STYLE.test(t.title)).flatMap((t) => t.questionIds || []));
+    const tests = practiceTestsOf(cls.id);
     const resumable = [...all, ...tests.flatMap((t) => t.questions || [])]; // a practice test run may hold the test's own questions too
-    v.replaceChildren(h(".hero", h(".ctag", h("i"), cls.name), h("h1", "Practice exam"), h("p", "Mixed questions, shuffled like the real thing. Pick lectures or take them all."),
-      h("p", { style: "margin-top:6px" }, "However many you choose, the questions cover the most important learning objectives of each lecture first, with your weakest lectures and the questions you missed coming up sooner.")));
+    v.replaceChildren(h(".hero", h(".ctag", h("i"), cls.name), h("h1", "Practice exam"), h("p", "Mixed questions from your lectures. Pick some or take them all."),
+      h("p", { style: "margin-top:6px" }, SHORT_QUIZ)));
     const activeRuns = Object.entries(S.progress().quizRuns || {})
       .filter(([key, run]) => run.courseId === cls.id && !run.completed && /^(practice|exam):/.test(key))
       .filter(([key]) => !dismissedRunPrompts.has(key))
@@ -1040,10 +1051,11 @@ function viewPractice(v) {
       v.append(resumeCard);
     }
     const pool = sel ? all.filter((q) => sel.has(q.lec)) : all;
+    const status = quizStatus(pool);
     v.append(h(".swipe", { role: "group", "aria-label": "Lectures" }, h("button.chip" + (!sel ? ".on" : ""), { onclick: () => { sel = null; draw(); } }, "All lectures"),
       ...LS.map((l) => h("button.chip" + (sel?.has(l.id) ? ".on" : ""), { onclick: () => { sel = sel || new Set(); sel.has(l.id) ? sel.delete(l.id) : sel.add(l.id); if (!sel.size) sel = null; draw(); } }, [ic(symOf(l), 15), l.title]))),
-      h(".card", h("p", `${pool.length} questions available.`),
-        h(".row", [10, 20, 30, 40, pool.length].filter((n, k, a) => n <= pool.length && a.indexOf(n) === k).flatMap((n) => {
+      h(".card", h("p", `${pool.length} questions available.` + (status ? " " + status : "")),
+        h(".row", [10, 20, 30, 40, pool.length].filter((n, k, a) => n && n <= pool.length && a.indexOf(n) === k).flatMap((n) => {
           const scope = sel ? [...sel].sort().join(",") : "all";
           const runKey = `practice:${cls.id}:${scope}:${n}`, saved = S.quizRun(runKey);
           return [
@@ -1052,7 +1064,7 @@ function viewPractice(v) {
               : "",
             h("button.btn.alt", { onclick: () => {
               const lectures = sel ? LS.filter((l) => sel.has(l.id)) : LS;
-              const questions = importantQuestionSample(lectures, n, { shuffle, history: S.progress().quiz || {}, examIds, unitNeed: (l) => 100 - S.mastery(l) });
+              const questions = pickQuestions(cls.id, lectures, n);
               v.replaceChildren();
               runQuiz(v, questions, `${cls.name} practice · ${n} questions`, "var(--brand)", draw, { exam: true, courseId: cls.id, biol305: cls.id === "biol305", runKey });
             } }, saved && !saved.completed ? `Start new (${n})` : n === pool.length ? `All ${n}` : `${n} questions`),
