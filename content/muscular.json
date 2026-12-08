@@ -628,60 +628,444 @@
  ],
  "quiz": [
   {
-   "id": "mus-1",
-   "q": "When a skeletal muscle contracts, which attachment is generally pulled toward the other?",
-   "options": ["The insertion toward the origin", "The origin toward the insertion in every case", "The tendon away from both bones", "The joint away from the muscle"],
-   "answer": 0,
-   "why": "The origin is the relatively stable attachment; contraction generally pulls the insertion toward it."
+   "id": "mus-101",
+   "q": "Which statement about muscle function is FALSE?",
+   "options": [
+    "Skeletal muscles contract to resist movement as well as to cause it.",
+    "Ordinary skeletal-muscle contractions release heat, even without shivering.",
+    "In shivering, skeletal muscles contract and relax in rapid turns.",
+    "Muscle cells respond to electrical signals, but chemical signals cannot excite them.",
+    "Smooth muscle can hold a blood vessel at a steady diameter."
+   ],
+   "answer": 3,
+   "why": "Muscle cells respond to both chemical and electrical signals. Acetylcholine, a chemical signal, is what excites a skeletal muscle fibre. Holding posture and holding a vessel's diameter are both contractions that resist movement.",
+   "source": "Slide 3"
   },
   {
-   "id": "mus-2",
-   "q": "Which sequence correctly describes skeletal muscle organization from large to small?",
-   "options": ["Whole muscle, fascicles, fibres, myofibrils, sarcomeres", "Sarcomeres, fibres, fascicles, whole muscle, myofibrils", "Fibres, whole muscle, sarcomeres, fascicles, myofibrils", "Myofibrils, fascicles, sarcomeres, fibres, whole muscle"],
-   "answer": 0,
-   "why": "Fascicles bundle fibres, fibres contain myofibrils, and myofibrils contain sarcomeres."
+   "id": "mus-102",
+   "q": "Which statement comparing the three muscle types is FALSE?",
+   "options": [
+    "Skeletal muscle contracts fastest but sustains its contraction least well.",
+    "Cardiac muscle is intermediate in both speed and sustainability.",
+    "Most smooth muscle stays fully relaxed until an autonomic signal arrives.",
+    "Smooth muscle contracts slowly enough that its ATP use does not outrun its supply.",
+    "Cardiac muscle relaxes between contractions, during diastole."
+   ],
+   "answer": 2,
+   "why": "Smooth muscle is usually partly contracted, and most of it can contract without a nerve signal. Autonomic nerves only adjust how strongly it contracts.",
+   "source": "Slide 23"
   },
   {
-   "id": "mus-3",
-   "q": "What happens when calcium binds to troponin in skeletal muscle?",
-   "options": ["The regulatory complex shifts and exposes myosin-binding sites on actin", "The actin filaments dissolve", "The sarcomere loses its Z lines", "Acetylcholine is permanently removed from the body"],
+   "id": "mus-103",
+   "q": "In the arm shown, the triceps contracts. Which statement describes what happens?",
+   "options": [
+    "The ulna is pulled toward the scapula and humerus, and the biceps is the antagonist.",
+    "The radius is pulled toward the scapula and humerus, and the biceps is the antagonist.",
+    "The ulna is pulled toward the scapula and humerus, and the biceps is the synergist.",
+    "The scapula and humerus are pulled toward the ulna, and the biceps is the antagonist.",
+    "The scapula and humerus are pulled toward the radius, and the biceps is the synergist."
+   ],
    "answer": 0,
-   "why": "Calcium binding moves the troponin-tropomyosin complex so myosin can bind actin."
+   "why": "The insertion (here the ulna) is pulled toward the origins on the scapula and humerus. The biceps inserts on the radius and has the opposite action, so it is the antagonist; synergists share an action.",
+   "source": "Slides 5-6",
+   "img": {
+    "src": "img/biology/course-slides/muscular-p06-f02.jpeg",
+    "slide": "6",
+    "alt": "Muscle movement and attachments. Original figure from the instructor-provided course presentation."
+   }
   },
   {
-   "id": "mus-4",
-   "q": "What is a cross-bridge in the sliding-filament mechanism?",
-   "options": ["A myosin head attached to actin", "A tendon joining two bones", "A calcium store outside the muscle fibre", "A gap junction between skeletal muscles"],
-   "answer": 0,
-   "why": "A myosin head binds an exposed actin site to form a cross-bridge."
+   "id": "mus-104",
+   "q": "Which statement about the structure of skeletal muscle is FALSE?",
+   "options": [
+    "A fascicle is a bundle of muscle fibres wrapped in fascia.",
+    "The fasciae come together at the end of a muscle to form the tendon.",
+    "A muscle fibre is one long cell with many nuclei.",
+    "Myofibrils are made mainly of the proteins actin and myosin.",
+    "A Z line runs through the middle of each sarcomere and anchors the thick filaments."
+   ],
+   "answer": 4,
+   "why": "Z lines mark the two ends of a sarcomere, and the thin (actin) filaments attach there. The thick (myosin) filaments lie in the middle.",
+   "source": "Slides 7-9"
   },
   {
-   "id": "mus-5",
-   "q": "Which statement about ATP in muscle is correct?",
-   "options": ["It helps myosin detach and powers calcium return to storage", "It is needed only to start a muscle, never to relax it", "It permanently binds actin to myosin", "It replaces calcium in troponin"],
-   "answer": 0,
-   "why": "ATP is used for myosin detachment and for pumping calcium back into the sarcoplasmic reticulum."
+   "id": "mus-105",
+   "q": "A muscle fibre shortens to 80% of its resting length. Which of these stay(s) the same length?",
+   "options": [
+    "The thick filaments",
+    "The thin filaments",
+    "The distance from one Z line to the next",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 3,
+   "why": "The filaments move past each other without changing length. This brings the Z lines closer together, so the sarcomere is what shortens.",
+   "source": "Slide 9"
   },
   {
-   "id": "mus-6",
-   "q": "Which muscle tissue is striated and joined by intercalated discs?",
-   "options": ["Cardiac muscle", "Smooth muscle", "Only tendon tissue", "Epithelial tissue"],
-   "answer": 0,
-   "why": "Cardiac cells have sarcomeres and connect at intercalated discs."
+   "id": "mus-106",
+   "q": "A relaxed myofibril is a chain of 20,000 sarcomeres. During a contraction, each sarcomere shortens by 0.6 µm. What happens to the myofibril and to its actin filaments?",
+   "options": [
+    "The myofibril shortens by 12 mm, and each actin filament shortens by 0.6 µm.",
+    "The myofibril shortens by 12 mm, and the actin filaments keep their length.",
+    "The myofibril shortens by 1.2 mm, and the actin filaments keep their length.",
+    "The myofibril shortens by 0.6 µm, and the actin filaments keep their length.",
+    "The myofibril shortens by 0.6 µm, and each actin filament shortens by 0.6 µm."
+   ],
+   "answer": 1,
+   "why": "Sarcomeres are joined end to end, so their changes add up: 20,000 × 0.6 µm = 12,000 µm = 12 mm. The filaments only move past each other, so their own length does not change.",
+   "source": "Slide 9"
   },
   {
-   "id": "mus-7",
-   "q": "Which embryonic region gives rise to the myotome and skeletal muscle?",
-   "options": ["Dermomyotome", "Sarcoplasm", "Intercalated disc", "Sarcoplasmic reticulum"],
-   "answer": 0,
-   "why": "The dermomyotome gives rise to the myotome, which forms skeletal muscle."
+   "id": "mus-107",
+   "q": "Inside a muscle cell you find a long, thin rod. It has no nucleus of its own, and it is made of many units that each run from Z line to Z line. What is it?",
+   "options": [
+    "A fascicle",
+    "A muscle fibre",
+    "A sarcomere",
+    "A myofibril",
+    "A thick filament",
+    "A T tubule"
+   ],
+   "answer": 3,
+   "why": "A myofibril is a chain of sarcomeres inside the muscle fibre. One Z-line-to-Z-line unit is a sarcomere, the fibre is the whole cell with many nuclei, and a fascicle is a bundle of fibres.",
+   "source": "Slides 7-9"
   },
   {
-   "id": "mus-8",
-   "q": "Which is an example of primaxial muscle described in the unit?",
-   "options": ["Deep muscles of the back", "Muscle in the ventral body wall only", "The heart's pacemaker cells", "Smooth muscle in the intestine"],
+   "id": "mus-108",
+   "q": "One motor neuron to the biceps is destroyed. Which biceps fibres can no longer be made to contract by nerve signals?",
+   "options": [
+    "None of the fibres, because each fibre is shared by several motor neurons",
+    "One single fibre, because each motor neuron controls just one fibre",
+    "All the fibres of one fascicle, because each fascicle has its own motor neuron",
+    "All the fibres which that neuron controlled, because each fibre has one motor neuron",
+    "All the fibres of the biceps, because impulses spread between them at gap junctions"
+   ],
+   "answer": 3,
+   "why": "Each skeletal muscle fibre is controlled by one motor neuron, but one motor neuron controls several fibres. Losing the neuron silences that whole group. Gap junctions link cardiac and smooth muscle cells, not skeletal fibres.",
+   "source": "Slide 10"
+  },
+  {
+   "id": "mus-109",
+   "q": "Which order of events is correct for a skeletal muscle fibre?",
+   "options": [
+    "ACh binds its receptors → Na⁺ enters → the impulse enters the T tubules → Ca²⁺ leaves the sarcoplasmic reticulum → Ca²⁺ binds troponin",
+    "ACh binds its receptors → Na⁺ enters → Ca²⁺ leaves the sarcoplasmic reticulum → the impulse enters the T tubules → Ca²⁺ binds troponin",
+    "ACh binds its receptors → Na⁺ enters → the impulse enters the T tubules → Ca²⁺ leaves the sarcoplasmic reticulum → Ca²⁺ binds myosin",
+    "ACh binds its receptors → Ca²⁺ enters → the impulse enters the T tubules → Na⁺ leaves the sarcoplasmic reticulum → Na⁺ binds troponin",
+    "ACh enters the T tubules → Na⁺ enters → the impulse reaches the fibre membrane → Ca²⁺ leaves the sarcoplasmic reticulum → Ca²⁺ binds troponin"
+   ],
    "answer": 0,
-   "why": "Primaxial muscle includes deep back and intercostal muscles."
+   "why": "ACh opens channels that let Na⁺ in. The impulse runs along the membrane and down the T tubules, and only then does the sarcoplasmic reticulum release Ca²⁺, which binds troponin. ACh itself stays outside the fibre.",
+   "source": "Slides 13-16"
+  },
+  {
+   "id": "mus-110",
+   "q": "Which statement about the control of contraction by Ca²⁺ is FALSE?",
+   "options": [
+    "Ca²⁺ binds to troponin, and tropomyosin then shifts its position.",
+    "The troponin-tropomyosin complex lies on the thick filaments of a resting fibre.",
+    "Without Ca²⁺, cross-bridges cannot form even when ATP is plentiful.",
+    "Myosin heads can attach only after tropomyosin has shifted.",
+    "When Ca²⁺ leaves the sarcoplasm, the binding sites are covered again."
+   ],
+   "answer": 1,
+   "why": "Troponin and tropomyosin lie on the thin (actin) filaments, where they cover the myosin-binding sites. The thick filaments are myosin.",
+   "source": "Slide 16"
+  },
+  {
+   "id": "mus-111",
+   "q": "A mutation stops troponin from binding Ca²⁺. The motor neuron fires normally. What happens in the fibre?",
+   "options": [
+    "The sarcoplasmic reticulum does not release Ca²⁺, so the binding sites stay covered.",
+    "The sarcoplasmic reticulum releases Ca²⁺, but the binding sites stay covered.",
+    "The impulse does not enter the T tubules, so no Ca²⁺ is released.",
+    "Myosin heads bind to actin, but they cannot bend.",
+    "The binding sites stay uncovered, so the fibre cannot relax."
+   ],
+   "answer": 1,
+   "why": "Everything before troponin still works, so the impulse spreads and Ca²⁺ is released. Because troponin does not bind it, tropomyosin does not shift and no cross-bridges form.",
+   "source": "Slide 16"
+  },
+  {
+   "id": "mus-112",
+   "q": "A fibre runs out of ATP while it is contracted. What follows?",
+   "options": [
+    "Tropomyosin moves back over the binding sites on actin.",
+    "Myosin heads stay attached to actin.",
+    "Ca²⁺ is no longer pumped into the sarcoplasmic reticulum.",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
+   ],
+   "answer": 4,
+   "why": "ATP is needed for myosin heads to detach and for pumping Ca²⁺ back into storage. With Ca²⁺ still in the sarcoplasm, tropomyosin stays shifted and the sites stay open, so the fibre is locked stiff.",
+   "source": "Slide 18"
+  },
+  {
+   "id": "mus-113",
+   "q": "A drug slows the Ca²⁺ pump of the sarcoplasmic reticulum but changes nothing else. How does a single twitch change?",
+   "options": [
+    "The latent period is longer, because Ca²⁺ leaves the sarcoplasmic reticulum more slowly.",
+    "The peak force is lower, because less Ca²⁺ is left in the sarcoplasm to bind troponin.",
+    "The relaxation phase is shorter, because the binding sites are covered sooner.",
+    "The relaxation phase is longer, because Ca²⁺ stays near the myofibrils for longer.",
+    "The twitch is the same, because the pump works only in a resting fibre."
+   ],
+   "answer": 3,
+   "why": "The pump removes Ca²⁺ from the sarcoplasm after stimulation. If it works slowly, the binding sites stay open longer and the fibre relaxes late. Ca²⁺ release does not use the pump, so the start of the twitch is not delayed.",
+   "source": "Slides 18-19"
+  },
+  {
+   "id": "mus-114",
+   "q": "A drug blocks the ACh receptors of muscle fibres. A doctor stimulates first the motor nerve and then the muscle membrane itself. What is the result?",
+   "options": [
+    "Neither works, because Ca²⁺ can no longer leave the sarcoplasmic reticulum.",
+    "Neither works, because the motor neuron can no longer release ACh.",
+    "The nerve causes contraction, but direct stimulation of the membrane does not.",
+    "Direct stimulation of the membrane causes contraction, but the nerve does not.",
+    "Both cause contraction, because Na⁺ still enters through the blocked receptors."
+   ],
+   "answer": 3,
+   "why": "ACh is still released, but it cannot open its receptor channels, so the nerve cannot start an impulse. An impulse started directly in the membrane skips this step and still reaches the T tubules and the sarcoplasmic reticulum.",
+   "source": "Slide 13"
+  },
+  {
+   "id": "mus-115",
+   "q": "How does the toxin of Clostridium tetani cause muscle spasms?",
+   "options": [
+    "It binds the ACh receptors of muscle fibres and holds them open.",
+    "It blocks the enzyme that breaks down ACh in the junction.",
+    "It blocks inhibitory neurons, so motor neurons are too active.",
+    "It blocks the Ca²⁺ pump, so muscle fibres cannot relax.",
+    "It blocks gap junctions, so muscle fibres contract out of step."
+   ],
+   "answer": 2,
+   "why": "Tetanospasmin blocks the inhibitory neurons that normally limit motor neurons. The motor neurons then fire without control, which gives spasms and spastic paralysis. The muscle fibres themselves are normal.",
+   "source": "Slide 11"
+  },
+  {
+   "id": "mus-116",
+   "q": "Look at the graph. Why does the force climb during summation?",
+   "options": [
+    "Each new stimulus is stronger than the one before it.",
+    "Each new stimulus arrives before the fibre has fully relaxed.",
+    "Each new stimulus arrives during the latent period of the first twitch.",
+    "Each new stimulus makes the actin filaments a little shorter.",
+    "Each new stimulus blocks more of the inhibitory neurons."
+   ],
+   "answer": 1,
+   "why": "When a stimulus comes before relaxation is complete, its force adds to the force that is left. At high frequency the force levels off as tetanus. Blocking inhibitory neurons is what the tetanus toxin does; that is the disease, not this graph.",
+   "source": "Slide 19",
+   "img": {
+    "src": "img/biology/course-slides/muscular-p19-f01.jpeg",
+    "slide": "19",
+    "alt": "Muscle twitch, summation, and tetanus. Original figure from the instructor-provided course presentation."
+   }
+  },
+  {
+   "id": "mus-117",
+   "q": "A twitch starts with a latent period: the fibre has been stimulated, but its force has not risen yet. Which event in the fibre takes up this time?",
+   "options": [
+    "Ca²⁺ is being pumped back into the sarcoplasmic reticulum.",
+    "Myosin heads are detaching from actin as they use ATP.",
+    "The impulse is spreading, and Ca²⁺ is being released and reaching troponin.",
+    "Inhibitory neurons are holding the fibre back until the signal is strong enough.",
+    "Thick filaments are getting shorter before they can pull on the thin filaments."
+   ],
+   "answer": 2,
+   "why": "Force can rise only after the impulse has entered the T tubules, Ca²⁺ has left the sarcoplasmic reticulum and the binding sites are open. Pumping Ca²⁺ back belongs to relaxation.",
+   "source": "Slide 19"
+  },
+  {
+   "id": "mus-118",
+   "q": "Which statement about the ATP supply of a skeletal muscle fibre is FALSE?",
+   "options": [
+    "Only a little ATP is stored in the fibre.",
+    "Creatine phosphate gives its phosphate to ADP to remake ATP.",
+    "Glucose from stored glycogen can be broken down for ATP without oxygen.",
+    "Fatty acids from the blood are broken down for ATP without oxygen.",
+    "ATP is used during relaxation as well as during contraction."
+   ],
+   "answer": 3,
+   "why": "Circulating fatty acids are used in aerobic metabolism, which needs oxygen. Glucose from glycogen is the fuel for anaerobic ATP production.",
+   "source": "Slide 18"
+  },
+  {
+   "id": "mus-119",
+   "q": "Which features are shared by cardiac muscle and most smooth muscle, but missing from skeletal muscle?",
+   "options": [
+    "Contraction without a nerve signal",
+    "Filaments arranged in sarcomeres",
+    "Gap junctions between the cells",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
+   ],
+   "answer": 4,
+   "why": "Both can contract spontaneously, and gap junctions pass impulses between their cells. Sarcomeres are found in cardiac and skeletal muscle, not in smooth muscle.",
+   "source": "Slide 20"
+  },
+  {
+   "id": "mus-120",
+   "q": "A drug closes the gap junctions in the intercalated discs of the heart. What is the most direct result?",
+   "options": [
+    "Impulses no longer pass from the pacemaker cells to the rest of the heart muscle.",
+    "Neighbouring cardiac cells pull apart, because gap junctions hold them together.",
+    "The cells lose their striations, because the discs keep the sarcomeres in line.",
+    "The pacemaker cells stop, and the autonomic nerves take over the rhythm.",
+    "Ca²⁺ stays bound to troponin, because it can no longer leave through the discs."
+   ],
+   "answer": 0,
+   "why": "Gap junctions are the electrical link between cardiac cells, so the pacemaker rhythm can no longer spread. Adhesion junctions in the discs hold the cells together, and the pacemaker cells fire without nerves.",
+   "source": "Slides 20-21"
+  },
+  {
+   "id": "mus-121",
+   "q": "Which statement about smooth muscle is FALSE?",
+   "options": [
+    "Its filament bundles are anchored to the cell membrane in a criss-cross pattern.",
+    "In the intestine, interstitial cells of Cajal act as its pacemakers.",
+    "In the trachea and iris, it lacks the usual spontaneous activity.",
+    "Autonomic nerves can change how strongly it contracts.",
+    "It looks non-striated because it contains actin but no myosin."
+   ],
+   "answer": 4,
+   "why": "Smooth muscle has both actin and myosin. It looks smooth because the filaments lie in criss-cross bundles instead of sarcomeres.",
+   "source": "Slide 22"
+  },
+  {
+   "id": "mus-122",
+   "q": "Which statement about cardiac muscle is true?",
+   "options": [
+    "Its thick and thin filaments lie in criss-cross bundles instead of sarcomeres.",
+    "Adhesion junctions in its intercalated discs pass impulses from cell to cell.",
+    "Impulses from autonomic nerves start each of its contractions.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
+   ],
+   "answer": 5,
+   "why": "Cardiac muscle is striated because it has sarcomeres; criss-cross bundles belong to smooth muscle. Gap junctions pass the impulses. Pacemaker cells start each beat, and autonomic nerves only adjust it.",
+   "source": "Slides 20-21"
+  },
+  {
+   "id": "mus-123",
+   "q": "In an early embryo, the somites beside a limb bud are marked with a permanent dye. Later, which limb tissue carries the dye?",
+   "options": [
+    "The bones",
+    "The skeletal muscle",
+    "The epidermis",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
+   ],
+   "answer": 1,
+   "why": "Limb muscle comes from the dermomyotome of the somites. Limb bones come from somatic lateral plate mesoderm, and the epidermis comes from ectoderm, so neither is marked.",
+   "source": "Slides 24-25"
+  },
+  {
+   "id": "mus-124",
+   "q": "Which statement about somites is FALSE?",
+   "options": [
+    "They are temporary blocks of paraxial mesoderm.",
+    "They form in pairs, one after another, by a clock-wavefront mechanism.",
+    "A human embryo forms about 38 to 45 pairs.",
+    "The dorsal part of a somite becomes sclerotome, and the ventral part becomes dermomyotome.",
+    "Hox gene expression helps decide whether a somite forms a vertebra with or without ribs."
+   ],
+   "answer": 3,
+   "why": "It is the other way round: the ventral part becomes sclerotome (axial skeleton and tendon precursors), and the dorsal part becomes dermomyotome (muscle and dermis).",
+   "source": "Slides 25-26"
+  },
+  {
+   "id": "mus-125",
+   "q": "Which statement about the syndetome is FALSE?",
+   "options": [
+    "It is the dorsal-most part of the sclerotome.",
+    "It lies between the myotome and the rest of the sclerotome.",
+    "It is specified by signals from the notochord.",
+    "It ends up as an anterior and a posterior stripe of cells.",
+    "Its cells become the precursors of tendons."
+   ],
+   "answer": 2,
+   "why": "The neighbouring myotome specifies the syndetome. This is how tendons form exactly where muscle meets skeleton.",
+   "source": "Slide 27"
+  },
+  {
+   "id": "mus-126",
+   "q": "Which line matches a lip of the dermomyotome with its muscle?",
+   "options": [
+    "Dorsomedial lip → abaxial muscle → intercostal and deep back muscles",
+    "Dorsomedial lip → primaxial muscle → limb and ventral body-wall muscles",
+    "Dorsomedial lip → primaxial muscle → intercostal and deep back muscles",
+    "Ventrolateral lip → primaxial muscle → limb and ventral body-wall muscles",
+    "Ventrolateral lip → abaxial muscle → intercostal and deep back muscles"
+   ],
+   "answer": 2,
+   "why": "The dorsomedial lip forms primaxial muscle: the deep back and intercostal muscles. The ventrolateral lip forms abaxial muscle: the ventral body wall and the limbs.",
+   "source": "Slide 28"
+  },
+  {
+   "id": "mus-127",
+   "q": "In a mutant embryo, the ventrolateral lip of each dermomyotome forms no muscle. Which muscle should still develop?",
+   "options": [
+    "The biceps of the arm",
+    "The quadriceps of the thigh",
+    "The rectus abdominis of the belly wall",
+    "The intercostal muscles between the ribs",
+    "The gastrocnemius of the calf",
+    "None of the above"
+   ],
+   "answer": 3,
+   "why": "The intercostal muscles are primaxial and come from the dorsomedial lip. Limb muscles and the ventral body wall, including the rectus abdominis, are abaxial and come from the ventrolateral lip.",
+   "source": "Slide 28"
+  },
+  {
+   "id": "mus-128",
+   "q": "Most bones of the face come from cranial neural crest. Where do the muscles of the face come from?",
+   "options": [
+    "The same cranial neural crest cells",
+    "The myotomes of the first somites",
+    "The somatic lateral plate mesoderm",
+    "The dorsomedial lip of the dermomyotome",
+    "The anterior paraxial mesoderm",
+    "The intermediate mesoderm"
+   ],
+   "answer": 4,
+   "why": "The anterior paraxial mesoderm is the head mesoderm, and it forms the muscles of the face and skull. It does not form somites, so no myotome or dermomyotome is involved.",
+   "source": "Slide 24"
+  },
+  {
+   "id": "mus-129",
+   "q": "Which somite region is paired with a tissue that it forms?",
+   "options": [
+    "Syndetome: deep back muscles",
+    "Myotome: tendons",
+    "Dermatome: vertebrae",
+    "Sclerotome: dermis of the back",
+    "Arthrotome: limb muscles",
+    "None of the above"
+   ],
+   "answer": 5,
+   "why": "Every pair is wrong. The syndetome forms tendons, the myotome forms skeletal muscle, the dermatome forms dermis, and the sclerotome (with its arthrotome) forms vertebrae and ribs.",
+   "source": "Slides 25-27"
+  },
+  {
+   "id": "mus-130",
+   "q": "A motor neuron fires an impulse. Which of these changes would keep its muscle fibres from contracting?",
+   "options": [
+    "A toxin that stops the neuron from releasing ACh",
+    "A mutation that keeps the Ca²⁺ channels of the sarcoplasmic reticulum shut",
+    "A drug that holds tropomyosin in its resting position",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 4,
+   "why": "Each change breaks one link of the chain: no ACh means no impulse in the fibre, shut channels mean no Ca²⁺ in the sarcoplasm, and fixed tropomyosin keeps the myosin-binding sites covered.",
+   "source": "Slides 13-16"
   }
  ],
  "sourceNotes": [

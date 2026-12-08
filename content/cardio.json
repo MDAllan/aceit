@@ -1446,448 +1446,763 @@
  ],
  "quiz": [
   {
-   "id": "cs-1",
-   "q": "The picture shows a blood sample after it was spun in a centrifuge. Which description of the layers is correct?",
+   "id": "cs-101",
+   "q": "A sample of normal blood is 55% plasma, 44% red blood cells and 1% platelets and white blood cells. Erythropoietin raises the volume of red blood cells by one quarter. Nothing else changes. What share of the blood are red blood cells now?",
    "options": [
-    "The pale top layer is red blood cells (about 55%) and the dark bottom layer is plasma (about 44%).",
-    "The pale top layer is plasma (about 55% of the blood) and the dark bottom layer is red blood cells (about 44%).",
-    "The thin middle band is plasma, about 1% of the blood.",
-    "The dark bottom layer is platelets and white blood cells, about 44% of the blood.",
-    "The pale top layer is plasma, about 44% of the blood, and the dark bottom layer is red blood cells, about 55%."
+    "About 44%",
+    "About 50%",
+    "About 55%",
+    "About 60%",
+    "About 69%"
    ],
    "answer": 1,
-   "why": "Plasma is the liquid layer on top and makes up 55%. Red blood cells form the dark bottom layer at 44%. The thin band between them is platelets plus white blood cells, only 1%.",
-   "source": "Slide 2 (figure labels)",
-   "img": {
-    "src": "img/cardio/blood_2.webp",
-    "alt": "Two test tubes of blood: whole blood, and blood separated by a centrifuge into pale plasma on top, a thin band, and dark red blood cells at the bottom."
-   }
+   "why": "In 100 mL of blood, 44 mL of red blood cells becomes 55 mL. The total rises to 55 + 55 + 1 = 111 mL, and 55 ÷ 111 is about 50%. The value 55% forgets that the total volume has grown too.",
+   "source": "Slides 2, 40"
   },
   {
-   "id": "cs-2",
-   "q": "A 200 mL sample of blood is spun in a centrifuge. Plasma makes up 55% of the volume, red blood cells 44%, and platelets with white blood cells 1%. How much of each is in the sample?",
+   "id": "cs-102",
+   "q": "Which statement about mature red blood cells is FALSE?",
    "options": [
-    "Plasma 88 mL, red blood cells 110 mL, platelets and white blood cells 2 mL",
-    "Plasma 55 mL, red blood cells 44 mL, platelets and white blood cells 1 mL",
-    "Plasma 100 mL, red blood cells 80 mL, platelets and white blood cells 20 mL",
-    "Plasma 110 mL, red blood cells 88 mL, platelets and white blood cells 2 mL",
-    "Plasma 110 mL, red blood cells 88 mL, platelets and white blood cells 22 mL"
+    "One hemoglobin protein in them can carry four O₂ molecules.",
+    "Their mitochondria use a little of the O₂ that they carry.",
+    "Their O₂ is bound to iron atoms in heme groups.",
+    "Their shape makes them flexible and helps gas exchange.",
+    "They make their energy by anaerobic cellular respiration."
    ],
-   "answer": 3,
-   "why": "Multiply the volume by each share: 200 × 0.55 = 110 mL, 200 × 0.44 = 88 mL and 200 × 0.01 = 2 mL. The three add to 200 mL, which is a good check.",
-   "source": "Slide 2 percentages (figure labels); the 200 mL sample is a made-up number (outside source)"
-  },
-  {
-   "id": "cs-3",
-   "q": "Which feature best explains how one red blood cell can carry so much O₂?",
-   "options": [
-    "It has many mitochondria that make extra O₂ for it to carry.",
-    "It has a large nucleus that makes hemoglobin on demand.",
-    "It has no nucleus or organelles, so it is essentially a bag packed with hemoglobin, and each heme group binds one O₂.",
-    "It stores O₂ in granules, like a neutrophil does.",
-    "Each heme group binds O₂ through a calcium atom."
-   ],
-   "answer": 2,
-   "why": "A red blood cell lacks organelles and a nucleus, so it is essentially a bag of hemoglobin. Each hemoglobin has four heme groups, and each heme binds one O₂ through an iron atom.",
+   "answer": 1,
+   "why": "Red blood cells lack organelles, so they have no mitochondria. They make their energy by anaerobic cellular respiration, so they do not use up the O₂ they carry.",
    "source": "Slide 3"
   },
   {
-   "id": "cs-4",
-   "q": "Which of the following is NOT a function described for a blood component?",
+   "id": "cs-103",
+   "q": "Which list contains only granular white blood cells?",
    "options": [
-    "Red blood cells transport O₂ and CO₂.",
-    "Albumins help maintain the water balance between blood and interstitial fluid.",
-    "Platelets take part in clotting and in the repair of damaged blood vessels.",
-    "Platelets produce antibodies against foreign antigens.",
-    "White blood cells function in immunity and defence against disease."
-   ],
-   "answer": 3,
-   "why": "Antibodies are plasma proteins (some of the γ globulins, the immunoglobulins). Platelets are fragments that help with clotting and vessel repair.",
-   "source": "Slides 3-5"
-  },
-  {
-   "id": "cs-5",
-   "q": "Which of the following statements about blood cells are correct?\nI. Platelets are bits of cytoplasm and cell membrane shed from megakaryocytes in bone marrow.\nII. Monocytes can differentiate into macrophages.\nIII. Mature red blood cells contain a nucleus and many organelles.",
-   "options": [
-    "I only",
-    "II only",
-    "I and II only",
-    "I and III only",
-    "I, II and III"
+    "Neutrophils, monocytes and basophils",
+    "Eosinophils, basophils and lymphocytes",
+    "Neutrophils, eosinophils and basophils",
+    "Neutrophils, eosinophils and monocytes",
+    "Monocytes, lymphocytes and basophils"
    ],
    "answer": 2,
-   "why": "Platelets are shed from megakaryocytes (I is true) and monocytes become macrophages (II is true). Red blood cells are anucleate and lack organelles, so III is false.",
-   "source": "Slides 3-4"
+   "why": "Neutrophils, eosinophils and basophils are granular. Monocytes and lymphocytes are agranular.",
+   "source": "Slide 4"
   },
   {
-   "id": "cs-6",
-   "q": "A person has type A blood in the ABO system. Which statement is correct?",
+   "id": "cs-104",
+   "q": "Which statement about platelets and white blood cells is TRUE?",
    "options": [
-    "Their red blood cells carry A antigens, and their blood contains antibodies against B antigens.",
-    "Their red blood cells carry A antigens, and their blood contains antibodies against A antigens.",
-    "Their red blood cells carry B antigens, and their blood contains antibodies against A antigens.",
-    "Their red blood cells carry no A or B antigens, and their blood contains antibodies against both.",
-    "Their red blood cells carry both A and B antigens, and their blood contains no ABO antibodies."
+    "Platelets are shed from megakaryocytes in the bone marrow.",
+    "Lymphocytes differentiate into macrophages.",
+    "Each platelet has a small nucleus.",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
    ],
    "answer": 0,
-   "why": "Type A means A antigens on the red cells. Blood contains antibodies against the ABO antigens it lacks, which here is the B antigen.",
-   "source": "Slide 6"
+   "why": "Platelets are bits of cytoplasm and cell membrane from megakaryocytes, so they have no nucleus. Macrophages come from monocytes, not from lymphocytes.",
+   "source": "Slide 4"
   },
   {
-   "id": "cs-7",
-   "q": "Using the compatibility chart in the picture (donor types across the top, recipient types down the side), which recipient blood type can receive blood from all eight donor types?",
+   "id": "cs-105",
+   "q": "Liver disease lowers the albumins in a patient's plasma. The other plasma proteins stay normal. Which effect is expected?",
    "options": [
-    "O-",
-    "A+",
-    "B+",
-    "AB+",
-    "AB-"
-   ],
-   "answer": 3,
-   "why": "The AB+ row has a drop in every column, so every donor type is compatible. O- is the opposite case: as a recipient it accepts only O-, although O- donor blood is accepted by every recipient.",
-   "source": "Slide 7 (chart)",
-   "img": {
-    "src": "img/cardio/compat_7.webp",
-    "alt": "A grid of donor blood types across the top and recipient blood types down the side, with a blood drop where the donor is compatible."
-   }
-  },
-  {
-   "id": "cs-8",
-   "q": "Why can O- donor blood be given to every recipient type in the chart?",
-   "options": [
-    "Its plasma contains no antibodies, so it cannot react with anything.",
-    "Its red cells carry both A and B antigens, which every recipient accepts.",
-    "Recipient antibodies only react with donor plasma, never with donor red cells.",
-    "Antibodies form only against antigens on white blood cells, which O- blood lacks.",
-    "Its red cells carry no A, B or Rh antigens, so there is nothing foreign for a recipient's antibodies to react with."
-   ],
-   "answer": 4,
-   "why": "A transfusion fails when the recipient's antibodies meet foreign antigens on the donor cells. Type O has neither A nor B antigen and Rh- means the Rh factor is absent, so O- cells carry no antigen to attract a reaction.",
-   "source": "Slides 6-7 (antigens and chart)"
-  },
-  {
-   "id": "cs-9",
-   "q": "Which statement about veins is INCORRECT?",
-   "options": [
-    "They carry blood under high pressure, so their walls are thicker than the walls of arteries.",
-    "They have the same three layers as arteries, but the middle and outer layers are thinner.",
-    "Their large lumens and thin walls let them act as blood volume reservoirs.",
-    "They are highly distensible, which can make returning blood to the heart harder.",
-    "Internal one-way valves in them prevent backflow of blood."
-   ],
-   "answer": 0,
-   "why": "Veins carry blood under very low pressure and have thinner walls than arteries. Their large lumen and distensibility let them store blood, so the first statement is the incorrect one.",
-   "source": "Slides 13-14"
-  },
-  {
-   "id": "cs-10",
-   "q": "Why is the smooth muscle in an artery wall kept in steady partial contraction?",
-   "options": [
-    "It pushes red blood cells through the artery in single file.",
-    "It lets the artery act as a blood volume reservoir.",
-    "It allows fluid and solutes to leave through pores and slits.",
-    "It closes one-way valves to stop backflow of blood.",
-    "It stiffens the artery so that it can resist high-pressure blood flow."
-   ],
-   "answer": 4,
-   "why": "Arteries carry blood under high pressure. Steady partial contraction of the middle smooth muscle layer stiffens the wall so it can resist that pressure.",
-   "source": "Slide 10"
-  },
-  {
-   "id": "cs-11",
-   "q": "In the picture, the precapillary sphincters on the right are constricted. What effect does this have?",
-   "options": [
-    "More blood flows into the capillaries beyond them.",
-    "Less blood flows into the capillaries beyond them.",
-    "The arteriole turns into a vein.",
-    "Blood flows backwards from the venule into the arteriole.",
-    "The capillary walls gain a thick layer of smooth muscle."
+    "Water moves from the interstitial fluid into the blood.",
+    "Water moves from the blood into the interstitial fluid.",
+    "Blood clots more slowly, because less clotting protein is present.",
+    "Fewer antibodies bind to foreign antigens.",
+    "Fewer lipoproteins are available to carry lipids."
    ],
    "answer": 1,
-   "why": "Vasoconstriction contracts the smooth muscle of the precapillary sphincter, which decreases blood flow to the capillaries. Vasodilation, on the left, relaxes it and increases flow.",
-   "source": "Slide 11",
-   "img": {
-    "src": "img/cardio/arteriole_11.webp",
-    "alt": "An arteriole feeding a capillary bed, with relaxed precapillary sphincters on the left and constricted sphincters on the right."
-   }
+   "why": "Albumins bind water and help keep the water balance between blood and interstitial fluid. With less albumin, the blood holds less water and the tissues swell. Clotting depends on proteins such as fibrinogen, and antibodies and lipoproteins involve globulins.",
+   "source": "Slide 5"
   },
   {
-   "id": "cs-12",
-   "q": "Which statement about the vessels shown in the picture is correct?",
+   "id": "cs-106",
+   "q": "Which statement about plasma is FALSE?",
    "options": [
-    "The thick smooth muscle wall resists high-pressure blood flow.",
-    "Internal one-way valves prevent backflow of blood.",
-    "The wall is a single layer of squamous endothelial cells with pores and slits, and red blood cells pass through in single file.",
-    "The large lumen lets the vessel act as a blood volume reservoir.",
-    "It is the largest vessel type and carries blood away from the heart."
+    "Albumins bind several ions as well as water.",
+    "Fibrinogen is one of the clotting proteins.",
+    "Some globulins form lipoproteins that carry lipids.",
+    "Some albumins are antibodies against foreign antigens.",
+    "It contains dissolved gases, hormones and vitamins."
+   ],
+   "answer": 3,
+   "why": "Antibodies are γ globulins, not albumins. Albumins bind water, hormones and ions and help keep the water balance.",
+   "source": "Slide 5"
+  },
+  {
+   "id": "cs-107",
+   "q": "A patient's plasma clumps type A red cells and type B red cells. It does not clump type O red cells. All the test cells are Rh-. What is the patient's ABO type?",
+   "options": [
+    "Type A",
+    "Type B",
+    "Type AB",
+    "Type O",
+    "Type A or type B"
+   ],
+   "answer": 3,
+   "why": "The plasma holds antibodies against both A and B antigens. A person makes antibodies against the antigens that are missing on their own cells, so this person has neither antigen: type O. Type AB plasma would clump none of them.",
+   "source": "Slides 6, 7"
+  },
+  {
+   "id": "cs-108",
+   "q": "A patient has type A- blood. Which donor types are compatible?",
+   "options": [
+    "A- and O-",
+    "A-, A+ and O-",
+    "A-, A+, O- and O+",
+    "A- and AB-",
+    "A-, B-, AB- and O-"
+   ],
+   "answer": 0,
+   "why": "The donor cells may not carry an antigen that the patient lacks, which here means no B antigen and no Rh antigen. Of all eight types, A- and O- cells alone meet both conditions.",
+   "source": "Slides 6, 7"
+  },
+  {
+   "id": "cs-109",
+   "q": "How many of the eight blood types (ABO and Rh) can receive A+ red blood cells?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "answer": 1,
+   "why": "A+ cells carry the A antigen and the Rh antigen, so the recipient must have both. Only A+ and AB+ people do. Four types can receive A- cells, because then the Rh antigen does not matter.",
+   "source": "Slide 7"
+  },
+  {
+   "id": "cs-110",
+   "q": "What is mixed in cross-matching, and why?",
+   "options": [
+    "Donor plasma with recipient plasma, because their antibodies may react with each other",
+    "Donor cells with recipient cells, because their antigens may react with each other",
+    "Donor blood with recipient plasma, because recipient antibodies may react with donor cells",
+    "Donor plasma with donor cells, because the sample may already contain foreign antibodies",
+    "Recipient plasma with recipient cells, because foreign antigens may already be present"
    ],
    "answer": 2,
-   "why": "Capillaries are the smallest, thin-walled and porous vessels. Red blood cells usually pass in single file, and the pores and slits let fluid and solutes be exchanged.",
-   "source": "Slide 12",
-   "img": {
-    "src": "img/cardio/capillary_12.webp",
-    "alt": "A microscope picture of red blood cells in single file inside a capillary, above a drawing of a capillary wall with pores and slits."
-   }
+   "why": "The danger in a transfusion is that the recipient's antibodies, which are in the plasma, react with foreign antigens on the donor cells. Clumping in the test shows that the blood is not compatible.",
+   "source": "Slide 7"
   },
   {
-   "id": "cs-13",
-   "q": "Which of the following help return blood from the veins to the heart?\nI. Contraction of skeletal muscles that squeezes the veins\nII. Internal one-way valves in the veins\nIII. Pressure changes in the thoracic and abdominal cavities during breathing",
+   "id": "cs-111",
+   "q": "Which statement about blood types is FALSE?",
    "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I and III only",
-    "I, II and III"
+    "Type AB plasma has no antibodies against ABO antigens.",
+    "Type O- red cells carry no ABO antigens and no Rh antigen.",
+    "Type O+ red cells can be given to a recipient of any blood type.",
+    "In a wrong transfusion, the donor's red cells clump.",
+    "Red cells carry many other antigens besides ABO and Rh."
+   ],
+   "answer": 2,
+   "why": "O+ cells still carry the Rh antigen, which is foreign to every Rh- recipient. O- cells, with no A, B or Rh antigen, are the ones that suit all recipients.",
+   "source": "Slides 6, 7"
+  },
+  {
+   "id": "cs-112",
+   "q": "Which statement about arteries and veins is FALSE?",
+   "options": [
+    "The inner layer of both is endothelium.",
+    "The lumen of a vein is larger than the lumen of an artery.",
+    "The outer layer of both is connective tissue.",
+    "Arteries have a smooth muscle layer that veins lack.",
+    "The muscle of an artery is in steady partial contraction."
+   ],
+   "answer": 3,
+   "why": "Veins have the same three layers as arteries, including smooth muscle. In veins the middle and outer layers are just thinner.",
+   "source": "Slides 9, 10, 13"
+  },
+  {
+   "id": "cs-113",
+   "q": "Which structure controls how much blood enters each capillary of a capillary bed?",
+   "options": [
+    "A one-way valve where the capillary joins a venule",
+    "A band of smooth muscle where the arteriole joins the bed",
+    "A band of smooth muscle where the venule leaves the bed",
+    "A ring of contracting endothelial cells inside the capillary",
+    "A band of skeletal muscle around the arteriole"
+   ],
+   "answer": 1,
+   "why": "This is the precapillary sphincter. It is smooth muscle on the arteriole side of the bed: when it relaxes more blood enters, and when it contracts less blood enters. One-way valves belong to veins.",
+   "source": "Slide 11"
+  },
+  {
+   "id": "cs-114",
+   "q": "Which statement about capillaries is FALSE?",
+   "options": [
+    "Their wall is one layer of squamous cells.",
+    "Their thin muscle layer pushes red blood cells through in single file.",
+    "Their wall has pores through the cells and slits between the cells.",
+    "Water and solutes move back into them before they join a vein.",
+    "They exchange solutes with the interstitial fluid."
+   ],
+   "answer": 1,
+   "why": "Capillaries have no muscle layer; their wall is a single layer of endothelial cells. Red blood cells do pass in single file, but that is because the vessel is so narrow.",
+   "source": "Slide 12"
+  },
+  {
+   "id": "cs-115",
+   "q": "Which of these are lined on the inside by endothelial cells?",
+   "options": [
+    "Arteries",
+    "Capillaries",
+    "The chambers of the heart",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
    ],
    "answer": 4,
-   "why": "All three assist: the skeletal muscle pump pushes blood towards the heart, the valves prevent backflow, and the respiratory pump uses the pressure changes of breathing.",
+   "why": "Arteries have an inner endothelium, capillaries consist of one layer of it, and the endocardium of the heart is made of endothelial cells that are continuous with the lining of the vessels.",
+   "source": "Slides 10, 12, 17"
+  },
+  {
+   "id": "cs-116",
+   "q": "The one-way valves in a patient's leg veins no longer close. What happens when the calf muscles contract?",
+   "options": [
+    "The veins can no longer be squeezed by the muscles.",
+    "Blood is pushed down the leg as well as up, so it pools.",
+    "Blood is pushed back through the capillaries into the arterioles.",
+    "The respiratory pump reverses and draws blood into the leg.",
+    "The precapillary sphincters close and take over from the valves."
+   ],
+   "answer": 1,
+   "why": "The muscle pump squeezes the vein, and the valves make sure that the blood can move only toward the heart. Without them part of the blood flows back down and collects in the leg veins.",
+   "source": "Slides 13, 14"
+  },
+  {
+   "id": "cs-117",
+   "q": "Which feature lets veins act as blood volume reservoirs?",
+   "options": [
+    "Their large lumen",
+    "Their thick middle layer",
+    "Their highly distensible walls",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
+   ],
+   "answer": 4,
+   "why": "A large lumen and thin walls that stretch easily let veins hold extra blood. A thick middle layer is a feature of arteries and resists stretching.",
+   "source": "Slide 13"
+  },
+  {
+   "id": "cs-118",
+   "q": "A patient's leg muscles are paralysed. Which of these still help to return blood from the legs to the heart?",
+   "options": [
+    "Pressure changes in the chest and abdomen during breathing",
+    "One-way valves in the veins",
+    "The skeletal muscle pump of the calves",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "The respiratory pump and the valves do not depend on leg muscles. The skeletal muscle pump needs muscle contractions that squeeze the veins, so it is lost.",
    "source": "Slide 14"
   },
   {
-   "id": "cs-14",
-   "q": "Which statement about the heart valves is NOT correct?",
+   "id": "cs-119",
+   "q": "Which statement about the heart wall is FALSE?",
    "options": [
-    "The right atrioventricular valve is the tricuspid valve.",
-    "Atrioventricular valves prevent backflow into the atria.",
-    "The pulmonary and aortic valves are semilunar valves.",
-    "The left atrioventricular valve is the tricuspid valve.",
-    "Semilunar valves prevent backflow into the ventricles."
+    "The epicardium is thin epithelial and connective tissue.",
+    "The cells of the myocardium are linked by gap junctions.",
+    "The myocardium is thickest in the left ventricle.",
+    "The pericardium anchors the heart in its cavity.",
+    "The endocardium is smooth muscle that continues into the arteries."
    ],
-   "answer": 3,
-   "why": "The left AV valve is the bicuspid (mitral) valve, and the tricuspid valve is on the right. The other four statements are correct.",
+   "answer": 4,
+   "why": "The endocardium is made of endothelial cells, and it is continuous with the lining of the blood vessels, not with their muscle.",
+   "source": "Slides 17, 18"
+  },
+  {
+   "id": "cs-120",
+   "q": "A toxin closes the gap junctions between cardiomyocytes. What is the direct effect on the heart?",
+   "options": [
+    "The SA node no longer receives the signal that starts each beat.",
+    "The cardiovascular centre can no longer send signals to the heart.",
+    "The impulse no longer spreads from cell to cell through the muscle.",
+    "The valves stay closed, because their own muscle cannot contract.",
+    "The Purkinje fibres take over as the pacemaker of the atria."
+   ],
+   "answer": 2,
+   "why": "Electrical signals pass between cardiomyocytes through gap junctions, so the cells no longer contract together. The SA node starts impulses by itself, and the valves are not opened by a muscle of their own.",
+   "source": "Slides 17, 28"
+  },
+  {
+   "id": "cs-121",
+   "q": "Which description of a heart valve is correct?",
+   "options": [
+    "Tricuspid valve: right side, prevents backflow into the right ventricle",
+    "Pulmonary valve: right side, prevents backflow into the pulmonary trunk",
+    "Mitral valve: right side, prevents backflow into the right atrium",
+    "Aortic valve: left side, prevents backflow into the left atrium",
+    "Bicuspid valve: left side, prevents backflow into the left atrium"
+   ],
+   "answer": 4,
+   "why": "The bicuspid (mitral) valve is the left AV valve, and AV valves prevent backflow into the atria. The tricuspid valve does this on the right. The pulmonary and aortic valves are semilunar valves and prevent backflow into the ventricles.",
    "source": "Slide 18"
   },
   {
-   "id": "cs-15",
-   "q": "A red blood cell has just returned from the body. Which sequence shows its path through the heart on the way to the lungs?",
+   "id": "cs-122",
+   "q": "A patient's aortic valve does not close completely. Where and when does blood leak?",
    "options": [
-    "Right atrium, tricuspid valve, right ventricle, pulmonary valve, pulmonary trunk",
-    "Right atrium, bicuspid valve, right ventricle, aortic valve, aorta",
-    "Left atrium, bicuspid valve, left ventricle, aortic valve, aorta",
-    "Right ventricle, tricuspid valve, right atrium, pulmonary valve, pulmonary trunk",
-    "Right atrium, tricuspid valve, right ventricle, aortic valve, pulmonary veins"
-   ],
-   "answer": 0,
-   "why": "Deoxygenated blood enters the right atrium, passes the right AV (tricuspid) valve into the right ventricle, and leaves through the pulmonary valve into the pulmonary trunk, which divides into the pulmonary arteries.",
-   "source": "Slide 20"
-  },
-  {
-   "id": "cs-16",
-   "q": "Which vessel carries oxygenated blood to the heart?",
-   "options": [
-    "The pulmonary arteries",
-    "The pulmonary trunk",
-    "The superior vena cava",
-    "The aorta",
-    "The pulmonary veins"
-   ],
-   "answer": 4,
-   "why": "Veins return blood to the heart, and the pulmonary veins bring oxygenated blood from the lungs to the left atrium. The pulmonary arteries and trunk carry deoxygenated blood away from the heart, the vena cava brings deoxygenated blood back from the body, and the aorta carries oxygenated blood away from the heart.",
-   "source": "Slides 20-21 (steps 5, 7, 10 and figure labels)"
-  },
-  {
-   "id": "cs-17",
-   "q": "Which of the following statements about the pulmonary circuit are correct?\nI. Blood travels to the lungs to pick up O₂ and discard CO₂.\nII. The pulmonary arteries carry deoxygenated blood towards the lungs.\nIII. The circuit begins when blood leaves the left ventricle.",
-   "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I and III only",
-    "I, II and III"
-   ],
-   "answer": 1,
-   "why": "I and II are correct. The pulmonary circuit starts when the right ventricle sends blood through the pulmonary valve into the pulmonary trunk, so III is false (blood leaves the left ventricle for the systemic circuit).",
-   "source": "Slides 19-21"
-  },
-  {
-   "id": "cs-18",
-   "q": "Why does blood pass through the heart twice for every trip around the body?",
-   "options": [
-    "The right side pumps deoxygenated blood to the lungs and the left side pumps oxygenated blood to the rest of the body.",
-    "Oxygenated and deoxygenated blood mix in the heart and must be sorted a second time.",
-    "The left ventricle sends all of its blood back to the left atrium.",
-    "The pulmonary trunk and the aorta both carry deoxygenated blood.",
-    "Each atrioventricular valve opens twice per beat."
-   ],
-   "answer": 0,
-   "why": "One trip around the body includes one pass through the right side (towards the lungs) and one pass through the left side (towards the rest of the body). In humans the two kinds of blood do not mix in the heart, except in special circumstances.",
-   "source": "Slide 23"
-  },
-  {
-   "id": "cs-19",
-   "q": "In the picture, the blood at the points labelled 6 is inside the lungs. What happens to it there?",
-   "options": [
-    "It delivers O₂ and solutes to the interstitial fluid and picks up CO₂ waste.",
-    "It flows through the left semilunar valve into the aorta.",
-    "It enters the right atrium from the body.",
-    "It flows through the right atrioventricular valve into the right ventricle.",
-    "It is oxygenated and gives up CO₂ in the pulmonary capillaries."
-   ],
-   "answer": 4,
-   "why": "Step 6 is the pulmonary capillaries, where blood picks up O₂ and gives up CO₂. Delivering O₂ and picking up CO₂ waste happens later, in the systemic capillaries.",
-   "source": "Slide 21 (step 6)",
-   "img": {
-    "src": "img/cardio/pulm_20.webp",
-    "alt": "The heart between two lungs with numbered steps showing blood flowing to the lungs and back."
-   }
-  },
-  {
-   "id": "cs-20",
-   "q": "Which pair correctly matches a vessel with the region it serves?",
-   "options": [
-    "Carotid arteries and the head",
-    "Jugular veins and the supply of blood to the head",
-    "Coronary arteries and the lungs",
-    "Common iliac vein and the supply of blood to each leg",
-    "Pulmonary veins and the legs"
-   ],
-   "answer": 0,
-   "why": "Carotid arteries supply the head. Jugular veins return blood from the head, coronary arteries serve the heart itself, the common iliac artery (not the vein) supplies each leg, and the pulmonary veins return blood from the lungs.",
-   "source": "Slides 24-25"
-  },
-  {
-   "id": "cs-21",
-   "q": "Which statement about a myocardial infarction is correct?",
-   "options": [
-    "It is caused by the heart tube failing to loop during development.",
-    "Damaged heart tissue regenerates fully within a few days.",
-    "Females have only the chest pain symptom and none of the other symptoms.",
-    "An area of heart tissue dies from a lack of oxygen, and the damage is permanent.",
-    "It affects only the right atrium."
+    "From the left ventricle into the left atrium, during ventricular systole",
+    "From the aorta into the left atrium, during atrial systole",
+    "From the aorta into the left ventricle, during ventricular systole",
+    "From the aorta into the left ventricle, during diastole",
+    "From the pulmonary trunk into the right ventricle, during diastole"
    ],
    "answer": 3,
-   "why": "A myocardial infarction (heart attack) is the death of an area of heart tissue from lack of oxygen. The damage is permanent and may contribute to ventricular fibrillation or heart failure. Females may additionally have nausea and jaw or back pain.",
+   "why": "The aortic valve is open during ventricular systole and should be closed during diastole. If it leaks, blood flows back from the aorta into the relaxed left ventricle. A leak into the left atrium would be a problem of the bicuspid valve.",
+   "source": "Slides 18, 27"
+  },
+  {
+   "id": "cs-123",
+   "q": "Which of these prevents backflow of blood into the right atrium?",
+   "options": [
+    "The bicuspid valve",
+    "The pulmonary valve",
+    "The aortic valve",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 5,
+   "why": "The tricuspid valve, the right AV valve, does this. The bicuspid valve protects the left atrium, and the pulmonary and aortic valves prevent backflow into the ventricles.",
+   "source": "Slide 18"
+  },
+  {
+   "id": "cs-124",
+   "q": "Blood enters the heart from the venae cavae. In which order does it pass the four heart valves?",
+   "options": [
+    "Tricuspid, aortic, bicuspid, pulmonary",
+    "Bicuspid, pulmonary, tricuspid, aortic",
+    "Pulmonary, tricuspid, aortic, bicuspid",
+    "Tricuspid, pulmonary, bicuspid, aortic",
+    "Bicuspid, aortic, tricuspid, pulmonary"
+   ],
+   "answer": 3,
+   "why": "Right side first: the tricuspid valve into the right ventricle and the pulmonary valve into the pulmonary trunk. After the lungs, the left side: the bicuspid valve into the left ventricle and the aortic valve into the aorta.",
+   "source": "Slides 20, 21"
+  },
+  {
+   "id": "cs-125",
+   "q": "Which of these vessels carries oxygenated blood?",
+   "options": [
+    "A pulmonary artery",
+    "A jugular vein",
+    "A coronary artery",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 2,
+   "why": "Coronary arteries branch from the aorta, so their blood is oxygenated. Pulmonary arteries carry deoxygenated blood toward the lungs, and jugular veins bring deoxygenated blood back from the head.",
+   "source": "Slides 20, 24, 25"
+  },
+  {
+   "id": "cs-126",
+   "q": "A blood clot breaks loose in a femoral vein of the leg. Which capillary bed does it reach first, and which heart chambers does it pass on the way?",
+   "options": [
+    "The lungs, by way of the left atrium and left ventricle",
+    "The brain, by way of the left atrium and left ventricle",
+    "The lungs, by way of the right atrium and right ventricle",
+    "The heart muscle, by way of the right atrium and right ventricle",
+    "The brain, by way of the right atrium and right ventricle"
+   ],
+   "answer": 2,
+   "why": "Blood from the leg returns to the right atrium, and the right ventricle pumps it into the pulmonary arteries. The clot gets stuck in the vessels of the lungs before it can reach the left side, the brain or the coronary arteries.",
+   "source": "Slides 20, 21, 24"
+  },
+  {
+   "id": "cs-127",
+   "q": "A red blood cell leaves the left ventricle, passes through a muscle of the arm and returns to the left ventricle. How many heart valves and how many capillary beds has it passed?",
+   "options": [
+    "Two valves and one capillary bed",
+    "Two valves and two capillary beds",
+    "Three valves and two capillary beds",
+    "Four valves and one capillary bed",
+    "Four valves and two capillary beds"
+   ],
+   "answer": 4,
+   "why": "It passes the aortic, tricuspid, pulmonary and bicuspid valves. Its two capillary beds are the one in the arm muscle (systemic circuit) and the one in the lungs (pulmonary circuit).",
+   "source": "Slides 20, 21, 22, 23"
+  },
+  {
+   "id": "cs-128",
+   "q": "Which statement about named blood vessels is FALSE?",
+   "options": [
+    "The carotid arteries supply the head.",
+    "The jugular veins return blood from the head.",
+    "The coronary arteries branch from the pulmonary trunk.",
+    "The cardiac veins serve the heart muscle.",
+    "The common iliac veins return blood from the legs."
+   ],
+   "answer": 2,
+   "why": "The coronary arteries branch from the aorta, just above the aortic valve, so they receive oxygenated blood. The pulmonary trunk carries deoxygenated blood.",
+   "source": "Slides 24, 25"
+  },
+  {
+   "id": "cs-129",
+   "q": "A clot blocks a branch of a coronary artery. The left ventricle is still full of oxygenated blood. Why does part of its wall die?",
+   "options": [
+    "The myocardium gets its O₂ from coronary vessels, not from blood in the chamber.",
+    "The blood in the left ventricle has already given up its O₂ in the left atrium.",
+    "The myocardium gets its O₂ from the cardiac veins, which are now empty.",
+    "The endocardium lets O₂ out of the chamber only while the coronary blood flows.",
+    "The pericardium takes up the O₂ before it can reach the myocardium."
+   ],
+   "answer": 0,
+   "why": "The thick heart muscle is served by the coronary arteries. When a branch is blocked, the area behind it lacks oxygen and dies: a myocardial infarction. The cardiac veins only carry blood away.",
+   "source": "Slides 25, 26"
+  },
+  {
+   "id": "cs-130",
+   "q": "Which statement about myocardial infarction is TRUE?",
+   "options": [
+    "New cardiac muscle replaces the dead area within weeks.",
+    "Nausea and jaw pain are additional symptoms mainly in males.",
+    "It starts when the cardiac veins deliver too little O₂.",
+    "It may contribute to ventricular fibrillation or heart failure.",
+    "It is an arrhythmia that starts in the SA node."
+   ],
+   "answer": 3,
+   "why": "The dead tissue is permanent damage and can lead to ventricular fibrillation or heart failure. Nausea and pain in the jaw or back are additional symptoms in females. The cause is a lack of oxygen, which arrives through arteries, and not an arrhythmia.",
    "source": "Slide 26"
   },
   {
-   "id": "cs-22",
-   "q": "In the picture of the cardiac cycle, what are the valves doing during the phase that lasts 0.3 second?",
+   "id": "cs-131",
+   "q": "Which line describes a phase of the cardiac cycle correctly?",
    "options": [
-    "The AV valves are closed and the semilunar valves are open, so blood is ejected into the pulmonary trunk and aorta.",
-    "The AV valves are open and the semilunar valves are closed, so the ventricles fill passively with blood.",
-    "The AV valves are open and the semilunar valves are closed while the atria push blood into the ventricles.",
-    "Both the AV valves and the semilunar valves are open.",
-    "Both the AV valves and the semilunar valves are closed."
-   ],
-   "answer": 0,
-   "why": "The 0.3 second phase is ventricular systole. The ventricles contract, the AV valves close and the semilunar valves open, so blood is ejected into the pulmonary trunk and the aorta.",
-   "source": "Slide 27 (figure)",
-   "img": {
-    "src": "img/cardio/cycle_27.webp",
-    "alt": "A circle diagram of one heartbeat with three phases of 0.1 second, 0.3 second and 0.4 second, each drawn with the heart and its valves."
-   }
-  },
-  {
-   "id": "cs-23",
-   "q": "In the cardiac cycle, atrial systole lasts 0.1 s, ventricular systole 0.3 s and diastole 0.4 s. If every heartbeat took exactly this long, how many complete cycles would occur in one minute?",
-   "options": [
-    "7.5",
-    "60",
-    "75",
-    "150",
-    "600"
+    "Atrial systole: AV valves closed, semilunar valves open, 0.1 s",
+    "Atrial systole: AV valves open, semilunar valves open, 0.1 s",
+    "Ventricular systole: AV valves closed, semilunar valves open, 0.3 s",
+    "Ventricular systole: AV valves closed, semilunar valves open, 0.4 s",
+    "Diastole: AV valves closed, semilunar valves closed, 0.4 s",
+    "Diastole: AV valves open, semilunar valves closed, 0.3 s"
    ],
    "answer": 2,
-   "why": "One cycle lasts 0.1 + 0.3 + 0.4 = 0.8 s. In 60 s there are 60 ÷ 0.8 = 75 cycles. Check: 75 × 0.8 = 60.",
-   "source": "Slide 27 (times in the figure); 60 seconds per minute is outside source"
+   "why": "In ventricular systole (0.3 s) the AV valves are closed and the semilunar valves open. In atrial systole (0.1 s) and diastole (0.4 s) it is the reverse: AV valves open, semilunar valves closed.",
+   "source": "Slide 27"
   },
   {
-   "id": "cs-24",
-   "q": "Which sequence correctly shows how the impulse spreads in a normal heartbeat?",
+   "id": "cs-132",
+   "q": "During which phase does blood flow from the atria into the ventricles?",
    "options": [
-    "AV node, SA node, atria, AV bundle, Purkinje fibres, ventricles",
-    "SA node, atria, AV node, AV bundle, Purkinje fibres, ventricles",
-    "SA node, AV node, atria, Purkinje fibres, AV bundle, ventricles",
-    "SA node, atria, AV node, Purkinje fibres, AV bundle, ventricles",
-    "Purkinje fibres, AV bundle, AV node, atria, SA node, ventricles"
+    "Atrial systole",
+    "Diastole",
+    "Ventricular systole",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
    ],
-   "answer": 1,
-   "why": "The beat starts in the SA node and crosses the atria, making them contract. It then reaches the AV node, passes along the AV bundle through the septum and into the Purkinje fibres, which make the ventricles contract.",
-   "source": "Slides 28-29"
+   "answer": 3,
+   "why": "The ventricles fill passively through the open AV valves in diastole, and the contracting atria force in more blood in atrial systole. In ventricular systole the AV valves are closed.",
+   "source": "Slide 27"
   },
   {
-   "id": "cs-25",
-   "q": "What would happen if the signal could not pass through the AV node, while the SA node kept working?",
+   "id": "cs-133",
+   "q": "Atrial systole lasts 0.1 s, ventricular systole 0.3 s and diastole 0.4 s. During exercise diastole shortens to 0.1 s and the other phases stay the same. What is the new heart rate?",
    "options": [
-    "The atria would stop contracting because the AV node starts the heartbeat before the SA node acts.",
-    "The ventricles would still contract because Purkinje fibres receive the impulse directly from the SA node.",
-    "The SA node would stop producing impulses because the AV node sends it the signal that starts each heartbeat.",
-    "The vagus nerve would take over from the SA node and send each impulse through the AV bundle to the ventricles.",
-    "The atria could still contract, but the ventricles would not receive the impulse through the AV bundle and Purkinje fibres."
+    "75 beats per minute",
+    "100 beats per minute",
+    "120 beats per minute",
+    "150 beats per minute",
+    "300 beats per minute"
+   ],
+   "answer": 2,
+   "why": "One cycle now lasts 0.1 + 0.3 + 0.1 = 0.5 s, and 60 ÷ 0.5 = 120 beats per minute. The rate at rest is 60 ÷ 0.8 = 75.",
+   "source": "Slide 27"
+  },
+  {
+   "id": "cs-134",
+   "q": "In a resting heart atrial systole lasts 0.1 s, ventricular systole 0.3 s and diastole 0.4 s. For how many seconds of each minute are the AV valves open?",
+   "options": [
+    "7.5 s",
+    "22.5 s",
+    "30 s",
+    "37.5 s",
+    "52.5 s"
+   ],
+   "answer": 3,
+   "why": "The AV valves are open in atrial systole and diastole, 0.5 s of each 0.8 s cycle. There are 75 cycles in a minute, so 75 × 0.5 = 37.5 s. The semilunar valves are open for the other 22.5 s.",
+   "source": "Slide 27"
+  },
+  {
+   "id": "cs-135",
+   "q": "Which list gives the path of the impulse after it leaves the SA node?",
+   "options": [
+    "AV node, atria, AV bundle, bundle branches, Purkinje fibres",
+    "Atria, AV bundle, AV node, bundle branches, Purkinje fibres",
+    "Atria, AV node, bundle branches, AV bundle, Purkinje fibres",
+    "Atria, AV node, AV bundle, Purkinje fibres, bundle branches",
+    "Atria, AV node, AV bundle, bundle branches, Purkinje fibres"
    ],
    "answer": 4,
-   "why": "The SA node starts the impulse and it crosses the atria on its own. After the atria, the signal must pass the AV node to travel down the AV bundle into the Purkinje fibres, so blocking the AV node cuts the signal to the ventricles.",
-   "source": "Slides 28-29"
+   "why": "The impulse crosses the atria and reaches the AV node. The AV bundle carries it into the septum, the bundle branches run down the septum, and the Purkinje fibres spread it through the ventricle walls.",
+   "source": "Slides 28, 29"
   },
   {
-   "id": "cs-26",
-   "q": "Blood pressure in the aorta suddenly rises. Which response follows?",
+   "id": "cs-136",
+   "q": "A lesion cuts the AV bundle just below the AV node. Which result is expected?",
    "options": [
-    "Baroreceptors send fewer signals to the brain, which sends more signals to the heart.",
-    "Baroreceptors send more signals to the cardiovascular centre in the brain, which sends fewer signals to the heart.",
-    "The cardiovascular centre sends more signals to the heart so that it pumps harder.",
-    "Baroreceptors in the veins signal the lungs to open the pulmonary valve.",
-    "The SA node stops permanently until pressure falls."
+    "The atria follow the SA node, but the ventricles no longer do.",
+    "The ventricles follow the SA node, but the atria no longer do.",
+    "The atria and the ventricles both stop following the SA node.",
+    "The ventricles still follow the SA node, but contract from the top down.",
+    "The SA node stops, because it no longer gets a signal from the ventricles."
    ],
-   "answer": 1,
-   "why": "Baroreceptors in the aorta and carotid arteries monitor blood pressure. When pressure is high they increase signalling to the cardiovascular centre, which decreases signalling to the heart; the opposite happens when pressure is low.",
+   "answer": 0,
+   "why": "The SA node is upstream of the cut, so the atria still contract with it. The AV bundle is the path to the Purkinje fibres, so the impulse no longer reaches the ventricles.",
+   "source": "Slides 28, 29"
+  },
+  {
+   "id": "cs-137",
+   "q": "A transplanted heart beats although all of its nerves have been cut. Which explanation is correct?",
+   "options": [
+    "Baroreceptors in the aorta send the impulses straight to the Purkinje fibres.",
+    "The AV node takes over, because the SA node needs the vagus nerve to fire.",
+    "The SA node starts impulses on its own; the vagus nerve only modifies the rhythm.",
+    "The cardiovascular centre starts each beat by releasing a hormone into the blood.",
+    "The AV bundle starts each beat when filling of the ventricles stretches the septum."
+   ],
+   "answer": 2,
+   "why": "Specialized cardiomyocytes in the SA node start impulses spontaneously. The vagus nerve reaches the SA node and can change its rhythm, but it does not start the beat.",
+   "source": "Slides 28, 29"
+  },
+  {
+   "id": "cs-138",
+   "q": "Which statement about the conduction system is FALSE?",
+   "options": [
+    "The SA node is also called the cardiac pacemaker.",
+    "The AV bundle runs through the septum.",
+    "Specialized cardiomyocytes start and spread the impulses.",
+    "The Purkinje fibres make the ventricles contract from the top down.",
+    "Branches of the vagus nerve reach the SA node."
+   ],
+   "answer": 3,
+   "why": "The ventricles contract from the bottom up. This pushes the blood toward the aorta and the pulmonary trunk, which leave at the top of the ventricles.",
+   "source": "Slides 28, 29"
+  },
+  {
+   "id": "cs-139",
+   "q": "An accident victim loses blood, and the arterial blood pressure falls. How do the baroreceptors and the heart and vessels respond?",
+   "options": [
+    "More signals go to the brain; cardiac output and vascular resistance rise.",
+    "More signals go to the brain; cardiac output and vascular resistance fall.",
+    "Fewer signals go to the brain; cardiac output and vascular resistance rise.",
+    "Fewer signals go to the brain; cardiac output and vascular resistance fall.",
+    "Fewer signals go to the brain; cardiac output rises and vascular resistance falls."
+   ],
+   "answer": 2,
+   "why": "Baroreceptors signal more when the pressure is high and less when it is low. Fewer signals make the cardiovascular centre send more signals to the heart and vessels, so cardiac output and resistance rise and the pressure recovers.",
    "source": "Slide 30"
   },
   {
-   "id": "cs-27",
-   "q": "From which tissue does the human cardiovascular system largely originate?",
+   "id": "cs-140",
+   "q": "In an experiment the pressure is lowered only at the baroreceptors of the carotid arteries. The pressure in the rest of the body is normal at first. What happens to the blood pressure of the body?",
    "options": [
-    "Intermediate mesoderm, which also forms the kidney and gonads",
-    "The notochord",
-    "The neural tube",
-    "Splanchnic mesoderm, the ventral part of the lateral plate mesoderm",
-    "The dermatome, which forms the skin"
+    "It rises, because the brain sends more signals to the heart.",
+    "It rises, because the baroreceptors signal the heart directly.",
+    "It falls, because the brain sends fewer signals to the heart.",
+    "It falls, because the baroreceptors send more signals to the brain.",
+    "It stays the same, because the baroreceptors are in the aorta."
    ],
-   "answer": 3,
-   "why": "The heart and blood vessels largely come from the splanchnic mesoderm, the ventral part of the lateral plate mesoderm. Heart fields in this tissue form the cardiac crescent.",
+   "answer": 0,
+   "why": "The carotid baroreceptors send fewer signals, as if the whole body had low pressure. The cardiovascular centre answers with more signals to the heart, so the pressure in the body goes up. Baroreceptors are found in both the aorta and the carotid arteries.",
+   "source": "Slide 30"
+  },
+  {
+   "id": "cs-141",
+   "q": "From which tissue does the cardiovascular system largely come?",
+   "options": [
+    "Somatic mesoderm, the ventral part of the lateral plate mesoderm",
+    "Splanchnic mesoderm, the dorsal part of the lateral plate mesoderm",
+    "Splanchnic mesoderm, the ventral part of the lateral plate mesoderm",
+    "Splanchnic mesoderm, the ventral part of the paraxial mesoderm",
+    "Somatic mesoderm, the dorsal part of the intermediate mesoderm"
+   ],
+   "answer": 2,
+   "why": "The lateral plate mesoderm splits into a ventral splanchnic part, which forms the circulatory system, and a somatic part, which forms the body cavity wall, pelvis and limb bones.",
    "source": "Slide 31"
   },
   {
-   "id": "cs-28",
-   "q": "Which statement about the development of the heart and vessels is NOT correct?",
+   "id": "cs-142",
+   "q": "Which list gives the steps of human heart development in the correct order?",
    "options": [
-    "The cardiac crescent fuses at the midline to create a linear heart tube.",
-    "The heart tube begins to beat spontaneously about 22 days after fertilization.",
-    "The aortic-pulmonary septum forms from splanchnic mesoderm and separates the right atrium from the left atrium.",
-    "Cardiac looping brings the atria to rest anterior (superior) to the ventricles.",
-    "Paired dorsal aortae form next to the notochord and eventually fuse to create the descending aorta."
+    "Cardiac crescent, heart fields, linear heart tube, first beats, looping",
+    "Heart fields, linear heart tube, cardiac crescent, first beats, looping",
+    "Heart fields, cardiac crescent, linear heart tube, first beats, looping",
+    "Heart fields, cardiac crescent, linear heart tube, looping, first beats",
+    "Heart fields, cardiac crescent, first beats, linear heart tube, looping"
    ],
    "answer": 2,
-   "why": "The aortic-pulmonary septum forms from cardiac neural crest cells, and it divides the pulmonary artery from the aorta. The other four statements are correct.",
-   "source": "Slides 32-37"
+   "why": "Two heart fields move toward the midline and make the cardiac crescent, which fuses into a linear heart tube. The tube starts to beat about 22 days after fertilization, and looping then places the chambers.",
+   "source": "Slides 31, 32, 34, 35"
   },
   {
-   "id": "cs-29",
-   "q": "Which statement correctly describes the change in circulation immediately after birth?",
+   "id": "cs-143",
+   "q": "Which statement about the embryonic heart is FALSE?",
    "options": [
-    "Blood begins to flow to the placenta instead of the lungs.",
-    "Blood moves away from the placenta towards the lungs once breathing begins, and the opening between the right and left atria closes.",
-    "A new opening forms between the right and left atria so that the two kinds of blood can mix.",
-    "The aortic-pulmonary septum forms for the first time.",
-    "The heart tube begins to beat spontaneously."
+    "The heart fields start as two groups of cells, one on each side.",
+    "The cardiac crescent fuses at the midline.",
+    "The heart tube beats before its chambers reach their final positions.",
+    "The heart tube loops up to the left and brings the atria above the ventricles.",
+    "The outflow tract (truncus arteriosus) forms from the heart tube."
+   ],
+   "answer": 3,
+   "why": "The heart tube loops up to the right. It is true that this brings the atria above (superior to) the ventricles.",
+   "source": "Slides 31, 32, 34, 35"
+  },
+  {
+   "id": "cs-144",
+   "q": "Look at the day-21 heart tube in the picture. Where are the future atria, and where do they lie after looping?",
+   "options": [
+    "Next to the aortic sac; above the ventricles",
+    "Next to the aortic sac; below the ventricles",
+    "Between the future ventricles; above the ventricles",
+    "Next to the umbilical veins; above the ventricles",
+    "Next to the umbilical veins; below the ventricles"
+   ],
+   "answer": 3,
+   "why": "The purple atrial regions are at the inflow end of the tube, next to the umbilical veins. Looping bends the tube up to the right and brings them above the ventricles.",
+   "source": "Slides 34, 35",
+   "img": {
+    "src": "img/cardio/tube_34.webp",
+    "alt": "A coloured drawing of the day-21 heart tube with a colour key, above a drawing of the aortic arches and major arteries."
+   }
+  },
+  {
+   "id": "cs-145",
+   "q": "Which statement about the dorsal aortae is TRUE?",
+   "options": [
+    "They grow out of the heart tube after looping.",
+    "They first form as a pair next to the notochord.",
+    "They fuse to create the descending aorta.",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
+   ],
+   "answer": 4,
+   "why": "The paired dorsal aortae form next to the notochord and later fuse into the descending aorta. They do not grow out of the heart, because vessels largely form independently of it.",
+   "source": "Slides 33, 34, 38"
+  },
+  {
+   "id": "cs-146",
+   "q": "The cardiac neural crest cells of an embryo are destroyed. Which defect is the most direct result?",
+   "options": [
+    "The opening between the right and left atria does not form.",
+    "The two heart fields do not meet at the midline.",
+    "The aorta and the pulmonary artery are not divided.",
+    "The paired dorsal aortae do not form next to the notochord.",
+    "The blood islands of the yolk sac do not form vessels."
+   ],
+   "answer": 2,
+   "why": "Cardiac neural crest cells form the aortic-pulmonary septum, which divides the aorta from the pulmonary artery. Without it, oxygenated and deoxygenated blood mix. The heart fields, the dorsal aortae and the blood islands do not come from neural crest.",
+   "source": "Slides 37, 41"
+  },
+  {
+   "id": "cs-147",
+   "q": "In a mouse embryo vasculogenesis is normal, but angiogenesis is blocked. What is expected?",
+   "options": [
+    "Blood islands form, but they do not become endothelial tubes.",
+    "Yolk sac vessels form, but the dorsal aortae do not.",
+    "The dorsal aortae form, but yolk sac vessels do not.",
+    "A first network of vessels forms, but it is not pruned and remodeled.",
+    "A mature network forms, but it contains no primitive blood cells."
+   ],
+   "answer": 3,
+   "why": "Vasculogenesis makes new vessels from mesoderm, both in the yolk sac and in the embryo (the dorsal aortae). Angiogenesis then prunes and remodels this first network.",
+   "source": "Slides 38, 39"
+  },
+  {
+   "id": "cs-148",
+   "q": "Which statement about the formation of blood vessels is FALSE?",
+   "options": [
+    "Vessels largely form independently of the heart.",
+    "The endoderm of the yolk sac becomes the endothelium of the first vessels.",
+    "The dorsal aortae form by intraembryonic vasculogenesis.",
+    "Blood islands give rise to endothelial cells and primitive blood cells.",
+    "The connections between vessels differ slightly from person to person."
    ],
    "answer": 1,
-   "why": "Before birth the placenta handles gas exchange. Right after birth, circulation shifts away from the placenta and towards the lungs once breathing begins, with vessels collapsing and the foramen between the atria closing.",
+   "why": "The blood islands form from mesenchyme (mesoderm) cells that lie next to the yolk sac endoderm. The endoderm itself does not become endothelium.",
+   "source": "Slide 38"
+  },
+  {
+   "id": "cs-149",
+   "q": "Use the picture. A mouse embryo has no working Tie2 receptor. Which step fails first?",
+   "options": [
+    "Mesoderm cells form blood islands.",
+    "Blood islands form endothelial tubes.",
+    "Endothelial tubes recruit pericyte support cells.",
+    "The network is pruned into a juvenile system.",
+    "The juvenile network is remodeled into a mature one."
+   ],
+   "answer": 2,
+   "why": "Ang1 acts through Tie2 at the stage where the new tubes recruit pericytes. Blood islands and tubes depend on Fgf2 and VEGF and come before it. Pruning and maturation come later.",
+   "source": "Slide 39",
+   "img": {
+    "src": "img/cardio/angio_39.webp",
+    "alt": "A flow chart of vessel formation in four stages, from mesoderm cells to a mature network, with the signalling molecule and receptor of each step."
+   }
+  },
+  {
+   "id": "cs-150",
+   "q": "Which cells of the embryo give rise to hematopoietic stem cells, and where do the stem cells go?",
+   "options": [
+    "Endothelial cells of the aorta; kidney and gonads",
+    "Endothelial cells of the aorta; liver and bone marrow",
+    "Epithelial cells of the liver; aorta and bone marrow",
+    "Cardiac neural crest cells; liver and bone marrow",
+    "Megakaryocytes of the bone marrow; liver and aorta"
+   ],
+   "answer": 1,
+   "why": "Hemogenic endothelial cells in the embryonic aorta give rise to the stem cells, which move into the liver and bone marrow. Megakaryocytes are made from these stem cells and shed platelets.",
+   "source": "Slide 40"
+  },
+  {
+   "id": "cs-151",
+   "q": "A kidney disease lowers the level of erythropoietin in an adult. What is the main effect on the blood?",
+   "options": [
+    "More red blood cells are made, because the stem cells divide faster.",
+    "Fewer platelets are made, because red blood cells can no longer shed them.",
+    "No blood cells are made, because the stem cells can no longer self-renew.",
+    "Fewer red blood cells are made, because less production is biased toward them.",
+    "More red blood cells keep a nucleus, because they leave the bone marrow late."
+   ],
+   "answer": 3,
+   "why": "Erythropoietin stimulates hematopoietic stem cells and biases production toward red blood cells. The stem cells are still there and can self-renew. Platelets are shed from megakaryocytes.",
+   "source": "Slides 4, 40"
+  },
+  {
+   "id": "cs-152",
+   "q": "Which statement about the circulation before and after birth is FALSE?",
+   "options": [
+    "Before birth, gas exchange takes place through the placenta.",
+    "Before birth, oxygenated and deoxygenated blood are kept apart in the heart.",
+    "After birth, the opening between the atria closes.",
+    "After birth, some vessels constrict and collapse.",
+    "After the first breaths, more blood is directed to the lungs."
+   ],
+   "answer": 1,
+   "why": "During gestation oxygenated and deoxygenated blood do mix, because of the opening between the right and left atria. They are kept apart after this opening has closed.",
    "source": "Slide 41"
   },
   {
-   "id": "cs-30",
-   "q": "Which statement correctly distinguishes vasculogenesis from angiogenesis?",
+   "id": "cs-153",
+   "q": "Which way does oxygenated blood from the placenta take through the opening inside the fetal heart?",
    "options": [
-    "Vasculogenesis remodels and prunes the vascular network, while angiogenesis creates vessels de novo from splanchnic mesoderm.",
-    "Vasculogenesis forms the heart tube, while angiogenesis forms the heart valves.",
-    "Vasculogenesis creates blood vessels de novo from splanchnic mesoderm, while angiogenesis remodels and prunes the vascular network.",
-    "Vasculogenesis occurs only after birth, while angiogenesis occurs only in the embryo.",
-    "Both terms mean the pruning of an existing vascular network."
+    "Left atrium to right atrium, and then to the lungs",
+    "Right atrium to left atrium, and then to the body",
+    "Right atrium to left atrium, and then to the lungs",
+    "Right ventricle to left ventricle, and then to the body",
+    "Left ventricle to right ventricle, and then to the placenta"
    ],
-   "answer": 2,
-   "why": "Vasculogenesis builds vessels from scratch (de novo), for example the dorsal aortae and yolk sac blood islands. Angiogenesis then remodels and prunes the network.",
-   "source": "Slide 38"
+   "answer": 1,
+   "why": "The opening lies between the two atria. Oxygenated blood enters the right atrium, crosses to the left atrium, and the left ventricle pumps it through the body. This bypasses the lungs, which do not exchange gas yet.",
+   "source": "Slide 41"
   },
   {
    "id": "cs-31",

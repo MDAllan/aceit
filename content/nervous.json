@@ -1497,447 +1497,644 @@
  ],
  "quiz": [
   {
-   "id": "ns-1",
-   "q": "A person steps on a sharp object and feels pain in the foot. Which part of the nervous system carries the information about the pain towards the spinal cord and brain?",
+   "id": "ns-101",
+   "q": "Nerve fibres carry information about blood pressure from the wall of the aorta to the brain. To which division do these fibres belong?",
    "options": [
+    "The autonomic part of the motor division",
+    "The somatic part of the motor division",
     "The sensory (afferent) division of the PNS",
-    "The motor (efferent) division of the PNS",
-    "The somatic motor division",
-    "The sympathetic division",
-    "The interneurons of the CNS"
+    "The sympathetic part of the autonomic division",
+    "The sensory part of the CNS"
    ],
-   "answer": 0,
-   "why": "Information moving towards the CNS travels in the sensory (afferent) division of the PNS. The motor (efferent) division carries information away from the CNS.",
+   "answer": 2,
+   "why": "The first split of the PNS is by direction. Information that travels towards the CNS is sensory (afferent), also when it comes from a blood vessel. The autonomic division is motor: it carries commands out to smooth muscle, cardiac muscle and glands.",
    "source": "Slides 2, 10, 16"
   },
   {
-   "id": "ns-2",
-   "q": "Which of the following statements about neuron types are correct?\nI. Motor neurons have their soma in the CNS, but their axons extend into the PNS.\nII. Sensory neurons have their soma in the PNS.\nIII. Interneurons have their soma in the PNS and carry commands to muscles.",
+   "id": "ns-102",
+   "q": "A disease destroys the cell bodies in the dorsal root ganglia that serve both legs. The spinal cord itself is not harmed. What is the result?",
    "options": [
-    "I only",
-    "II only",
-    "III only",
-    "I and II only",
-    "I, II and III"
+    "Feeling from the legs is lost, but the leg muscles can still be moved.",
+    "The leg muscles are paralysed, but feeling from the legs is normal.",
+    "Feeling from the legs is lost, and the leg muscles are paralysed.",
+    "Feeling from the legs is lost, but painful stimuli still cause reflexes.",
+    "Feeling and movement are normal, because the cell bodies are in the CNS."
    ],
-   "answer": 3,
-   "why": "Motor neuron soma are in the CNS and their axons reach into the PNS (I is true). Sensory neuron soma are in the PNS (II is true). Interneuron soma are in the CNS and they pass information between neurons, so III is false.",
-   "source": "Slide 4"
+   "answer": 0,
+   "why": "Sensory neurons have their soma in the PNS, in the dorsal root ganglia. Somatic motor neurons have their soma in the spinal cord, so movement is still possible. A spinal reflex starts with a sensory neuron, so it is lost too.",
+   "source": "Slides 3-4, 14"
   },
   {
-   "id": "ns-3",
-   "q": "Researchers find a cluster of neuron soma (cell bodies) inside the spinal cord. What is such a cluster called?",
+   "id": "ns-103",
+   "q": "A virus destroys the somatic motor neurons for the right leg. Their cell bodies lie in the spinal cord. All other neurons are healthy. What is found in this leg?",
    "options": [
-    "A ganglion",
-    "A nucleus",
-    "A nerve",
-    "A nerve plexus",
-    "A ventricle"
-   ],
-   "answer": 1,
-   "why": "A cluster of neuron soma in the CNS is called a nucleus, while a cluster of soma in the PNS is called a ganglion. A nerve is a bundle of axons, and a plexus is a branching network of nerves.",
-   "source": "Slides 3, 14"
-  },
-  {
-   "id": "ns-4",
-   "q": "In the picture, which pair of structures is labelled as part of the hindbrain?",
-   "options": [
-    "Cerebrum and pons",
-    "Thalamus and cerebellum",
-    "Pons and cerebellum",
-    "Corpus callosum and medulla oblongata",
-    "Cerebrum and thalamus"
+    "No voluntary movement, but normal withdrawal reflexes and normal pain",
+    "No voluntary movement, no withdrawal reflexes and no pain",
+    "No voluntary movement and no withdrawal reflexes, but normal pain",
+    "Normal voluntary movement, but no withdrawal reflexes and no pain",
+    "Normal voluntary movement and reflexes, but no pain"
    ],
    "answer": 2,
-   "why": "The hindbrain label groups the pons, the cerebellum and the medulla oblongata. The cerebrum, corpus callosum and thalamus are grouped with the forebrain.",
-   "source": "Slide 5",
-   "img": {
-    "src": "img/nervous/brain_5.webp",
-    "alt": "Two views of the brain with the forebrain (cerebrum, corpus callosum, thalamus), the midbrain and the hindbrain (pons, cerebellum, medulla oblongata) labelled."
-   }
+   "why": "Voluntary commands and spinal reflexes reach the muscle through the same motor neurons, so both are lost. Pain is carried by sensory neurons, whose soma are outside the spinal cord, and by interneurons that signal the brain.",
+   "source": "Slides 4, 11"
   },
   {
-   "id": "ns-5",
-   "q": "A person can see and feel normally, but has trouble interpreting sounds and comprehending language. Which part of the brain is most likely affected?",
+   "id": "ns-104",
+   "q": "Which statement about neurons is FALSE?",
    "options": [
-    "The occipital lobe",
-    "The parietal lobe",
-    "The frontal lobe",
-    "The hindbrain",
-    "The temporal lobe"
+    "The soma is the site where the inputs are integrated.",
+    "A cluster of soma in the brain is called a nucleus.",
+    "Interneurons receive input from sensory neurons and stimulate motor neurons.",
+    "The soma of a sensory neuron can lie far from its dendrites.",
+    "A sensory neuron has its dendrites in the CNS and its axon terminals in the skin."
    ],
    "answer": 4,
-   "why": "The temporal lobe interprets auditory information and comprehends language. The occipital lobe handles vision and the parietal lobe handles sensory information from the skin, and both work normally here. The frontal lobe is responsible for speech, which is different from comprehension.",
+   "why": "It is the other way round. The distal dendrites receive stimuli in the body, such as pressure on the skin, and the axon terminals pass the information on in the CNS. The soma lies in between, in a ganglion of the PNS.",
+   "source": "Slides 3-4"
+  },
+  {
+   "id": "ns-105",
+   "q": "Which statement about the regions of the adult brain is TRUE?",
+   "options": [
+    "The thalamus belongs to the forebrain.",
+    "The cerebellum belongs to the midbrain.",
+    "The medulla oblongata belongs to the hindbrain.",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
+   ],
+   "answer": 4,
+   "why": "The forebrain includes the cerebrum, corpus callosum and thalamus. The hindbrain includes the pons, cerebellum and medulla oblongata, so the cerebellum is not part of the midbrain.",
+   "source": "Slide 5"
+  },
+  {
+   "id": "ns-106",
+   "q": "After a stroke, a woman hears normally and understands what is said to her. She feels touch on her hand and sees well. She can hardly produce words, and she cannot start movements of one hand. Where is the damage?",
+   "options": [
+    "Temporal lobe",
+    "Parietal lobe",
+    "Occipital lobe",
+    "Frontal lobe",
+    "Midbrain"
+   ],
+   "answer": 3,
+   "why": "The frontal lobe initiates motor activity and is responsible for speech. Understanding language is a task of the temporal lobe, touch of the parietal lobe and vision of the occipital lobe, and these all work here.",
    "source": "Slide 6"
   },
   {
-   "id": "ns-6",
-   "q": "On the brain's maps of the body, the lips and fingers take up much more cortex than the trunk. What does this tell you?",
+   "id": "ns-107",
+   "q": "Which statement about the body maps in the cerebral cortex is FALSE?",
    "options": [
-    "More sensitive or more precisely moving body parts get larger areas of the sensory and motor cortex",
-    "The lips and fingers are physically much larger than the trunk",
-    "Every body part gets an equal share of the cortex",
-    "Only the sensory area has been mapped, not the motor area",
-    "The maps are fixed at birth and can never change"
+    "The thumb has a larger share of the sensory map than the trunk.",
+    "A larger share of the motor map means that a part moves more precisely.",
+    "The maps can still change in an adult.",
+    "The motor map lies in the parietal lobe, behind the sensory map.",
+    "The lips take up a large share of both maps."
    ],
-   "answer": 0,
-   "why": "Map size follows sensitivity or precision of movement, not body size. Both the sensory and motor areas are mapped, and the maps show plasticity: they can change even in adults.",
+   "answer": 3,
+   "why": "The primary motor area lies in the frontal lobe, just in front of the primary somatosensory area in the parietal lobe. This fits the tasks of the lobes: the frontal lobe initiates movement, and the parietal lobe interprets information from the skin.",
    "source": "Slide 7"
   },
   {
-   "id": "ns-7",
-   "q": "Which of the following statements about the protection of the CNS are correct?\nI. From outermost to innermost, the meninges are the dura mater, arachnoid and pia mater.\nII. Cerebrospinal fluid (CSF) fills the space between the dura mater and the arachnoid.\nIII. CSF circulates through, and is produced in, cavities of the brain and spinal cord called ventricles.",
+   "id": "ns-108",
+   "q": "A needle is pushed through the skull until it touches the surface of the brain. Through which structures does it pass, in order?",
    "options": [
-    "I only",
-    "II only",
-    "I and II only",
-    "I and III only",
-    "I, II and III"
+    "Arachnoid, dura mater, CSF, pia mater",
+    "Dura mater, CSF, arachnoid, pia mater",
+    "Dura mater, arachnoid, pia mater, CSF",
+    "Pia mater, arachnoid, CSF, dura mater",
+    "Dura mater, arachnoid, CSF, pia mater"
    ],
-   "answer": 3,
-   "why": "I is true: the layer order is dura, arachnoid, pia. II is false: CSF is in the subarachnoid space, which lies between the arachnoid and the pia mater. III is true: CSF circulates through, and is made in, the ventricles.",
+   "answer": 4,
+   "why": "From the outside in, the meninges are dura mater, arachnoid and pia mater. The CSF is in the subarachnoid space, between the arachnoid and the pia mater, so the pia mater is the last layer before the brain.",
    "source": "Slides 8-9"
   },
   {
-   "id": "ns-8",
-   "q": "Which of the following is NOT an effect of the sympathetic division?",
+   "id": "ns-109",
+   "q": "A tumour blocks the cerebral aqueduct. The ventricles go on making CSF. Where does the fluid build up?",
    "options": [
-    "Increased heart rate",
-    "Increased digestion",
-    "Dilated pupils",
-    "Raised blood pressure",
-    "Slowed digestion"
-   ],
-   "answer": 1,
-   "why": "The sympathetic division (fight or flight) increases heart rate and respiration, raises blood pressure, dilates the pupils, and slows digestion and urine production. Increased digestion is a parasympathetic (rest and digest) effect.",
-   "source": "Slide 12"
-  },
-  {
-   "id": "ns-9",
-   "q": "The sympathetic and parasympathetic divisions both send neurons to the heart. How do the two divisions relate to each other?",
-   "options": [
-    "They innervate different organs, so they never share a target",
-    "Both raise heart rate, so their effects add together",
-    "They innervate the same targets but act in opposition",
-    "Both are part of the somatic division",
-    "Together they produce the fight-or-flight response"
-   ],
-   "answer": 2,
-   "why": "The two subdivisions of the autonomic division innervate the same targets but act in opposition. Here the sympathetic division increases heart rate and the parasympathetic division reduces it.",
-   "source": "Slides 10, 12, 13"
-  },
-  {
-   "id": "ns-10",
-   "q": "In the pictured reflex, a painful stimulus on the right foot makes the right leg withdraw and the left leg extend. Which neurons inside the spinal cord stimulate the motor neurons on both sides of the body?",
-   "options": [
-    "Sensory neurons",
-    "Motor neurons",
-    "Parasympathetic neurons",
-    "Oligodendrocytes",
-    "Interneurons"
-   ],
-   "answer": 4,
-   "why": "In the picture, the interneurons (shown in gray) stimulate specific motor neurons on both sides of the body and also send signals to the brain. The sensory neurons only carry the signal in to the spinal cord.",
-   "source": "Slide 11",
-   "img": {
-    "src": "img/nervous/reflex_11.webp",
-    "alt": "A drawing of a spinal reflex: a painful stimulus to the right foot, sensory neurons to the spinal cord, interneurons and motor neurons on both sides, the right leg withdrawing and the left leg extending."
-   }
-  },
-  {
-   "id": "ns-11",
-   "q": "Structurally, what is a nerve?",
-   "options": [
-    "Many axons bundled together in a connective tissue sheath, along with supporting glial cells",
-    "A cluster of neuron soma in the PNS",
-    "A layer of connective tissue that protects the brain",
-    "A single neuron with its dendrites, soma, axon and terminals",
-    "A branching network of nerves"
+    "In the right, left and third ventricles",
+    "In the third and fourth ventricles",
+    "In the fourth ventricle and central canal",
+    "In the central canal and subarachnoid space",
+    "In the right and left ventricles but not the third"
    ],
    "answer": 0,
-   "why": "A nerve is many axons bundled (fasciculated) in a connective tissue sheath with supporting glia. A cluster of soma in the PNS is a ganglion, the meninges protect the CNS, and a plexus is a branching network of nerves.",
-   "source": "Slide 14"
+   "why": "CSF flows from the right and left ventricles to the third ventricle, then through the cerebral aqueduct to the fourth ventricle and the central canal. A block in the aqueduct dams up everything before it: the third, right and left ventricles.",
+   "source": "Slide 9"
   },
   {
-   "id": "ns-12",
-   "q": "Na⁺ also leaks into a resting neuron, yet the inside stays negative at about -70 mV. Which explanation fits best?",
+   "id": "ns-110",
+   "q": "Which statement about the protection of the CNS is FALSE?",
    "options": [
-    "Voltage-gated Na⁺ channels stay open at rest and let Na⁺ flow back out",
-    "The Na⁺/K⁺ pump moves Na⁺ into the cell and K⁺ out of it",
-    "Myelin blocks all ion movement across the membrane at rest",
-    "There are many more leaky K⁺ channels than leaky Na⁺ channels, and the pump removes one net positive charge per cycle",
-    "Ca²⁺ channels hold the inside of the cell negative"
+    "The meninges are layers of connective tissue.",
+    "The pia mater is the innermost of the meninges.",
+    "The ependyma lines the ventricles.",
+    "CSF is produced in the ventricles.",
+    "None of the above"
+   ],
+   "answer": 4,
+   "why": "All four statements are true, so none is false. The meninges are three layers of connective tissue, with the dura mater outside and the pia mater inside. CSF is produced in the ventricles, which are lined by the ependyma, and it also fills the subarachnoid space.",
+   "source": "Slides 8-9"
+  },
+  {
+   "id": "ns-111",
+   "q": "Which statement about the motor division of the PNS is TRUE?",
+   "options": [
+    "The somatic division controls skeletal muscles, voluntarily and in reflexes.",
+    "The autonomic division innervates glands as well as cardiac muscle.",
+    "The sympathetic division is the part of the somatic division used in danger.",
+    "Both A and B",
+    "Both A and C",
+    "None of the above"
    ],
    "answer": 3,
-   "why": "K⁺ leaks out through many passive channels while Na⁺ leaks in through far fewer, and each pump cycle removes one net positive charge from the cell. Together these keep the inside negative.",
+   "why": "The somatic division innervates skeletal muscles, and its control can be voluntary or reflexive. The autonomic division innervates smooth muscle, cardiac muscle and glands. The sympathetic division belongs to the autonomic division.",
+   "source": "Slides 10-11"
+  },
+  {
+   "id": "ns-112",
+   "q": "A drug blocks the effect of acetylcholine that parasympathetic neurons release on their target organs. Which set of effects is expected?",
+   "options": [
+    "Narrow pupils, a slower heart rate and slower digestion",
+    "Narrow pupils, a faster heart rate and faster digestion",
+    "Wide pupils, a slower heart rate and slower digestion",
+    "Wide pupils, a faster heart rate and easy emptying of the bladder",
+    "Wide pupils, a faster heart rate and trouble emptying the bladder"
+   ],
+   "answer": 4,
+   "why": "Parasympathetic neurons narrow the pupils, slow the heart, stimulate digestion and contract the bladder. With their acetylcholine blocked, the sympathetic effects win: wide pupils, a faster heart, slower digestion and a bladder that does not contract.",
+   "source": "Slides 12-13"
+  },
+  {
+   "id": "ns-113",
+   "q": "A painful stimulus on the right foot makes the left leg extend. Which path does the signal take?",
+   "options": [
+    "Dorsal root, motor neuron, interneuron, ventral root",
+    "Ventral root, interneuron, motor neuron, dorsal root",
+    "Dorsal root, interneuron, motor neuron, ventral root",
+    "Dorsal root, interneuron, brain, sensory neuron, ventral root",
+    "Ventral root, sensory neuron, interneuron, dorsal root"
+   ],
+   "answer": 2,
+   "why": "Sensory axons enter the spinal cord through the dorsal root. Interneurons stimulate motor neurons on both sides, and the motor axons leave through the ventral root. The brain is informed, but the reflex does not have to wait for it.",
+   "source": "Slides 11, 14"
+  },
+  {
+   "id": "ns-114",
+   "q": "A man's spinal cord was cut completely at chest level years ago. The cord below the cut and all spinal nerves are healthy. His right foot is pricked with a needle. What happens?",
+   "options": [
+    "The right leg withdraws, and he feels pain.",
+    "The right leg withdraws, and he feels no pain.",
+    "The right leg does not move, and he feels pain.",
+    "The right leg does not move, and he feels no pain.",
+    "The left leg withdraws, and he feels no pain."
+   ],
+   "answer": 1,
+   "why": "The flexor reflex needs the sensory neuron, interneurons in the lower cord and motor neurons, and these are all intact. The signal to the brain cannot pass the cut, so he feels nothing. The left leg would extend, not withdraw.",
+   "source": "Slides 10-11, 14"
+  },
+  {
+   "id": "ns-115",
+   "q": "Which statement about nerves is FALSE?",
+   "options": [
+    "Humans have 12 pairs of cranial nerves and 31 pairs of spinal nerves.",
+    "Some cranial nerves serve organs in the thoracic and abdominal cavities.",
+    "A nerve is one long axon with its myelin and a connective tissue sheath.",
+    "Dorsal roots carry sensory axons, and ventral roots carry motor axons.",
+    "Spinal nerves can join in a branching network called a plexus."
+   ],
+   "answer": 2,
+   "why": "A nerve is many axons bundled together in a connective tissue sheath, along with supporting glial cells. One axon with its myelin is only a small part of a nerve.",
+   "source": "Slides 14-15"
+  },
+  {
+   "id": "ns-116",
+   "q": "The PNS is divided into sensory and motor, then into somatic and autonomic, then into sympathetic and parasympathetic. What is the basis of each split, in this order?",
+   "options": [
+    "Target tissue, direction of information, outcome of stimulation",
+    "Direction of information, outcome of stimulation, target tissue",
+    "Outcome of stimulation, target tissue, direction of information",
+    "Direction of information, target tissue, outcome of stimulation",
+    "Target tissue, outcome of stimulation, direction of information"
+   ],
+   "answer": 3,
+   "why": "Sensory and motor differ in direction (towards or away from the CNS). Somatic and autonomic differ in target (skeletal muscle, or smooth muscle, cardiac muscle and glands). Sympathetic and parasympathetic share targets but differ in outcome.",
+   "source": "Slide 16"
+  },
+  {
+   "id": "ns-117",
+   "q": "A mutation gives a neuron many more leaky Na⁺ channels. Its leaky K⁺ channels and pumps are normal. How does the resting potential change?",
+   "options": [
+    "It becomes more negative, because more Na⁺ leaks out.",
+    "It becomes more negative, because the pump brings in more K⁺.",
+    "It becomes less negative, because more K⁺ leaks out.",
+    "It becomes less negative, because more Na⁺ leaks in.",
+    "It stays the same, because voltage-gated channels set it."
+   ],
+   "answer": 3,
+   "why": "Na⁺ is high outside, so it leaks in and brings positive charge. A normal neuron has far more leaky K⁺ channels than leaky Na⁺ channels, which is why its inside stays at -70 mV. Voltage-gated channels are closed at rest.",
    "source": "Slide 18"
   },
   {
-   "id": "ns-13",
-   "q": "In the picture, each cycle of the Na⁺/K⁺ pump moves 3 Na⁺ ions out of the cell and 2 K⁺ ions into the cell. What is the net change in positive charge inside the cell for each cycle?",
+   "id": "ns-118",
+   "q": "A poison stops the Na⁺/K⁺ pumps of a neuron for a long time. The leaky channels are normal. What happens?",
    "options": [
-    "The cell gains 1 positive charge",
-    "The cell loses 1 positive charge",
-    "The cell loses 2 positive charges",
-    "The cell loses 3 positive charges",
-    "The cell loses 5 positive charges"
+    "Both ion gradients grow, and the inside becomes more negative.",
+    "Both ion gradients run down, and the voltage moves toward zero.",
+    "Both ion gradients stay the same, because leaky channels keep them up.",
+    "The K⁺ gradient runs down, and the Na⁺ gradient stays the same.",
+    "The Na⁺ gradient turns around, and the inside becomes more negative."
    ],
    "answer": 1,
-   "why": "3 positive charges leave and 2 enter, so the net change is a loss of 1 positive charge per cycle. This matches the idea that one positive charge is removed from the cell for each pump cycle.",
-   "source": "Slide 18 (3 Na⁺ and 2 K⁺ read from the figure labels)",
-   "img": {
-    "src": "img/nervous/resting_18.webp",
-    "alt": "A cutaway of a membrane with sodium and potassium ions, the sodium-potassium pump moving 3 Na+ out and 2 K+ in, and two leak channels, labelled resting potential -70 mV with the inside negative."
-   }
+   "why": "The pump keeps Na⁺ high outside and K⁺ high inside. Without it, Na⁺ goes on leaking in and K⁺ goes on leaking out, so both gradients fade. The resting potential depends on these gradients, so it is lost too.",
+   "source": "Slides 18, 20"
   },
   {
-   "id": "ns-14",
-   "q": "Three small depolarizing graded potentials arrive at a neuron in quick succession. None is strong enough by itself to reach threshold, but together they bring the membrane to threshold. What happens next?",
+   "id": "ns-119",
+   "q": "A neuron rests at -70 mV, and its threshold is -50 mV. Four graded potentials arrive at the same time: +9, +9, +8 and -8 mV. Assume that they simply add up. What happens?",
    "options": [
-    "The three graded potentials cancel each other out",
-    "Voltage-gated K⁺ channels open first and K⁺ leaves the cell",
-    "Nothing, because graded potentials cannot add up",
-    "The Na⁺/K⁺ pump reverses the membrane potential",
-    "Voltage-gated Na⁺ channels open and an action potential begins"
+    "The membrane reaches -36 mV, and an action potential fires.",
+    "The membrane reaches -44 mV, and an action potential fires.",
+    "The membrane reaches -52 mV, and a weak action potential fires.",
+    "The membrane reaches -52 mV, and no action potential fires.",
+    "The membrane reaches -61 mV, and no action potential fires."
    ],
-   "answer": 4,
-   "why": "Graded potentials are summative. When their sum passes the threshold, voltage-gated Na⁺ channels open and Na⁺ rushes in, which starts depolarization.",
-   "source": "Slides 19, 21"
+   "answer": 3,
+   "why": "The sum is 9 + 9 + 8 - 8 = +18 mV, and -70 + 18 = -52 mV. This is below the threshold, so no action potential occurs, not even a weak one. Without the hyperpolarizing input it would reach -44 mV and fire.",
+   "source": "Slide 19"
   },
   {
-   "id": "ns-15",
-   "q": "Which phase of the action potential does the picture show?",
+   "id": "ns-120",
+   "q": "Which statement about graded potentials is TRUE?",
    "options": [
-    "Resting state",
-    "Depolarization",
-    "Repolarization",
-    "Recovery",
-    "A hyperpolarizing graded potential"
+    "They have the same size each time, like action potentials.",
+    "They can make the membrane depolarize or hyperpolarize.",
+    "They arise when voltage-gated Na⁺ channels open along the axon.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
+   ],
+   "answer": 1,
+   "why": "Graded potentials differ in type (depolarizing or hyperpolarizing) and in strength. At a synapse they arise when neurotransmitter opens chemically-gated channels. Voltage-gated Na⁺ channels open once the sum of graded potentials passes the threshold.",
+   "source": "Slides 19, 25"
+  },
+  {
+   "id": "ns-121",
+   "q": "What is the state of the voltage-gated channels while the voltage falls from its peak back toward -70 mV?",
+   "options": [
+    "Na⁺ channels open, K⁺ channels closed",
+    "Na⁺ channels open, K⁺ channels open",
+    "Na⁺ channels inactivated, K⁺ channels open",
+    "Na⁺ channels inactivated, K⁺ channels closed",
+    "Na⁺ channels closed, K⁺ channels closed"
    ],
    "answer": 2,
-   "why": "The sodium channel is labelled inactivated, K⁺ flows out through the open voltage-gated K⁺ channel, and the highlighted part of the graph is the falling side of the spike. That is repolarization.",
-   "source": "Slide 22",
-   "img": {
-    "src": "img/nervous/ap_22.webp",
-    "alt": "The sodium channel labelled inactivated and K+ leaving through the open voltage-gated K+ channel, above a graph with the falling part of the spike highlighted."
-   }
+   "why": "The falling phase is repolarization. Na⁺ entry has stopped because the Na⁺ channels are inactivated, and K⁺ rushes out through open K⁺ channels. Open Na⁺ channels with closed K⁺ channels belong to the rising phase, and both are closed at rest.",
+   "source": "Slides 20-23"
   },
   {
-   "id": "ns-16",
-   "q": "Which statement about an action potential is NOT correct?",
+   "id": "ns-122",
+   "q": "A toxin blocks the voltage-gated Na⁺ channels of a neuron and nothing else. Excitatory synapses onto this neuron are then strongly activated. What happens in it?",
    "options": [
-    "Depolarization happens because Na⁺ rapidly diffuses into the cell",
-    "Repolarization happens because K⁺ rapidly diffuses out of the cell",
-    "The Na⁺/K⁺ pump helps restore the resting membrane potential during recovery",
-    "An action potential occurs only if a voltage threshold is reached",
-    "During repolarization the voltage-gated Na⁺ channels open and the voltage-gated K⁺ channels close"
+    "Neither graded potentials nor action potentials arise.",
+    "Graded potentials arise, but no action potential follows.",
+    "Action potentials arise, but the membrane cannot repolarize.",
+    "Action potentials arise, carried by K⁺ that flows in.",
+    "Graded potentials hyperpolarize the membrane, so no action potential follows."
    ],
-   "answer": 4,
-   "why": "It is the other way round: during repolarization the voltage-gated Na⁺ channels close and the voltage-gated K⁺ channels open.",
-   "source": "Slides 17, 21-23"
+   "answer": 1,
+   "why": "Neurotransmitter opens chemically-gated Na⁺ channels, which the toxin does not touch, so depolarizing graded potentials still arise and add up. At threshold the voltage-gated Na⁺ channels would have to open, and they cannot.",
+   "source": "Slides 19-21"
   },
   {
-   "id": "ns-17",
-   "q": "Which statement about the refractory periods in the graph is correct?",
+   "id": "ns-123",
+   "q": "A drug blocks voltage-gated K⁺ channels but no other channels. How does an action potential change?",
    "options": [
-    "During the absolute refractory period no new action potential can be generated",
-    "During the relative refractory period no new action potential can be generated",
-    "During the absolute refractory period a new action potential is easier to generate than at rest",
-    "The relative refractory period happens before the action potential starts",
-    "Both periods happen at the resting potential before threshold is reached"
+    "It does not start, because K⁺ cannot enter the cell.",
+    "It rises more slowly, and it falls at the normal rate.",
+    "It rises normally, and it falls faster than usual.",
+    "It rises normally, and it falls more slowly than usual.",
+    "It rises normally, and it stays at its peak for good."
    ],
-   "answer": 0,
-   "why": "While an action potential is underway the axon cannot generate another one (absolute). After the axon has repolarized, another can be generated but it is temporarily harder than from rest (relative).",
+   "answer": 3,
+   "why": "The rise is caused by Na⁺ entering through voltage-gated Na⁺ channels, which still work. The fast fall needs K⁺ to rush out through voltage-gated K⁺ channels. Without them, K⁺ leaves only through leaky channels, so the membrane repolarizes slowly.",
+   "source": "Slides 21-23"
+  },
+  {
+   "id": "ns-124",
+   "q": "Which statement about the action potential is FALSE?",
+   "options": [
+    "Na⁺ enters the axon by diffusion, down its gradient.",
+    "The Na⁺/K⁺ pump causes the rapid fall in voltage after the peak.",
+    "Voltage-gated K⁺ channels open later than voltage-gated Na⁺ channels.",
+    "Voltage-gated K⁺ channels close during recovery.",
+    "The voltage across the membrane is reversed for a short time."
+   ],
+   "answer": 1,
+   "why": "The rapid fall is caused by K⁺ that diffuses out through voltage-gated K⁺ channels. The pump works all the time in the background and helps to restore the resting state during recovery. It is too slow to shape the spike.",
+   "source": "Slides 20-23"
+  },
+  {
+   "id": "ns-125",
+   "q": "Use the graph. In two separate tests, the axon gets a second, very strong stimulus: at 1.5 ms in test 1, and at 3 ms in test 2. In which test can a second action potential start?",
+   "options": [
+    "In test 1 but not in test 2",
+    "In test 2 but not in test 1",
+    "In both tests, with the same strength of stimulus",
+    "In both tests, but test 1 needs the stronger stimulus",
+    "In neither test, because the first one is not yet over"
+   ],
+   "answer": 1,
+   "why": "At 1.5 ms the axon is in the absolute refractory period, and no stimulus can start a new action potential, however strong. At 3 ms it is in the relative refractory period: the voltage is below -70 mV, so a stronger stimulus than usual is needed, but it can work.",
    "source": "Slide 24",
    "img": {
     "src": "img/nervous/refractory_24.webp",
-    "alt": "A graph of one action potential with the absolute refractory period marked over the spike and the relative refractory period marked after it, with the threshold line shown."
+    "alt": "A graph of membrane potential in millivolts against time from 0 to 6 milliseconds, with one spike, two bracketed periods and a threshold line."
    }
   },
   {
-   "id": "ns-18",
-   "q": "In the picture, which ion entering the axon bulb makes vesicles release neurotransmitter?",
+   "id": "ns-126",
+   "q": "Which statement about a chemical synapse is FALSE?",
    "options": [
-    "Na⁺",
-    "K⁺",
-    "Cl⁻",
-    "Ca²⁺",
-    "Mg²⁺"
+    "Ca²⁺ enters the axon terminal before the vesicles fuse.",
+    "Neurotransmitter crosses the synaptic cleft by diffusion.",
+    "The response of the postsynaptic cell is a graded potential.",
+    "Neurotransmitter enters the postsynaptic cell through Na⁺ channels.",
+    "Neurotransmitter is quickly removed from the synaptic cleft."
    ],
    "answer": 3,
-   "why": "When the action potential arrives, Ca²⁺ diffuses into the axon bulb and causes vesicles containing neurotransmitter to fuse with the cell membrane and release it. Na⁺ enters the postsynaptic cell later, after the neurotransmitter binds.",
-   "source": "Slide 25",
-   "img": {
-    "src": "img/nervous/synapse_25.webp",
-    "alt": "A presynaptic neuron and axon bulb with Ca2+ entering, vesicles of neurotransmitter releasing into the synaptic cleft, and neurotransmitter opening sodium channels on the postsynaptic membrane, in four numbered steps."
-   }
-  },
-  {
-   "id": "ns-19",
-   "q": "A toxin blocks the Ca²⁺ channels in an axon terminal, but an action potential still reaches the terminal. What is the most likely result?",
-   "options": [
-    "Neurotransmitter is released but cannot cross the synaptic cleft",
-    "No neurotransmitter is released, so the postsynaptic cell receives no signal from this neuron",
-    "The postsynaptic cell is depolarized more strongly",
-    "The postsynaptic chemically-gated Na⁺ channels open on their own",
-    "The presynaptic cell fires a second action potential"
-   ],
-   "answer": 1,
-   "why": "Ca²⁺ entry is what causes the presynaptic cell to release neurotransmitter. Without release, nothing reaches the chemically-gated Na⁺ channels, so no graded potential is generated.",
+   "why": "The neurotransmitter binds on the outside and opens the chemically-gated channels. It is Na⁺ that flows in through them. The neurotransmitter itself stays in the cleft until it is removed.",
    "source": "Slide 25"
   },
   {
-   "id": "ns-20",
-   "q": "A drug increases the release of the inhibitory neurotransmitter GABA onto a neuron. What is the effect on the postsynaptic cell?",
+   "id": "ns-127",
+   "q": "A nerve is kept in a fluid without Ca²⁺, and its axons are stimulated. What is expected at the synapses?",
    "options": [
-    "It depolarizes, so the threshold is reached more easily",
-    "It opens voltage-gated Na⁺ channels along its axon",
-    "It hyperpolarizes, so the threshold to fire an action potential is harder to reach",
-    "It stays in the cleft for a long time, so the signal never ends",
-    "It has no effect, because only excitatory neurotransmitters change the postsynaptic cell"
+    "Action potentials do not reach the axon terminals.",
+    "Action potentials reach the terminals, but trigger no vesicle fusion.",
+    "Vesicles fuse, but the neurotransmitter cannot cross the cleft.",
+    "Neurotransmitter crosses the cleft, but its channels stay closed.",
+    "Neurotransmitter opens its channels, but no Na⁺ flows in."
    ],
-   "answer": 2,
-   "why": "Inhibitory neurotransmitters such as GABA cause hyperpolarization of the postsynaptic cell, which makes the threshold harder to reach. Released neurotransmitter is also quickly removed from the cleft.",
-   "source": "Slide 26"
+   "answer": 1,
+   "why": "Action potentials along the axon depend on Na⁺ and K⁺. At the terminal they open Ca²⁺ channels, and the Ca²⁺ that flows in makes the vesicles fuse. With no Ca²⁺ outside, the signal stops at this step.",
+   "source": "Slide 25"
   },
   {
-   "id": "ns-21",
-   "q": "Why do action potentials travel much faster along a myelinated axon?",
+   "id": "ns-128",
+   "q": "A drug slows the removal of glutamate from the synaptic cleft. How does this change the postsynaptic cell?",
    "options": [
-    "Myelin adds extra Na⁺/K⁺ pumps along the axon",
-    "Myelin makes the axon membrane leakier, so ions move faster",
-    "Myelin carries neurotransmitter along the axon to the next neuron",
-    "Myelin converts the electrical signal into a chemical signal",
-    "The action potential jumps between gaps in the insulating myelin (nodes of Ranvier)"
+    "It is hyperpolarized for longer, so it fires less easily.",
+    "It is hyperpolarized for longer, so it fires more easily.",
+    "It is depolarized for longer, so it fires more easily.",
+    "It is depolarized for longer, so it fires less easily.",
+    "It is not changed, because glutamate acts on the presynaptic cell."
    ],
-   "answer": 4,
-   "why": "Myelin insulates the axon, so action potentials jump between the gaps called nodes of Ranvier (saltatory conduction). Myelin also prevents some leaky diffusion of Na⁺ and K⁺, which saves energy.",
+   "answer": 2,
+   "why": "Glutamate is excitatory: it depolarizes the postsynaptic cell. If it stays in the cleft, its channels open for longer, and the graded potentials add up and reach the threshold more easily. GABA would have the opposite effect.",
+   "source": "Slides 25-26"
+  },
+  {
+   "id": "ns-129",
+   "q": "An axon loses its myelin over a long stretch. What follows in that stretch?",
+   "options": [
+    "Less Na⁺ and K⁺ leak through the membrane, and less ATP is used.",
+    "Less Na⁺ and K⁺ leak through the membrane, and more ATP is used.",
+    "More Na⁺ and K⁺ leak through the membrane, and less ATP is used.",
+    "More Na⁺ and K⁺ leak through the membrane, and more ATP is used.",
+    "More Na⁺ and K⁺ leak through the membrane, and signals travel faster."
+   ],
+   "answer": 3,
+   "why": "Myelin insulates the axon and prevents some of the leaky diffusion of Na⁺ and K⁺. Without it more ions leak, and the Na⁺/K⁺ pump must use more ATP to bring them back. Saltatory conduction is also lost, so signals get slower.",
    "source": "Slide 27"
   },
   {
-   "id": "ns-22",
-   "q": "A signal crosses an unmyelinated axon in 100 ms. Myelin makes conduction about 50 times faster. About how long would the same signal take on a myelinated axon of the same length?",
+   "id": "ns-130",
+   "q": "In an immune disease, antibodies destroy Schwann cells but not oligodendrocytes. Where is signal conduction slowed?",
    "options": [
-    "2 ms",
-    "5 ms",
-    "50 ms",
-    "100 ms",
-    "5000 ms"
-   ],
-   "answer": 0,
-   "why": "Fifty times faster means the time is divided by 50: 100 ms / 50 = 2 ms. Multiplying by 50 would give 5000 ms, which would be a much slower signal.",
-   "source": "Slide 27 (50X); the 100 ms is a made-up number (outside source)"
-  },
-  {
-   "id": "ns-23",
-   "q": "Which statement about the myelinating glial cells is correct?",
-   "options": [
-    "Oligodendrocytes myelinate axons in the PNS",
-    "Many individual Schwann cells wrap around a single axon in the PNS",
-    "A single Schwann cell myelinates multiple axons in the CNS",
-    "Astrocytes are the axon-myelinating glia of the CNS",
-    "Microglia myelinate axons in the PNS"
+    "Inside the CNS, but not in the nerves of the arms",
+    "In the nerves of the arms, but not inside the CNS",
+    "In the nerves of the arms and also inside the CNS",
+    "Inside the brain, but not in the rest of the CNS",
+    "Nowhere, because oligodendrocytes wrap the bare axons"
    ],
    "answer": 1,
-   "why": "Schwann cells myelinate PNS axons, with many Schwann cells along one axon. Oligodendrocytes myelinate CNS axons, and one oligodendrocyte may myelinate several axons.",
-   "source": "Slide 28"
+   "why": "Schwann cells myelinate axons in the PNS, and oligodendrocytes myelinate axons in the CNS. Losing Schwann cells slows the peripheral nerves. Oligodendrocytes do not replace them there.",
+   "source": "Slides 27-28"
   },
   {
-   "id": "ns-24",
-   "q": "Which glial cell is the tissue-resident macrophage (immune cell) of the brain and is also vital for synapse pruning?",
+   "id": "ns-131",
+   "q": "Which statement about glial cells is TRUE?",
    "options": [
-    "Astrocyte",
-    "Oligodendrocyte",
-    "Schwann cell",
-    "Microglia",
-    "Interneuron"
-   ],
-   "answer": 3,
-   "why": "Microglia are the immune cells of the brain, and they are vital for forming and pruning synapses. Astrocytes help form the blood-brain barrier and repair injury, and the other glia myelinate axons.",
-   "source": "Slide 28"
-  },
-  {
-   "id": "ns-25",
-   "q": "From which embryonic tissue does the CNS form, and what induces it?",
-   "options": [
-    "Endoderm, induced by the ectoderm",
-    "Mesoderm, induced by the neural crest",
-    "Ectoderm, induced by the endoderm",
-    "Neural crest, induced by the neural tube",
-    "Ectoderm, induced by the underlying mesoderm (notochord)"
+    "One oligodendrocyte may myelinate several axons.",
+    "Many Schwann cells wrap around a single axon.",
+    "Astrocytes help to form the blood-brain barrier.",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
    ],
    "answer": 4,
-   "why": "The CNS forms from ectoderm. Ectodermal cells are induced by the underlying mesoderm (the notochord) to become the neural plate, which folds into the neural tube.",
-   "source": "Slide 30"
+   "why": "All three are true. Oligodendrocytes work in the CNS, one cell for several axons. Schwann cells work in the PNS, many cells for one axon. Astrocytes touch the blood vessels with their endfeet and also take part in injury repair.",
+   "source": "Slide 28"
   },
   {
-   "id": "ns-26",
-   "q": "Which of the following come from neural crest cells?\nI. The brain and spinal cord\nII. The glia of the PNS\nIII. The dorsal root (sensory) ganglia",
+   "id": "ns-132",
+   "q": "Young mice are treated so that their microglia are gone while the brain matures. All other glia are normal. Which change is most likely?",
    "options": [
-    "I and II only",
-    "I and III only",
-    "II and III only",
-    "all of the above",
-    "none of the above"
+    "The axons of the brain are left without myelin.",
+    "The axons of the nerves are left without myelin.",
+    "The blood-brain barrier loses its endfeet.",
+    "The ventricles lose their inner lining.",
+    "Synapses that should be removed are still there."
+   ],
+   "answer": 4,
+   "why": "Microglia are the immune cells of the brain, and they are vital for pruning synapses. Myelin is made by oligodendrocytes and Schwann cells, the endfeet belong to astrocytes, and the ependyma lines the ventricles.",
+   "source": "Slide 28"
+  },
+  {
+   "id": "ns-133",
+   "q": "In an early embryo, the notochord is removed before the neural plate has formed. What is expected in the ectoderm that lay above it?",
+   "options": [
+    "It forms a neural plate that cannot fold into a tube.",
+    "It forms neural crest cells instead of a neural plate.",
+    "It does not form a neural plate and stays surface ectoderm.",
+    "It sinks in and replaces the missing mesoderm.",
+    "It forms a normal neural tube, because the endoderm induces it."
    ],
    "answer": 2,
-   "why": "Neural crest cells form the glia of the PNS, the dorsal root (sensory) ganglia and the sympathetic and parasympathetic ganglia. The brain and spinal cord come from the neural tube.",
-   "source": "Slides 29-30, 36"
+   "why": "The underlying mesoderm (the notochord) induces ectodermal cells to become the neural plate. Without this signal they follow the other path of ectoderm and become epidermis. Neural crest arises at the border of the neural plate, so it needs the plate too.",
+   "source": "Slides 30-31"
   },
   {
-   "id": "ns-27",
-   "q": "Which statement about neural tube closure defects (NTDs) is correct?",
+   "id": "ns-134",
+   "q": "The pituitary gland has two parts. From which tissues do the neural pituitary and the glandular pituitary come, respectively?",
    "options": [
-    "A deficiency of folate (vitamin B9) is a leading cause",
-    "They occur in about 1 in 10 live births",
-    "The later closure fails, the more severe the disorder",
-    "The neural tube closes from a single point along its length",
-    "They affect only the PNS"
+    "Cranial placode, neural tube",
+    "Neural tube, neural crest",
+    "Neural crest, cranial placode",
+    "Neural tube, cranial placode",
+    "Neural tube, endoderm"
+   ],
+   "answer": 3,
+   "why": "The neural pituitary is part of the neural tube, like the brain. The glandular pituitary comes from a cranial placode, a thickened region of ectoderm in the head. Both tissues are ectoderm, but they are different branches of it.",
+   "source": "Slides 29, 37"
+  },
+  {
+   "id": "ns-135",
+   "q": "Which pairing of a structure with its embryonic origin is FALSE?",
+   "options": [
+    "Retina: neural tube",
+    "Lens: cranial placode",
+    "Melanocytes: neural crest",
+    "Epidermis: surface ectoderm",
+    "Adrenal medulla: neural tube"
+   ],
+   "answer": 4,
+   "why": "The adrenal medulla comes from the neural crest, like the sympathetic nervous system. The eye has two sources: the retina is part of the neural tube, and the lens forms from a placode.",
+   "source": "Slide 29"
+  },
+  {
+   "id": "ns-136",
+   "q": "From which tissues do motor neurons, Schwann cells and the cochlear epithelium come, respectively?",
+   "options": [
+    "Neural crest, neural crest, cranial placode",
+    "Neural tube, neural tube, cranial placode",
+    "Neural tube, neural crest, neural crest",
+    "Neural tube, cranial placode, cranial placode",
+    "Neural tube, neural crest, neural tube",
+    "None of the above"
+   ],
+   "answer": 5,
+   "why": "The right series is neural tube, neural crest, cranial placode. Each series listed has one wrong tissue. Motor neurons have their soma in the CNS, which is neural tube, and the glia of the PNS are neural crest.",
+   "source": "Slide 29"
+  },
+  {
+   "id": "ns-137",
+   "q": "A woman starts to take folate (vitamin B₉) in the eighth week after fertilization. Why is this too late to prevent a neural tube defect?",
+   "options": [
+    "The neural tube is fully closed by about day 28.",
+    "The neural tube is fully closed by about day 14.",
+    "The neural plate is first induced at about day 28.",
+    "The neural crest stops migrating by about day 14.",
+    "The brain vesicles are finished by about day 14."
    ],
    "answer": 0,
-   "why": "Folate deficiency is a leading cause. NTDs occur in about 1 in 1000 live births, the tube closes from five points, and the earlier closure fails, the more severe the disorder. The neural tube becomes the brain and spinal cord, so NTDs affect the CNS.",
-   "source": "Slide 32"
+   "why": "Human neurulation starts by about 21 days and is complete by about 28 days after fertilization. A lack of folate matters in that window. At day 14 the embryo has no neural plate yet.",
+   "source": "Slides 31-32"
   },
   {
-   "id": "ns-28",
-   "q": "Neural tube closure defects occur in about 1 in 1000 live births. About how many NTD cases would you expect among 25,000 live births?",
+   "id": "ns-138",
+   "q": "Which statement about neural tube closure is FALSE?",
    "options": [
-    "2.5",
-    "8",
-    "25",
-    "250",
-    "2500"
+    "The tube closes from five points along its length.",
+    "A failure at closure 2 gives anencephaly.",
+    "A failure at closure 1 gives craniorachischisis.",
+    "A failure at closure 5 leaves the anterior neuropore open.",
+    "A failure at an earlier closure gives a more severe disorder."
    ],
-   "answer": 2,
-   "why": "25,000 / 1000 = 25. (Using the spina bifida rate of about 1 in 3000 would give about 8, but this question is about all NTDs.)",
-   "source": "Slides 32-33 (25,000 is a made-up number, outside source)"
+   "answer": 3,
+   "why": "Closure 5 is at the tail end. If it fails, the posterior neuropore stays open and the result is spina bifida. The anterior neuropore is at the head end.",
+   "source": "Slides 32-33"
   },
   {
-   "id": "ns-29",
-   "q": "After the neural tube closes, it swells with fluid. Which pairing of a primary vesicle with the brain region it gives rise to is correct?",
+   "id": "ns-139",
+   "q": "A region has 60,000 births. Use the usual rates for all neural tube closure defects and for spina bifida. About how many babies have a neural tube closure defect other than spina bifida?",
    "options": [
-    "Prosencephalon: hindbrain",
-    "Rhombencephalon: hindbrain",
-    "Mesencephalon: forebrain",
-    "Prosencephalon: midbrain",
-    "Rhombencephalon: midbrain"
+    "20",
+    "40",
+    "60",
+    "80",
+    "400"
    ],
    "answer": 1,
-   "why": "The prosencephalon gives rise to the forebrain, the mesencephalon to the midbrain and the rhombencephalon to the hindbrain.",
+   "why": "Neural tube closure defects occur in about 1 in 1000 births: 60 babies. Spina bifida occurs in about 1 in 3000 births: 20 babies. That leaves 60 - 20 = 40 with another defect, such as anencephaly.",
+   "source": "Slides 32-33"
+  },
+  {
+   "id": "ns-140",
+   "q": "Which pairing of a secondary brain vesicle with a structure that it forms is correct?",
+   "options": [
+    "Telencephalon: thalamus",
+    "Diencephalon: cerebrum",
+    "Mesencephalon: pons",
+    "Metencephalon: cerebellum",
+    "Myelencephalon: hypothalamus"
+   ],
+   "answer": 3,
+   "why": "The metencephalon forms the cerebellum and the pons. The telencephalon forms the cerebrum, the diencephalon the thalamus and hypothalamus, the mesencephalon the midbrain, and the myelencephalon the medulla.",
    "source": "Slide 34"
   },
   {
-   "id": "ns-30",
-   "q": "Where do the sensory portions of the cranial nerves originate?",
+   "id": "ns-141",
+   "q": "Which list gives the secondary brain vesicles in order, from the head end toward the spinal cord?",
    "options": [
-    "Only from the neural tube",
-    "Only from neural crest cells",
-    "From the mesoderm around the notochord",
-    "From neurogenic cranial placodes, with some contribution from neural crest cells",
-    "From the dorsal roots of the spinal cord"
+    "Diencephalon, telencephalon, mesencephalon, metencephalon, myelencephalon",
+    "Telencephalon, diencephalon, metencephalon, mesencephalon, myelencephalon",
+    "Telencephalon, diencephalon, mesencephalon, metencephalon, myelencephalon",
+    "Telencephalon, diencephalon, mesencephalon, myelencephalon, metencephalon",
+    "Telencephalon, mesencephalon, diencephalon, metencephalon, myelencephalon"
+   ],
+   "answer": 2,
+   "why": "The forebrain (prosencephalon) divides into telencephalon and diencephalon. The midbrain stays one vesicle, the mesencephalon. The hindbrain (rhombencephalon) divides into metencephalon and, next to the spinal cord, myelencephalon.",
+   "source": "Slides 34-35"
+  },
+  {
+   "id": "ns-142",
+   "q": "A secreted protein is normally most concentrated at the ventral side of the neural tube, where it helps to set ventral cell fates. A bead soaked in this protein is placed next to the dorsal side of a young neural tube. What is expected?",
+   "options": [
+    "Dorsal cells near the bead take on a more anterior fate.",
+    "Dorsal cells near the bead keep their dorsal fate.",
+    "Dorsal cells near the bead take on a more ventral fate.",
+    "Ventral cells far from the bead take on a dorsal fate.",
+    "Ventral cells far from the bead become neural crest."
+   ],
+   "answer": 2,
+   "why": "The neural tube is patterned by gradients of secreted proteins. A cell reads the concentration around it, so a high concentration at the dorsal side gives cells there a ventral fate. The anterior-posterior axis is a different axis.",
+   "source": "Slide 35"
+  },
+  {
+   "id": "ns-143",
+   "q": "Which statement about neural crest cells is TRUE?",
+   "options": [
+    "They arise from the mesoderm next to the neural tube.",
+    "They form the oligodendrocytes of the CNS.",
+    "They arise at the border of the neural plate.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
+   ],
+   "answer": 2,
+   "why": "Neural crest cells come from the ectoderm that borders the neural plate, and they later migrate away. They form the glia of the PNS, such as Schwann cells. Oligodendrocytes are glia of the CNS and do not come from the crest.",
+   "source": "Slide 36"
+  },
+  {
+   "id": "ns-144",
+   "q": "The neural crest of the trunk is removed from an embryo before its cells migrate. Which pair of structures will be missing?",
+   "options": [
+    "Dorsal root ganglia and somatic motor neurons",
+    "Sympathetic ganglia and oligodendrocytes",
+    "Dorsal root ganglia and sympathetic ganglia",
+    "Somatic motor neurons and Schwann cells",
+    "Schwann cells and epidermis"
+   ],
+   "answer": 2,
+   "why": "Neural crest cells form the dorsal root (sensory) ganglia, the sympathetic and parasympathetic ganglia and the glia of the PNS, including Schwann cells. Motor neurons and oligodendrocytes come from the neural tube, and the epidermis is surface ectoderm.",
+   "source": "Slides 29, 36"
+  },
+  {
+   "id": "ns-145",
+   "q": "Which tissue contributes to the sensory portions of the cranial nerves?",
+   "options": [
+    "Thickened ectoderm of the cranial placodes",
+    "Neural crest cells",
+    "Mesoderm around the notochord",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
    ],
    "answer": 3,
-   "why": "The sensory portions of the cranial nerves originate from neurogenic cranial placodes (regions of thickened ectoderm in the head), with some contribution from neural crest cells.",
+   "why": "The sensory portions of the cranial nerves originate from neurogenic cranial placodes, with some contribution from neural crest cells. The notochord induces the neural plate, but mesoderm does not form these neurons.",
    "source": "Slide 37"
   }
  ],

@@ -1367,472 +1367,701 @@
  ],
  "quiz": [
   {
-   "id": "im-1",
-   "q": "Which pathogen is a misfolded protein that makes normal proteins misfold?",
+   "id": "im-101",
+   "q": "Which statement about pathogens is FALSE?",
    "options": [
-    "A virus",
-    "A bacterium",
-    "A protozoan",
-    "A prion",
-    "A parasite"
-   ],
-   "answer": 3,
-   "why": "Prions are misfolded proteins that can trigger misfolding of normal proteins in a cell, as in Creutzfeldt-Jakob disease.",
-   "source": "Part 1 slide 2"
-  },
-  {
-   "id": "im-2",
-   "q": "How does a virus reproduce?",
-   "options": [
-    "It splits in two on its own while floating free in the blood.",
-    "It hijacks a host cell's transcription and translation machinery.",
-    "It feeds on human cells for energy and releases damaging toxins.",
-    "It misfolds the host cell's normal proteins to copy its own shape.",
-    "It lives on the skin of a host for one part of its life cycle."
+    "Botulism, tuberculosis and syphilis are caused by bacteria.",
+    "Creutzfeldt-Jakob disease is caused by a virus that makes host proteins misfold.",
+    "Pathogenic bacteria rely on human cells for energy and often make toxins.",
+    "Giardia, lice and tapeworms live on or in a host for part of their life cycle.",
+    "Rabies and chicken pox are caused by viruses that use the host's translation machinery."
    ],
    "answer": 1,
-   "why": "Viruses hijack the transcription and translation machinery of a cell to replicate. Using cells for energy and releasing toxins describes bacteria.",
+   "why": "Creutzfeldt-Jakob disease is caused by a prion, not a virus. A prion is itself a misfolded protein that makes normal proteins misfold.",
    "source": "Part 1 slide 2"
   },
   {
-   "id": "im-3",
-   "q": "Skin, stomach acid, tears and vomiting belong to which line of defence?",
+   "id": "im-102",
+   "q": "A drug blocks the ribosomes of human cells but leaves the ribosomes of other organisms working. In which infections can the pathogen no longer make its proteins?",
    "options": [
-    "The first line: barriers",
-    "The second line: innate immunity",
-    "The third line: adaptive immunity",
-    "Cell-mediated immunity",
-    "Humoral immunity"
+    "Tuberculosis",
+    "Chicken pox",
+    "Rabies",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
    ],
-   "answer": 0,
-   "why": "Barriers that keep pathogens out, or expel or neutralize them before infection, are the first line of defence.",
-   "source": "Part 1 slide 3"
+   "answer": 4,
+   "why": "Chicken pox and rabies are caused by viruses, which need the host cell's transcription and translation machinery. Tuberculosis is bacterial, and bacteria have their own ribosomes.",
+   "source": "Part 1 slide 2"
   },
   {
-   "id": "im-4",
-   "q": "Which is NOT one of the jobs of the lymphatic system?",
+   "id": "im-103",
+   "q": "Which defence is matched with the correct line of defence?",
    "options": [
-    "Maintaining blood volume by returning fluid",
-    "Transporting digested fat from the intestine",
-    "Filtering out foreign materials from the lymph",
-    "Pumping oxygenated blood to the tissues",
-    "Defending the body against infection"
+    "Complement proteins: first line",
+    "Tears: second line",
+    "Cytotoxic T cells: second line",
+    "Interferons: second line",
+    "Antibodies: second line",
+    "Phagocytosis: third line"
    ],
    "answer": 3,
-   "why": "The lymphatic system maintains blood volume, transports digested fat and filters out foreign material to defend against infection. Pumping blood is the heart's job.",
+   "why": "Interferons are part of innate immunity, the second line, like complement and phagocytosis. Tears are a first-line barrier. Antibodies and cytotoxic T cells are adaptive, the third line.",
+   "source": "Part 1 slide 3; Part 2 slide 3"
+  },
+  {
+   "id": "im-104",
+   "q": "Which statement about the lymphatic vessels is FALSE?",
+   "options": [
+    "Their capillaries are blind-ended tubes that start near the blood capillaries.",
+    "They pick up particles that are too large to enter the blood capillaries.",
+    "They transport digested fat and have internal valves that stop backflow.",
+    "Their lymph returns to the blood through two ducts that empty into the subclavian arteries.",
+    "They help keep blood volume steady by collecting extra interstitial fluid."
+   ],
+   "answer": 3,
+   "why": "The right lymphatic duct and the thoracic duct empty into the subclavian veins, not the arteries. The other statements are true.",
+   "source": "Part 1 slides 5-6"
+  },
+  {
+   "id": "im-105",
+   "q": "The lymphatic capillaries of a leg stop working. What do you expect?",
+   "options": [
+    "Interstitial fluid builds up in the leg.",
+    "Blood volume tends to rise.",
+    "Large particles build up between the cells of the leg.",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
+   ],
+   "answer": 4,
+   "why": "Lymphatic capillaries take up extra interstitial fluid and particles too large for blood capillaries, so both build up. Blood volume tends to fall, because the leaked fluid is not returned to the blood.",
    "source": "Part 1 slide 5"
   },
   {
-   "id": "im-5",
-   "q": "The picture shows a lymphatic capillary between tissue cells. What does it take up?",
+   "id": "im-106",
+   "q": "Which statement about the spleen is TRUE?",
    "options": [
-    "Only red blood cells that have leaked out of the blood capillaries",
-    "Oxygen and glucose that the surrounding tissue cells need",
-    "Excess interstitial fluid and substances too large to enter blood capillaries",
-    "Nothing at all; it only carries lymph outward from the heart toward the tissues and organs",
-    "Digestive enzymes released by lysosomes in the tissue cells"
-   ],
-   "answer": 2,
-   "why": "Blind-ended lymphatic capillaries take up substances too large for blood capillaries, plus excess interstitial fluid.",
-   "source": "Part 1 slide 5",
-   "img": {
-    "src": "img/immune/lymphcap_p1-5.webp",
-    "alt": "A green lymphatic capillary lying between tissue cells next to a purple blood capillary. Arrows show fluid and small particles moving from between the cells into the lymphatic capillary."
-   }
-  },
-  {
-   "id": "im-6",
-   "q": "Through which vessels does lymph re-enter the cardiovascular system?",
-   "options": [
-    "The pulmonary veins, through the left lymphatic duct and the bronchi",
-    "The subclavian veins, through the right lymphatic duct and the thoracic duct",
-    "The hepatic portal vein, through small ducts that open into the liver",
-    "The coronary arteries, through small ducts in the heart wall itself",
-    "The inferior vena cava, through a single large duct that drains the whole lower body"
+    "Its white pulp holds the macrophages that remove old red blood cells.",
+    "Its red pulp stores blood for a short time.",
+    "It filters lymph before the lymph reaches the thoracic duct.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
    ],
    "answer": 1,
-   "why": "Lymphatic vessels drain through the right lymphatic duct and the thoracic duct into the subclavian veins.",
+   "why": "The red pulp stores blood and its macrophages remove old red blood cells. The white pulp holds lymphocytes. The spleen filters blood; lymph nodes filter lymph.",
+   "source": "Part 1 slides 6-7"
+  },
+  {
+   "id": "im-107",
+   "q": "A patient's spleen is removed after an accident. What do you expect?",
+   "options": [
+    "More damaged red blood cells stay in the blood.",
+    "Fewer lymphocytes check the blood for pathogens.",
+    "T cells can no longer mature.",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "Red pulp macrophages remove damaged red blood cells, and white pulp lymphocytes search the blood for pathogens. T cells mature in the thymus, so their maturation does not depend on the spleen.",
+   "source": "Part 1 slide 7"
+  },
+  {
+   "id": "im-108",
+   "q": "A bacterium enters a lymphatic capillary in the hand. Which route does the lymph around it take back to the blood?",
+   "options": [
+    "Lymphatic vessels → spleen → lymphatic duct → subclavian vein",
+    "Lymphatic vessels → thymus → lymphatic duct → subclavian artery",
+    "Lymphatic vessels → lymph nodes → lymphatic duct → subclavian vein",
+    "Lymphatic vessels → lymphatic duct → lymph nodes → subclavian vein",
+    "Lymphatic vessels → lymph nodes → lymphatic duct → subclavian artery"
+   ],
+   "answer": 2,
+   "why": "Lymph passes through lymph nodes along the vessels before it reaches a duct, and the ducts empty into the subclavian veins. The spleen filters blood, not lymph.",
    "source": "Part 1 slide 6"
   },
   {
-   "id": "im-7",
-   "q": "What do lymph nodes contain that lets them clean lymph and start an immune response?",
+   "id": "im-109",
+   "q": "Which statement about the thymus is FALSE?",
    "options": [
-    "Red blood cells and platelets",
-    "Complement proteins only",
-    "Hormone-secreting cells",
-    "Macrophages and lymphocytes",
-    "Fat cells and fibroblasts"
+    "It lies just above the heart, behind the sternum.",
+    "It makes thymosin and thymopoietin, which help T cells develop.",
+    "It starts to shrink in adolescence and is replaced by connective tissue and fat.",
+    "T cells arise there from stem cells and then move to the bone marrow to mature.",
+    "It is larger and more active in childhood than in adulthood."
    ],
    "answer": 3,
-   "why": "Lymph nodes are full of macrophages, which remove pathogens, and lymphocytes, which activate the immune response.",
-   "source": "Part 1 slide 6"
+   "why": "It is the other way round: T cells arise from stem cells in the bone marrow and mature in the thymus.",
+   "source": "Part 1 slide 8; Part 2 slide 9"
   },
   {
-   "id": "im-8",
-   "q": "In the spleen, what does the red pulp do?",
+   "id": "im-110",
+   "q": "A baby is born without a thymus. Which defect do you expect?",
    "options": [
-    "Its lymphocytes search the passing blood for circulating pathogens to attack.",
-    "It makes and secretes the antibodies that circulate in the blood plasma.",
-    "It is the site where T lymphocytes mature during childhood, before it shrinks with age.",
-    "It filters lymph that arrives from the lymphatic vessels of the abdomen.",
-    "Its macrophages remove old and damaged red blood cells, and it stores blood."
+    "Mature B cells are missing, but T cells are normal.",
+    "Cytotoxic T cells are missing, but helper T cells are normal.",
+    "Helper T cells are missing, but cytotoxic T cells are normal.",
+    "Mature T cells are missing, and B cells get little help.",
+    "Mature T cells are missing, and neutrophils are missing too."
+   ],
+   "answer": 3,
+   "why": "CD4 and CD8 T cells both mature in the thymus. Without helper T cells, B cells get no cytokine help, so antibody responses are weak too. B cells and neutrophils form in the bone marrow.",
+   "source": "Part 1 slides 8, 14; Part 2 slides 9, 11"
+  },
+  {
+   "id": "im-111",
+   "q": "Which statement about complement proteins is FALSE?",
+   "options": [
+    "They are found in the blood plasma and must be activated before they attack.",
+    "One activated complement protein can activate many others.",
+    "Some of them mark foreign cells for phagocytosis.",
+    "Some of them stimulate the release of histamine.",
+    "Some form complexes that draw water and salts out of a bacterium until it shrinks.",
+    "None of the above"
    ],
    "answer": 4,
-   "why": "Red pulp macrophages remove old and damaged red blood cells and the red pulp temporarily stores blood. The white pulp holds the lymphocytes.",
-   "source": "Part 1 slide 7",
-   "img": {
-    "src": "img/immune/spleen_p1-7.webp",
-    "alt": "The spleen cut open to show dark red pulp with small pale islands of white pulp, and a red artery and blue vein carrying blood in and out."
-   }
+   "why": "The complexes make holes that let water and salts rush into the bacterium, so it swells and bursts. The other statements are true.",
+   "source": "Part 1 slide 10"
   },
   {
-   "id": "im-9",
-   "q": "Which statement about the thymus is correct?",
+   "id": "im-112",
+   "q": "A person lacks the complement proteins that assemble into hole-forming complexes. The other complement proteins work. Which complement actions are still possible?",
    "options": [
-    "It is where B cells mature, and it grows larger after adolescence.",
-    "It is largest in old age, when it makes the most thymosin.",
-    "It is where T cells mature, and it shrinks after adolescence.",
-    "It filters old red blood cells out of the blood, like the spleen.",
-    "It sits below the stomach, behind the dorsal mesentery."
+    "Bacteria swell and burst as water enters.",
+    "Bacteria are marked for phagocytosis.",
+    "Histamine release is stimulated.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
+   ],
+   "answer": 4,
+   "why": "Marking cells and stimulating histamine release are done by other complement proteins. Without the holes, water and salts cannot rush in, so complement cannot burst the bacteria.",
+   "source": "Part 1 slide 10"
+  },
+  {
+   "id": "im-113",
+   "q": "A bacterium makes a substance that stops lysosomes from fusing with vesicles in a macrophage. What happens to this bacterium?",
+   "options": [
+    "It sticks to the surface of the macrophage but is not engulfed.",
+    "It is engulfed by endocytosis but stays undigested in a vesicle.",
+    "It is digested in a vesicle, but its debris is not discarded.",
+    "It is engulfed into a lysosome and digested there.",
+    "It is digested outside the macrophage by lysosomal enzymes."
+   ],
+   "answer": 1,
+   "why": "Endocytosis still encloses the bacterium in a vesicle. Digestion needs lysosomes to fuse with that vesicle and add their enzymes, and that is the blocked step.",
+   "source": "Part 1 slide 11"
+  },
+  {
+   "id": "im-114",
+   "q": "Which statement about phagocytic cells is FALSE?",
+   "options": [
+    "Neutrophils are the first cells to respond to an infection.",
+    "Neutrophils can make extracellular traps that catch microbes.",
+    "Macrophages develop from neutrophils that stay at the infection.",
+    "Eosinophils release digestive enzymes onto parasites.",
+    "Eosinophils phagocytize foreign proteins that were digested outside the cell."
    ],
    "answer": 2,
-   "why": "The thymus, above the heart behind the sternum, is where T cells mature. It is largest in childhood and shrinks from adolescence.",
-   "source": "Part 1 slide 8"
-  },
-  {
-   "id": "im-10",
-   "q": "The picture shows complement proteins attacking a bacterium. Why does the bacterium burst?",
-   "options": [
-    "Complement proteins digest its DNA from the inside out.",
-    "Water and salts enter through holes made in its wall.",
-    "Antibodies attach to it and pull its cell wall apart.",
-    "Phagocytes squeeze it from outside until its wall breaks.",
-    "Fever heats it until the proteins in its wall melt."
-   ],
-   "answer": 1,
-   "why": "Activated complement proteins form complexes that make holes in the bacterial wall. Water and salts diffuse in, and the cell swells and bursts.",
-   "source": "Part 1 slide 10",
-   "img": {
-    "src": "img/immune/complement_p1-10.webp",
-    "alt": "Three stages of a rod-shaped bacterium: complement proteins form ring-shaped protein complexes in its cell wall, water and salts rush in through the holes, and the bacterium swells and bursts."
-   }
-  },
-  {
-   "id": "im-11",
-   "q": "Which of these is NOT part of innate immunity?",
-   "options": [
-    "The complement system of plasma proteins",
-    "Natural killer cells that release granzymes",
-    "Interferons from virus-infected cells",
-    "Plasma cells that secrete antibodies",
-    "Inflammation and fever at an injury"
-   ],
-   "answer": 3,
-   "why": "Innate immunity includes complement, phagocytes, inflammation and fever, NK cells and interferons. Antibody-secreting plasma cells are part of adaptive (humoral) immunity.",
-   "source": "Part 1 slide 9; Part 2 slide 6"
-  },
-  {
-   "id": "im-12",
-   "q": "During phagocytosis, what destroys the engulfed bacterium?",
-   "options": [
-    "Digestive enzymes from lysosomes that fuse with the vesicle",
-    "Histamine released by nearby mast cells and basophils",
-    "Perforins released by a cytotoxic T cell that binds the vesicle",
-    "Interferons that signal from the phagocyte to its neighbours",
-    "Pyrogens that raise the temperature inside the vesicle until it bursts"
-   ],
-   "answer": 0,
-   "why": "After endocytosis encloses the bacterium in a vesicle, lysosomes fuse with it and their enzymes digest the bacterium.",
-   "source": "Part 1 slide 11",
-   "img": {
-    "src": "img/immune/phago_p1-11.webp",
-    "alt": "Six numbered steps inside a phagocyte: it captures a bacterium, surrounds it, encloses it in a vesicle, the vesicle fuses with lysosomes, lysosomal enzymes digest the bacterium, and wastes and debris are discarded."
-   }
-  },
-  {
-   "id": "im-13",
-   "q": "Which cells are the first to respond to an infection?",
-   "options": [
-    "Macrophages",
-    "Neutrophils",
-    "Plasma cells",
-    "Cytotoxic T cells",
-    "Memory cells"
-   ],
-   "answer": 1,
-   "why": "Neutrophils are the first responders. Macrophages develop from monocytes that arrive later.",
+   "why": "Macrophages develop from monocytes, which reach the area after the neutrophils. The statements about neutrophils and eosinophils are true.",
    "source": "Part 1 slide 11"
   },
   {
-   "id": "im-14",
-   "q": "How do eosinophils attack a parasite such as a tapeworm?",
+   "id": "im-115",
+   "q": "Which sequence shows how a macrophage at an infection arises?",
    "options": [
-    "They engulf the whole parasite at once and digest it inside a single vesicle.",
-    "They make antibodies against the parasite's surface antigens and release them.",
-    "They release interferons onto the parasite so that it stops moving and feeding.",
-    "They raise the body's temperature with pyrogens until the parasite can no longer survive.",
-    "They bombard it with digestive enzymes and then phagocytize the digested proteins."
-   ],
-   "answer": 4,
-   "why": "Parasites are too big to phagocytize, so eosinophils spray them with digestive enzymes first and then engulf the digested foreign proteins.",
-   "source": "Part 1 slide 11"
-  },
-  {
-   "id": "im-15",
-   "q": "At an injury, what does histamine do?",
-   "options": [
-    "It constricts the blood vessels at the injury so that bleeding stops quickly.",
-    "It causes vasodilation so complement and phagocytes can reach the injury.",
-    "It directly punches holes in the bacteria at the injury so that they burst.",
-    "It travels to the brain and raises the body's temperature to cause a fever.",
-    "It binds to B cells in the lymph nodes and activates them to make antibodies."
-   ],
-   "answer": 1,
-   "why": "Histamine from basophils, mast cells and damaged cells causes vasodilation; the dilated, leaky vessels let complement proteins and phagocytes into the injury.",
-   "source": "Part 1 slide 12",
-   "img": {
-    "src": "img/immune/inflam_p1-12.webp",
-    "alt": "Three panels at an injury site: a mast cell and damaged cells release histamine that makes a capillary leaky, complement proteins leave the capillary to attack bacteria, and phagocytes squeeze through the capillary wall to engulf bacteria."
-   }
-  },
-  {
-   "id": "im-16",
-   "q": "What causes fever?",
-   "options": [
-    "Histamine released from mast cells",
-    "Interferons from virus-infected cells",
-    "Granzymes released by NK cells",
-    "Pyrogens released from macrophages",
-    "IgE antibodies bound to basophils"
+    "Stem cell → common lymphoid progenitor → monocyte → macrophage",
+    "Stem cell → common myeloid progenitor → neutrophil → macrophage",
+    "Stem cell → common lymphoid progenitor → lymphoblast → macrophage",
+    "Stem cell → common myeloid progenitor → monocyte → macrophage",
+    "Stem cell → common myeloid progenitor → eosinophil → macrophage"
    ],
    "answer": 3,
-   "why": "Fever is caused by pyrogens released from macrophages. A higher temperature is less hospitable to microbes.",
+   "why": "Monocytes come from the common myeloid progenitor and turn into macrophages. The common lymphoid progenitor gives a lymphoblast, then B and T cells.",
+   "source": "Part 1 slide 11; Part 2 slide 3"
+  },
+  {
+   "id": "im-116",
+   "q": "A drug stops cells from releasing histamine. What do you expect at a fresh wound?",
+   "options": [
+    "More vasodilation, and fewer complement proteins leaving the blood",
+    "Less vasodilation, and more complement proteins leaving the blood",
+    "Normal vasodilation, and fewer phagocytes leaving the blood",
+    "Less vasodilation, and fewer complement proteins leaving the blood",
+    "More vasodilation, and more phagocytes leaving the blood"
+   ],
+   "answer": 3,
+   "why": "Histamine dilates the vessels and makes the capillaries leaky. Without it there is less vasodilation, and fewer complement proteins and phagocytes get out of the blood into the wound.",
    "source": "Part 1 slide 12"
   },
   {
-   "id": "im-17",
-   "q": "Which statement about natural killer (NK) cells is correct?",
+   "id": "im-117",
+   "q": "Which cells release histamine at an injury?",
    "options": [
-    "They are non-specific lymphocytes that kill tumour cells and virus-infected cells.",
-    "They are specific to one antigen and mature in the thymus, like cytotoxic T cells.",
-    "They are plasma cells that secrete antibodies against tumours and viruses.",
-    "They only attack bacteria, which they burst using complement proteins.",
-    "They are helper cells that release cytokines to activate the B cells."
+    "Mast cells",
+    "Basophils",
+    "Damaged tissue cells",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
    ],
-   "answer": 0,
-   "why": "NK cells attack tumour and virus-infected cells with granzymes and are non-specific, unlike cytotoxic T cells.",
-   "source": "Part 1 slide 13"
+   "answer": 5,
+   "why": "Histamine comes from basophils, mast cells and the damaged cells themselves. Mast cells are the best known source, but not the only one.",
+   "source": "Part 1 slide 12"
   },
   {
-   "id": "im-18",
-   "q": "What do interferons do?",
+   "id": "im-118",
+   "q": "Which statement about inflammation and fever is FALSE?",
    "options": [
-    "They punch holes in bacterial cell walls so that water and salts rush in.",
-    "They carry digested fat through the lymphatic vessels to the subclavian veins.",
-    "They signal neighbouring cells to increase their anti-viral defences.",
-    "They bind to mast cells and cause the histamine release seen in allergies.",
-    "They carry antigen fragments to the cell surface to present them to T cells."
-   ],
-   "answer": 2,
-   "why": "Virus-infected cells secrete interferons, anti-viral proteins that signal neighbouring cells to raise their anti-viral defences.",
-   "source": "Part 1 slide 13"
-  },
-  {
-   "id": "im-19",
-   "q": "In the embryo, where does the thymus come from?",
-   "options": [
-    "The dorsal mesentery",
-    "The cardinal veins",
-    "The embryonic liver",
-    "Pharyngeal pouch 2",
-    "Pharyngeal pouch 3"
-   ],
-   "answer": 4,
-   "why": "The thymus arises from pharyngeal pouch 3. The spleen comes from the dorsal mesentery, and lymphatic vessels bud from the cardinal veins.",
-   "source": "Part 1 slide 14",
-   "img": {
-    "src": "img/immune/pouches_p1-14.webp",
-    "alt": "The pharyngeal pouches of an embryo numbered 1 to 4, with the thymus labelled where it forms from the third pouch, next to the parathyroid and thyroid primordia."
-   }
-  },
-  {
-   "id": "im-20",
-   "q": "Which feature belongs to adaptive immunity but NOT innate immunity?",
-   "options": [
-    "An immediate response that starts within hours",
-    "Broad recognition of patterns common to many pathogens",
-    "Memory, giving a stronger response on re-exposure",
-    "Neutrophils and macrophages that engulf pathogens",
-    "Physical and chemical barriers such as the skin"
-   ],
-   "answer": 2,
-   "why": "Adaptive immunity is specific and has memory. Innate immunity is quick and broad but has no memory.",
-   "source": "Part 2 slide 5"
-  },
-  {
-   "id": "im-21",
-   "q": "Which statement about antigens is correct?",
-   "options": [
-    "They are the Y-shaped proteins that plasma cells secrete into the blood.",
-    "They sit on the surface of a cell or virus, provoke an immune response, and are read as non-self.",
-    "They are the white blood cells that recognize and remove one specific pathogen.",
-    "They are molecules found only inside the nucleus of the body's own healthy cells.",
-    "They are another name for antibodies, the proteins made by B cell clones in lymph nodes."
+    "Phagocytes squeeze through capillary walls toward histamine and other chemicals.",
+    "The pyrogen that causes fever is the histamine released by mast cells.",
+    "Some phagocytes from the injury later enter the lymphatic system.",
+    "Complement proteins leave the blood through the leaky capillaries.",
+    "A higher body temperature makes the body less hospitable to microbes."
    ],
    "answer": 1,
-   "why": "Antigens provoke an immune response. They sit on the outer surface of a cell or virus, are read as non-self, and antibodies bind them specifically.",
-   "source": "Part 2 slide 4"
+   "why": "Fever is caused by pyrogens released from macrophages. Histamine is not a pyrogen: it dilates the vessels and makes them leaky.",
+   "source": "Part 1 slides 9, 12"
   },
   {
-   "id": "im-22",
-   "q": "After a B cell is activated and cloned, which clones secrete antibodies?",
+   "id": "im-119",
+   "q": "What do natural killer cells and cytotoxic T cells have in common?",
    "options": [
-    "Plasma cells",
-    "Memory cells",
-    "Helper T cells",
-    "Dendritic cells",
-    "Cytotoxic T cells"
-   ],
-   "answer": 0,
-   "why": "Clones that become plasma cells secrete antibodies into the lymph and blood plasma. Other clones become memory cells.",
-   "source": "Part 2 slides 6, 8",
-   "img": {
-    "src": "img/immune/abproduction_p2-8.webp",
-    "alt": "Five numbered steps: an inactive B cell binds a bacterial antigen, a helper T cell gives cytokines to help activate it, the B cell multiplies into memory cells and plasma cells, plasma cells secrete antibodies, and memory cells wait for the next exposure."
-   }
-  },
-  {
-   "id": "im-23",
-   "q": "In the picture, antibodies link antigens into a clump. What is this action called?",
-   "options": [
-    "Neutralization",
-    "Phagocytosis",
-    "Apoptosis",
-    "Agglutination",
-    "Clonal expansion"
+    "They are lymphocytes.",
+    "They release granzymes.",
+    "They must be shown their antigen by an antigen-presenting cell.",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
    ],
    "answer": 3,
-   "why": "Agglutination is the clumping of antigens by antibodies. Neutralization blocks a pathogen without clumping it.",
-   "source": "Part 2 slide 7",
+   "why": "Both are lymphocytes and both kill with granzymes. Only T cells need an antigen-presenting cell to activate them; natural killer cells are non-specific.",
+   "source": "Part 1 slide 13; Part 2 slides 9, 12"
+  },
+  {
+   "id": "im-120",
+   "q": "A patient has no T cells and catches a virus for the first time. Which cells can kill the infected cells early on, and how?",
+   "options": [
+    "Plasma cells, by releasing perforins and then granzymes",
+    "Natural killer cells, by binding the one antigen they were cloned for",
+    "Natural killer cells, by releasing granzymes that trigger apoptosis",
+    "Memory B cells, by releasing granzymes that trigger apoptosis",
+    "Eosinophils, by releasing interferons into the infected cells"
+   ],
+   "answer": 2,
+   "why": "Natural killer cells are non-specific lymphocytes of innate immunity, so they work without T cells. They kill virus-infected cells and tumour cells with granzymes; they are not cloned for one antigen.",
+   "source": "Part 1 slide 13"
+  },
+  {
+   "id": "im-121",
+   "q": "Which substance is matched with its source and its effect?",
+   "options": [
+    "Pyrogens: macrophages; make holes in bacterial cell walls",
+    "Histamine: mast cells; narrows the vessels at an injury",
+    "Granzymes: natural killer cells; make mast cells release histamine",
+    "Interferons: virus-infected cells; raise the defences of neighbouring cells",
+    "Thymosin: thymus; helps B cells develop into plasma cells"
+   ],
+   "answer": 3,
+   "why": "Interferons from infected cells make neighbouring cells raise their anti-viral defences. Pyrogens cause fever, histamine widens vessels, granzymes kill target cells, and thymosin helps T cells develop.",
+   "source": "Part 1 slides 8, 12-13; Part 2 slide 11"
+  },
+  {
+   "id": "im-122",
+   "q": "How do interferons from a virus-infected cell limit an infection?",
+   "options": [
+    "They coat the virus particles so that these cannot enter new cells.",
+    "They make holes in the membranes of other infected cells.",
+    "They make uninfected neighbouring cells raise their anti-viral defences.",
+    "They carry viral peptides to the surface of the infected cell.",
+    "They act as receptors that let neighbouring cells engulf the virus."
+   ],
+   "answer": 2,
+   "why": "Interferons are signals to the neighbouring cells. Coating a virus is neutralization by antibodies, holes are made by perforins or granzymes, and MHC molecules carry peptides to the surface.",
+   "source": "Part 1 slide 13"
+  },
+  {
+   "id": "im-123",
+   "q": "Which structure is matched with its embryonic origin?",
+   "options": [
+    "Thymus: pharyngeal pouch 2",
+    "Spleen: ventral mesentery",
+    "Lymphatic vessels: cardinal veins",
+    "Spleen: pharyngeal pouch 3",
+    "Lymphatic vessels: dorsal aorta",
+    "None of the above"
+   ],
+   "answer": 2,
+   "why": "Lymphatic vessels bud off from the cardinal veins. The thymus comes from pharyngeal pouch 3, and the spleen from the dorsal mesentery.",
+   "source": "Part 1 slide 14"
+  },
+  {
+   "id": "im-124",
+   "q": "Which embryonic structures give rise to the thymus, the spleen and the lymphatic vessels, respectively?",
+   "options": [
+    "Pharyngeal pouch 3; ventral mesentery; cardinal veins",
+    "Pharyngeal pouch 2; dorsal mesentery; cardinal veins",
+    "Pharyngeal pouch 3; dorsal mesentery; umbilical veins",
+    "Pharyngeal pouch 1; dorsal mesentery; vitelline veins",
+    "Pharyngeal pouch 3; intermediate mesoderm; cardinal veins",
+    "None of the above"
+   ],
+   "answer": 5,
+   "why": "The right set is pharyngeal pouch 3, dorsal mesentery and cardinal veins. Each set listed has at least one wrong part.",
+   "source": "Part 1 slide 14"
+  },
+  {
+   "id": "im-125",
+   "q": "Which statement about the embryonic immune system is FALSE?",
+   "options": [
+    "The veins that give rise to the lymphatic vessels connect to the sinus venosus.",
+    "The veins that give rise to the lymphatic vessels formed by vasculogenesis.",
+    "The spleen forms close to the stomach.",
+    "The mesentery that gives rise to the spleen comes from somatic mesoderm.",
+    "Hematopoietic stem cells in the embryonic liver give rise to white blood cells."
+   ],
+   "answer": 3,
+   "why": "The spleen arises from the dorsal mesentery, which comes from splanchnic mesoderm, not somatic mesoderm.",
+   "source": "Part 1 slide 14"
+  },
+  {
+   "id": "im-126",
+   "q": "Which statement about adaptive immunity is FALSE?",
+   "options": [
+    "Its first response to a new antigen takes days to weeks.",
+    "Its B and T cells come from lymphoid progenitor cells.",
+    "The exact part of an antigen that it recognizes is the epitope.",
+    "Each of its lymphocytes recognizes features shared by many kinds of pathogen.",
+    "Its response is stronger when the same antigen is met again."
+   ],
+   "answer": 3,
+   "why": "Each lymphocyte of adaptive immunity is specific to its own antigen. Recognizing features shared by many pathogens describes innate immunity.",
+   "source": "Part 2 slides 4-5"
+  },
+  {
+   "id": "im-127",
+   "q": "Bacteria enter a cut. Which order of events leads to an adaptive response?",
+   "options": [
+    "Inflammation → T cells meet the antigen → dendritic cells capture it → lymph carries them to a node",
+    "Inflammation → dendritic cells capture antigen → lymph carries them to a node → T cells meet the antigen",
+    "Inflammation → dendritic cells capture antigen → blood carries them to the thymus → T cells meet the antigen",
+    "T cells meet the antigen → inflammation → dendritic cells capture antigen → lymph carries them to a node",
+    "Lymph carries dendritic cells to a node → they capture antigen → T cells meet the antigen → inflammation"
+   ],
+   "answer": 1,
+   "why": "Innate inflammation comes first. Dendritic cells capture antigen in the tissue, and the lymphatic system carries them to lymph nodes, where B and T cells meet the antigen. T cells mature in the thymus but are not shown pathogens there.",
+   "source": "Part 2 slides 5, 9-10, 18"
+  },
+  {
+   "id": "im-128",
+   "q": "The lymphatic vessels that drain an infected foot are blocked. Which step is stopped most directly?",
+   "options": [
+    "Release of histamine by mast cells",
+    "Engulfing of bacteria by neutrophils",
+    "Capture of antigens by dendritic cells",
+    "Presentation of the antigens to T cells",
+    "Attack on bacteria by complement proteins"
+   ],
+   "answer": 3,
+   "why": "Dendritic cells capture antigens in the foot, but they travel through the lymphatic system to reach the T cells in the lymph nodes. The other steps happen in the infected tissue itself.",
+   "source": "Part 2 slides 5, 10, 18"
+  },
+  {
+   "id": "im-129",
+   "q": "An antibody binds one small region of a protein on the surface of a virus. What are the small region, the surface protein and the cell that secreted the antibody, in that order?",
+   "options": [
+    "Antigen; epitope; plasma cell",
+    "Epitope; antigen; plasma cell",
+    "Epitope; antigen; memory B cell",
+    "Epitope; antigen; helper T cell",
+    "Antigen; epitope; memory B cell",
+    "Epitope; MHC molecule; plasma cell"
+   ],
+   "answer": 1,
+   "why": "The epitope is the exact part of the antigen that is recognized. Plasma cells secrete antibodies; memory B cells wait for the next exposure.",
+   "source": "Part 2 slides 4-6"
+  },
+  {
+   "id": "im-130",
+   "q": "Which statement about B cells is FALSE?",
+   "options": [
+    "They mature in the bone marrow and travel in the blood to the lymphatic organs.",
+    "Helper T cells give cytokines that help activate them.",
+    "The clones of one activated B cell target the same antigen.",
+    "The clones that become memory cells secrete the antibodies of the first response.",
+    "Their receptors can bind an antigen that no other cell has presented.",
+    "None of the above"
+   ],
+   "answer": 3,
+   "why": "Plasma cells, not memory cells, secrete the antibodies. Memory cells store information until the next exposure. B cells recognize antigen directly through the B cell receptor.",
+   "source": "Part 2 slides 6, 8"
+  },
+  {
+   "id": "im-131",
+   "q": "A virus destroys most CD4 T cells. Which responses become weaker?",
+   "options": [
+    "Secretion of antibodies",
+    "Killing by cytotoxic T cells",
+    "Activity of macrophages",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
+   ],
+   "answer": 5,
+   "why": "CD4 T cells become helper T cells. Their cytokines help activate B cells, which make the antibody-secreting plasma cells, and they also stimulate cytotoxic T cells, macrophages and natural killer cells.",
+   "source": "Part 2 slides 8, 11"
+  },
+  {
+   "id": "im-132",
+   "q": "Antibodies are mixed with the bacteria they recognize in a tube without blood cells or complement. What can happen to the bacteria?",
+   "options": [
+    "They are clumped together.",
+    "They are digested in vesicles.",
+    "They burst as water rushes in.",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
+   ],
+   "answer": 0,
+   "why": "Agglutination needs only antibodies and antigens. Antibodies can also mark bacteria for destruction, but phagocytes must digest them and complement must make the holes, and both are missing here.",
+   "source": "Part 2 slide 7"
+  },
+  {
+   "id": "im-133",
+   "q": "Which cells secreted the Y-shaped molecules in the picture, and which action is shown?",
+   "options": [
+    "Plasma cells; neutralization",
+    "Helper T cells; agglutination",
+    "Plasma cells; agglutination",
+    "Memory B cells; agglutination",
+    "Dendritic cells; antigen presentation",
+    "Helper T cells; neutralization"
+   ],
+   "answer": 2,
+   "why": "The Y-shaped molecules are antibodies from plasma cells. They link several antigen particles into a clump, which is agglutination. In neutralization, antibodies cover the pathogen so that it cannot do harm.",
+   "source": "Part 2 slides 6-7",
    "img": {
     "src": "img/immune/antibodies_p2-7.webp",
-    "alt": "Orange Y-shaped antibodies linking several round yellow antigen particles together into a clump."
+    "alt": "Orange Y-shaped molecules and round yellow particles. The tips of the Y shapes touch the particles, and several are joined to each other."
    }
   },
   {
-   "id": "im-24",
-   "q": "Which cells are antigen-presenting cells (APCs)?",
+   "id": "im-134",
+   "q": "Which statement about T cells is FALSE?",
    "options": [
-    "Red blood cells, platelets and the neutrophils of the blood",
-    "Plasma cells and memory cells made by B cell clones",
-    "Eosinophils and basophils that respond to parasites",
-    "Cytotoxic T cells and natural killer cells that kill",
-    "Macrophages, activated B cells and dendritic cells"
+    "They arise from stem cells in the bone marrow.",
+    "Having CD4 or CD8 decides what kind of T cell each one becomes.",
+    "They are activated when their receptors bind free antigen in the lymph.",
+    "After activation they go through clonal expansion.",
+    "Cytokines from helper T cells stimulate natural killer cells.",
+    "None of the above"
    ],
-   "answer": 4,
-   "why": "APCs are macrophages, activated B cells and dendritic cells. Dendritic cells are the key APCs.",
+   "answer": 2,
+   "why": "A T cell is activated when an antigen-presenting cell shows it the antigen on an MHC molecule. B cells, not T cells, recognize antigen directly.",
+   "source": "Part 2 slides 9, 11"
+  },
+  {
+   "id": "im-135",
+   "q": "What is the correct order of events inside an antigen-presenting cell?",
+   "options": [
+    "Engulf antigen → bind it to MHC → digest it into peptides → move to the cell surface",
+    "Engulf antigen → digest it into peptides → peptides move to the surface → bind to MHC there",
+    "Engulf antigen → digest it into peptides → peptides bind to MHC → complex moves to the surface",
+    "Bind antigen to MHC at the surface → engulf the complex → digest it → release the peptides",
+    "Engulf antigen → digest it into peptides → peptides bind to CD4 → complex moves to the surface"
+   ],
+   "answer": 2,
+   "why": "The antigen is digested before it binds MHC, and the complex forms inside the cell before vesicles carry it to the surface. CD4 is on the T cell, not inside the presenting cell.",
+   "source": "Part 2 slide 10"
+  },
+  {
+   "id": "im-136",
+   "q": "Which list names the three antigen-presenting cells that activate T cells?",
+   "options": [
+    "Macrophages, plasma cells, dendritic cells",
+    "Macrophages, activated B cells, dendritic cells",
+    "Mast cells, activated B cells, dendritic cells",
+    "Macrophages, activated B cells, natural killer cells",
+    "Macrophages, helper T cells, dendritic cells"
+   ],
+   "answer": 1,
+   "why": "Macrophages, activated B cells and dendritic cells present antigen; dendritic cells are the key ones. Plasma cells secrete antibodies, and helper T cells are shown the antigen.",
    "source": "Part 2 slides 9-10"
   },
   {
-   "id": "im-25",
-   "q": "A T cell with CD4 receptors becomes which kind of cell?",
+   "id": "im-137",
+   "q": "A mutation stops cytotoxic T cells from making perforins. What happens when one of them meets a virus-infected cell?",
    "options": [
-    "A cytotoxic T cell that scans MHC-I and releases perforins and granzymes",
-    "A helper T cell that secretes cytokines and helps activate B cells",
-    "A plasma cell that secretes antibodies into the lymph and blood plasma",
-    "A natural killer cell that attacks tumour cells and virus-infected cells",
-    "A dendritic cell that carries antigen to the lymph nodes and lymphatic organs"
-   ],
-   "answer": 1,
-   "why": "CD4 T cells become helper T cells; they secrete cytokines, stimulate other immune cells and help activate B cells. CD8 T cells become cytotoxic T cells.",
-   "source": "Part 2 slides 11-12",
-   "img": {
-    "src": "img/immune/helper_p2-11.webp",
-    "alt": "An antigen-presenting cell shows an antigen-MHC complex to an inactive T cell with a CD4 receptor. The activated helper T cell divides again and again (clonal expansion), releases cytokines, and some copies become memory T cells."
-   }
-  },
-  {
-   "id": "im-26",
-   "q": "How does a cytotoxic T cell kill an infected cell?",
-   "options": [
-    "It engulfs the cell by phagocytosis and digests it with lysosomes.",
-    "It coats the cell with IgE so that nearby mast cells release histamine.",
-    "It binds the cell, then releases perforins and then granzymes.",
-    "It releases histamine so the cell's blood supply becomes leaky.",
-    "It signals the infected cell's neighbours with interferons."
-   ],
-   "answer": 2,
-   "why": "An activated cytotoxic (CD8) T cell finds an infected cell by scanning MHC-I, binds it, and vesicles fuse to release perforins and then granzymes.",
-   "source": "Part 2 slide 12",
-   "img": {
-    "src": "img/immune/cytotoxic_p2-12.webp",
-    "alt": "An antigen-presenting cell activates a T cell with a CD8 receptor, helped by cytokines from an activated helper T cell. The cytotoxic T cell divides into many copies, some become memory T cells, and the rest attack a target cell."
-   }
-  },
-  {
-   "id": "im-27",
-   "q": "The graph shows antibody levels after a first and a second exposure to the same antigen. What explains the second curve?",
-   "options": [
-    "Memory cells reactivate, so the response is faster and much larger.",
-    "The antigen is weaker the second time, so it is easier to remove.",
-    "Innate immunity has learned the antigen and responds more strongly.",
-    "The thymus grows after the first exposure and makes many more T cells.",
-    "Antibodies from the first exposure are still at their very highest level."
+    "It binds the cell through MHC-I, but its granzymes fail to kill it.",
+    "It binds the cell through MHC-II, but its granzymes fail to kill it.",
+    "It does not recognize the viral peptides on MHC-I, so it does not bind.",
+    "It binds the cell through MHC-I and kills it by phagocytosis.",
+    "It binds the cell through MHC-I and kills it with secreted antibodies."
    ],
    "answer": 0,
-   "why": "B and T memory cells reactivate on re-exposure. The secondary response is much faster and more effective, reaching about 100 times the antibody level.",
+   "why": "Recognition of viral peptides on MHC-I does not need perforins, so the T cell still binds. Killing does: perforins are released first and granzymes follow.",
+   "source": "Part 2 slide 12"
+  },
+  {
+   "id": "im-138",
+   "q": "A virus removes MHC-I from the surface of the cell it infects. Which cells can still detect and kill that cell?",
+   "options": [
+    "Cytotoxic T cells can, but natural killer cells cannot.",
+    "Natural killer cells can, but cytotoxic T cells cannot.",
+    "Cytotoxic T cells and natural killer cells both can.",
+    "Helper T cells can, but natural killer cells cannot.",
+    "Neither natural killer cells nor cytotoxic T cells can."
+   ],
+   "answer": 1,
+   "why": "Cytotoxic T cells find infected cells by scanning their MHC-I, so they miss this cell. Natural killer cells are non-specific and do not need an antigen shown on MHC-I.",
+   "source": "Part 1 slide 13; Part 2 slide 12"
+  },
+  {
+   "id": "im-139",
+   "q": "How does the activation of B cells differ from the activation of T cells?",
+   "options": [
+    "B cells go through clonal expansion, and T cells do not.",
+    "B cells need antigen shown on MHC, and T cells bind it directly.",
+    "B cells are activated in the thymus, and T cells in the bone marrow.",
+    "B cells bind antigen directly, and T cells need it shown on MHC.",
+    "B cells form memory cells after activation, and T cells do not."
+   ],
+   "answer": 3,
+   "why": "B cells recognize antigen through the B cell receptor, while T cells need an antigen-presenting cell. Both then go through clonal expansion and form memory cells.",
+   "source": "Part 2 slide 13"
+  },
+  {
+   "id": "im-140",
+   "q": "Which statement about cytotoxic T cells is FALSE?",
+   "options": [
+    "They carry CD8 receptors.",
+    "They scan the MHC-I of other cells.",
+    "Some of their clones become memory cells.",
+    "Cytokines from helper T cells stimulate them.",
+    "None of the above"
+   ],
+   "answer": 4,
+   "why": "All four statements are true, so none of them is the false one. CD8 cells become cytotoxic T cells, scan MHC-I, are stimulated by helper T cytokines and leave memory cells.",
+   "source": "Part 2 slide 12"
+  },
+  {
+   "id": "im-141",
+   "q": "Read the graph. About how many times higher is the antibody peak after the second exposure than after the first?",
+   "options": [
+    "About 2 times",
+    "About 10 times",
+    "About 50 times",
+    "About 100 times",
+    "About 1000 times"
+   ],
+   "answer": 3,
+   "why": "The first peak is about 1 unit/ml and the second about 100 units/ml. The scale goes up tenfold at each line, so two lines higher means 100 times more.",
    "source": "Part 2 slide 14",
    "img": {
     "src": "img/immune/memory_p2-14.webp",
-    "alt": "Two graphs of antibody level over time. After the first exposure the level rises slowly to a low peak of about 1 unit per mL near day 10. After a second exposure it rises within days to about 100 units per mL and stays high for weeks."
+    "alt": "Two graphs of antibody concentration in units per ml against days after exposure, one for the primary and one for the secondary immune response. Each line on the vertical scale is ten times the line below it."
    }
   },
   {
-   "id": "im-28",
-   "q": "Why is a vaccine called active immunization?",
+   "id": "im-142",
+   "q": "A person meets antigen X on day 0. On day 60 the person meets X again, and antigen Y for the first time. What happens to the antibody levels after day 60?",
    "options": [
-    "It gives the person ready-made antibodies collected from another person's blood.",
-    "It contains the live, full-strength pathogen so the body learns to fight the real thing.",
-    "It works only on the innate immune system, which keeps a memory of each vaccine.",
-    "A dead or weakened antigen primes the person's own adaptive immune system to make memory.",
-    "It must be taken as a pill so the antigen passes through the stomach acid barrier."
+    "Anti-X and anti-Y both rise within days to a high peak.",
+    "Anti-X and anti-Y both rise slowly to a low peak.",
+    "Anti-X rises within days to a high peak; anti-Y rises slowly to a low peak.",
+    "Anti-Y rises within days to a high peak; anti-X rises slowly to a low peak.",
+    "Anti-X does not rise, because X was already removed; anti-Y rises slowly."
    ],
-   "answer": 3,
-   "why": "A vaccine gives a dead or weakened antigen that primes the immune system. It relies on immunological memory, so a real exposure gets a fast secondary response.",
+   "answer": 2,
+   "why": "Memory cells exist only for X, so X gets a fast, strong secondary response. Memory is specific to the antigen, so Y gets a slow, small primary response.",
+   "source": "Part 2 slide 14"
+  },
+  {
+   "id": "im-143",
+   "q": "Which statement about vaccines is FALSE?",
+   "options": [
+    "A vaccine is a form of active immunization.",
+    "The first dose against a new pathogen causes a secondary immune response.",
+    "A vaccine gives a dead or weakened antigen that primes adaptive immunity.",
+    "Protection depends on memory cells made by the vaccinated person.",
+    "A vaccine may protect less well once the pathogen has changed its surface antigens."
+   ],
+   "answer": 1,
+   "why": "The first dose is the first exposure, so it causes a primary response and leaves memory cells. The fast secondary response comes when the same antigen is met again.",
+   "source": "Part 2 slides 14-15"
+  },
+  {
+   "id": "im-144",
+   "q": "A person still has the memory cells from last year's flu vaccine. This year's virus carries new surface antigens that these cells do not bind. Which response do you expect?",
+   "options": [
+    "A fast secondary response, because the memory cells know the flu virus",
+    "A fast secondary response, because innate immunity remembers the virus",
+    "A slow primary response, because new B and T cells must be activated",
+    "A slow primary response, because the thymus must make new memory cells",
+    "An innate response alone, because old memory cells block new B cells"
+   ],
+   "answer": 2,
+   "why": "Memory is specific to the antigen, not to the disease. If the memory cells cannot bind the new antigens, the body starts again with a slow first response. This is why the flu vaccine is renewed nearly every year.",
    "source": "Part 2 slide 15"
   },
   {
-   "id": "im-29",
-   "q": "Which antibody type is involved in allergies, and what do these antibodies bind to?",
+   "id": "im-145",
+   "q": "A child eats peanuts for the first time without symptoms. The second time, the child has an allergic reaction. What happened after the first exposure?",
    "options": [
-    "IgE, which binds to mast cells and basophils",
-    "IgE, which binds to red blood cells",
-    "Complement, which binds to bacteria",
-    "Interferon, which binds to neighbouring cells",
-    "MHC-I, which binds to cytotoxic T cells"
+    "Mast cells made IgE that bound to B cells.",
+    "B cells made IgE that bound to neutrophils and monocytes.",
+    "B cells made IgE that bound to mast cells and basophils.",
+    "Helper T cells made IgE that bound to mast cells and basophils.",
+    "Mast cells and basophils were used up as they released their histamine."
    ],
-   "answer": 0,
-   "why": "In an allergy, B cells make IgE specific to the allergen. The IgE binds to mast cells and basophils; at a later exposure these release histamine.",
-   "source": "Part 2 slide 16",
-   "img": {
-    "src": "img/immune/allergy_p2-16.webp",
-    "alt": "Four steps of an allergy: an allergen makes a B cell produce IgE antibodies, the IgE sticks to a mast cell or basophil, at the next exposure the allergen binds that IgE, and the cell releases histamine."
-   }
+   "answer": 2,
+   "why": "The first exposure sensitizes: B cells make IgE against the allergen, and the IgE sticks to mast cells and basophils. Histamine is released at the next exposure, when the allergen binds that IgE.",
+   "source": "Part 2 slide 16"
   },
   {
-   "id": "im-30",
-   "q": "In rheumatoid arthritis, what goes wrong?",
+   "id": "im-146",
+   "q": "A drug binds free IgE in the blood so that it cannot attach to other cells. Which step of an allergy does it block directly?",
    "options": [
-    "The body overreacts to harmless pollen by making IgE that binds to mast cells.",
-    "The thymus fails to form from pharyngeal pouch 3, so no T cells can mature.",
-    "A virus infects and destroys the helper T cells, so B cells cannot be activated.",
-    "Neutrophils fail to leave the blood, so they cannot reach an infection in a joint.",
-    "B cells make antibodies against cartilage proteins of the synovial membrane."
+    "Binding of the allergen to B cells",
+    "Secretion of IgE by B cell clones",
+    "Sensitization of mast cells and basophils",
+    "Formation of histamine vesicles in mast cells",
+    "Widening of blood vessels by histamine"
    ],
-   "answer": 4,
-   "why": "Rheumatoid arthritis is an autoimmune disorder: B cells make antibodies against cartilage proteins of the synovial membrane, and the response damages the tissue further.",
-   "source": "Part 2 slide 17"
+   "answer": 2,
+   "why": "Mast cells and basophils become sensitized when IgE binds to them. The B cell steps come earlier, and the drug does not act on histamine itself.",
+   "source": "Part 2 slide 16"
+  },
+  {
+   "id": "im-147",
+   "q": "Which statement about autoimmune disorders is TRUE?",
+   "options": [
+    "During selection, the immune system learns which antigens are non-self.",
+    "In lupus erythematosus, IgE on mast cells binds a harmless outside substance.",
+    "Antibodies may attack the body's own cells, but cytotoxic T cells spare them.",
+    "An antibody made against a foreign antigen may also bind a similar self antigen.",
+    "Antigens that were shown as self during selection are the ones attacked later."
+   ],
+   "answer": 3,
+   "why": "This is cross-reaction. Selection teaches the immune system which antigens are self, and antigens not shown then may be attacked later. Both antibodies and cytotoxic T cells may attack the body's own cells.",
+   "source": "Part 2 slides 17, 19"
+  },
+  {
+   "id": "im-148",
+   "q": "Which condition is matched with its target and its type?",
+   "options": [
+    "Lupus erythematosus: the body's connective tissue; an allergy",
+    "Peanut allergy: the body's own mast cells; an autoimmune disorder",
+    "Rheumatoid arthritis: a harmless outside substance; an allergy",
+    "Rheumatoid arthritis: cartilage proteins in joints; an autoimmune disorder",
+    "Lupus erythematosus: a harmless outside substance; an autoimmune disorder"
+   ],
+   "answer": 3,
+   "why": "In rheumatoid arthritis, B cells make antibodies against cartilage proteins of the synovial membrane. Lupus is autoimmune and can attack connective tissue. In an allergy the target is a harmless outside substance.",
+   "source": "Part 2 slides 16-17, 19"
   }
  ],
  "games": [

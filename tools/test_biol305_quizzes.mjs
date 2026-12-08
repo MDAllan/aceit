@@ -35,5 +35,18 @@ if (quizzes.size < expected.size) {
   console.error("FAIL: expected quiz questions are not all in the biology lecture pools");
 }
 
+// replaced questions are kept so a quiz started before the change can still be finished; they must be complete and must not share an id with a live question
+const subjects = JSON.parse(await readFile(new URL("../content/subjects.json", import.meta.url), "utf8"));
+const live = new Set();
+for (const id of subjects.flatMap((subject) => subject.lectures)) for (const question of JSON.parse(await readFile(new URL(`../content/${id}.json`, import.meta.url), "utf8")).quiz || []) live.add(question.id);
+const retired = JSON.parse(await readFile(new URL("../content/retired-questions.json", import.meta.url), "utf8")).questions, seen = new Set();
+for (const question of retired) {
+  if (live.has(question.id) || seen.has(question.id) || !question.q || !question.options?.[question.answer]) {
+    fails++;
+    console.error(`FAIL: retired question ${question.id} is incomplete, repeated or still in use`);
+  }
+  seen.add(question.id);
+}
+
 if (fails) process.exit(1);
 console.log("BIOL 305 quiz key tests passed");

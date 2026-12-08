@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { prepareOptions } from "../js/quiz-options.js";
+import { prepareOptions, refersToLetters } from "../js/quiz-options.js";
 
 let fails = 0;
 const ok = (condition, message) => {
@@ -27,7 +27,9 @@ ok(fixed.options.map((option) => option.text).join("|") === letterReferenced.opt
 ok(fixed.options[fixed.answerIndex].text === "A and B", "letter-referenced answer remains correct");
 const singleLetterReference = { id: "single-letter", options: ["A only", "B only", "C only", "None"], answer: 0 };
 ok(prepareOptions(singleLetterReference, random).options.map((option) => option.text).join("|") === singleLetterReference.options.join("|"), "single-letter answer references keep their original order");
-const boneQuestion = JSON.parse(readFileSync(new URL("../content/skeletal.json", import.meta.url), "utf8")).quiz.find((q) => q.id === "skl-25");
+for (const text of ["Both A and B", "A, B and C", "only D", "both a and b", "a only", "A & C"]) ok(refersToLetters(text), `"${text}" refers to other options`);
+for (const text of ["The spinal cord", "Heat from the planet's core", "core", "cord", "Only a few months", "both a metal core and a rocky mantle", "All of the above"]) ok(!refersToLetters(text), `"${text}" does not refer to other options`);
+const boneQuestion = JSON.parse(readFileSync(new URL("../content/skeletal.json", import.meta.url), "utf8")).quiz.find((q) => q.id === "skl-135");
 const boneOptions = prepareOptions(boneQuestion, random);
 ok(boneOptions.options.map((option) => option.text).join("|") === boneQuestion.options.join("|"), "BIOL 305 A/B combination options stay attached to their referenced statements");
 ok(boneOptions.options[boneOptions.answerIndex].text === "Both A and B", "the BIOL 305 combination answer remains correctly keyed");

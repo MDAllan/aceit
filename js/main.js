@@ -19,7 +19,7 @@ import { onGameEnd } from "./games.js";
 import { loadBadgeConfig, evaluateBadges, badgesSection, celebrate } from "./badges.js";
 import { inlineCourseFigures, needsPublishedFigures, stripSvgFigures } from "./lecture-source.js";
 import { geologyVisual } from "./geology-visuals.js";
-import { prepareOptions } from "./quiz-options.js";
+import { prepareOptions, refersToLetters } from "./quiz-options.js";
 import { balancedQuestionSample, importantQuestionSample, questionsLeft } from "./practice-questions.js";
 import { viewSurvey } from "./survey.js";
 import { applyFixes } from "./fixes-core.js";
@@ -642,7 +642,7 @@ function viewSubject(v, id) {
             if (questions.some((q) => !q)) throw new Error(`The question pool is missing an item from ${t.title}.`);
           } else {
             if (courseQuestions.length < 24) throw new Error("The BIOL 305 question pool has fewer than 24 questions.");
-            questions = balancedQuestionSample(courseQuestions, 24, shuffle, (q) => q.options.some((option) => /\b(?:both\s+)?[A-E](?:\s*(?:and|or|&|,)\s*[A-E])+\b/i.test(option)));
+            questions = balancedQuestionSample(courseQuestions, 24, shuffle, (q) => q.options.some(refersToLetters));
           }
         } catch (error) {
           console.error(error);
@@ -654,7 +654,7 @@ function viewSubject(v, id) {
       const options = { biol305: sj.id === "biol305", exam: true, courseId: sj.id, runKey };
       const back = () => { v.replaceChildren(); viewSubject(v, id); };
       if (resume) {
-        if (!resumeQuizRun(v, runKey, questions, back, options)) button.disabled = false;
+        if (!(await resumeQuizRun(v, runKey, questions, back, options))) button.disabled = false;
       } else {
         v.replaceChildren();
         runQuiz(v, shuf ? shuffle(questions) : questions, t.title, sj.color, back, options);
@@ -933,10 +933,19 @@ function quizMenu(b, l) {
 const removeRunBtn = (runKey, title, done) => h("button.btn.alt.sm", { style: "min-width:40px;padding:2px 7px", title: "Delete this unfinished quiz", "aria-label": `Delete unfinished quiz: ${title}`, onclick: (event) => {
   S.removeQuizRun(runKey); done(event.currentTarget); toast("Unfinished quiz deleted.");
 } }, ic("x", 16));
-function resumeQuizRun(b, runKey, availableQuestions, back, options = {}) {
+// questions that were replaced later stay in content/retired-questions.json, so a quiz started before the change can still be finished (new quizzes never use them)
+let retired = null;
+const retiredQuestions = async () => (retired ||= stripSvgFigures(await getJson("content/retired-questions.json")).questions);
+async function resumeQuizRun(b, runKey, availableQuestions, back, options = {}) {
   const saved = S.quizRun(runKey);
   if (!saved || saved.completed) return false;
   const byId = new Map(availableQuestions.map((q) => [q.id, q]));
+  if ((saved.questionIds || []).some((id) => !byId.has(id))) {
+    const page = location.hash;
+    try { for (const q of await retiredQuestions()) if (!byId.has(q.id)) byId.set(q.id, q); }
+    catch { toast("Couldn't load this quiz. Try again when you're online."); return false; }
+    if (location.hash !== page) return false; // the student went to another page meanwhile
+  }
   const questions = (saved.questionIds || []).map((id) => byId.get(id));
   if (!questions.length || questions.some((q) => !q)) {
     toast("Some saved questions are no longer available. Start a new quiz to continue.");

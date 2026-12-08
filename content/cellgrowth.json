@@ -1281,106 +1281,132 @@
  ],
  "quiz": [
   {
-   "id": "cd-1",
-   "q": "The figure shows the cell cycle. A drug blocks DNA polymerase, so new DNA strands cannot be built. Where does the cycle stall, and why?",
+   "id": "cd-101",
+   "q": "How many chromosomes does each of these human cells contain: a skin cell in G1, a skin cell in metaphase of mitosis, and a secondary oocyte?",
    "options": [
-    "In G1, because DNA is copied during the main period of growth",
-    "In S phase, because DNA is replicated there",
-    "In G2, because organelles and DNA are both copied there",
-    "In the M phase, because DNA is divided between daughter cells there",
-    "In G0, because DNA is replicated during the non-dividing state"
-   ],
-   "answer": 1,
-   "why": "DNA replication is the job of S (synthesis) phase, and DNA polymerase is the enzyme that links the new nucleotides. G1 is mostly cell growth and G2 is organelle duplication.",
-   "source": "Slides 3, 7",
-   "img": {
-    "src": "img/cellgrowth/cycle_3.webp",
-    "alt": "The cell cycle drawn as a wheel with G1, S, G2 and a thin M phase wedge, and a separate G0 cell outside the wheel."
-   }
-  },
-  {
-   "id": "cd-2",
-   "q": "Consider these statements about interphase.\nI. It is a long growth period between cell divisions.\nII. DNA replication takes place in G2.\nIII. Organelle duplication takes place in G2.\nWhich is correct?",
-   "options": [
-    "I only",
-    "I and III only",
-    "II and III only",
-    "I, II and III",
-    "none of the statements"
-   ],
-   "answer": 1,
-   "why": "Interphase is a long growth period between divisions, so I is true. DNA replication belongs to S phase, so II is false. Organelles are duplicated in G2, so III is true.",
-   "source": "Slide 3"
-  },
-  {
-   "id": "cd-3",
-   "q": "A cell cycle takes 18 to 24 hours, and mitosis plus cytokinesis take less than 1 hour. You photograph a large culture of cycling cells at one random moment. What will you most likely see?",
-   "options": [
-    "Most cells in prophase, because it is the longest stage",
-    "Equal numbers of cells in every phase of the cycle",
-    "Most cells in cytokinesis, because it finishes the cycle",
-    "Most cells in interphase and only a few in mitosis",
-    "Most cells in G0, because G0 follows every division"
+    "23, 46 and 23",
+    "46, 92 and 23",
+    "46, 92 and 46",
+    "46, 46 and 23",
+    "46, 46 and 46"
    ],
    "answer": 3,
-   "why": "The M phase lasts under 1 hour out of 18 to 24 hours. Even for the shortest cycle (18 hours) more than 17 of the 18 hours, about 94 percent, is interphase. So a random snapshot mostly catches cells in interphase.",
-   "source": "Slides 3-5 (simple arithmetic)"
+   "why": "Chromosomes are counted by centromeres. In metaphase the 46 chromosomes have two sister chromatids each, so there are 92 chromatids but still 46 chromosomes. The secondary oocyte has finished meiosis I, so it is haploid.",
+   "source": "Slides 2, 6, 10"
   },
   {
-   "id": "cd-4",
-   "q": "Which statement about the G0 state is INCORRECT?",
+   "id": "cd-102",
+   "q": "Which statement about a normal human gamete is TRUE?",
    "options": [
-    "G0 is a non-dividing state.",
-    "G0 can be temporary or permanent.",
-    "Neurons and osteocytes are examples of cells in G0.",
-    "Some molecules can stimulate G0 cells to re-enter the cell cycle.",
-    "Every cell in G0 has permanently left the cell cycle and can never divide again."
+    "It holds 22 autosomes and 1 sex chromosome.",
+    "It holds 23 pairs of homologous chromosomes.",
+    "Its chromosomes carry a mix of maternal and paternal DNA.",
+    "Both A and B",
+    "Both A and C",
+    "None of the above"
    ],
    "answer": 4,
-   "why": "G0 can be temporary, and some molecules can push G0 cells back into the cycle. So it is not true that every G0 cell has permanently left.",
-   "source": "Slide 5"
+   "why": "A gamete has one set of 23 chromosomes: 22 autosomes and 1 sex chromosome. Crossing-over has mixed DNA from the person's mother and father. The 23 homologous pairs are found in diploid cells and are separated in meiosis I.",
+   "source": "Slides 2, 11"
   },
   {
-   "id": "cd-5",
-   "q": "Which event occurs in telophase of mitosis?",
+   "id": "cd-103",
+   "q": "A cell holds exactly twice as much DNA as a G1 cell, and it has stopped making DNA. Its nucleus is intact, and no chromosomes are visible. In which stage is it?",
    "options": [
-    "The spindle apparatus forms from the centrioles",
-    "Chromosome pairs align along the equator of the cell",
-    "The nuclear envelope reforms around the DNA while cytokinesis occurs",
-    "One daughter chromosome from each pair moves to opposite sides of the cell",
-    "Chromatin condenses into chromosomes joined by a centromere"
+    "G0",
+    "S phase",
+    "G2",
+    "Prophase",
+    "Telophase"
    ],
    "answer": 2,
-   "why": "Spindle formation and chromatin condensing are prophase, alignment is metaphase and separation is anaphase. Telophase is the last stage: the nuclear envelope reforms and a cleavage furrow shows cytokinesis.",
-   "source": "Slides 8, 9"
+   "why": "The DNA has been copied, so S phase is over, but the chromatin has not condensed, so prophase has not begun. That leaves G2. A G0 cell is not preparing to divide, and in telophase each new nucleus is back to the G1 amount of DNA.",
+   "source": "Slides 3-5"
   },
   {
-   "id": "cd-6",
-   "q": "Why must S phase finish before mitosis begins?",
+   "id": "cd-104",
+   "q": "Cycling cells get labelled DNA nucleotides for a few minutes, and the label is then washed away. The first labelled cells in mitosis are seen 4 hours later. Which phase lasts about 4 hours in these cells?",
    "options": [
-    "Mitosis shares the DNA between two daughter cells, so the DNA must already be duplicated",
-    "S phase is when the cell divides, so mitosis would have nothing to do without it",
-    "Mitosis duplicates the organelles, so S phase must first finish copying the cytoplasm",
-    "G0 must come before mitosis to give the cell time to rest",
-    "The cell must first reduce its ploidy from 2n to n, which S phase does"
+    "G1",
+    "S phase",
+    "G2",
+    "M phase",
+    "All of interphase"
+   ],
+   "answer": 2,
+   "why": "Only cells in S phase take up the label. The first of them to reach mitosis were at the very end of S phase during the pulse, so they only had to pass through G2. The delay is therefore the length of G2.",
+   "source": "Slides 3-5"
+  },
+  {
+   "id": "cd-105",
+   "q": "Which statement about the cell cycle is FALSE?",
+   "options": [
+    "Most of the growth of the cell takes place in G1.",
+    "Mitosis divides the nucleus, and cytokinesis divides the cytoplasm.",
+    "Interphase is made up of G1, S, G2 and prophase.",
+    "Osteocytes and neurons are examples of cells in G0.",
+    "Some molecules can bring a G0 cell back into the cycle."
+   ],
+   "answer": 2,
+   "why": "Interphase is G1, S and G2. Prophase is the first stage of mitosis, so it belongs to the M phase. G0 can be temporary, which is why some molecules can bring cells back.",
+   "source": "Slides 3-5"
+  },
+  {
+   "id": "cd-106",
+   "q": "Which statement about chromosomes is FALSE?",
+   "options": [
+    "A nucleosome is DNA wrapped around histone proteins.",
+    "Euchromatin is the open form of chromatin.",
+    "A centromere joins the two sister chromatids in prophase.",
+    "Homologous chromosomes carry the same gene loci.",
+    "One sister chromatid is maternal and the other is paternal."
+   ],
+   "answer": 4,
+   "why": "Sister chromatids are duplicates of each other, made from one chromosome in S phase. It is the two homologous chromosomes of a pair that come one from the mother and one from the father.",
+   "source": "Slides 6, 11"
+  },
+  {
+   "id": "cd-107",
+   "q": "Enzymes modify the histones around a gene, and the region changes from euchromatin to heterochromatin. What is the expected effect on this gene?",
+   "options": [
+    "It is transcribed less, and its base sequence stays the same.",
+    "It is transcribed less, because its base sequence has changed.",
+    "It is transcribed more, and its base sequence stays the same.",
+    "It is transcribed as before, but its RNA is no longer spliced.",
+    "It is transcribed as before, but its mRNA is no longer translated."
    ],
    "answer": 0,
-   "why": "S phase is when DNA is replicated. Mitosis then distributes the DNA between genetically identical daughter cells, so each chromosome must already be copied into two sister chromatids.",
-   "source": "Slides 3, 4, 7, 8"
+   "why": "Heterochromatin is closed chromatin, so the gene is harder to reach and is transcribed less. This is epigenetic control at the chromatin level: the histones are changed, not the DNA sequence.",
+   "source": "Slides 6, 17"
   },
   {
-   "id": "cd-7",
-   "q": "One DNA strand reads A-A-G-C-T-C. Using the base-pairing rules, which new strand is built along it?",
+   "id": "cd-108",
+   "q": "A cell is given labelled nucleotides during one S phase. It then goes into metaphase. Where is the label in each chromosome?",
    "options": [
-    "U-U-C-G-A-G",
-    "A-A-G-C-T-C",
-    "T-T-G-C-A-C",
-    "T-T-C-G-A-G",
-    "C-C-T-A-G-A"
+    "In both strands of one sister chromatid",
+    "In one strand of each sister chromatid",
+    "In both strands of each sister chromatid",
+    "In one strand of one sister chromatid",
+    "In the centromere but not in the chromatids"
    ],
-   "answer": 3,
-   "why": "A pairs with T and G pairs with C, so A-A-G-C-T-C is matched by T-T-C-G-A-G. U belongs to RNA, not DNA.",
-   "source": "Slides 7, 16"
+   "answer": 1,
+   "why": "The two parent strands separate, and each guides a new complementary strand. Each sister chromatid therefore has one old (unlabelled) strand and one new (labelled) strand.",
+   "source": "Slides 6-7"
+  },
+  {
+   "id": "cd-109",
+   "q": "Which statement about DNA replication is TRUE?",
+   "options": [
+    "It starts at one end of the DNA molecule and runs to the other end.",
+    "DNA polymerase positions the new nucleotides and links them together.",
+    "A new strand has the same base sequence as the strand it is built along.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
+   ],
+   "answer": 1,
+   "why": "DNA polymerase positions and links the nucleotides. Replication starts at many sites at the same time, not at one end. A new strand is complementary to the strand it is built along (A with T, G with C), not the same.",
+   "source": "Slide 7"
   },
   {
    "id": "cd-8",
@@ -1397,230 +1423,276 @@
    "source": "Slides 6, 8 (simple arithmetic)"
   },
   {
-   "id": "cd-9",
-   "q": "Consider these statements.\nI. Mitosis generates two genetically identical diploid daughter cells.\nII. Meiosis includes two rounds of division.\nIII. Meiosis leaves each daughter cell diploid (2n).\nWhich is correct?",
+   "id": "cd-110",
+   "q": "A drug stops the spindle from forming, but it changes nothing else. Cells that enter mitosis will get stuck with",
    "options": [
-    "I and II only",
-    "I only",
-    "II only",
-    "I and III only",
-    "I, II and III"
-   ],
-   "answer": 0,
-   "why": "Statements I and II are true. Meiosis reduces the ploidy from 2n to n, so its daughter cells are haploid and III is false.",
-   "source": "Slides 2, 10"
-  },
-  {
-   "id": "cd-10",
-   "q": "The figure shows meiosis I. How do the daughter cells at the end compare with the cell that started meiosis?",
-   "options": [
-    "Each has half the chromosome number (haploid), and each chromosome still has two sister chromatids",
-    "Each has the same chromosome number (diploid), but each chromosome now has only one chromatid",
-    "Each has half the chromosome number, and the sister chromatids have already separated",
-    "Each has the same chromosome number and the homologous pairs are still together",
-    "Each has twice the chromosome number because the DNA was replicated"
-   ],
-   "answer": 0,
-   "why": "Anaphase I separates the homologous pairs, so the ploidy falls from 2n to n. The sister chromatids stay joined until anaphase II.",
-   "source": "Slide 10 (figure labels)",
-   "img": {
-    "src": "img/cellgrowth/meiosis1_10.webp",
-    "alt": "Meiosis I drawn as a vertical series of cells from prophase I to two daughter cells, with homologous pairs lining up and separating."
-   }
-  },
-  {
-   "id": "cd-11",
-   "q": "Which pair of events happens in prophase I of meiosis?",
-   "options": [
-    "Sister chromatids separate and nuclei reform",
-    "Chromosome pairs align along the equator of the cell",
-    "Homologous pairs separate and the cell becomes haploid",
-    "The cell divides its cytoplasm and forms four haploid cells",
-    "Homologous chromosomes pair up (synapsis) and crossing-over occurs between non-sister chromatids"
-   ],
-   "answer": 4,
-   "why": "Pairing of homologous chromosomes (synapsis) and crossing-over are prophase I events. Alignment is metaphase, separation of homologous pairs is anaphase I and sister chromatids separate in anaphase II.",
-   "source": "Slides 10, 11"
-  },
-  {
-   "id": "cd-12",
-   "q": "Which statement about crossing-over is INCORRECT?",
-   "options": [
-    "It exchanges genetic material between non-sister chromatids.",
-    "It exchanges genetic material between the two sister chromatids of the same chromosome.",
-    "It takes place at points called chiasmata.",
-    "It increases genetic variation in offspring.",
-    "Errors may occur during it."
+    "chromatin that cannot condense into chromosomes.",
+    "condensed chromosomes that cannot line up on the equator.",
+    "daughter chromosomes that have separated but cannot uncoil.",
+    "two nuclei in a cell that cannot form a cleavage furrow.",
+    "homologous chromosomes that cannot cross over."
    ],
    "answer": 1,
-   "why": "Crossing-over exchanges material between NON-sister chromatids of homologous chromosomes, not between sister chromatids.",
+   "why": "Chromatin condenses in prophase without the help of the spindle. The spindle is needed to line up the chromosomes in metaphase and to pull the daughter chromosomes apart in anaphase. Crossing-over belongs to meiosis.",
+   "source": "Slides 8-9"
+  },
+  {
+   "id": "cd-5",
+   "q": "Which event occurs in telophase of mitosis?",
+   "options": [
+    "The spindle apparatus forms from the centrioles",
+    "Chromosome pairs align along the equator of the cell",
+    "The nuclear envelope reforms around the DNA while cytokinesis occurs",
+    "One daughter chromosome from each pair moves to opposite sides of the cell",
+    "Chromatin condenses into chromosomes joined by a centromere"
+   ],
+   "answer": 2,
+   "why": "Spindle formation and chromatin condensing are prophase, alignment is metaphase and separation is anaphase. Telophase is the last stage: the nuclear envelope reforms and a cleavage furrow shows cytokinesis.",
+   "source": "Slides 8, 9"
+  },
+  {
+   "id": "cd-111",
+   "q": "A human cell completes mitosis, but cytokinesis fails. What is the result?",
+   "options": [
+    "One cell with two haploid nuclei",
+    "One cell with one haploid nucleus",
+    "One cell with two diploid nuclei",
+    "Two cells with one haploid nucleus each",
+    "Two cells, one of them without a nucleus"
+   ],
+   "answer": 2,
+   "why": "Mitosis has already shared the DNA between two complete diploid nuclei. Cytokinesis would divide the cytoplasm, so without it both nuclei stay in one cell. Mitosis does not lower the ploidy.",
+   "source": "Slides 4, 8-9"
+  },
+  {
+   "id": "cd-112",
+   "q": "What is different in metaphase I of meiosis compared with metaphase of mitosis?",
+   "options": [
+    "The chromosomes consist of one chromatid each.",
+    "The cell already has the haploid chromosome number.",
+    "The chromosomes line up without a spindle.",
+    "The sister chromatids are separated by crossing-over.",
+    "The homologous chromosomes line up as pairs."
+   ],
+   "answer": 4,
+   "why": "In metaphase I the homologous pairs lie together on the equator, and anaphase I separates them. In mitosis the chromosomes do not pair with their homologs. In both cases each chromosome still has two chromatids and the cell is still 2n.",
+   "source": "Slides 8, 10"
+  },
+  {
+   "id": "cd-113",
+   "q": "A cell in G1 contains the amount X of DNA. It copies its DNA and goes through meiosis. How much DNA is in one cell at the end of meiosis I, and in one cell at the end of meiosis II?",
+   "options": [
+    "2X, then X",
+    "X, then X/2",
+    "X, then X",
+    "X/2, then X/2",
+    "X/2, then X/4"
+   ],
+   "answer": 1,
+   "why": "S phase doubles the DNA to 2X. Meiosis I shares it between two cells, so each has X, in a haploid number of chromosomes with two chromatids each. Meiosis II separates the chromatids, which leaves X/2.",
+   "source": "Slide 10"
+  },
+  {
+   "id": "cd-114",
+   "q": "Which statement about prophase I of meiosis is FALSE?",
+   "options": [
+    "The pairing-up of homologous chromosomes is called synapsis.",
+    "Non-sister chromatids exchange pieces at the chiasmata.",
+    "After crossing-over, the sister chromatids of a chromosome are still identical.",
+    "After crossing-over, a chromatid can carry maternal and paternal alleles.",
+    "Errors may occur while the chromosomes cross over."
+   ],
+   "answer": 2,
+   "why": "Crossing-over takes place between non-sister chromatids. A chromatid that has swapped a piece with the homolog no longer matches its own sister chromatid.",
    "source": "Slide 11"
   },
   {
-   "id": "cd-13",
-   "q": "Why does crossing-over make offspring more genetically varied?",
+   "id": "cd-115",
+   "q": "In meiosis I, the two homologous chromosomes 21 fail to separate. Meiosis II is normal. How many copies of chromosome 21 do the four daughter cells have?",
    "options": [
-    "It increases the number of chromosomes in each gamete",
-    "It makes both daughter cells identical copies of the parent cell",
-    "It swaps genetic material between maternal and paternal chromatids, so the chromatids carry new combinations",
-    "It stops sister chromatids from separating in anaphase II",
-    "It copies each chromosome twice so every gamete is diploid"
+    "1, 1, 1 and 1",
+    "2, 1, 1 and 0",
+    "2, 2, 1 and 1",
+    "2, 2, 0 and 0",
+    "4, 0, 0 and 0"
    ],
-   "answer": 2,
-   "why": "Crossing-over exchanges genetic material (homologous recombination) between non-sister chromatids of the maternal and paternal chromosomes. Each chromatid becomes a mix, which increases genetic variation.",
-   "source": "Slide 11 (mixing explanation is short glue, outside source)"
+   "answer": 3,
+   "why": "One cell of meiosis I gets both homologs, and the other gets none. In meiosis II the sister chromatids separate normally, so the first cell gives two gametes with 2 copies and the second gives two with 0. The pattern 2, 1, 1, 0 comes from an error in meiosis II.",
+   "source": "Slides 10, 12"
   },
   {
-   "id": "cd-14",
-   "q": "Non-disjunction in meiosis gives a sperm with two copies of chromosome 21. It fertilizes a normal egg. What results?",
+   "id": "cd-116",
+   "q": "A child with trisomy 21 received two copies of chromosome 21 from the mother. One copy comes from the mother's mother and the other from the mother's father. Ignore crossing-over. Where did non-disjunction happen?",
    "options": [
-    "A zygote with three copies of chromosome 21 (trisomy 21, Down syndrome)",
-    "A zygote with one copy of chromosome 21",
-    "A normal euploid zygote, because the egg corrects the extra copy",
-    "A zygote with three copies of every chromosome",
-    "A zygote with two copies of chromosome 21, because fertilization removes extras"
+    "In anaphase I of meiosis in the father",
+    "In anaphase I of meiosis in the mother",
+    "In anaphase II of meiosis in the mother",
+    "In anaphase II of meiosis in the father",
+    "In the first cleavage division of the zygote"
    ],
-   "answer": 0,
-   "why": "The egg brings 1 copy and the sperm brings 2, so the zygote has 3 copies of chromosome 21. This is trisomy 21. The other chromosomes stay at 2 copies.",
+   "answer": 1,
+   "why": "The two copies are homologs (one maternal, one paternal for the mother), and homologs normally separate in anaphase I. An error in anaphase II would leave two sister chromatids together, which are copies of the same grandparent's chromosome.",
+   "source": "Slides 10, 12"
+  },
+  {
+   "id": "cd-117",
+   "q": "Which statement about chromosome numbers is FALSE?",
+   "options": [
+    "Trisomy 13 is Patau syndrome.",
+    "A body cell of a person with Edwards syndrome has 47 chromosomes.",
+    "A euploid human egg has 23 chromosomes.",
+    "An egg with 22 chromosomes and a normal sperm give a trisomy.",
+    "Non-disjunction can affect the sex chromosomes as well as the autosomes."
+   ],
+   "answer": 3,
+   "why": "A gamete with 22 chromosomes lacks one, so the zygote has 45 chromosomes and a single copy of that chromosome. A trisomy needs a gamete with 24. Edwards syndrome is trisomy 18: 46 + 1 = 47.",
    "source": "Slide 12"
   },
   {
-   "id": "cd-15",
-   "q": "A person with trisomy 21 has how many chromosomes in a typical body cell?",
+   "id": "cd-118",
+   "q": "In which pair do both changes push a cell toward cancer?",
    "options": [
-    "45",
-    "46",
-    "47",
-    "48",
-    "92"
-   ],
-   "answer": 2,
-   "why": "Trisomy means 3 copies of one chromosome. The normal 46 plus 1 extra copy of chromosome 21 gives 47.",
-   "source": "Slides 6, 12 (simple arithmetic)"
-  },
-  {
-   "id": "cd-16",
-   "q": "The figure marks checkpoints in the cell cycle. What happens at a checkpoint if the 'go-ahead' signal is not received?",
-   "options": [
-    "The cell moves straight into the next phase anyway",
-    "The cell switches from mitosis to meiosis",
-    "The checkpoint signals are only needed in G0 cells",
-    "The cycle does not progress to the next phase",
-    "The cell cycle speeds up"
-   ],
-   "answer": 3,
-   "why": "Go-ahead signals must be received for the cycle to progress through the next phase. Without the signal the cycle does not move on.",
-   "source": "Slide 13",
-   "img": {
-    "src": "img/cellgrowth/checkpoints_13.webp",
-    "alt": "The cell cycle wheel with three red gates marked G1 checkpoint, G2 checkpoint and M checkpoint."
-   }
-  },
-  {
-   "id": "cd-17",
-   "q": "Consider these statements about genes and cancer.\nI. Mutations in proto-oncogenes may increase the activity of growth or survival proteins.\nII. Mutations in tumor suppressor genes may reduce or remove the activity of cell cycle-regulator or DNA-repairing proteins.\nIII. Tumor suppressor genes typically encode growth or survival proteins.\nWhich is correct?",
-   "options": [
-    "III only",
-    "I and III only",
-    "II and III only",
-    "I, II and III",
-    "I and II only"
+    "EGFR less active, TP53 less active",
+    "EGFR more active, TP53 more active",
+    "YAP1 less active, BRCA2 more active",
+    "YAP1 more active, BRCA2 more active",
+    "EGFR more active, BRCA2 less active"
    ],
    "answer": 4,
-   "why": "Statements I and II are correct. Growth or survival proteins are encoded by proto-oncogenes, not by tumor suppressor genes, so III is false.",
+   "why": "EGFR and YAP1 are proto-oncogenes: they encode growth or survival proteins, and cancer mutations raise their activity. TP53 and BRCA2 are tumor suppressor genes: they encode cell cycle-regulator or DNA-repair proteins, and cancer mutations lower their activity.",
    "source": "Slide 14"
   },
   {
-   "id": "cd-18",
-   "q": "A mutation removes the activity of a tumor suppressor gene such as TP53. Why can this lead to uncontrolled cell division?",
+   "id": "cd-119",
+   "q": "Which statement about genes and cancer is TRUE?",
    "options": [
-    "The protein it encodes becomes overactive and over-stimulates cell growth",
-    "The cell loses a regulator of the cell cycle or of DNA repair, so mutations and damage can build up unchecked",
-    "The mutation makes the cell enter meiosis instead of mitosis",
-    "The cell becomes haploid and divides without checkpoints",
-    "The cell is moved permanently into the non-dividing G0 state"
+    "BRCA2 is a proto-oncogene, and its mutations raise cell growth.",
+    "Proto-oncogenes usually encode proteins that repair DNA.",
+    "A proto-oncogene can cause cancer when its protein becomes more active.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
+   ],
+   "answer": 2,
+   "why": "Proto-oncogenes usually encode growth or survival proteins, and mutations may increase the activity of these proteins. DNA repair is typical of tumor suppressor genes. BRCA2 is one of these, and its mutations reduce or remove protein activity.",
+   "source": "Slide 14"
+  },
+  {
+   "id": "cd-120",
+   "q": "Both copies of TP53 have lost their function in a cell. Its DNA is then damaged by a carcinogen in G1. What is most likely, compared with a normal cell?",
+   "options": [
+    "It waits longer at the G1 checkpoint until the damage is repaired.",
+    "It leaves the cycle and stays in G0.",
+    "It passes the G1 checkpoint with the damage still there.",
+    "It stops in metaphase because the spindle cannot form.",
+    "It skips S phase and divides with unreplicated DNA."
+   ],
+   "answer": 2,
+   "why": "TP53 is a tumor suppressor gene, so it normally helps to hold back a damaged cell or have it repaired. Without it the cycle moves on, the damage is copied in S phase, and mutations build up.",
+   "source": "Slides 13-14"
+  },
+  {
+   "id": "cd-121",
+   "q": "Which list gives the stages of cancer development in the correct order?",
+   "options": [
+    "Dysplasia, hyperplasia, in situ cancer, invasion, metastasis",
+    "Hyperplasia, dysplasia, in situ cancer, invasion, metastasis",
+    "Hyperplasia, in situ cancer, dysplasia, invasion, metastasis",
+    "Hyperplasia, dysplasia, invasion, in situ cancer, metastasis",
+    "Dysplasia, in situ cancer, hyperplasia, metastasis, invasion"
    ],
    "answer": 1,
-   "why": "Tumor suppressor genes typically encode cell cycle-regulator or DNA-repairing proteins. Losing their activity removes control or repair, and an accumulation of mutations or damage can lead to uncontrolled proliferation. An overactive growth protein describes a proto-oncogene instead.",
-   "source": "Slide 14"
+   "why": "First the altered cell divides more rapidly (hyperplasia), then the cells change form (dysplasia). In situ cancer stays in one place. A malignant tumour invades the surrounding tissue and enters blood and lymph, and metastases may then form at distant sites.",
+   "source": "Slide 15"
   },
   {
-   "id": "cd-19",
-   "q": "In the figure, what separates the malignant tumour (right side) from the in situ cancer next to it?",
+   "id": "cd-122",
+   "q": "A strand of DNA that is being transcribed reads T-A-C-G-A-T. Which RNA is built along it?",
    "options": [
-    "Its cells stay in one place, while the in situ cancer cells invade the blood",
-    "It is made only of normal-looking epithelial cells",
-    "Only the in situ cancer begins with a genetically altered cell",
-    "It is separated from the blood vessel and cannot spread",
-    "Its cells invade the surrounding tissue, enter blood and lymph, and may form metastases"
+    "U-A-C-G-A-U",
+    "A-T-G-C-T-A",
+    "T-U-G-C-U-T",
+    "A-U-G-C-U-A",
+    "U-U-G-C-T-U"
    ],
-   "answer": 4,
-   "why": "In situ cancer cells stay in one place. In a malignant tumour (cancer) the cells invade surrounding tissue and enter blood and lymph, and metastases may form at distant sites.",
-   "source": "Slide 15",
-   "img": {
-    "src": "img/cellgrowth/tumour_15.webp",
-    "alt": "Cross-section of tissue showing cells progressing from hyperplasia to dysplasia, in situ cancer, an invading malignant tumour and metastases near a blood vessel."
-   }
-  },
-  {
-   "id": "cd-20",
-   "q": "Which statement correctly describes translation?",
-   "options": [
-    "It occurs in the nucleus, where DNA sequences are copied into RNA",
-    "It occurs in the cytoplasm, where DNA sequences are copied into RNA",
-    "It occurs in the cytoplasm, where RNA sequences are converted into proteins (polypeptides)",
-    "It occurs in the nucleus, where RNA sequences are converted into proteins",
-    "It occurs in the nucleus, where proteins are copied into DNA"
-   ],
-   "answer": 2,
-   "why": "Translation happens in the cytoplasm and converts RNA sequences into proteins. Copying DNA into RNA is transcription, which occurs in the nucleus.",
+   "answer": 3,
+   "why": "In RNA, A is paired with a T in the DNA, U with A, G with C and C with G. T-A-C-G-A-T therefore gives A-U-G-C-U-A. The series A-T-G-C-T-A would be a new DNA strand, since RNA contains U and no T.",
    "source": "Slide 16"
   },
   {
-   "id": "cd-21",
-   "q": "Which of the following is NOT listed as a point where gene expression can be regulated?",
+   "id": "cd-123",
+   "q": "A toxin blocks RNA splicing, and nothing else. What is the direct effect on a gene that is being expressed?",
    "options": [
-    "DNA replication during S phase",
-    "At the chromatin level (epigenetics)",
-    "Cis- and trans-regulatory elements",
-    "RNA splicing",
-    "Post-translational protein modifications"
+    "RNA polymerase no longer binds to the promoter.",
+    "Exons are cut out of the RNA, and introns are kept.",
+    "Introns stay in the RNA, although the gene is still transcribed.",
+    "mRNA leaves the nucleus, but no ribosome can bind to it.",
+    "The protein is made, but it is not modified afterwards."
    ],
-   "answer": 0,
-   "why": "Gene expression can be regulated at the chromatin level, by cis- and trans-regulatory elements, by RNA splicing and by post-translational protein modifications. DNA replication in S phase is not one of these control points.",
+   "answer": 2,
+   "why": "Transcription copies the whole gene, with exons and introns, into nuclear RNA. Splicing then removes the introns, and the mature mRNA keeps only the exons. Without splicing the introns stay in.",
+   "source": "Slides 16-17"
+  },
+  {
+   "id": "cd-124",
+   "q": "Which of these is NOT a way to regulate gene expression?",
+   "options": [
+    "Modification of histone proteins",
+    "Binding of proteins to cis-regulatory DNA",
+    "Splicing of the nuclear RNA",
+    "Modification of the finished protein",
+    "None of the above"
+   ],
+   "answer": 4,
+   "why": "All four are control points, so none is the exception. Expression runs from the gene to the functional protein. It can be regulated at the chromatin level, by cis- and trans-regulatory elements, by RNA splicing and by post-translational modifications.",
    "source": "Slide 17"
   },
   {
-   "id": "cd-22",
-   "q": "According to the figure, what allows transcription to start at the promoter?",
+   "id": "cd-125",
+   "q": "Which statement about enhancers is TRUE?",
    "options": [
-    "The enhancer sequence on its own switches the gene on without any proteins",
-    "RNA polymerase at the promoter is enough by itself",
-    "The enhancer must sit right next to the promoter, never far away",
-    "Chemical changes made to the protein after translation",
-    "A particular set of transcription factors bridges the enhancer region and the promoter region"
+    "An enhancer can lie downstream of the gene that it controls.",
+    "Transcription factors link the enhancer to the promoter region.",
+    "Without its enhancer, a gene is usually expressed at a basal level at most.",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
    ],
    "answer": 4,
-   "why": "The figure shows no transcription until a set of transcription factors bridges the enhancer and the promoter. Enhancers can be nearby or distant, and protein modifications after translation act later.",
-   "source": "Slide 18",
+   "why": "All three are true. Enhancers are non-coding, cis-regulatory sequences that can be near or far, upstream or downstream. Transcription factors bridge the enhancer and the promoter, and this is usually needed for expression beyond the basal level.",
+   "source": "Slide 18"
+  },
+  {
+   "id": "cd-126",
+   "q": "Look at gene A in the picture. In a test embryo, the limb-specific enhancer is deleted. In addition, the limb cells are made to produce the brain transcription factors. Where is gene A strongly expressed?",
+   "options": [
+    "In the brain alone, because the limb-specific enhancer is gone",
+    "In the limb alone, because it has both sets of transcription factors",
+    "In the brain and the limb, each through its own enhancer",
+    "In the brain and the limb, both through the brain-specific enhancer",
+    "In neither place, because gene A needs both enhancers"
+   ],
+   "answer": 3,
+   "why": "The limb cells hold the same DNA, including the brain-specific enhancer. With the brain transcription factors present, that enhancer also works in the limb. What decides is which transcription factors a cell contains and whether the matching enhancer is there.",
+   "source": "Slide 19",
    "img": {
-    "src": "img/cellgrowth/enhancer_18.webp",
-    "alt": "An enhancer and a promoter on DNA, first with no transcription and then looped together by transcription factors and RNA polymerase so transcription starts."
+    "src": "img/cellgrowth/diffexp_19.webp",
+    "alt": "Gene A with a brain-specific and a limb-specific enhancer, drawn for three embryos with transcription factors, Mediator and RNA polymerase."
    }
   },
   {
-   "id": "cd-23",
-   "q": "A brain cell and a limb cell from the same person contain the same genes but are different cell types. What is the most likely reason?",
+   "id": "cd-127",
+   "q": "A human secondary oocyte is waiting in the oviduct, and no sperm has fused with it yet. How many chromosomes and chromatids does it contain (polar body not counted)?",
    "options": [
-    "The brain cell has lost the genes that the limb cell uses",
-    "The two cells contain different DNA sequences",
-    "The limb cell is haploid and the brain cell is diploid",
-    "Each cell has a different mix of transcription factors, so different genes are switched on",
-    "Transcription only occurs in brain cells"
+    "23 chromosomes and 23 chromatids",
+    "23 chromosomes and 46 chromatids",
+    "46 chromosomes and 46 chromatids",
+    "46 chromosomes and 92 chromatids",
+    "23 chromosomes and 92 chromatids"
    ],
-   "answer": 3,
-   "why": "Most cells hold the same DNA and genes. Cell types differ through differential gene expression, which largely depends on which transcription factors are present.",
-   "source": "Slides 18, 19"
+   "answer": 1,
+   "why": "The oocyte is arrested in meiosis II. Meiosis I has already separated the homologs (23 chromosomes), but the sister chromatids stay together until a sperm fuses and meiosis II is completed, so there are 23 x 2 = 46 chromatids.",
+   "source": "Slides 20-21"
   },
   {
    "id": "cd-24",
@@ -1637,64 +1709,103 @@
    "source": "Slide 21"
   },
   {
-   "id": "cd-25",
-   "q": "Consider these statements about fertilization.\nI. The oocyte is arrested in meiosis II before a sperm fuses with it.\nII. Meiosis II is completed after sperm fusion.\nIII. Fertilization occurs in the lower uterus.\nWhich is correct?",
+   "id": "cd-128",
+   "q": "A drug stops the cortical granules of an oocyte from releasing their enzymes. Sperm are normal. What is the main risk?",
    "options": [
-    "II only",
-    "III only",
-    "I and III only",
-    "I and II only",
-    "I, II and III"
+    "The first sperm cannot digest a path through the zona pellucida.",
+    "The first sperm cannot fuse its membrane with the oocyte.",
+    "The oocyte loses its first polar body too early.",
+    "Further sperm get through the zona pellucida, and extra chromosome sets enter.",
+    "The embryo implants in the oviduct before it reaches the uterus."
    ],
    "answer": 3,
-   "why": "The oocyte is arrested in meiosis II and meiosis resumes and completes after the sperm fuses, so I and II are true. Fertilization occurs in the upper oviduct, so III is false.",
-   "source": "Slides 20, 21"
-  },
-  {
-   "id": "cd-26",
-   "q": "Why does the egg release the contents of its cortical granules right after the membranes fuse?",
-   "options": [
-    "The enzymes modify the zona pellucida so that other sperm cannot penetrate it",
-    "The enzymes digest the zona pellucida so the first sperm can enter",
-    "The enzymes finish meiosis I",
-    "The enzymes fuse the two pronuclei into one",
-    "The enzymes help the blastocyst implant in the endometrium"
-   ],
-   "answer": 0,
-   "why": "Cortical granule enzymes make the zona pellucida impenetrable to other sperm, so one sperm fertilizes one egg. The acrosome of the sperm, not the egg, digests the zona pellucida.",
+   "why": "The granule enzymes change the zona pellucida after the first sperm has fused, so that no other sperm can penetrate it. Digesting the path into the zona is the work of the acrosome, which is in the sperm.",
    "source": "Slide 21"
   },
   {
-   "id": "cd-27",
-   "q": "The last stage in the figure is a hollow ball with an outer layer and an inner cell mass. What will each part form?",
+   "id": "cd-129",
+   "q": "Which statement about the gametes and fertilization is FALSE?",
    "options": [
-    "The outer trophoblast forms the body of the embryo and the inner cell mass forms parts of the placenta",
-    "Both parts form the placenta",
-    "The outer trophoblast forms parts of the placenta and the inner cell mass forms the body of the embryo",
-    "Both parts form the zona pellucida",
-    "The outer trophoblast forms the zygote and the inner cell mass forms the morula"
-   ],
-   "answer": 2,
-   "why": "The blastocyst has an external trophoblast layer that will form parts of the placenta and an inner cell mass that will form the body of the embryo.",
-   "source": "Slides 22, 23",
-   "img": {
-    "src": "img/cellgrowth/cleavage_22.webp",
-    "alt": "A zygote dividing as it travels down the oviduct to the uterus, becoming a morula and then a blastocyst with an inner cell mass and trophoblast."
-   }
-  },
-  {
-   "id": "cd-28",
-   "q": "What would you expect if an early embryo lost its zona pellucida while still in the oviduct?",
-   "options": [
-    "It would stop dividing, because the zona pellucida supplies cell growth",
-    "It would skip the morula stage and become a trilaminar disk",
-    "It would turn into a morula without ever forming a blastocyst",
-    "It could implant before it reaches the uterus",
-    "Its cells would become haploid"
+    "The zona pellucida is an extracellular matrix, not a layer of cells.",
+    "The acrosome and the haploid nucleus are both in the sperm head.",
+    "Fertilization takes place in the upper part of the oviduct.",
+    "The second polar body forms before the sperm fuses with the oocyte.",
+    "The zona pellucida is digested by one gamete and then altered by the other."
    ],
    "answer": 3,
-   "why": "The zona pellucida keeps the embryo from implanting before it reaches the uterus. Without it, early implantation becomes possible.",
+   "why": "Before fusion the oocyte is arrested in meiosis II, and only the first polar body is there. Entry of the sperm nucleus triggers the end of meiosis II, which gives another polar body. Acrosome enzymes digest the zona, and cortical granule enzymes alter it.",
+   "source": "Slides 20-21"
+  },
+  {
+   "id": "cd-130",
+   "q": "How do the cells of a normal morula compare with the zygote?",
+   "options": [
+    "They are smaller, and they are haploid.",
+    "They are smaller, and they are diploid.",
+    "They are of the same size, and they are diploid.",
+    "They are of the same size, and they are haploid.",
+    "They are larger, and they are diploid."
+   ],
+   "answer": 1,
+   "why": "Cleavage is a series of divisions with no cell growth, so the cells get smaller each time. The divisions are mitotic, so every cell keeps the diploid chromosome number.",
    "source": "Slide 22"
+  },
+  {
+   "id": "cd-131",
+   "q": "The zona pellucida disappears from a morula that is still in the oviduct. What is the main danger?",
+   "options": [
+    "More sperm fuse with its cells and make them polyploid.",
+    "Its cells stop dividing, because the zona supplies their nutrients.",
+    "It skips the blastocyst stage and forms a germ disk at once.",
+    "Its outer cells can no longer become trophoblast.",
+    "It attaches to the wall of the oviduct and implants there."
+   ],
+   "answer": 4,
+   "why": "The zona pellucida keeps the embryo from implanting before it reaches the uterus. Its role in keeping out extra sperm matters at fertilization, before the morula stage.",
+   "source": "Slide 22"
+  },
+  {
+   "id": "cd-132",
+   "q": "Which statement about the blastocyst is TRUE?",
+   "options": [
+    "Its inner cell mass gives rise to the epiblast.",
+    "Its trophoblast forms the hypoblast of the germ disk.",
+    "Its trophoblast forms parts of the placenta.",
+    "Both A and B",
+    "Both A and C",
+    "All of the above"
+   ],
+   "answer": 4,
+   "why": "The inner cell mass forms the two-layered germ disk, with epiblast and hypoblast. The trophoblast is the outer layer of the blastocyst and forms parts of the placenta, not a layer of the disk.",
+   "source": "Slide 23"
+  },
+  {
+   "id": "cd-133",
+   "q": "An embryo is buried in the endometrium. It has an amniotic cavity, a yolk sac and a two-layered germ disk. Which step comes next?",
+   "options": [
+    "The inner cell mass becomes separate from the trophoblast.",
+    "Positional cues start the first differentiation of its cells.",
+    "Hypoblast cells move through the streak and form the mesoderm.",
+    "Epiblast cells move through the streak and form new layers.",
+    "The blastocoel forms inside the solid ball of cells."
+   ],
+   "answer": 3,
+   "why": "This is the bilaminar stage, at about 9 days. Next comes gastrulation: epiblast cells migrate through the primitive streak and form endoderm and mesoderm. The inner cell mass, the blastocoel and the first differentiation all come earlier.",
+   "source": "Slides 23-25"
+  },
+  {
+   "id": "cd-134",
+   "q": "Which statement about the germ disk is FALSE?",
+   "options": [
+    "The epiblast faces the amniotic cavity.",
+    "The hypoblast faces the yolk sac.",
+    "The endoderm of the embryo comes from the hypoblast.",
+    "The ectoderm comes from epiblast cells that do not move inward.",
+    "The mesoderm forms between the ectoderm and the endoderm."
+   ],
+   "answer": 2,
+   "why": "The entire body of the embryo comes from the epiblast. Epiblast cells that migrate through the primitive streak form both the endoderm and the mesoderm. The hypoblast lies below, but it does not build the body.",
+   "source": "Slides 23-25"
   },
   {
    "id": "cd-29",

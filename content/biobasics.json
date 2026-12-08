@@ -1687,447 +1687,548 @@
  ],
  "quiz": [
   {
-   "id": "hb-1",
-   "q": "Humans are classified as Eukarya, Animalia, Chordata, Mammalia, Primates, Hominidae, *Homo*, *sapiens*. Which of these groups is the broadest, meaning it includes the greatest variety of organisms?",
+   "id": "hb-101",
+   "q": "Which statement about the classification of humans is TRUE?",
    "options": [
-    "Primates",
-    "Mammalia",
-    "Chordata",
-    "Animalia",
-    "Eukarya"
-   ],
-   "answer": 4,
-   "why": "The ladder runs from Life and Domain at the top down to Species. Eukarya is the domain, the highest level in the human list, so it is the broadest. The group *sapiens* is a single species.",
-   "source": "Slide 2"
-  },
-  {
-   "id": "hb-2",
-   "q": "Which of the following is NOT one of the groups in the classification of *Homo sapiens*?",
-   "options": [
-    "Reptilia",
-    "Primates",
-    "Chordata",
-    "Hominidae",
-    "Animalia"
-   ],
-   "answer": 0,
-   "why": "The human classification is Eukarya, Animalia, Chordata, Mammalia, Primates, Hominidae, *Homo*, *sapiens*. Reptilia is not in the list, because humans are in Mammalia.",
-   "source": "Slide 2"
-  },
-  {
-   "id": "hb-3",
-   "q": "Which statements about a prokaryotic cell, such as a bacterium, are correct?\nI. A rigid cell wall surrounds its plasma membrane.\nII. Its genetic material is not surrounded by a membrane.\nIII. It contains numerous small organelles.",
-   "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I, II and III",
-    "none of the above"
-   ],
-   "answer": 1,
-   "why": "A prokaryotic cell has a rigid cell wall around the plasma membrane, no membrane around its genetic material, and no organelles. Numerous small organelles are a feature of the eukaryotic animal cell.",
-   "source": "Slide 3 (figure caption)"
-  },
-  {
-   "id": "hb-4",
-   "q": "Which of the following is NOT a feature of the plasma membrane?",
-   "options": [
-    "It is a selectively permeable barrier.",
-    "It is built around a lipid bilayer.",
-    "It has transmembrane proteins embedded in it.",
-    "It blocks every molecule from crossing, so nothing can enter or leave.",
-    "It contains cholesterol."
+    "Chordata is the phylum, and Mammalia is the class.",
+    "Primates is the order, and Hominidae is the family.",
+    "Hominidae is the class, and Primates is the family.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
    ],
    "answer": 3,
-   "why": "The plasma membrane is selectively permeable, so some molecules do cross, by passive or active transport. A barrier that blocks everything is not what the membrane is.",
-   "source": "Slides 5, 7, 8"
+   "why": "The ladder is domain Eukarya, kingdom Animalia, phylum Chordata, class Mammalia, order Primates, family Hominidae, genus *Homo*, species *sapiens*. Hominidae is a family inside the order Primates, not a class.",
+   "source": "Slide 2"
   },
   {
-   "id": "hb-5",
-   "q": "Which statements about active transport are correct?\nI. It requires energy, such as ATP.\nII. Molecules move from lower to higher concentration, against the concentration gradient.\nIII. It requires a transmembrane transporter protein.",
+   "id": "hb-102",
+   "q": "Which statement about taxa and cell types is FALSE?",
    "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I and III only",
-    "all of the above"
+    "A taxon may hold both living and extinct organisms.",
+    "Taxon and clade are two words for the same kind of group.",
+    "A member of the order Primates also belongs to the phylum Chordata.",
+    "In a bacterium, the rigid cell wall lies outside the plasma membrane.",
+    "A bacterium has a plasma membrane but no membrane around its DNA."
    ],
-   "answer": 4,
-   "why": "All three statements describe active transport: it uses ATP or another energy source, moves molecules against the gradient, and needs a transporter protein.",
+   "answer": 1,
+   "why": "Taxa are distinct from clades. A taxon groups organisms that share specific characteristics, and it may include extinct ones. A bacterium does have a plasma membrane; what it lacks is a membrane around its genetic material.",
+   "source": "Slides 2-3"
+  },
+  {
+   "id": "hb-103",
+   "q": "Which statement about the plasma membrane is FALSE?",
+   "options": [
+    "The head of a phospholipid contains a phosphate and a glycerol.",
+    "The fatty acid tails of the two layers point toward each other.",
+    "Cholesterol is embedded in the lipid bilayer.",
+    "A glycoprotein is a membrane protein with fatty acid groups attached.",
+    "Some channel proteins stay open, while others are gated."
+   ],
+   "answer": 3,
+   "why": "A glycoprotein carries carbohydrate (sugar) groups, not fatty acids. Two fatty acids form the nonpolar tail of a phospholipid, and the tails point inward between the two rows of heads.",
+   "source": "Slides 5-6"
+  },
+  {
+   "id": "hb-104",
+   "q": "A toxin plugs all the channel proteins of a cell. It does not touch the lipid layer or the carrier (transport) proteins. Which movement goes on as before?",
+   "options": [
+    "CO₂ leaving the cell down its gradient",
+    "Charged molecules diffusing down their gradient",
+    "Glucose entering by facilitated transport",
+    "Both A and C",
+    "Both B and C",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "CO₂ is lipid-soluble and crosses the lipid layer itself. Glucose binds a transport protein that changes shape, so it does not need a channel. Charged molecules cannot cross the lipid layer and need a channel to diffuse.",
+   "source": "Slides 5, 7"
+  },
+  {
+   "id": "hb-105",
+   "q": "A carrier protein lets Na⁺ move into the cell down its gradient. In the same step it brings glucose in against its gradient. Which statement is TRUE?",
+   "options": [
+    "Glucose enters by facilitated transport, because the carrier breaks down no ATP.",
+    "Glucose enters by active transport, although the carrier breaks down no ATP.",
+    "Na⁺ enters by active transport, because it is coupled to glucose.",
+    "Both solutes enter by facilitated transport, because they share one carrier.",
+    "Both solutes enter by active transport, because the carrier changes shape."
+   ],
+   "answer": 1,
+   "why": "Moving a solute from lower to higher concentration is active transport. The energy can come from ATP or, as here, from the downhill movement of another molecule. Na⁺ moves downhill, and a shape change alone does not make transport active.",
    "source": "Slide 8"
   },
   {
-   "id": "hb-6",
-   "q": "The picture shows three ways molecules cross the plasma membrane without energy. In panel (c), a molecule binds a protein, the protein changes shape, and the molecule is carried across. What is this process called?",
+   "id": "hb-106",
+   "q": "A carrier uses the downhill movement of X into the cell to move Y into the cell uphill. The concentration of X outside is lowered until it equals the concentration inside. ATP stays normal. What happens to the uphill uptake of Y?",
    "options": [
-    "Facilitated transport",
-    "Osmosis",
-    "Active transport using ATP",
-    "Diffusion through the lipid layer",
-    "Diffusion through an always-open channel"
-   ],
-   "answer": 0,
-   "why": "Panel (c) shows facilitated transport. The binding and shape change of the protein carry the molecule across, and no energy is needed. Glucose typically enters cells this way.",
-   "source": "Slide 7 (figure caption)",
-   "img": {
-    "src": "img/biobasics/passive_7.webp",
-    "alt": "Three panels showing molecules crossing a membrane by diffusion through the lipid layer, through a channel, and by facilitated transport."
-   }
-  },
-  {
-   "id": "hb-7",
-   "q": "Glucose typically enters cells by facilitated transport, which uses a protein that changes shape. Why is this still classed as passive transport?",
-   "options": [
-    "Because passive transport never involves proteins",
-    "Because ATP is used to change the shape of the protein",
-    "Because glucose moves from lower to higher concentration",
-    "Because glucose moves down its concentration gradient and no energy is required",
-    "Because glucose crosses through the lipid layer itself"
+    "It goes on, because the carrier can break down ATP instead.",
+    "It goes on, because binding of Y is enough to drive the carrier.",
+    "It speeds up, because X no longer competes for the carrier.",
+    "It stops, because the gradient of X was its energy source.",
+    "It stops, because the carrier needs X to block its channel."
    ],
    "answer": 3,
-   "why": "Passive transport is defined by needing no energy and by movement from higher to lower concentration. It is not defined by the absence of proteins, so a protein that only helps the molecule across does not make it active.",
-   "source": "Slide 7"
+   "why": "This type of active transport is paid for by the downhill movement of another molecule. With no gradient of X, there is no downhill movement and no energy for Y. This carrier does not break down ATP, so normal ATP does not rescue it directly.",
+   "source": "Slide 8"
   },
   {
-   "id": "hb-8",
-   "q": "In osmosis, H₂O diffuses from areas of lower solute concentration to areas of higher solute concentration. A cell is placed in a solution that has a higher solute concentration than the inside of the cell. Assume only water can cross the membrane. Which way does water tend to move?",
+   "id": "hb-107",
+   "q": "Two compartments of equal volume are separated by a membrane. Water and urea can cross it, but glucose cannot. The left side holds 100 mmol/L glucose and 100 mmol/L urea. The right side holds 200 mmol/L urea. Which net movements follow?",
    "options": [
-    "Into the cell, because the cell has more solute",
-    "Out of the cell, toward the higher solute concentration",
-    "Neither way, because osmosis needs ATP",
-    "Into the cell, because water moves toward lower solute concentration",
-    "Out of the cell, because water moves from higher to lower solute concentration"
-   ],
-   "answer": 1,
-   "why": "Water moves toward the side with the higher solute concentration. The solution has more solute than the cell, so water leaves the cell. Osmosis is passive and needs no ATP.",
-   "source": "Slide 7"
-  },
-  {
-   "id": "hb-9",
-   "q": "Which of the following statements about cystic fibrosis is INCORRECT?",
-   "options": [
-    "It is a genetic disorder (autosomal recessive).",
-    "Mucus builds up in the lungs, leading to chronic lung infection.",
-    "The faulty protein is an ATP-powered pump that moves Cl⁻ into the cell.",
-    "Mutations in the CFTR gene affect a channel protein that transports Cl⁻ and HCO₃⁻ out of the cell.",
-    "Osmosis is reduced, so the extracellular space dehydrates."
+    "Urea moves left, and water does not move.",
+    "Urea moves left, and water moves right.",
+    "Urea moves left, and water moves left.",
+    "Urea moves right, and water moves right.",
+    "Urea does not move, and water moves left."
    ],
    "answer": 2,
-   "why": "The CFTR gene encodes a channel protein that transports Cl⁻ and HCO₃⁻ out of the cell. It is not an ATP-powered pump that moves chloride in. With the channel faulty, osmosis is reduced and the extracellular space dehydrates.",
+   "why": "Urea diffuses down its own gradient, from 200 to 100, so it moves left. The left side then holds more total solute than the right side, and water follows toward the higher solute concentration. The equal totals at the start do not last, because urea moves and glucose cannot.",
+   "source": "Slide 7"
+  },
+  {
+   "id": "hb-108",
+   "q": "Which chain of events explains the lung disease in cystic fibrosis?",
+   "options": [
+    "Less Cl⁻ enters the cells, more water leaves by osmosis, and the mucus swells.",
+    "Less Cl⁻ leaves the cells, more water leaves by osmosis, and the mucus thins.",
+    "More Cl⁻ leaves the cells, less water leaves by osmosis, and the mucus dries out.",
+    "More Cl⁻ enters the cells, less water enters by osmosis, and the mucus dries out.",
+    "Less Cl⁻ leaves the cells, less water leaves by osmosis, and the mucus dries out."
+   ],
+   "answer": 4,
+   "why": "CFTR is a channel that lets Cl⁻ and HCO₃⁻ out of the cell. When it fails, less solute builds up outside, so less water follows by osmosis. The extracellular space dehydrates and sticky mucus collects.",
    "source": "Slide 9"
   },
   {
-   "id": "hb-10",
-   "q": "Which sequence correctly shows the path of a protein that will be exported from the cell?",
+   "id": "hb-138",
+   "q": "Which statement about passive transport is TRUE?",
    "options": [
-    "Golgi apparatus, then ribosome on the rough ER, then vesicle, then secretory vesicle",
-    "Ribosome on the rough ER, then secretory vesicle, then Golgi apparatus, then vesicle",
-    "Vesicle, then ribosome on the rough ER, then Golgi apparatus, then secretory vesicle",
-    "Secretory vesicle, then Golgi apparatus, then vesicle, then ribosome on the rough ER",
-    "Ribosome on the rough ER, then a vesicle to the Golgi apparatus, then a secretory vesicle out of the cell"
+    "Facilitated transport needs a protein to change shape, but no energy.",
+    "In osmosis, water moves toward the lower solute concentration.",
+    "O₂ enters a cell through protein channels, down its gradient.",
+    "Both A and B",
+    "Both A and C",
+    "None of the above"
    ],
-   "answer": 4,
-   "why": "Ribosomes on the rough ER make the protein. Vesicles carry it to the Golgi apparatus, which modifies it. Refined products are shipped in vesicles, and secretory vesicles hold products destined for export.",
+   "answer": 0,
+   "why": "In facilitated transport the molecule binds a protein, the protein changes shape, and the molecule crosses down its gradient. Water moves toward the higher solute concentration. O₂ is lipid-soluble and diffuses through the lipid layer itself, not through channels.",
+   "source": "Slide 7"
+  },
+  {
+   "id": "hb-109",
+   "q": "A healthy man and a healthy woman each carry one mutant copy of the CFTR gene. Their daughter does not have cystic fibrosis. What is the chance that she carries one mutant copy?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "2/3",
+    "3/4"
+   ],
+   "answer": 3,
+   "why": "Cystic fibrosis is autosomal recessive. The possible children are 1 with two normal copies, 2 carriers and 1 affected. The daughter is not affected, so 2 of the 3 remaining cases are carriers. The figure 1/2 would be right only before her health was known.",
+   "source": "Slide 9"
+  },
+  {
+   "id": "hb-110",
+   "q": "A drug stops the nucleolus from working but leaves the rest of the cell alone. What is the direct result?",
+   "options": [
+    "Ribosomes already in the cytoplasm can no longer read mRNA.",
+    "The rough ER loses its supply of ribosomes, but free ribosomes are still made.",
+    "No new ribosomes form, so in time protein synthesis falls in the whole cell.",
+    "Chromatin can no longer condense into chromosomes inside the nucleus.",
+    "New proteins are made, but no sugars can be added to them."
+   ],
+   "answer": 2,
+   "why": "The nucleolus is the site of ribosome biogenesis. It supplies both the free ribosomes and those on the ER. Ribosomes that already exist keep translating, so the fall is gradual. Adding sugars is done in the Golgi apparatus.",
+   "source": "Slides 10-11"
+  },
+  {
+   "id": "hb-111",
+   "q": "Which statement about ribosomes is TRUE?",
+   "options": [
+    "They translate rRNA into a chain of amino acids.",
+    "They are made of rRNA together with proteins.",
+    "Those that float free make proteins for export.",
+    "Both A and B",
+    "Both B and C",
+    "None of the above"
+   ],
+   "answer": 1,
+   "why": "A ribosome is built from rRNA and proteins, but the message it translates is mRNA. Free ribosomes make proteins for immediate use. Ribosomes attached to the ER make proteins that will be transported or exported.",
+   "source": "Slides 10-11"
+  },
+  {
+   "id": "hb-112",
+   "q": "Cells that secrete digestive enzymes get radioactive amino acids for a few minutes. The label is then followed inside the cells. In which order does it appear?",
+   "options": [
+    "Golgi apparatus, rough ER, secretory vesicles",
+    "Rough ER, Golgi apparatus, secretory vesicles",
+    "Rough ER, secretory vesicles, Golgi apparatus",
+    "Free ribosomes, Golgi apparatus, secretory vesicles",
+    "Nucleolus, rough ER, secretory vesicles",
+    "Rough ER, Golgi apparatus, endocytic vesicles"
+   ],
+   "answer": 1,
+   "why": "Ribosomes on the rough ER build exported proteins. Vesicles carry these to the Golgi apparatus, and secretory vesicles take the finished products out. Endocytic vesicles carry molecules into the cell, and free ribosomes make proteins for immediate use.",
    "source": "Slides 11-15"
   },
   {
-   "id": "hb-11",
-   "q": "A cell is making a protein that will be exported from the cell. Where is that protein most likely made?",
+   "id": "hb-113",
+   "q": "In a genetic disease, the digestive enzymes never reach the lysosomes. Peroxisomes are normal. What is expected inside the cells?",
    "options": [
-    "On a ribosome attached to the rough ER",
-    "On a free-floating ribosome in the cytoplasm",
-    "Inside the nucleolus",
-    "Inside a lysosome",
-    "On the smooth ER, using ribosomes on its surface"
-   ],
-   "answer": 0,
-   "why": "Ribosomes attached to the ER make proteins that will be transported or exported. Free ribosomes make proteins for immediate use. The nucleolus builds ribosomes, and the smooth ER has no ribosomes.",
-   "source": "Slides 10-13"
-  },
-  {
-   "id": "hb-12",
-   "q": "Which pairing of structure and function is correct?",
-   "options": [
-    "The smooth ER manufactures proteins using ribosomes on its surface",
-    "The rough ER carries out lipid and hormone synthesis",
-    "Lysosomes detoxify cell waste with detoxifying enzymes",
-    "The rough ER manufactures proteins, generally transmembrane or secreted ones",
-    "The Golgi apparatus is the site of cellular respiration"
-   ],
-   "answer": 3,
-   "why": "The rough ER has ribosomes and makes proteins. The smooth ER has no ribosomes and handles lipid and hormone synthesis. Peroxisomes (not lysosomes) detoxify, and mitochondria (not the Golgi) carry out respiration.",
-   "source": "Slides 12, 13, 15, 16"
-  },
-  {
-   "id": "hb-13",
-   "q": "A protein made on the rough ER has a sugar added to it before it is shipped onward. Where does this modification happen, and what is it called?",
-   "options": [
-    "The nucleolus, where it is called translation",
-    "The Golgi apparatus, where it is called glycosylation",
-    "The mitochondrion, where it is called glycosylation",
-    "The smooth ER, where it is called translation",
-    "The lysosome, where it is called glycosylation"
-   ],
-   "answer": 1,
-   "why": "The Golgi apparatus successively modifies biomolecules as they pass through it. Adding a sugar to a protein or lipid is glycosylation.",
-   "source": "Slide 14"
-  },
-  {
-   "id": "hb-14",
-   "q": "Which statements about vesicles are correct?\nI. Peroxisomes contain enzymes that detoxify cell waste and other molecules.\nII. Lysosomes contain digestive enzymes and catabolize macromolecules.\nIII. Secretory vesicles contain molecules imported from the external environment.",
-   "options": [
-    "I only",
-    "II only",
-    "I and II only",
-    "II and III only",
-    "all of the above"
+    "Toxic waste builds up, because lysosomes do the detoxifying.",
+    "Cell products for export build up, because lysosomes release them.",
+    "Engulfed material builds up, because lysosomes cannot break it down.",
+    "Engulfed material is still broken down, because peroxisomes take over.",
+    "Endocytic vesicles no longer form, because lysosomes produce them."
    ],
    "answer": 2,
-   "why": "Statements I and II are correct. Statement III describes endocytic vesicles; secretory vesicles hold products destined for cellular export.",
+   "why": "Lysosomes hold the digestive enzymes that catabolize macromolecules, old organelles and engulfed bacteria. Without the enzymes this material piles up. Detoxifying cell waste is the work of peroxisomes, and their enzymes do not replace those of lysosomes.",
    "source": "Slide 15"
   },
   {
-   "id": "hb-15",
-   "q": "Which statement correctly describes what a mitochondrion takes in and releases during cellular respiration?",
+   "id": "hb-114",
+   "q": "Which protein is most likely made by ribosomes on the rough ER?",
    "options": [
-    "It uses high-energy molecules and O₂ to make ATP, with CO₂ as a by-product.",
-    "It uses CO₂ and ATP to make O₂ as a by-product.",
-    "It uses ATP and O₂ to make high-energy molecules, with CO₂ as a by-product.",
-    "It uses high-energy molecules and CO₂ to make ATP, with O₂ as a by-product.",
-    "It uses O₂ to make ATP, with no by-product."
+    "An enzyme that works free in the cytosol",
+    "The CFTR channel of the plasma membrane",
+    "Collagen that a fibroblast releases into the matrix",
+    "Both A and B",
+    "Both B and C",
+    "All of the above"
    ],
-   "answer": 0,
-   "why": "A mitochondrion uses high-energy molecules and O₂ to generate ATP, and CO₂ is produced as a by-product. ATP is the product, not the fuel.",
+   "answer": 4,
+   "why": "The rough ER generally makes transmembrane proteins, such as CFTR, and proteins that will be secreted, such as collagen. An enzyme used in the cytosol is made by free ribosomes.",
+   "source": "Slides 11-12"
+  },
+  {
+   "id": "hb-115",
+   "q": "Which statement about the Golgi apparatus is FALSE?",
+   "options": [
+    "Vesicles from the ER fuse with one specific side of it.",
+    "Its cargo is modified step by step on the way through.",
+    "Sugars can be added to lipids as well as to proteins.",
+    "Products for export leave it inside vesicles.",
+    "None of the above"
+   ],
+   "answer": 4,
+   "why": "All four statements are true, so none is false. Vesicles arrive on one specific side, the cargo is modified successively, glycosylation adds sugar to a protein or a lipid, and vesicles ship the products.",
+   "source": "Slide 14"
+  },
+  {
+   "id": "hb-116",
+   "q": "Which statement about mitochondria is TRUE?",
+   "options": [
+    "The electron transport chain works at the inner membrane.",
+    "O₂ is used up and CO₂ is given off while ATP is made.",
+    "Different cell types hold about the same number of them.",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 3,
+   "why": "The electron transport chain and ATP synthase work at the inner membrane. Respiration uses high-energy molecules and O₂ and gives off CO₂. The number of mitochondria is not alike: it varies greatly between cell types.",
    "source": "Slide 16"
   },
   {
-   "id": "hb-16",
-   "q": "Which statement correctly matches the parts of the cytoskeleton with their proteins?",
+   "id": "hb-117",
+   "q": "A drug prevents tubulin from joining into tubes. It has no effect on actin. Which structures can the cell no longer build?",
    "options": [
-    "Microtubules are made of actin and microfilaments are made of tubulin.",
-    "Microtubules are made of collagen and microfilaments are made of actin.",
-    "Microtubules and microfilaments are both made of actin.",
-    "Microtubules are made of tubulin and microfilaments are made of actin.",
-    "Microtubules and microfilaments are both made of tubulin."
+    "Microfilaments and axonemes, but not microtubules",
+    "Microtubules and microfilaments, but not axonemes",
+    "Microtubules and axonemes, but not microfilaments",
+    "Microfilaments alone",
+    "Microtubules alone"
    ],
-   "answer": 3,
-   "why": "Microtubules are hollow tubes of tubulin protein, and microfilaments are thin fibres of actin protein.",
+   "answer": 2,
+   "why": "Microtubules are hollow tubes of tubulin, and the axoneme of a cilium or flagellum is built from pairs of microtubules. Microfilaments are thin fibres of actin, so they still form.",
    "source": "Slide 17"
   },
   {
-   "id": "hb-17",
-   "q": "The picture shows six types of epithelial tissue. Which one forms the outer layer of skin and protects against abrasion, drying out and infection?",
+   "id": "hb-118",
+   "q": "Which statement about cilia and flagella is FALSE?",
    "options": [
-    "Simple squamous",
-    "Simple cuboidal",
-    "Simple columnar",
-    "Stratified squamous",
-    "Stratified columnar"
+    "Pairs of microtubules run along the inside of a sperm's flagellum.",
+    "The plasma membrane surrounds the microtubules of a cilium.",
+    "Cells that line the airways carry motile cilia.",
+    "The axoneme forms from a centriole and anchors the basal body.",
+    "Primary cilia take part in signal transduction."
    ],
    "answer": 3,
-   "why": "Stratified squamous epithelium has many layers of flattened cells. It forms the outer layer of skin and protects against abrasion, drying out and infection. Simple squamous tissue is a single thin layer that permits exchange.",
-   "source": "Slide 20",
+   "why": "It is the basal body that forms from a centriole. The axoneme is the long part that extends from the basal body. The other statements are true for motile cilia, flagella or primary cilia.",
+   "source": "Slides 17-18"
+  },
+  {
+   "id": "hb-119",
+   "q": "Use the picture. A mutation stops Smoothened from entering the primary cilium. Hedgehog still binds Patched normally. What happens to the Hedgehog-responsive genes?",
+   "options": [
+    "They stay off, because no form of Gli can reach the nucleus.",
+    "They stay off, because Gli is cut and acts as a repressor.",
+    "They stay off, because Patched now binds to the gene.",
+    "They are switched on, because whole Gli reaches the nucleus.",
+    "They are switched on, because Patched is degraded."
+   ],
+   "answer": 1,
+   "why": "In the cilium, active Smoothened keeps Gli whole, so Gli can act as an activator. Without that step, the cell behaves as if there were no signal: Gli is cut, and the piece enters the nucleus as a repressor. Binding of Hedgehog to Patched is not enough by itself.",
+   "source": "Slide 18",
    "img": {
-    "src": "img/biobasics/epithelium_20.webp",
-    "alt": "A human figure surrounded by six blocks of epithelial tissue, simple on the left and stratified on the right, each labelled with where it is found."
+    "src": "img/biobasics/primary_cilia_18.webp",
+    "alt": "Two labelled cells with a primary cilium, one without and one with the Hedgehog signal, showing Patched, Smoothened, SuFu, PKA and Gli."
    }
   },
   {
-   "id": "hb-18",
-   "q": "Cardiac muscle cells are connected by gap junctions. What does a gap junction do?",
+   "id": "hb-120",
+   "q": "A tissue sample shows one layer of cube-shaped cells on a basement membrane. Where does the sample come from?",
    "options": [
-    "It seals plasma membranes tightly together to make a leak-proof seal.",
-    "It anchors two cells together while allowing flexibility of movement.",
-    "It uses protein channels to allow transport of water and ions between adjacent cells.",
-    "It attaches the epithelial layer to the underlying tissues.",
-    "It secretes collagen into the extracellular matrix."
+    "The lining of a blood vessel",
+    "The wall of an air sac in the lung",
+    "The wall of a kidney tubule",
+    "The duct of a sweat gland",
+    "The lining of most digestive organs"
    ],
    "answer": 2,
-   "why": "Gap junctions have protein channels that allow the direct transfer of water and ions between adjacent cells. Tight junctions seal, adhesion junctions anchor, and the basement membrane attaches epithelium to the tissue beneath.",
-   "source": "Slides 21, 22, 26"
+   "why": "Simple cuboidal epithelium lines kidney tubules and glands, where it secretes and reabsorbs water and small molecules. Blood vessels and air sacs have simple squamous cells, digestive organs mostly simple columnar cells, and sweat gland ducts stratified cuboidal cells.",
+   "source": "Slide 20"
   },
   {
-   "id": "hb-19",
-   "q": "Which of the following statements about connective tissue is INCORRECT?",
+   "id": "hb-121",
+   "q": "Which statement about epithelial tissue is FALSE?",
    "options": [
-    "It supports and connects body parts and stores fat.",
-    "Its strength comes mainly from its cells rather than from the matrix around them.",
-    "Its cells are embedded in a nonliving extracellular matrix.",
-    "The matrix is synthesized by the same cells that are embedded in it.",
-    "It is generally categorized as fibrous or specialized connective tissue."
+    "The basal surface of the cells faces the basement membrane.",
+    "It forms endocrine glands as well as exocrine glands.",
+    "The basement membrane is a thin sheet of flattened cells.",
+    "The adrenal and thyroid glands are endocrine glands.",
+    "A stratified epithelium has more than one layer of cells."
    ],
-   "answer": 1,
-   "why": "The matrix is what provides strength. The cells make the matrix and sit inside it, but the strength comes from the matrix.",
+   "answer": 2,
+   "why": "The basement membrane is non-cellular. It is a layer of secreted proteins that attaches the epithelium to the tissue beneath. A sheet of flattened cells would be a simple squamous epithelium.",
+   "source": "Slide 21"
+  },
+  {
+   "id": "hb-122",
+   "q": "A bacterial toxin breaks the tight junctions between cells of the gut lining. All other junctions and the basement membrane stay intact. What is expected?",
+   "options": [
+    "Ions stop passing from cell to cell, but the sheet does not leak.",
+    "The cells drift apart, but ions still pass from cell to cell.",
+    "The sheet comes loose from the tissue beneath, but does not leak.",
+    "The sheet leaks between its cells, but the cells stay anchored.",
+    "The sheet leaks between its cells, and the cells drift apart."
+   ],
+   "answer": 3,
+   "why": "Tight junctions form the leak-proof seal between cells. Adhesion junctions still anchor the cells to each other, gap junctions still pass water and ions, and the basement membrane still holds the sheet to the tissue beneath.",
+   "source": "Slides 21-22"
+  },
+  {
+   "id": "hb-123",
+   "q": "A drug closes the gap junctions between heart muscle cells. Which effect is expected?",
+   "options": [
+    "The cells pull apart at each beat, because nothing anchors them.",
+    "Fluid leaks between the cells, because the seal is lost.",
+    "The cells cannot contract, because nerve signals enter through these junctions.",
+    "The cells fuse into long fibres with many nuclei.",
+    "The cells can contract, but ions no longer pass directly between them."
+   ],
+   "answer": 4,
+   "why": "Gap junctions are protein channels that let water and ions pass directly between adjacent cells. Anchoring is done by adhesion junctions and sealing by tight junctions. Cardiac muscle can contract without neural stimulation.",
+   "source": "Slides 22, 26"
+  },
+  {
+   "id": "hb-124",
+   "q": "Which of these do fibroblasts secrete?",
+   "options": [
+    "Collagen and elastin",
+    "Fibrillin",
+    "Components of the ground substance",
+    "Both A and B",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 4,
+   "why": "Fibroblasts secrete collagen, elastin and fibrillin, and also the components of the ground substance. The cells therefore make the whole nonliving matrix in which they are embedded.",
    "source": "Slide 23"
   },
   {
-   "id": "hb-20",
-   "q": "The picture shows a tissue whose fibres are mostly collagen and all run in the same direction, with fibroblasts in the narrow spaces between them. Which tissue is this, and where is it found?",
+   "id": "hb-125",
+   "q": "How does the dense connective tissue of a tendon differ from loose connective tissue?",
    "options": [
-    "Loose connective tissue, found around internal organs, muscles and blood vessels",
-    "Elastic connective tissue, found around hollow organs that change size or shape",
-    "Reticular connective tissue, found in the internal framework of soft organs",
-    "Adipose tissue, found as a fat store under the skin",
-    "Dense connective tissue, found in tendons and ligaments"
+    "It has more collagen fibres, arranged in a random pattern.",
+    "It has more collagen fibres, arranged in parallel.",
+    "It has fewer collagen fibres, arranged in parallel.",
+    "It has more elastic fibres, arranged around a hollow space.",
+    "It has more reticular fibres, arranged as a soft framework."
    ],
-   "answer": 4,
-   "why": "Dense connective tissue has more collagen fibres aligned in parallel, and it forms tendons, ligaments and deep skin layers. Loose tissue has fewer fibres in a random pattern.",
-   "source": "Slide 24",
-   "img": {
-    "src": "img/biobasics/dense_ct_24.webp",
-    "alt": "A microscope photo and a drawing of dense connective tissue with parallel collagen fibres and fibroblast nuclei between them."
-   }
+   "answer": 1,
+   "why": "Dense connective tissue has more collagen fibres, and in a tendon they all run in the same direction. Loose connective tissue has fewer fibres with no pattern.",
+   "source": "Slide 24"
   },
   {
-   "id": "hb-21",
-   "q": "Which of the following pairings of connective tissue and description is INCORRECT?",
+   "id": "hb-126",
+   "q": "Which statement about connective tissues is FALSE?",
    "options": [
-    "Bone: a fluid matrix of plasma, red and white blood cells, and platelets",
-    "Cartilage: an embryonic tissue that gives rise to bone",
-    "Blood: transports materials through the body",
-    "Adipose tissue: mostly fat cells that insulate, protect and store energy",
-    "Bone: a matrix of calcium and phosphate that forms the skeleton"
+    "Loose connective tissue surrounds muscles and blood vessels.",
+    "Dense connective tissue forms ligaments and deep layers of the skin.",
+    "Reticular connective tissue surrounds hollow organs that change size.",
+    "Chondrocytes lie in lacunae within the ground substance of cartilage.",
+    "The ground substance of cartilage contains collagen fibres and water."
    ],
-   "answer": 0,
-   "why": "A fluid matrix of plasma, red and white blood cells and platelets describes blood, not bone. Bone has a matrix of calcium and phosphate and forms the skeleton.",
+   "answer": 2,
+   "why": "Elastic connective tissue surrounds hollow organs that regularly change size or shape. Reticular connective tissue makes up the internal framework of soft organs.",
+   "source": "Slides 24-25"
+  },
+  {
+   "id": "hb-127",
+   "q": "Why is blood classed as a specialized connective tissue?",
+   "options": [
+    "It links all the organs of the body as it flows.",
+    "Its cells lie in a nonliving matrix, the plasma.",
+    "Its cells are joined to each other by gap junctions.",
+    "Its fibroblasts secrete the plasma around the red cells.",
+    "Its cells rest on a basement membrane inside the vessels."
+   ],
+   "answer": 1,
+   "why": "Connective tissue is recognized by cells that sit in a nonliving matrix. In blood this matrix is fluid: the plasma. Linking organs by flowing past them is not what defines the tissue, and a basement membrane belongs to epithelium.",
    "source": "Slide 25"
   },
   {
-   "id": "hb-22",
-   "q": "Which statements about muscle tissue are correct?\nI. Skeletal muscle movement is involuntary.\nII. Cardiac muscle cells are largely mononucleated and connected by gap junctions.\nIII. Smooth muscle surrounds hollow organs and tubes.",
+   "id": "hb-128",
+   "q": "A muscle sample has thin, tapered cells that form a sheet. There are no intercalated discs, and no cell has many nuclei. Which statement fits this tissue?",
    "options": [
-    "I only",
-    "I and III only",
-    "II and III only",
-    "all of the above",
-    "none of the above"
+    "It pulls on a tendon, and its movement is voluntary.",
+    "It pulls on a tendon, and its movement is involuntary.",
+    "It comes from the heart, and its movement is involuntary.",
+    "It surrounds a hollow organ, and its movement is involuntary.",
+    "It surrounds a hollow organ, and its movement is voluntary."
    ],
-   "answer": 2,
-   "why": "Skeletal muscle is used for voluntary movement and is activated by nerves, so statement I is wrong. Statements II and III are correct.",
-   "source": "Slide 26"
+   "answer": 3,
+   "why": "Thin, tapered cells are typical of smooth muscle, which surrounds hollow organs and tubes and is involuntary. Skeletal muscle cells are very long and multinucleated. Cardiac muscle cells interconnect and have intercalated discs.",
+   "source": "Slides 26-27"
   },
   {
-   "id": "hb-23",
-   "q": "Which statement about cardiac muscle is correct?",
+   "id": "hb-129",
+   "q": "Which statement about muscle and nervous tissue is FALSE?",
    "options": [
-    "It is multinucleated and attached to bones by tendons.",
-    "Its movement is voluntary and activated by nerves.",
-    "Its movement is involuntary and can occur without neural stimulation.",
-    "It surrounds hollow organs and tubes.",
-    "It has dendrites that receive impulses and an axon that transmits them."
-   ],
-   "answer": 2,
-   "why": "Cardiac muscle functions in the heart and its movement is involuntary. It can occur without neural stimulation, unlike skeletal muscle, which nerves activate.",
-   "source": "Slide 26"
-  },
-  {
-   "id": "hb-24",
-   "q": "A neuron receives an impulse and passes it on. Which parts perform these two jobs?",
-   "options": [
-    "The axon receives impulses and the dendrites transmit them",
-    "Dendrites receive impulses and the axon transmits them",
-    "The cell body receives impulses and glial cells transmit them",
-    "Glial cells receive impulses and the axon surrounds and protects them",
-    "Dendrites both receive and transmit impulses, while the axon protects the neuron"
-   ],
-   "answer": 1,
-   "why": "Dendrites receive impulses and the axon transmits them. Glial cells surround and protect neurons; they are not the cells that transmit impulses.",
-   "source": "Slide 28"
-  },
-  {
-   "id": "hb-25",
-   "q": "The cells shown (epidermal cells of skin, a neuron of the brain and a pigment cell) all come from the same germ layer. Which one?",
-   "options": [
-    "Ectoderm",
-    "Mesoderm",
-    "Endoderm",
-    "Germ cells",
-    "Blastula"
-   ],
-   "answer": 0,
-   "why": "Epidermal cells of skin, the brain neuron and the pigment cell (melanocyte) all branch from the ectoderm, the outer layer.",
-   "source": "Slide 29",
-   "img": {
-    "src": "img/biobasics/ectoderm_29.webp",
-    "alt": "A box labelled ectoderm with three branches: outer surface with epidermal cells of skin, central nervous system with a brain neuron, and neural crest with a pigment cell."
-   }
-  },
-  {
-   "id": "hb-26",
-   "q": "Which of the following cells does NOT come from the mesoderm?",
-   "options": [
-    "Red blood cells",
-    "Bone tissue",
-    "Facial muscle",
-    "Tubule cell of the kidney",
-    "Stomach cell"
+    "Cardiac muscle cells are largely mononucleated.",
+    "Cardiac muscle can contract without a signal from a nerve.",
+    "Neurons generate electrical impulses as well as transmit them.",
+    "A peripheral nerve contains nervous tissue.",
+    "Glial cells pass impulses from an axon to the next neuron."
    ],
    "answer": 4,
-   "why": "The stomach cell comes from the endoderm (digestive tube). Red blood cells, bone tissue, facial muscle and the kidney tubule cell all branch from the mesoderm.",
+   "why": "Glial cells surround and protect neurons. The impulse is transmitted by the axon of one neuron and received by the dendrites of the next, not relayed by glial cells.",
+   "source": "Slides 26-28"
+  },
+  {
+   "id": "hb-130",
+   "q": "Which pairing of a mesoderm region with its derivative is correct?",
+   "options": [
+    "Paraxial mesoderm: notochord",
+    "Lateral mesoderm: facial muscle",
+    "Intermediate mesoderm: kidney tubule cells",
+    "Head mesoderm: red blood cells",
+    "Dorsal mesoderm: kidney tubule cells"
+   ],
+   "answer": 2,
+   "why": "Intermediate mesoderm forms the tubule cells of the kidney. The notochord is dorsal mesoderm, facial muscle comes from head mesoderm, red blood cells come from lateral mesoderm, and paraxial mesoderm forms bone tissue.",
    "source": "Slide 29"
   },
   {
-   "id": "hb-27",
-   "q": "In the picture, which structure separates the thoracic cavity from the abdominal cavity?",
+   "id": "hb-131",
+   "q": "All neural crest cells of an embryo are destroyed before they start to migrate. Which cells will be missing as a result?",
    "options": [
-    "The vertebral canal",
-    "The pericardial cavity",
-    "The diaphragm",
-    "The pelvic cavity",
-    "The cranial cavity"
+    "Epidermal cells of the skin",
+    "Pigment cells of the skin",
+    "Neurons of the brain",
+    "Muscle cells of the face",
+    "Alveolar cells of the lung"
    ],
-   "answer": 2,
-   "why": "The diaphragm separates the thoracic and abdominal cavities. The cranial cavity and vertebral canal are the posterior cavities, and the pericardial cavity is part of the thoracic cavity.",
-   "source": "Slide 30 (figure labels)",
-   "img": {
-    "src": "img/biobasics/cavities_30.webp",
-    "alt": "A side view and a front view of a person with the cranial, vertebral, thoracic, abdominal and pelvic cavities labelled, and the diaphragm marked."
-   }
+   "answer": 1,
+   "why": "Pigment cells (melanocytes) come from the neural crest, a branch of the ectoderm. Epidermal cells and brain neurons are also ectoderm, but they come from the outer surface and the central nervous system branches. Facial muscle is mesoderm and alveolar cells are endoderm.",
+   "source": "Slide 29"
   },
   {
-   "id": "hb-28",
-   "q": "Which of the following statements about tissue membranes is INCORRECT?",
+   "id": "hb-132",
+   "q": "From which germ layers do thyroid cells, pigment cells and red blood cells come, respectively?",
    "options": [
-    "Serous membranes line and lubricate body cavities.",
-    "Mucous membranes line and lubricate the airways and the digestive and reproductive tracts.",
-    "Synovial membranes line joint spaces.",
-    "Mucous membranes form the skin.",
-    "Cutaneous membranes form the skin."
+    "Ectoderm, ectoderm, mesoderm",
+    "Mesoderm, ectoderm, mesoderm",
+    "Endoderm, mesoderm, mesoderm",
+    "Endoderm, ectoderm, endoderm",
+    "Endoderm, endoderm, mesoderm",
+    "None of the above"
    ],
-   "answer": 3,
-   "why": "Cutaneous membranes form the skin. Mucous membranes line and lubricate the airways and the digestive and reproductive tracts.",
+   "answer": 5,
+   "why": "The right series is endoderm (pharynx), ectoderm (neural crest) and mesoderm (lateral). Each series listed has one wrong layer.",
+   "source": "Slide 29"
+  },
+  {
+   "id": "hb-133",
+   "q": "Which statement about the early embryo is FALSE?",
+   "options": [
+    "The blastula stage comes before the gastrula stage.",
+    "The epidermis and the brain come from the same germ layer.",
+    "The notochord and the kidney tubules come from the same germ layer.",
+    "The stomach and the thyroid have cells from the same germ layer.",
+    "The sperm and egg cells come from the same germ layer as the stomach."
+   ],
+   "answer": 4,
+   "why": "Germ cells (sperm and egg) form their own branch, separate from ectoderm, mesoderm and endoderm. Epidermis and brain are ectoderm, notochord and kidney tubules are mesoderm, and stomach and thyroid cells are endoderm.",
+   "source": "Slide 29"
+  },
+  {
+   "id": "hb-134",
+   "q": "A needle goes through the chest wall into a pleural cavity and then into the pericardial cavity. Which statement about these two cavities is TRUE?",
+   "options": [
+    "Both are in the thoracic cavity and are lined by mucous membranes.",
+    "Both are in the thoracic cavity and are lined by synovial membranes.",
+    "Both are in the thoracic cavity and are lined by serous membranes.",
+    "The pleural cavity is thoracic, and the pericardial cavity is abdominal.",
+    "Both belong to the posterior cavity and are lined by serous membranes."
+   ],
+   "answer": 2,
+   "why": "The thoracic cavity includes the pericardial cavity and two pleural cavities. Serous membranes line and lubricate body cavities. Mucous membranes line the airways and the digestive and reproductive tracts. The posterior cavity is the cranial cavity plus the vertebral canal.",
    "source": "Slide 30"
   },
   {
-   "id": "hb-29",
-   "q": "In the picture, which plane separates the body into front and back parts?",
+   "id": "hb-135",
+   "q": "Which pairing of a surface with its tissue membrane is FALSE?",
    "options": [
-    "Midsagittal plane",
-    "Frontal (coronal) plane",
-    "Transverse (horizontal) plane",
-    "Both the midsagittal and transverse planes",
-    "None of the planes shown"
+    "Inner lining of the trachea: mucous membrane",
+    "Wall of the abdominal cavity: serous membrane",
+    "Space inside the knee joint: synovial membrane",
+    "Inner lining of the stomach: serous membrane",
+    "Inner lining of the uterus: mucous membrane"
    ],
-   "answer": 1,
-   "why": "The frontal (coronal) plane separates front from back. The midsagittal plane separates left from right, and the transverse plane separates top from bottom.",
-   "source": "Slide 31 (standard reading of the plane pairs, outside source)",
-   "img": {
-    "src": "img/biobasics/planes_31.webp",
-    "alt": "A woman standing with three flat sheets cutting through her body, labelled frontal, transverse and midsagittal planes, with direction words such as superior, inferior, anterior, posterior, proximal and distal."
-   }
+   "answer": 3,
+   "why": "The digestive tract is lined by a mucous membrane, like the airways and the reproductive tract. Serous membranes line the body cavities around the organs, not the inside of the stomach.",
+   "source": "Slide 30"
   },
   {
-   "id": "hb-30",
-   "q": "Structure A is nearer to the trunk than structure B. Which statement is correct?",
+   "id": "hb-136",
+   "q": "In an embryo, structure X lies dorsal and anterior to structure Y. Which words describe the position of X in a standing adult?",
    "options": [
-    "A is distal to B, and B is proximal to A.",
-    "A is superior to B, and B is inferior to A.",
-    "A is anterior to B, and B is posterior to A.",
-    "A is posterior to B, and B is anterior to A.",
-    "A is proximal to B, and B is distal to A."
+    "Anterior and superior to Y",
+    "Anterior and inferior to Y",
+    "Posterior and superior to Y",
+    "Posterior and inferior to Y",
+    "Posterior and proximal to Y"
    ],
-   "answer": 4,
-   "why": "Proximal means nearer to the trunk and distal means farther away from the trunk. Superior, inferior, anterior and posterior describe head-to-foot and front-to-back positions instead.",
+   "answer": 2,
+   "why": "Different words are used for the embryo. Dorsal matches posterior (toward the back) in the adult, and embryonic anterior matches superior (toward the head). The word anterior means \"toward the front\" only in the adult terms.",
+   "source": "Slide 31"
+  },
+  {
+   "id": "hb-137",
+   "q": "One flat scan image shows the breastbone, a vertebra, the left lung and the right lung. The person is standing. In which plane was the image taken?",
+   "options": [
+    "Midsagittal plane",
+    "Frontal plane",
+    "Transverse plane",
+    "Either the midsagittal or the frontal plane",
+    "Either the frontal or the transverse plane"
+   ],
+   "answer": 2,
+   "why": "The image contains front and back (breastbone and vertebra) and also left and right (both lungs). Only a horizontal cut, the transverse plane, shows both. A frontal image cannot hold front and back together, and a midsagittal image cannot hold left and right together.",
    "source": "Slide 31"
   }
  ],
