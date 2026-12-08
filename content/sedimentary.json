@@ -1414,112 +1414,6 @@
  ],
  "quiz": [
   {
-   "id": "sed-1",
-   "q": "After a granite has undergone intense chemical weathering, what mineral would most of the remaining sand grains be?",
-   "options": [
-    "Feldspar",
-    "Biotite",
-    "Quartz",
-    "Olivine",
-    "Clay"
-   ],
-   "answer": 2,
-   "why": "Feldspar turns into clay and biotite breaks down, but quartz is very resistant, so quartz grains are left. Clay is far too fine to be sand."
-  },
-  {
-   "id": "sed-2",
-   "q": "Frost wedging is possible as a mechanical weathering agent because:\n(a) water has a low density\n(b) water expands when it freezes\n(c) water contracts when it freezes\n(d) Earth has temperature variations resulting in a freeze-thaw cycle",
-   "options": [
-    "(a) only",
-    "(b) only",
-    "(c) only",
-    "(d) only",
-    "both (b) and (d)"
-   ],
-   "answer": 4,
-   "why": "Ice takes up more room than water, and the temperature must cross 0 C again and again so the water freezes, melts and refills the widening crack."
-  },
-  {
-   "id": "sed-3",
-   "q": "A 2 m x 2 m x 2 m block of rock is split into eight 1 m cubes. How does its total surface area change?",
-   "options": [
-    "It stays at 24 m2",
-    "From 24 m2 to 48 m2",
-    "From 8 m2 to 48 m2",
-    "From 24 m2 to 12 m2",
-    "From 12 m2 to 24 m2"
-   ],
-   "answer": 1,
-   "why": "The big block has 6 faces of 4 m2 = 24 m2. Each 1 m cube has 6 x 1 = 6 m2, and 8 cubes give 48 m2. Same volume, double the surface, so chemical weathering is faster."
-  },
-  {
-   "id": "sed-4",
-   "q": "Which mineral weathers fastest at Earth's surface?",
-   "options": [
-    "Quartz",
-    "Muscovite",
-    "K-feldspar",
-    "Olivine",
-    "Biotite"
-   ],
-   "answer": 3,
-   "why": "Minerals that crystallize first at high temperature (top of Bowen's series, such as olivine) weather fastest. Quartz is at the bottom and is the most resistant.",
-   "source": "Textbook 5.2.2 (Goldich series)"
-  },
-  {
-   "id": "sed-5",
-   "q": "Which of these are mechanical weathering? I. Frost wedging\nII. Oxidation\nIII. Root wedging",
-   "options": [
-    "I and III only",
-    "I only",
-    "II only",
-    "I, II and III",
-    "none of the above"
-   ],
-   "answer": 0,
-   "why": "Frost wedging and root wedging physically pry rock apart. Oxidation (iron plus oxygen) changes the mineral, so it is chemical weathering."
-  },
-  {
-   "id": "sed-6",
-   "q": "Which of the following is NOT one of the four soil-forming factors?",
-   "options": [
-    "Climate and vegetation",
-    "Time",
-    "Magnetic polarity of the bedrock",
-    "Slope steepness and wetness",
-    "Substrate composition"
-   ],
-   "answer": 2,
-   "why": "The four soil-forming factors are climate and vegetation, substrate composition, slope steepness and wetness, and time."
-  },
-  {
-   "id": "sed-7",
-   "q": "A soil profile is very thick, deep red, and its B horizon contains mostly iron and aluminum oxides. What climate formed it?",
-   "options": [
-    "Polar",
-    "Desert",
-    "Temperate",
-    "Any climate, if given enough time",
-    "Hot and wet (tropical)"
-   ],
-   "answer": 4,
-   "why": "Heavy rain leaches away soluble material and leaves iron and aluminum oxide residue. Tropical soil and the Oxisol description say exactly this."
-  },
-  {
-   "id": "sed-8",
-   "q": "Where is chemical weathering usually the DOMINANT weathering process?",
-   "options": [
-    "Cold, dry polar regions",
-    "Hot, dry deserts",
-    "Ground that is frozen all year",
-    "Warm, humid environments",
-    "Deep inside solid, unfractured bedrock"
-   ],
-   "answer": 3,
-   "why": "Chemical reactions need water and heat. Higher temperatures speed them up, and humid places supply plenty of water.",
-   "source": "Textbook 5.2.2"
-  },
-  {
    "id": "sed-9",
    "q": "Which of the following is NOT used in classifying clastic sedimentary rocks?",
    "options": [
@@ -1530,7 +1424,8 @@
     "sorting"
    ],
    "answer": 2,
-   "why": "Clastic rocks are classified by clast size, angularity (rounding), sorting and composition. Colour is not a classification criterion."
+   "why": "Clastic rocks are classified by the size, shape (angularity), sorting and composition of their clasts. Colour can come from a tiny amount of iron oxide and tells you little about the clasts.",
+   "source": "admin-only: 2026 first midterm examples, question 13"
   },
   {
    "id": "sed-10",
@@ -1543,206 +1438,808 @@
     "Chemical"
    ],
    "answer": 0,
-   "why": "The four types are clastic, biochemical, organic and chemical. Mafic describes igneous rock composition."
+   "why": "The four types are clastic, biochemical, organic and chemical. Mafic describes igneous rocks that are rich in magnesium and iron.",
+   "source": "admin-only: 2026 first midterm examples, question 14"
   },
   {
-   "id": "sed-11",
-   "q": "A sandstone is made of well-sorted, well-rounded quartz grains. What does this suggest?",
+   "id": "sed-101",
+   "q": "Bedforms are...?",
    "options": [
-    "Short transport from a nearby source",
-    "Rapid deposition by a landslide",
-    "Deposition directly from glacial ice",
-    "Long transport and reworking, as on a beach or desert dunes",
-    "Formation by metamorphism"
-   ],
-   "answer": 3,
-   "why": "Rounding means grains were worn during a long trip or energetic transport, and wind and beach sands are very well sorted. Glacial deposits are poorly sorted."
-  },
-  {
-   "id": "sed-12",
-   "q": "A rock contains angular, centimetre-sized clasts in a poorly sorted mix. What is it most likely?",
-   "options": [
-    "Conglomerate, deposited far from its source",
-    "Breccia, deposited close to its source",
-    "Shale, deposited in deep water",
-    "Quartz sandstone, deposited on a beach",
-    "Hornfels"
-   ],
-   "answer": 1,
-   "why": "Clasts over 2 mm that are angular make a breccia. Sharp corners mean the grains did not travel far."
-  },
-  {
-   "id": "sed-13",
-   "q": "In a turbidite graded bed, the grains are coarsest at the TOP. What does this most likely mean?",
-   "options": [
-    "The bed has been turned upside down (overturned) by deformation",
-    "The current got stronger over time",
-    "It is a chemical sedimentary rock",
-    "It formed by wind",
-    "It is a metamorphic structure"
+    "Structures formed in sediment during and soon after deposition.",
+    "The thicknesses of sedimentary beds.",
+    "Layers that look like sedimentary beds that aren't really.",
+    "Structures that form during metamorphism of sediments.",
+    "Specialized sleeping platforms for geologists."
    ],
    "answer": 0,
-   "why": "A normal turbidite is coarse at the base and fine at the top because the current slows. Coarse on top is a clue the layers may be upside down. (Another process could cause it; the usual pattern is normal grading, coarse at the base.)"
+   "why": "Ripples, dunes, cross beds and mudcracks all form while the sediment is being laid down or is still soft. They are not the beds themselves or their thickness.",
+   "source": "admin-only: 2026 first midterm examples, question 15"
   },
   {
-   "id": "sed-14",
-   "q": "Thick layers of halite and gypsum in a rock sequence indicate that the area was once:",
-   "options": [
-    "A deep, cold ocean",
-    "A coral reef in clear tropical water",
-    "A swamp full of plants",
-    "A glacier",
-    "A restricted basin or lake where evaporation exceeded water input"
-   ],
-   "answer": 4,
-   "why": "Halite and gypsum are evaporites: salts left when water evaporates faster than it is replaced."
-  },
-  {
-   "id": "sed-15",
-   "q": "In a vertical sequence going upward, sandstone is overlain by shale, which is overlain by limestone. What does this record?",
-   "options": [
-    "Regression, as sea level fell",
-    "Transgression, as sea level rose",
-    "Metamorphism",
-    "A desert drying out",
-    "Nothing; sequences are random"
-   ],
-   "answer": 1,
-   "why": "Beach sand is shallow, mud lies farther offshore, and limestone farther still. Deeper-water rock on top means the shoreline moved inland as sea level rose."
-  },
-  {
-   "id": "sed-16",
-   "q": "How do cross beds form?",
-   "options": [
-    "Ripples or dunes migrate downcurrent; sand moves down the steep slope of the dune and each slip face is buried by the next avalanche",
-    "Mud settles slowly from still water",
-    "Wet mud dries and shrinks into polygons",
-    "Water freezes in cracks",
-    "Seawater evaporates and salts crystallize"
-   ],
-   "answer": 0,
-   "why": "The buried slip faces of migrating ripples and dunes are the inclined layers called cross beds."
-  },
-  {
-   "id": "sed-17",
+   "id": "sed-102",
    "q": "The most common mineral making up the fossils in biochemical sedimentary rocks is:",
    "options": [
     "siderite",
     "calcite",
     "travertine",
     "apatite",
-    "both siderite and calcite"
+    "both A and B"
    ],
    "answer": 1,
-   "why": "Limestone is mostly calcite built from shells and reefs. Shells start as aragonite (same formula) and usually revert to calcite. Travertine is a rock, not a mineral."
+   "why": "Most shells and reefs are calcium carbonate, which ends up as calcite. Travertine is also calcite, but it is a rock from springs and caves, not a shell mineral.",
+   "source": "admin-only: 2026 first midterm examples, question 16"
   },
   {
-   "id": "sed-18",
+   "id": "sed-103",
    "q": "What underlies the sedimentary cover of a continent?",
    "options": [
     "the mantle",
     "the asthenosphere",
-    "the ocean floor",
     "the basement",
-    "the atmosphere"
+    "the garage",
+    "the porch"
+   ],
+   "answer": 2,
+   "why": "Basement is the older igneous and metamorphic rock below the layered cover. The mantle starts much deeper, below the whole crust.",
+   "source": "admin-only: 2026 first midterm examples, question 17"
+  },
+  {
+   "id": "sed-104",
+   "q": "The variety of sedimentary rocks that are classified as \"chemical\" are typically produced by?",
+   "options": [
+    "evaporation of seawater",
+    "evaporation of freshwater",
+    "circulation of ocean currents",
+    "circulation of the atmosphere",
+    "all of the above"
+   ],
+   "answer": 0,
+   "why": "Chemical rocks crystallize straight from water, typically as salts left behind when seawater evaporates. Fresh water holds too little dissolved salt to leave thick beds.",
+   "source": "Sed slide 53 (review question)"
+  },
+  {
+   "id": "sed-105",
+   "q": "The Earth (normalized to its size) has much greater volumes of sedimentary rocks than the other terrestrial planets (with the possible exception of megaregolith) because of ...?",
+   "options": [
+    "being hotter",
+    "higher gravity",
+    "denser atmosphere",
+    "greater weathering rates",
+    "being colder"
    ],
    "answer": 3,
-   "why": "Sedimentary rock is a thin cover over older basement rock (labelled Layer, Cover, Basement in the diagram)."
+   "why": "Earth's liquid water, air and life weather rock quickly, which makes far more sediment. A dense atmosphere alone isn't enough: Venus has one, but no liquid water.",
+   "source": "Sed slide 54 (review question)"
   },
   {
-   "id": "sed-19",
-   "q": "In a delta, which beds slope downstream and collect gravel and sand?",
+   "id": "sed-106",
+   "q": "Calgary sits on what type of accommodation space?",
    "options": [
-    "Topset beds",
-    "Foreset beds",
-    "Bottomset beds",
-    "Floodplain beds",
-    "Contact beds"
+    "rift basin",
+    "passive margin",
+    "intracontinental basin",
+    "foreland basin",
+    "wash basin"
+   ],
+   "answer": 3,
+   "why": "The weight of the Rocky Mountains bent the plate down beside them, and that low area filled with sediment. This is a foreland basin.",
+   "source": "Sed slide 55 (review question)"
+  },
+  {
+   "id": "sed-107",
+   "q": "A sedimentary bed may have?",
+   "options": [
+    "bedstylings",
+    "bedforms",
+    "bed pans",
+    "bed beer",
+    "bed indicators of the future"
    ],
    "answer": 1,
-   "why": "Topsets are nearly horizontal gravel, foresets are the sloping gravel and sand, and bottomsets are horizontal fine sediment."
+   "why": "Bedforms are structures such as ripples, dunes, cross beds and mudcracks.",
+   "source": "Sed slide 56 (review question)"
   },
   {
-   "id": "sed-20",
-   "q": "Which of these statements are correct? I. Regression results in subaerial exposure and an increased tendency for erosion. II. Transgression moves the shoreline seaward. III. Sedimentary strata can record deepening or shallowing upward.",
+   "id": "sed-108",
+   "q": "What geologic feature/process typically limits the size of the largest lumps of intact rock?",
    "options": [
-    "I only",
-    "II only",
-    "I and III only",
-    "I, II and III",
+    "faults",
+    "rock strength",
+    "jointing",
+    "weathering rates",
+    "erosion"
+   ],
+   "answer": 2,
+   "why": "Joints are natural cracks that cut almost all rock near the surface, so an intact block can't be bigger than the space between them.",
+   "source": "Weathering slide 24 (review question)"
+  },
+  {
+   "id": "sed-109",
+   "q": "Frost wedging is possible as a mechanical weathering agent because... ?",
+   "options": [
+    "water has a low density",
+    "water expands when it freezes",
+    "water contracts when it freezes",
+    "Earth has temperature variations resulting in a freeze-thaw cycle",
+    "both B and D"
+   ],
+   "answer": 4,
+   "why": "Freezing water expands and pushes the crack open, and the repeated freeze-thaw cycle lets new water in to do it again. Either one alone does little.",
+   "source": "Weathering slide 25 (review question)"
+  },
+  {
+   "id": "sed-110",
+   "q": "If you were experiencing cavernous weathering, what would be growing on you...?",
+   "options": [
+    "salt crystals",
+    "bacteria",
+    "cavities",
+    "mushrooms",
+    "both A and C"
+   ],
+   "answer": 4,
+   "why": "Salt crystals grow in the pores and push grains off, and the holes (cavities) grow bigger as the grains fall out. So both are growing.",
+   "source": "Weathering slide 26 (review question)"
+  },
+  {
+   "id": "sed-111",
+   "q": "Does the presence of life/organisms increase the rate of chemical weathering on the Earth?",
+   "options": [
+    "yes",
+    "no",
+    "ask someone in the back row",
+    "only when dissolution is occurring",
+    "only in the polar regions"
+   ],
+   "answer": 0,
+   "why": "Lichens, bacteria and roots release acids that attack minerals, so life speeds up chemical weathering in general, not just dissolution.",
+   "source": "Weathering slide 27 (review question)"
+  },
+  {
+   "id": "sed-112",
+   "q": "Halite dissolves easily in water because the...?",
+   "options": [
+    "hydrogen side of water pulls on sodium and the oxygen side on chloride",
+    "oxygen side of water pulls on sodium and the hydrogen side on chloride",
+    "oxygen in water combines with the sodium to make rust",
+    "water reacts with the halite to make clay",
+    "water molecules have no charge and slip between the ions"
+   ],
+   "answer": 1,
+   "why": "Water is polar: its oxygen side is slightly negative and its hydrogen side slightly positive. Opposites attract, so oxygen pulls on positive sodium and hydrogen on negative chloride.",
+   "source": "Weathering slides 8, 10"
+  },
+  {
+   "id": "sed-113",
+   "q": "Use the following figure. If the last block were cut again, into cubes 1 cm wide, its total surface area would be...?",
+   "options": [
+    "120 m2",
+    "360 m2",
+    "600 m2",
+    "6,000 m2",
+    "60,000 m2"
+   ],
+   "answer": 2,
+   "why": "The uncut block has 6 m2 of surface, so it is 1 m wide. A million cubes of 1 cm each have 6 cm2, which adds up to 600 m2. Cubes ten times narrower give ten times the surface.",
+   "source": "Weathering slide 3",
+   "img": {
+    "src": "img/sedimentary/weathering3.webp",
+    "slide": "Weathering 3",
+    "alt": "Cubes cut into more and more pieces with growing surface area, and a granite breaking down into loose quartz grains and clay."
+   }
+  },
+  {
+   "id": "sed-114",
+   "q": "In the Yukon and in the Amazon, a granite cliff would mostly break down to, respectively...?",
+   "options": [
+    "clay with quartz sand, and angular granite blocks",
+    "angular granite blocks, and fresh feldspar sand",
+    "rounded quartz pebbles, and calcite mud",
+    "angular granite blocks, and clay with quartz sand",
+    "clay with quartz sand, and clay with quartz sand"
+   ],
+   "answer": 3,
+   "why": "Cold places with many freeze-thaw cycles mainly break rock mechanically. Warm, wet places weather it chemically, so feldspar turns to clay and only the quartz grains survive.",
+   "source": "Weathering slides 3, 5"
+  },
+  {
+   "id": "sed-115",
+   "q": "Salt wedging counts as mechanical weathering because the salt...?",
+   "options": [
+    "dissolves the cement between grains",
+    "reacts with feldspar to make clay",
+    "pushes grains apart as it crystallizes",
+    "combines with iron in the grains",
+    "makes the pore water more acidic"
+   ],
+   "answer": 2,
+   "why": "The growing crystals pry the rock apart and the rock's own minerals don't change. The other choices would all be chemical reactions.",
+   "source": "Weathering slide 7"
+  },
+  {
+   "id": "sed-116",
+   "q": "If water shrank when it froze, which of the following would stop working?",
+   "options": [
+    "frost wedging",
+    "root wedging",
+    "salt wedging",
+    "both A and B",
+    "both A and C"
+   ],
+   "answer": 0,
+   "why": "Only frost wedging gets its push from ice taking up more room than water. Roots push by growing, and salt crystals push by growing as the water evaporates.",
+   "source": "Weathering slides 5-7"
+  },
+  {
+   "id": "sed-117",
+   "q": "Granite that formed 10 km down peels off in curved sheets at the surface because erosion...?",
+   "options": [
+    "removed its load, so it shrank",
+    "cooled it, so it expanded",
+    "added load, so it bent",
+    "wetted it, so its quartz rotted",
+    "removed its load, so it expanded"
+   ],
+   "answer": 4,
+   "why": "Deep rock is squeezed by the weight above it. When that weight is eroded away the rock expands and cracks into sheets (exfoliation joints) parallel to the surface.",
+   "source": "Weathering slide 4"
+  },
+  {
+   "id": "sed-118",
+   "q": "Which of the following doesn't break rock by pushing it apart?",
+   "options": [
+    "ice in a joint",
+    "roots in a joint",
+    "carbonic acid in a joint",
+    "salt crystals in the pores",
     "none of the above"
    ],
    "answer": 2,
-   "why": "Transgression moves the shore inland, so statement II is false. Regression exposes land to erosion and strata record both deepening and shallowing."
+   "why": "Carbonic acid dissolves or alters the minerals, which is chemical weathering. Ice, roots and salt crystals all wedge the rock open as they grow.",
+   "source": "Weathering slides 5-7, 27"
   },
   {
-   "id": "sed-21",
-   "q": "Polygonal cracks are preserved in a layer of ancient mud. What does this tell you about the mud?",
+   "id": "sed-119",
+   "q": "Basalt usually weathers faster than granite in the same climate because basalt's minerals...?",
    "options": [
-    "It was deposited in the deep ocean basin",
-    "It was deposited by a turbidity current",
-    "It was frozen solid under a glacier",
-    "It was cemented by calcite",
-    "It was wet and later dried out, so it was alternately covered and exposed to air"
+    "crystallized at lower temperatures",
+    "crystallized at higher temperatures",
+    "contain more silica",
+    "formed deeper underground",
+    "are richer in potassium"
+   ],
+   "answer": 1,
+   "why": "Minerals that form hottest, such as olivine and pyroxene, are the least stable at the cool, wet surface. Granite is rich in quartz, which forms last and resists weathering.",
+   "source": "Weathering slide 10"
+  },
+  {
+   "id": "sed-120",
+   "q": "A beach sand full of fresh olivine grains must have come from...?",
+   "options": [
+    "a granite source far away",
+    "a granite source nearby",
+    "a mafic source far away",
+    "an old quartz sandstone nearby",
+    "a mafic source nearby"
    ],
    "answer": 4,
-   "why": "Mudcracks are desiccation (drying) features and indicate alternate wet and dry terrestrial conditions."
+   "why": "Olivine is a mineral of mafic and ultramafic rock, and it weathers very quickly. If it is still fresh, the grains can't have travelled far or for long.",
+   "source": "Weathering slides 3, 10"
   },
   {
-   "id": "sed-22",
-   "q": "As seawater evaporates, which mineral precipitates FIRST?",
+   "id": "sed-121",
+   "q": "The big round granite boulders in the Mojave Desert got their shape...?",
    "options": [
-    "Halite",
-    "Gypsum",
-    "Calcite",
-    "Potassium and magnesium salts",
-    "They all precipitate at the same moment"
-   ],
-   "answer": 2,
-   "why": "The order is calcite (about 50% of seawater left), gypsum or anhydrite (20%), halite (10%), then potassium and magnesium salts (5%). The least soluble precipitate first.",
-   "source": "Textbook 5.3.3"
-  },
-  {
-   "id": "sed-23",
-   "q": "Which statements about lithification are correct? I. Compaction squeezes grains together and drives out water. II. Cementation glues grains using minerals such as calcite, silica or iron oxide. III. Lithification requires the sediment to melt.",
-   "options": [
-    "I and II only",
-    "I only",
-    "II only",
-    "I, II and III",
-    "III only"
-   ],
-   "answer": 0,
-   "why": "Lithification is burial compaction plus cementation, not melting. Melting would make an igneous rock."
-  },
-  {
-   "id": "sed-24",
-   "q": "A deposit contains boulders, pebbles, sand and mud all mixed together. Which environment fits best?",
-   "options": [
-    "Wind-blown desert dunes",
-    "A beach",
-    "The deep abyssal plain",
-    "A glacier",
-    "A quiet lagoon"
+    "in rivers, by tumbling a long way",
+    "in the magma, by cooling as round blobs",
+    "under ice, by being ground smooth",
+    "in place, by losing their corners fastest",
+    "in place, by shrinking as they cooled"
    ],
    "answer": 3,
-   "why": "Glacial deposits are the most poorly sorted sediments in nature. Wind and beach sands are very well sorted, and lagoons and the deep sea hold fine sediment.",
-   "source": "Textbook 5.3.2, 5.5.3"
+   "why": "Weathering attacks a corner from three sides, an edge from two and a face from one. So jointed blocks turn into rounded boulders without going anywhere.",
+   "source": "Weathering slide 11"
   },
   {
-   "id": "sed-25",
-   "q": "Two patches of the same rock type: one on a gentle slope and one on a steep cliff. Which has thicker soil and why?",
+   "id": "sed-122",
+   "q": "Rusty rings on pyrite, clay on feldspar and pits in limestone come from, respectively...?",
    "options": [
-    "The steep cliff, because gravity piles soil up on it",
-    "Both are the same because the rock is the same",
-    "The steep cliff, because rain is heavier there",
-    "Neither forms soil; soil only forms on lava",
-    "The gentle slope, because soil stays in place instead of washing or falling away"
+    "hydrolysis, oxidation and dissolution",
+    "oxidation, dissolution and hydrolysis",
+    "dissolution, hydrolysis and oxidation",
+    "oxidation, hydrolysis and dissolution",
+    "hydrolysis, dissolution and oxidation"
+   ],
+   "answer": 3,
+   "why": "Iron plus oxygen makes rust, feldspar plus acidic water makes clay, and calcite simply goes into solution and leaves pits.",
+   "source": "Weathering slides 8-10"
+  },
+  {
+   "id": "sed-123",
+   "q": "Most beach sand is quartz because quartz...?",
+   "options": [
+    "resists chemical weathering",
+    "is hard and has no cleavage",
+    "is the most common mineral in the crust",
+    "both A and B",
+    "both A and C"
+   ],
+   "answer": 3,
+   "why": "Quartz barely reacts with water, and with no cleavage it doesn't split easily as it tumbles. Feldspar is more common in the crust, but it turns to clay.",
+   "source": "Weathering slides 3, 10"
+  },
+  {
+   "id": "sed-124",
+   "q": "Calcrete builds up in desert soils and not in tropical ones because in a desert...?",
+   "options": [
+    "the rocks contain much more calcite",
+    "the heat melts calcite into a crust",
+    "too little rain falls to wash the calcite out",
+    "so much rain falls that calcite is washed in",
+    "plants turn humus into calcite"
+   ],
+   "answer": 2,
+   "why": "With little rain, dissolved calcite moves down only a short way and is left in the soil. Heavy tropical rain washes it out completely.",
+   "source": "Weathering slides 17-19"
+  },
+  {
+   "id": "sed-125",
+   "q": "If Alberta's climate turned hot and very rainy for a million years, its soils would become...?",
+   "options": [
+    "thicker, redder and richer in nutrients",
+    "thinner, paler and richer in calcite",
+    "thicker, redder and poorer in nutrients",
+    "thicker, blacker and richer in humus",
+    "thinner, redder and poorer in nutrients"
+   ],
+   "answer": 2,
+   "why": "Heat and heavy rain weather rock deeply and wash out nutrients and calcite. What stays behind is mostly iron and aluminum oxide, which is red.",
+   "source": "Weathering slides 18-20"
+  },
+  {
+   "id": "sed-126",
+   "q": "The E and B horizons of a soil are zones of, respectively...?",
+   "options": [
+    "accumulation and leaching",
+    "leaching and accumulation",
+    "humus and leaching",
+    "leaching and broken bedrock",
+    "accumulation and humus"
+   ],
+   "answer": 1,
+   "why": "Water moving down strips iron, aluminum and clay from the E horizon (leaching) and leaves them in the B horizon below (accumulation). Broken bedrock is the C horizon.",
+   "source": "Weathering slides 14-16"
+  },
+  {
+   "id": "sed-127",
+   "q": "Which of the following doesn't make a soil thin?",
+   "options": [
+    "a steep slope",
+    "a young land surface",
+    "a very hard substrate",
+    "a warm, wet climate",
+    "none of the above"
+   ],
+   "answer": 3,
+   "why": "Warm, wet climates have the thickest soils because weathering goes deep. Steep slopes lose their soil, hard rock weathers slowly, and a young surface has had little time.",
+   "source": "Weathering slides 16-21"
+  },
+  {
+   "id": "sed-128",
+   "q": "Soils in a marsh, on permafrost and on fresh river mud with no horizons are, respectively...?",
+   "options": [
+    "Gelisol, Histosol and Entisol",
+    "Histosol, Entisol and Gelisol",
+    "Aridisol, Gelisol and Oxisol",
+    "Histosol, Gelisol and Entisol",
+    "Entisol, Gelisol and Histosol"
+   ],
+   "answer": 3,
+   "why": "Histosols are rich in organic matter (swamps and marshes), Gelisols are frozen, and Entisols are too recent to have horizons.",
+   "source": "Weathering slide 22"
+  },
+  {
+   "id": "sed-129",
+   "q": "Oxisols hold up lush rainforest but make poor farmland once the trees are gone, because...?",
+   "options": [
+    "their thick humus layer is too acidic",
+    "rain has leached their nutrients",
+    "their calcite layer stops the roots",
+    "their clay swells and cracks",
+    "their horizons are too young"
+   ],
+   "answer": 1,
+   "why": "Heavy rain has left little but iron and aluminum oxides. The forest lives on nutrients recycled from its own dead leaves, so clearing the trees removes the supply.",
+   "source": "Weathering slides 18, 22"
+  },
+  {
+   "id": "sed-130",
+   "q": "Coal is called organic and limestone biochemical because...?",
+   "options": [
+    "coal formed on land, and limestone in the sea",
+    "coal was heated, and limestone was cooled",
+    "coal is the remains themselves, and limestone is mineral shells",
+    "coal is mineral shells, and limestone is the remains themselves",
+    "coal settled as grains, and limestone crystallized without life"
+   ],
+   "answer": 2,
+   "why": "Organic rock is made of the carbon-rich remains of living things. Biochemical rock is made of the mineral shells that organisms built from dissolved ions.",
+   "source": "Sed slides 10, 21, 23"
+  },
+  {
+   "id": "sed-131",
+   "q": "One weathering granite can supply both a sandstone and a limestone because it releases...?",
+   "options": [
+    "feldspar grains for the first and calcite grains for the second",
+    "quartz grains for the first and dissolved ions for the second",
+    "dissolved ions for the first and quartz grains for the second",
+    "quartz grains for the first and clay for the second",
+    "dissolved silica for the first and shells for the second"
+   ],
+   "answer": 1,
+   "why": "Weathering gives solid grains and dissolved ions. The quartz grains become sand, and calcium ions washed to the sea can be built into shells. Granite contains no calcite.",
+   "source": "Sed slide 10; Weathering slide 3"
+  },
+  {
+   "id": "sed-132",
+   "q": "A sandstone full of fresh feldspar grains tells you that its sand...?",
+   "options": [
+    "sat for a long time in a tropical soil",
+    "was reworked for ages on a beach",
+    "came from a limestone",
+    "was carried far by a big river",
+    "was buried quickly, close to its source"
    ],
    "answer": 4,
-   "why": "Thicker soil develops over gentler slopes. Steep slopes shed soil and leave exposed rock."
+   "why": "Feldspar turns to clay if it has time and water. Fresh feldspar means the granite broke up and its sand was buried before much chemical weathering could happen.",
+   "source": "Sed slide 18; Weathering slides 3, 10"
   },
-  {"id": "sed-26", "q": "Soil 1 has very little organic matter and a horizon rich in carbonate. Soil 2 comes from a marsh and is very rich in organic matter. Which soil orders are they?", "options": ["Soil 1 is an Oxisol and soil 2 is a Histosol", "Soil 1 is an Aridisol and soil 2 is a Gelisol", "Soil 1 is a Gelisol and soil 2 is an Oxisol", "Soil 1 is a Histosol and soil 2 is an Aridisol", "Soil 1 is an Aridisol and soil 2 is a Histosol"], "answer": 4, "why": "Low organic matter and a carbonate horizon mark an Aridisol, the soil of dry regions, and an organic-rich marsh soil is a Histosol. An Oxisol is a very weathered tropical soil rich in iron and aluminum oxides, and a Gelisol has permafrost.", "source": "Weathering slides 22-23"}
+  {
+   "id": "sed-133",
+   "q": "Rounded pebbles, angular pebbles and pebbles scattered in mud make, respectively...?",
+   "options": [
+    "breccia, conglomerate and diamictite",
+    "conglomerate, diamictite and breccia",
+    "diamictite, breccia and conglomerate",
+    "conglomerate, breccia and diamictite",
+    "breccia, diamictite and conglomerate"
+   ],
+   "answer": 3,
+   "why": "All three have clasts over 2 mm. Conglomerate clasts are rounded, breccia clasts are angular, and a diamictite has large clasts in a muddy matrix.",
+   "source": "Sed slides 13-17"
+  },
+  {
+   "id": "sed-134",
+   "q": "Which of the following is not true of sand turning into sandstone?",
+   "options": [
+    "burial squeezes water out from between the grains",
+    "cement fills the pores first, and then the grains are squeezed",
+    "the cement can be calcite, silica or iron oxide",
+    "the ions in the cement arrive in groundwater",
+    "the pore space shrinks as the sand is buried"
+   ],
+   "answer": 1,
+   "why": "Compaction starts as soon as the sand is buried, and cement then grows in the pores that are left. If cement filled the pores first, the grains could hardly be squeezed.",
+   "source": "Sed slide 12"
+  },
+  {
+   "id": "sed-135",
+   "q": "Smooth round boulders mixed with smooth round sand grains are...?",
+   "options": [
+    "well sorted and well rounded",
+    "well sorted and poorly rounded",
+    "poorly sorted and poorly rounded",
+    "moderately sorted and angular",
+    "poorly sorted and well rounded"
+   ],
+   "answer": 4,
+   "why": "Sorting is about the range of sizes, and here sizes are mixed. Rounding is about corners, and here the corners are gone. A deposit can have one without the other.",
+   "source": "Sed slides 14, 15"
+  },
+  {
+   "id": "sed-136",
+   "q": "In a red quartz sandstone, the iron oxide is usually...?",
+   "options": [
+    "the cause of the colour",
+    "the main kind of clast",
+    "a cement between the grains",
+    "both A and B",
+    "both A and C"
+   ],
+   "answer": 4,
+   "why": "A thin coating of iron oxide is enough to make quartz sand red, and it can also glue the grains together. The clasts themselves are still quartz.",
+   "source": "Sed slides 12, 27; Weathering slide 9"
+  },
+  {
+   "id": "sed-137",
+   "q": "Which of the following is not a clastic rock?",
+   "options": [
+    "diamictite",
+    "mudstone",
+    "siltstone",
+    "breccia",
+    "none of the above"
+   ],
+   "answer": 4,
+   "why": "All four are made of broken grains, from boulders and pebbles in diamictite and breccia down to clay-sized grains in mudstone.",
+   "source": "Sed slides 16-19"
+  },
+  {
+   "id": "sed-138",
+   "q": "Chert can form from...?",
+   "options": [
+    "the calcite shells of reef animals",
+    "the silica shells of plankton",
+    "silica carried by groundwater",
+    "both A and B",
+    "both B and C"
+   ],
+   "answer": 4,
+   "why": "Silica shells of diatoms and radiolarians make biochemical chert, and silica left by groundwater makes chemical chert. Calcite shells make limestone.",
+   "source": "Sed slides 22, 26"
+  },
+  {
+   "id": "sed-139",
+   "q": "If 85% of the seawater in a closed lagoon evaporates, which minerals will have formed?",
+   "options": [
+    "calcite",
+    "calcite and gypsum",
+    "gypsum and halite",
+    "calcite, gypsum and halite",
+    "halite and potassium salts"
+   ],
+   "answer": 1,
+   "why": "With 15% of the water left, the lagoon has passed the points for calcite (about 50% left) and gypsum (about 20% left). Halite only starts at about 10% left.",
+   "source": "Sed slide 24"
+  },
+  {
+   "id": "sed-140",
+   "q": "Which of the following is not a biochemical rock?",
+   "options": [
+    "reef limestone",
+    "diatom chert",
+    "cave travertine",
+    "shell limestone",
+    "none of the above"
+   ],
+   "answer": 2,
+   "why": "Travertine is calcite that crystallizes straight from cave or spring water, so it is a chemical rock. The others are made of the shells and skeletons of organisms.",
+   "source": "Sed slides 21, 22, 25"
+  },
+  {
+   "id": "sed-141",
+   "q": "Which of the following can be made of calcite?",
+   "options": [
+    "stalactites",
+    "reef limestone",
+    "the cement in a sandstone",
+    "calcrete in a desert soil",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "The same mineral turns up in all four: it crystallizes in caves, makes up shells and reefs, is left by groundwater as cement, and collects in dry soils.",
+   "source": "Sed slides 12, 21, 25; Weathering slide 19"
+  },
+  {
+   "id": "sed-142",
+   "q": "Very well-sorted sandstone with cross beds several metres high, sloping down to the south, suggests...?",
+   "options": [
+    "desert dunes and a wind from the south",
+    "a submarine fan and a current from the north",
+    "desert dunes and a wind from the north",
+    "a glacier and ice from the north",
+    "a floodplain and a river from the south"
+   ],
+   "answer": 2,
+   "why": "Cross beds are buried slip faces, and they slope down the way the current was going. A wind blowing toward the south comes from the north. Tall cross beds in well-sorted sand fit dunes.",
+   "source": "Sed slides 30-34"
+  },
+  {
+   "id": "sed-143",
+   "q": "A stack of turbidite beds is coarse at the top of each bed and fine at the base. This means that...?",
+   "options": [
+    "each current sped up before it stopped",
+    "the source of the sand moved closer",
+    "mud was squeezed down through the sand",
+    "the beds built up as the sea got shallower",
+    "the beds have been turned upside down"
+   ],
+   "answer": 4,
+   "why": "A turbidity current slows down, so the coarse grains settle first and end up at the base. If the coarse side is on top, the whole stack has been overturned.",
+   "source": "Sed slides 35-37"
+  },
+  {
+   "id": "sed-144",
+   "q": "Mudcracks in the middle of a thick marine shale record...?",
+   "options": [
+    "a short transgression that left the mud dry",
+    "a short transgression that put the mud in deeper water",
+    "a short regression that left the mud dry",
+    "a short regression that put the mud in deeper water",
+    "a steady sea level, with the mud cracking under its load"
+   ],
+   "answer": 2,
+   "why": "Mud cracks when it dries in air, so the sea must have withdrawn for a time, and that is a regression. A transgression is a rising sea moving inland. The marine mud above the cracks shows that the sea came back.",
+   "source": "Sed slides 38, 49"
+  },
+  {
+   "id": "sed-145",
+   "q": "A formation is different from a bed because a formation...?",
+   "options": [
+    "is any layer thicker than 1 cm",
+    "can be recognized and mapped over a region",
+    "formed during one single event",
+    "contains fossils of one single age",
+    "all of the above"
+   ],
+   "answer": 1,
+   "why": "A formation is a distinctive unit, usually made of many beds, that can be traced and mapped. Being thicker than 1 cm is what separates a bed from a lamina.",
+   "source": "Sed slides 27-29"
+  },
+  {
+   "id": "sed-146",
+   "q": "Which of the following shows which way a current flowed?",
+   "options": [
+    "mudcracks",
+    "horizontal bedding",
+    "cross beds",
+    "calcite cement",
+    "all of the above"
+   ],
+   "answer": 2,
+   "why": "Cross beds slope down in the direction of flow. Mudcracks show drying, flat bedding shows layer-by-layer deposition, and cement forms after burial.",
+   "source": "Sed slides 30-38"
+  },
+  {
+   "id": "sed-147",
+   "q": "Use the following figure. These beds on Mars are evidence that the crater once held...?",
+   "options": [
+    "a glacier that dropped mixed sediment",
+    "a dune field with a steady wind",
+    "an ocean with turbidity currents",
+    "a lake with a river flowing into it",
+    "a fast river that never slowed down"
+   ],
+   "answer": 3,
+   "why": "Flat topsets over sloping foresets over flat bottomsets form where a river meets standing water and drops its load. In a crater, that standing water was a lake.",
+   "source": "Sed slides 43, 44",
+   "img": {
+    "src": "img/sedimentary/sed44.webp",
+    "slide": "Sed 44",
+    "alt": "A butte on Mars (Kodiak Butte, a delta remnant) with a close-up labelling topsets, foresets and bottomsets."
+   }
+  },
+  {
+   "id": "sed-148",
+   "q": "As a delta builds out into a lake, one spot on the lake floor is covered by which beds, in order of time?",
+   "options": [
+    "topset, foreset, bottomset",
+    "foreset, bottomset, topset",
+    "bottomset, foreset, topset",
+    "bottomset, topset, foreset",
+    "topset, bottomset, foreset"
+   ],
+   "answer": 2,
+   "why": "Far from the river mouth, fine bottomset mud settles first. As the delta front arrives its sloping foresets cover the mud, and the flat river gravel of the topsets comes last.",
+   "source": "Sed slides 42, 44"
+  },
+  {
+   "id": "sed-149",
+   "q": "Coral reefs are rare beside the mouths of big rivers because of...?",
+   "options": [
+    "the gypsum settling out of the water",
+    "the silt and clay in the water",
+    "the extra salt in the water",
+    "both A and B",
+    "both B and C"
+   ],
+   "answer": 1,
+   "why": "Corals need clear water, and silt and clay block the light and smother them. River water makes the sea less salty, not saltier, and gypsum only settles out where seawater is drying up.",
+   "source": "Sed slide 45"
+  },
+  {
+   "id": "sed-150",
+   "q": "Thick beds of coal, halite and reef limestone were laid down in, respectively...?",
+   "options": [
+    "a drying sea, a swamp and a clear shallow sea",
+    "a clear shallow sea, a drying sea and a swamp",
+    "a swamp, a clear shallow sea and a drying sea",
+    "a swamp, a drying sea and a clear shallow sea",
+    "a drying sea, a clear shallow sea and a swamp"
+   ],
+   "answer": 3,
+   "why": "Coal needs lots of buried plants, halite needs seawater that is nearly all gone, and reefs need clear, shallow water.",
+   "source": "Sed slides 23, 24, 39-45"
+  },
+  {
+   "id": "sed-151",
+   "q": "Which basins form where the crust has been stretched and thinned?",
+   "options": [
+    "rift basins",
+    "passive margin basins",
+    "foreland basins",
+    "both A and B",
+    "both B and C"
+   ],
+   "answer": 3,
+   "why": "Faults drop the floor of a rift as the crust stretches. If the rift opens into an ocean, its thinned edges sink as passive margins. A foreland basin is pushed down by the weight of mountains.",
+   "source": "Sed slides 46, 47"
+  },
+  {
+   "id": "sed-152",
+   "q": "From Calgary east to Saskatchewan, the fill of the foreland basin gets...?",
+   "options": [
+    "thicker, because rivers drop more sand far from mountains",
+    "thicker, because the plate bends more away from the mountains",
+    "thinner, because the plate bends less away from the mountains",
+    "thinner, because the crust there was never eroded",
+    "no thinner, because the plate sinks evenly"
+   ],
+   "answer": 2,
+   "why": "The Rockies are the load, so the plate is bent down most right beside them. The basin gets shallower to the east, and its sediment also came from the mountains in the west.",
+   "source": "Sed slides 46, 55"
+  },
+  {
+   "id": "sed-153",
+   "q": "Use the following figure. If sea level rose, the sediment labelled \"Coarse\" would next be covered by...?",
+   "options": [
+    "coarser sediment, as the shore moved seaward",
+    "finer sediment, as the shore moved seaward",
+    "coarser sediment, as the shore moved inland",
+    "finer sediment, as the shore moved inland",
+    "no sediment, as erosion increased"
+   ],
+   "answer": 3,
+   "why": "When the sea rises, the beach moves inland and the old beach ends up offshore in quieter water, where fine sediment settles. Falling sea level is what exposes the area to erosion.",
+   "source": "Sed slides 12, 49, 50",
+   "img": {
+    "src": "img/sedimentary/sed12.webp",
+    "slide": "Sed 12",
+    "alt": "A block diagram showing rock weathering on a cliff, a river eroding it, and sediment deposited at the coast, coarse near land and fine farther out."
+   }
+  },
+  {
+   "id": "sed-154",
+   "q": "Going up a cliff, offshore limestone, then shale, then beach sandstone records...?",
+   "options": [
+    "a transgression, with the shore moving inland",
+    "a transgression, with the shore moving seaward",
+    "a regression, with the shore moving inland",
+    "a regression, with the shore moving seaward",
+    "no change in sea level, with more mud arriving"
+   ],
+   "answer": 3,
+   "why": "The rocks go from far offshore at the base to the beach at the top, so the water got shallower as the sea withdrew. The opposite order records a rising sea.",
+   "source": "Sed slides 49-52"
+  },
+  {
+   "id": "sed-155",
+   "q": "The Tapeats Sandstone was a beach that moved inland as the sea rose. So the sandstone is...?",
+   "options": [
+    "younger toward the old land",
+    "younger toward the old sea",
+    "the same age everywhere",
+    "younger than the shale on top of it",
+    "older than the basement below it"
+   ],
+   "answer": 0,
+   "why": "The beach reached places farther inland later, so one sandstone layer has different ages in different places. At any one spot it is still older than the shale above it.",
+   "source": "Sed slides 50-52"
+  },
+  {
+   "id": "sed-156",
+   "q": "The deepest basins hold about 20 km of sediment. At 0.2 mm per year, filling one takes about...?",
+   "options": [
+    "1 million years",
+    "10 million years",
+    "100 million years",
+    "1 billion years",
+    "10 billion years"
+   ],
+   "answer": 2,
+   "why": "20 km is 20 million mm. Divided by 0.2 mm per year, that is 100 million years.",
+   "source": "Sed slide 46"
+  }
  ],
  "games": [
   "match"

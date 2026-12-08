@@ -1248,134 +1248,18 @@
  },
  "quiz": [
   {
-   "id": "ign-1",
-   "q": "A volcano erupts. The same molten rock that sat in a chamber underground is now flowing down the outside of the cone. What is the correct name for the molten rock in each place?",
+   "id": "ign-15",
+   "q": "What is the opposite of fractional crystallization?",
    "options": [
-    "Lava underground, magma at the surface",
-    "Magma in both places",
-    "Magma underground, lava at the surface",
-    "Lava in both places",
-    "Tephra underground, magma at the surface"
+    "Total crystallization",
+    "Slaty cleavage",
+    "Partial melting",
+    "Magma injection",
+    "Tectonic sliding"
    ],
    "answer": 2,
-   "why": "Magma is molten rock below the surface; lava is molten rock at or above it. Same material, new name when it reaches the surface."
-  },
-  {
-   "id": "ign-2",
-   "q": "Which statement about intrusive and extrusive igneous rocks is INCORRECT?",
-   "options": [
-    "Extrusive rocks usually cool more slowly than intrusive rocks",
-    "Intrusive rocks form below ground from magma",
-    "Extrusive rocks form at or above the surface from lava",
-    "Intrusive rocks usually have large crystals",
-    "Extrusive rocks usually have small crystals or glass"
-   ],
-   "answer": 0,
-   "why": "Surface lava loses heat fast, so extrusive rocks cool faster (fine grains). Intrusive rocks cool slowly underground and grow big crystals."
-  },
-  {
-   "id": "ign-3",
-   "q": "A rock rising in a mantle plume stays at about the same temperature but starts to melt near the top. Why?",
-   "options": [
-    "Friction with the lithosphere heats it up",
-    "Water is added from a sinking slab",
-    "The rock gets cooler as it rises, which makes it melt",
-    "Lower pressure lowers its melting point, so it crosses the solidus",
-    "The rock turns into glass"
-   ],
-   "answer": 3,
-   "why": "This is decompression melting: pressure drops, T stays constant, and the rock now sits beyond its melting line."
-  },
-  {
-   "id": "ign-4",
-   "q": "Consider these statements about flux melting:\nI. Volatiles help break chemical bonds, making a melt. II. It occurs above a subducting slab that releases water. III. It happens when pressure drops and temperature stays constant. Which are correct?",
-   "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "all of the above",
-    "none of the above"
-   ],
-   "answer": 1,
-   "why": "I and II describe flux melting. III describes decompression melting."
-  },
-  {
-   "id": "ign-5",
-   "q": "Which pairing of a tectonic setting with its magma-producing process is INCORRECT?",
-   "options": [
-    "Mid-ocean ridge: decompression melting",
-    "Hotspot: decompression melting",
-    "Subduction zone: flux melting from added water",
-    "Continental crust above a basalt intrusion: heat-transfer melting",
-    "Transform fault: flux melting from added water"
-   ],
-   "answer": 4,
-   "why": "Flux melting needs a subducting slab releasing water. Transform faults have shallow earthquakes and almost no volcanism."
-  },
-  {
-   "id": "ign-6",
-   "q": "Which of the following produces magmas? (a) pressure relief melting\n(b) felsic crystallization\n(c) fluxing by volatiles\n(d) all of the above\n(e) both (a) and (c)",
-   "options": [
-    "(a) pressure relief melting",
-    "(b) felsic crystallization",
-    "(c) fluxing by volatiles",
-    "(d) all of the above",
-    "(e) both (a) and (c)"
-   ],
-   "answer": 4,
-   "why": "Pressure relief (decompression) and fluxing both create melt. Crystallization turns melt into solid, so it does not produce magma."
-  },
-  {
-   "id": "ign-7",
-   "q": "Consider these statements about hot spots:\nI. Mantle plumes rise because they are buoyant compared with the surrounding rock. II. Large igneous provinces of flood basalts form above mantle hot spots. III. Hot spots occur only at plate boundaries. Which are correct?",
-   "options": [
-    "I only",
-    "II only",
-    "III only",
-    "I and II only",
-    "all of the above"
-   ],
-   "answer": 3,
-   "why": "I and II are true: plumes are buoyant and flood basalts form above hot spots. Hot spots are intraplate sites, so III is false."
-  },
-  {
-   "id": "ign-8",
-   "q": "A magma contains 48% SiO2 by weight. Based on the silica table, what type is it and how does it behave?",
-   "options": [
-    "Felsic, very high viscosity, explosive eruptions",
-    "Intermediate, high viscosity, explosive eruptions",
-    "Mafic, low viscosity, thin and runny when it erupts",
-    "Ultramafic, very low viscosity",
-    "Impossible to say from the table"
-   ],
-   "answer": 2,
-   "why": "45 to 52% SiO2 is mafic: low viscosity, thin hot runny eruptions."
-  },
-  {
-   "id": "ign-9",
-   "q": "Which statement about viscosity is NOT correct?",
-   "options": [
-    "Magma with more SiO2 flows more easily than magma with less SiO2",
-    "Cooler magma is more viscous than hotter magma",
-    "Felsic magma typically contains more volatiles than mafic magma",
-    "Mafic magma has low viscosity",
-    "Viscosity depends on temperature, volatile content and silica content"
-   ],
-   "answer": 0,
-   "why": "More silica means HIGHER viscosity (thicker). So felsic flows less easily than mafic."
-  },
-  {
-   "id": "ign-10",
-   "q": "Mount St. Helens erupts explosively while Hawaiian volcanoes erupt gentle lava flows. Which factor best explains the difference? (a) Hawaiian magma has more silica\n(b) St. Helens magma has more silica and gas, so it is more viscous and traps gas until it blasts out\n(c) St. Helens magma is hotter\n(d) Hawaiian volcanoes are on a subduction zone\n(e) Both (a) and (c)",
-   "options": [
-    "(a) Hawaiian magma has more silica",
-    "(b) St. Helens magma has more silica and gas, so it is more viscous and traps gas until it blasts out",
-    "(c) St. Helens magma is hotter",
-    "(d) Hawaiian volcanoes are on a subduction zone",
-    "(e) Both (a) and (c)"
-   ],
-   "answer": 1,
-   "why": "Felsic to intermediate magma is cooler, high in silica and gas, and very viscous. Hawaiian mafic magma is runny, so gas escapes."
+   "why": "Fractional crystallization removes the first crystals from a cooling melt. Partial melting makes a melt from only part of a rock.",
+   "source": "admin-only: 2026 first midterm examples, question 5"
   },
   {
    "id": "ign-11",
@@ -1388,192 +1272,739 @@
     "Al"
    ],
    "answer": 3,
-   "why": "Silica, sodium, aluminum and potassium increase toward felsic; iron, magnesium and calcium go with the mafic side."
+   "why": "Silica, sodium, aluminum and potassium increase toward felsic; iron, magnesium and calcium go with the mafic side.",
+   "source": "Slide 65 (review question)"
   },
   {
-   "id": "ign-12",
-   "q": "Which of the following does NOT describe a rock composition?",
+   "id": "ign-101",
+   "q": "Use the following figure to pick rock names for the following mineral composition of a rock: K-feldspar 25%; quartz 37%; plagioclase 33%; biotite 5%.",
    "options": [
-    "felsic",
-    "mafic",
-    "intermediate",
-    "ultramafic",
-    "phaneritic"
+    "rhyolite or granite",
+    "andesite or diorite",
+    "basalt or gabbro",
+    "komatiite or peridotite",
+    "that rock composition is not included in the figure"
+   ],
+   "answer": 0,
+   "why": "Lots of quartz and K-feldspar match the felsic row, even if the percentages are not exact. Fine-grained it is rhyolite, coarse-grained it is granite.",
+   "source": "admin-only: 2026 first midterm examples, question 6",
+   "img": {
+    "src": "img/igneous/s38.webp",
+    "slide": "38",
+    "alt": "Classification chart for crystalline igneous rocks with fine and coarse rock names, side arrows for temperature, density and silica, and mineral percentage bars."
+   }
+  },
+  {
+   "id": "ign-102",
+   "q": "Use the following figure to pick rock names for the following mineral composition of a rock: olivine 85%; pyroxene 15%.",
+   "options": [
+    "rhyolite or granite",
+    "andesite or diorite",
+    "basalt or gabbro",
+    "komatiite or peridotite",
+    "that rock composition is not included in the figure"
+   ],
+   "answer": 3,
+   "why": "Mostly olivine with some pyroxene and no plagioclase is the ultramafic row. Basalt and gabbro also have olivine, but only about a quarter, and they contain plagioclase.",
+   "source": "admin-only: 2026 first midterm examples, question 7",
+   "img": {
+    "src": "img/igneous/s38.webp",
+    "slide": "38",
+    "alt": "Classification chart for crystalline igneous rocks with fine and coarse rock names, side arrows for temperature, density and silica, and mineral percentage bars."
+   }
+  },
+  {
+   "id": "ign-103",
+   "q": "Which of the following produces magmas?",
+   "options": [
+    "pressure relief melting",
+    "felsic crystallization",
+    "fluxing by volatiles",
+    "all of the above",
+    "both A and C"
    ],
    "answer": 4,
-   "why": "Phaneritic is a texture (visible crystals). The others are compositions."
+   "why": "A drop in pressure and added volatiles both melt rock. Crystallization does the opposite: it turns magma into solid rock.",
+   "source": "admin-only: 2026 first midterm examples, question 8"
   },
   {
-   "id": "ign-13",
-   "q": "Partial melting of the ultramafic mantle (peridotite) produces a magma that is:",
-   "options": [
-    "Ultramafic, exactly the same as its source",
-    "Mafic (basaltic), richer in silica than its source",
-    "Felsic, like granite",
-    "Lower in silica than its source",
-    "Carbonate-rich"
-   ],
-   "answer": 1,
-   "why": "The silica-rich minerals melt first, so the melt has more silica than the source. Mantle peridotite gives basalt."
-  },
-  {
-   "id": "ign-14",
-   "q": "A mafic magma slowly rises through thick felsic continental crust and arrives at the surface as intermediate or felsic magma. What process best explains this?",
-   "options": [
-    "Decompression of the mantle",
-    "Flux melting by volatiles",
-    "Assimilation of felsic country rock",
-    "Heating by a mantle plume only",
-    "Loss of all its silica"
-   ],
-   "answer": 2,
-   "why": "Pieces of felsic wall rock melt into or dissolve in the magma, which adds silica."
-  },
-  {
-   "id": "ign-15",
-   "q": "What is the opposite of fractional crystallization?",
-   "options": [
-    "Total crystallization",
-    "Slaty cleavage",
-    "Partial melting",
-    "Magma injection",
-    "Tectonic sliding"
-   ],
-   "answer": 2,
-   "why": "Fractional crystallization removes the first crystals from a cooling melt. Partial melting makes a melt from only part of a rock."
-  },
-  {
-   "id": "ign-16",
-   "q": "In a basaltic magma chamber, early-formed olivine and pyroxene crystals sink to the bottom. How does the remaining liquid change?",
-   "options": [
-    "It becomes richer in Mg and Fe",
-    "It becomes richer in silica",
-    "Its composition stays the same",
-    "It becomes ultramafic",
-    "It turns into limestone"
-   ],
-   "answer": 1,
-   "why": "Olivine and pyroxene take Mg and Fe out of the liquid, so the leftover magma becomes more silica-rich (more felsic)."
-  },
-  {
-   "id": "ign-17",
+   "id": "ign-104",
    "q": "Which of the following is one of the last minerals to crystallize during fractional crystallization?",
    "options": [
     "quartz",
+    "amphibole",
     "olivine",
     "pyroxene",
-    "Ca-rich plagioclase",
-    "amphibole"
+    "biotite"
    ],
    "answer": 0,
-   "why": "Bowen's series ends with K-feldspar, muscovite and quartz at the bottom (lowest temperature). Olivine is first."
+   "why": "Quartz is at the bottom of Bowen's reaction series, so it crystallizes last, at the lowest temperature. Olivine crystallizes first.",
+   "source": "admin-only: 2026 first midterm examples, question 9"
   },
   {
-   "id": "ign-18",
-   "q": "Consider these statements about Bowen's reaction series:\nI. Olivine and Ca-rich plagioclase crystallize early. II. Quartz crystallizes late, at low temperature. III. Felsic rocks crystallize at higher temperatures than mafic rocks. Which are correct?",
+   "id": "ign-105",
+   "q": "Which of the following does not describe a rock composition?",
    "options": [
-    "I only",
-    "III only",
-    "II and III only",
-    "I and II only",
+    "ultramafic",
+    "felsic",
+    "intermediate",
+    "mafic",
+    "porphyritic"
+   ],
+   "answer": 4,
+   "why": "Porphyritic is a texture: big crystals in a fine groundmass. The other four are the composition classes, based on silica.",
+   "source": "Slide 63 (review question)"
+  },
+  {
+   "id": "ign-106",
+   "q": "Which of the following does not describe a rock composition?",
+   "options": [
+    "basaltic",
+    "aphanitic",
+    "dioritic",
+    "rhyolitic",
+    "peridotitic"
+   ],
+   "answer": 1,
+   "why": "Aphanitic is a texture: grains too small to see. The others come from rock names (basalt, diorite, rhyolite, peridotite) and tell you the composition.",
+   "source": "Slide 64 (review question)"
+  },
+  {
+   "id": "ign-107",
+   "q": "Pressure relief melting is?",
+   "options": [
+    "What I experience after an exam.",
+    "What happened at the Sochi Olympics.",
+    "What causes glaciers to melt at their snouts.",
+    "What results in hot rock melting when it convects upwards.",
+    "What causes hot rock to melt when mixed with water."
+   ],
+   "answer": 3,
+   "why": "Rising rock loses pressure but keeps its heat, so it crosses its melting point. Melting by mixing with water is flux melting.",
+   "source": "Slide 66 (review question)"
+  },
+  {
+   "id": "ign-108",
+   "q": "In the continental-crust-origin debate, the argument is made that current subduction zones do not produce many felsic rocks so that volatile (water) fluxing is not the cause. What would you argue to indicate that making this observation is not valid?",
+   "options": [
+    "that subduction zones used to be hotter so fluxing products were different",
+    "that mantle convection used to be faster so that volumes of volatiles were greater in subduction zones",
+    "that the ocean is saltier now than it used to be so water from it doesn't cause fluxing in the same way",
+    "that space aliens are somehow involved",
+    "Since the \"felsic\" cations have already been removed from the upper mantle - the mantle is no longer fertile - the volume of felsic rocks produced at subduction zones is now much smaller than it was during the Archean."
+   ],
+   "answer": 1,
+   "why": "With faster convection in the past, plates carried more water down, so fluxing could have made far more felsic rock than it does today. The 'no longer fertile' idea changes the mantle that melts, not the amount of volatiles doing the fluxing.",
+   "source": "Slide 67 (review question)"
+  },
+  {
+   "id": "ign-109",
+   "q": "The same magma can become granite or rhyolite, depending on...?",
+   "options": [
+    "how fast it cools",
+    "which crystals settle out of it",
+    "how much iron it holds",
+    "which rock melted to make it",
+    "how much silica it holds"
+   ],
+   "answer": 0,
+   "why": "Granite and rhyolite have the same felsic composition. Slow cooling below ground gives coarse granite, and fast cooling at the surface gives fine rhyolite. The other choices would change the composition.",
+   "source": "Slides 7, 34-38"
+  },
+  {
+   "id": "ign-110",
+   "q": "A sheet of basalt between two sandstone beds is a sill, not a buried lava flow, if...?",
+   "options": [
+    "it has small crystals",
+    "the sandstone below it is baked",
+    "it is younger than the bed below",
+    "it is parallel to the beds",
+    "the sandstone above it is baked"
+   ],
+   "answer": 4,
+   "why": "A sill squeezes in between beds that are already there, so it bakes both. A lava flow bakes only what is below it, because the bed above arrives later. The other clues fit both.",
+   "source": "Slides 46, 50"
+  },
+  {
+   "id": "ign-111",
+   "q": "Besides melt, a body of magma can contain...?",
+   "options": [
+    "solid crystals",
+    "volatiles",
+    "pieces of wall rock",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "Magma is melt plus crystals plus dissolved gases such as water vapour. Blocks of wall rock can also fall in, and any that do not melt end up as xenoliths.",
+   "source": "Slides 6, 30"
+  },
+  {
+   "id": "ign-112",
+   "q": "Which way of melting rock needs the rock to get hotter?",
+   "options": [
+    "decompression",
+    "adding volatiles",
+    "heat transfer",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 2,
+   "why": "Only heat transfer adds heat. Decompression lowers the pressure, and volatiles lower the melting point, so hot rock melts with no rise in temperature.",
+   "source": "Slides 8-14"
+  },
+  {
+   "id": "ign-113",
+   "q": "Rock deep in the mantle is hotter than lava but still solid because...?",
+   "options": [
+    "it is full of volatiles from sinking plates",
+    "high pressure raises its melting temperature",
+    "it rises too fast to melt",
+    "high pressure lowers its melting temperature",
+    "its minerals melt at lower temperatures than lava"
+   ],
+   "answer": 1,
+   "why": "The solidus moves to higher temperatures with depth, so squeezed rock needs more heat to melt. Volatiles and rising would both help it melt, not keep it solid.",
+   "source": "Slides 8-9"
+  },
+  {
+   "id": "ign-114",
+   "q": "Solid mantle rock just below its melting point sinks, with no change in temperature. It will...?",
+   "options": [
+    "give off basaltic magma",
+    "begin to melt",
+    "become more felsic",
+    "stay solid",
+    "melt completely"
+   ],
+   "answer": 3,
+   "why": "Sinking raises the pressure, and that raises the melting point, so the rock moves farther from melting. Rising with no change in temperature is what causes decompression melting.",
+   "source": "Slides 8-10"
+  },
+  {
+   "id": "ign-115",
+   "q": "Calgary has no volcanoes because the mantle below it is...?",
+   "options": [
+    "too felsic to melt at its pressure",
+    "not hot enough to melt at its pressure",
+    "molten, but too dense to rise",
+    "molten, but capped by thick crust",
+    "colder than the crust above it"
+   ],
+   "answer": 1,
+   "why": "Under a normal stable plate the geotherm never crosses the solidus, so no magma forms. The mantle there is not a pool of magma waiting to escape: it is solid, ultramafic rock.",
+   "source": "Slides 8-10"
+  },
+  {
+   "id": "ign-116",
+   "q": "If sinking plates carried no water, most volcanic arcs would...?",
+   "options": [
+    "disappear",
+    "erupt more often",
+    "stay the same, fed by the hot slab",
+    "move closer to the trench",
+    "be fed by decompression melting instead"
+   ],
+   "answer": 0,
+   "why": "Arc magma forms because volatiles from the slab lower the melting point of the mantle above it. The slab itself is cold, and the rock there is not rising, so without water there is little to cause melting.",
+   "source": "Slides 11-12, 15"
+  },
+  {
+   "id": "ign-117",
+   "q": "Which of the following is not fed mainly by decompression melting?",
+   "options": [
+    "the Columbia River basalts",
+    "Hawaii",
+    "Iceland",
+    "the East African Rift",
+    "the Aleutian arc"
+   ],
+   "answer": 4,
+   "why": "The Aleutians are a volcanic arc above a sinking plate, so their magma comes from flux melting. Hotspots, ridges, rifts and flood basalts are fed by rising mantle that loses pressure.",
+   "source": "Slides 15-23"
+  },
+  {
+   "id": "ign-118",
+   "q": "Hotspots make basalt in the ocean but often rhyolite under continents because...?",
+   "options": [
+    "a sinking slab adds water to the plume",
+    "the hot basalt melts continental crust",
+    "continental plumes are made of felsic rock",
+    "continental plumes are cooler than ocean plumes",
+    "the basalt loses silica on its way up"
+   ],
+   "answer": 1,
+   "why": "The plume makes basaltic magma in both places. Under a continent that magma heats and melts the felsic crust above it (heat-transfer melting), and the new melt is felsic.",
+   "source": "Slides 14, 19-23"
+  },
+  {
+   "id": "ign-119",
+   "q": "Equal amounts of magma with 50% and 70% silica mix, erupt and cool quickly. The rock is...?",
+   "options": [
+    "gabbro",
+    "diorite",
+    "rhyolite",
+    "andesite",
+    "basalt"
+   ],
+   "answer": 3,
+   "why": "The mixture has 60% silica, which is intermediate. Cooled quickly at the surface it is fine-grained andesite. Diorite has the same composition but cools slowly below ground.",
+   "source": "Slides 24, 38"
+  },
+  {
+   "id": "ign-120",
+   "q": "Compared with basaltic magma, felsic magma is...?",
+   "options": [
+    "richer in iron",
+    "denser",
+    "runnier",
+    "hotter",
+    "none of the above"
+   ],
+   "answer": 4,
+   "why": "Felsic magma is cooler, less dense, much more viscous and poorer in iron. What it has more of is silica.",
+   "source": "Slides 24-26"
+  },
+  {
+   "id": "ign-121",
+   "q": "Extra silica makes a magma more viscous because silica...?",
+   "options": [
+    "sinks out as heavy crystals",
+    "links up into long chains",
+    "escapes as gas bubbles",
+    "keeps the magma hotter",
+    "makes the magma denser"
+   ],
+   "answer": 1,
+   "why": "The silica groups join into long, tangled chains that resist flow. Silica-rich magmas are cooler and less dense than mafic ones, not hotter or denser.",
+   "source": "Slides 25, 26"
+  },
+  {
+   "id": "ign-122",
+   "q": "In the following figure, the silica content of the magma falls as melting goes on because...?",
+   "options": [
+    "minerals poorer in silica melt later",
+    "silica crystallizes out of the magma",
+    "the rock cools as it melts",
+    "minerals richer in silica melt later",
+    "silica escapes with the gases"
+   ],
+   "answer": 0,
+   "why": "The silica-rich minerals melt first, at low temperature, so the first bit of magma is very rich in silica. As it gets hotter the other minerals join in and dilute it.",
+   "source": "Slide 29",
+   "img": {
+    "src": "img/igneous/s29.webp",
+    "slide": "29",
+    "alt": "Graph of silica content of magma against rising temperature with circles showing rock going from no melt to partial melt to nearly complete melt."
+   }
+  },
+  {
+   "id": "ign-123",
+   "q": "If mantle peridotite melted completely instead of partly, the magma would be...?",
+   "options": [
+    "mafic",
+    "intermediate",
+    "richer in silica than the rock",
+    "ultramafic",
+    "felsic"
+   ],
+   "answer": 3,
+   "why": "When everything melts, the magma has the same composition as the rock, so it is ultramafic. Partial melting is what makes it basaltic, because the silica-rich part melts first.",
+   "source": "Slide 29"
+  },
+  {
+   "id": "ign-124",
+   "q": "Basaltic magma drains out of partly melted peridotite. The solid rock left behind is...?",
+   "options": [
+    "now basalt in composition",
+    "now gabbro in composition",
+    "the same in silica as before",
+    "higher in silica than before",
+    "lower in silica than before"
+   ],
+   "answer": 4,
+   "why": "The magma took away more than its share of silica, so the leftover solid has less than it started with. It stays ultramafic.",
+   "source": "Slide 29"
+  },
+  {
+   "id": "ign-125",
+   "q": "Which rock would give the most silica-rich magma if a little of it melted?",
+   "options": [
+    "gabbro",
+    "basalt",
+    "komatiite",
+    "diorite",
+    "peridotite"
+   ],
+   "answer": 3,
+   "why": "The source rock sets the starting point, and the first melt is richer in silica than its source. Diorite (intermediate) has the most silica of the five. Gabbro and basalt are mafic, and the other two are ultramafic.",
+   "source": "Slides 28-30"
+  },
+  {
+   "id": "ign-126",
+   "q": "Assimilation and fractional crystallization can both make a magma more felsic, by, respectively,...?",
+   "options": [
+    "removing felsic rock and adding mafic crystals",
+    "adding mafic rock and removing felsic crystals",
+    "removing mafic crystals and adding felsic rock",
+    "adding felsic rock and removing mafic crystals",
+    "adding water and removing heat"
+   ],
+   "answer": 3,
+   "why": "In assimilation the magma swallows felsic wall rock. In fractional crystallization the first crystals, which are mafic, settle out and leave the silica behind.",
+   "source": "Slides 30-31"
+  },
+  {
+   "id": "ign-127",
+   "q": "As a rock is slowly heated, which of these minerals would melt last?",
+   "options": [
+    "pyroxene",
+    "biotite",
+    "Na-rich plagioclase",
+    "amphibole",
+    "olivine"
+   ],
+   "answer": 4,
+   "why": "The order of melting is the reverse of crystallizing. Olivine is first to crystallize, at the highest temperature, so it is the last to melt.",
+   "source": "Slide 33"
+  },
+  {
+   "id": "ign-128",
+   "q": "A plagioclase crystal grows while its magma cools. Compared with its rim, its centre has more...?",
+   "options": [
+    "calcium",
+    "potassium",
+    "sodium",
+    "water",
+    "silicon"
+   ],
+   "answer": 0,
+   "why": "The centre grew first, at the highest temperature, when plagioclase is Ca-rich. As the magma cooled, the layers added outside became richer in sodium. This is the continuous branch of Bowen's series.",
+   "source": "Slides 32, 33"
+  },
+  {
+   "id": "ign-129",
+   "q": "Olivine and pyroxene crystals settle to the bottom of a magma chamber. The rock they build there is...?",
+   "options": [
+    "rhyolite",
+    "diorite",
+    "granite",
+    "peridotite",
+    "andesite"
+   ],
+   "answer": 3,
+   "why": "A coarse rock made of olivine and pyroxene is peridotite, which is ultramafic. The liquid left above has lost magnesium and iron, so it is the part that moves toward diorite and granite.",
+   "source": "Slides 31, 38"
+  },
+  {
+   "id": "ign-130",
+   "q": "Quartz and olivine are rarely found together in one igneous rock because they...?",
+   "options": [
+    "form at the same temperature",
+    "both sink out of the magma early",
+    "form at opposite ends of Bowen's series",
+    "are polymorphs with the same formula",
+    "none of the above"
+   ],
+   "answer": 2,
+   "why": "Olivine crystallizes first, from hot, silica-poor magma. Quartz crystallizes last, from cool, silica-rich magma. One rock rarely has both.",
+   "source": "Slide 33"
+  },
+  {
+   "id": "ign-131",
+   "q": "If the early crystals never settled, and the magma froze around them, the whole rock would be...?",
+   "options": [
+    "made of glass with no crystals",
+    "more mafic than the magma",
+    "ultramafic at any silica content",
+    "more felsic than the magma",
+    "the same in composition as the magma"
+   ],
+   "answer": 4,
+   "why": "Crystallizing alone does not change the total. The magma becomes more felsic only if the mafic crystals are separated from the liquid.",
+   "source": "Slides 31, 32"
+  },
+  {
+   "id": "ign-132",
+   "q": "Magma changes toward felsic more under continents than under oceans because...?",
+   "options": [
+    "its longer trip gives crystals time to settle",
+    "it can melt and absorb felsic crust",
+    "the mantle under continents is felsic",
+    "both A and B",
     "all of the above"
    ],
    "answer": 3,
-   "why": "Mafic minerals crystallize at high temperature and felsic ones at low temperature. III is backwards."
+   "why": "Thick continental crust gives more time for fractional crystallization and more felsic rock to assimilate. The mantle is ultramafic everywhere, under continents too.",
+   "source": "Slides 30, 33"
   },
   {
-   "id": "ign-19",
-   "q": "Use the classification chart to pick rock names for this rock: K-feldspar 25%; quartz 37%; plagioclase 33%; biotite 5%.",
+   "id": "ign-133",
+   "q": "As olivine and pyroxene settle out, the remaining magma becomes poorer in...?",
    "options": [
-    "rhyolite or granite",
-    "andesite or diorite",
-    "basalt or gabbro",
-    "komatiite or peridotite",
-    "that rock composition is not included in the figure"
-   ],
-   "answer": 0,
-   "why": "The felsic bar is about 40% quartz, 32% plagioclase, 18% K-feldspar and a few % biotite. This mix is close to it, so the rock is rhyolite (fine) or granite (coarse)."
-  },
-  {
-   "id": "ign-20",
-   "q": "Use the classification chart to pick rock names for this rock: olivine 85%; pyroxene 15%.",
-   "options": [
-    "rhyolite or granite",
-    "andesite or diorite",
-    "basalt or gabbro",
-    "komatiite or peridotite",
-    "that rock composition is not included in the figure"
-   ],
-   "answer": 3,
-   "why": "The ultramafic bar is about 83% olivine and 17% pyroxene, so this is ultramafic: komatiite (fine) or peridotite (coarse)."
-  },
-  {
-   "id": "ign-21",
-   "q": "Using the igneous classification chart: a FINE-grained rock is about 60% plagioclase, 25% amphibole, 10% biotite and under 5% quartz. What is it?",
-   "options": [
-    "Granite",
-    "Diorite",
-    "Andesite",
-    "Basalt",
-    "That composition is not in the figure"
-   ],
-   "answer": 2,
-   "why": "The intermediate bar is mostly plagioclase (~61%) with amphibole (~27%). Fine grained makes it andesite, not diorite (coarse)."
-  },
-  {
-   "id": "ign-22",
-   "q": "An igneous rock has large, well-formed crystals sitting in a fine-grained groundmass. What does this tell you about its cooling history?",
-   "options": [
-    "It cooled the whole time quickly",
-    "It cooled the whole time slowly",
-    "It cooled quickly first, then slowly",
-    "It cooled slowly at depth first, then quickly at or near the surface",
-    "It never fully cooled"
-   ],
-   "answer": 3,
-   "why": "Porphyritic texture means a two-stage history: big phenocrysts grew slowly, then the rest froze fast."
-  },
-  {
-   "id": "ign-23",
-   "q": "Which igneous texture indicates the FASTEST cooling?",
-   "options": [
-    "Phaneritic (coarse-grained)",
-    "Pegmatitic",
-    "Porphyritic",
-    "Aphanitic (fine-grained)",
-    "Glassy"
-   ],
-   "answer": 4,
-   "why": "Glassy rock (obsidian) cooled so fast that no crystals formed at all."
-  },
-  {
-   "id": "ign-24",
-   "q": "Two lava bodies have the same volume. One is a thin flat sheet; the other is a round blob. Which cools faster, and what texture would it likely show?",
-   "options": [
-    "The thin sheet, because more surface area means faster cooling; likely finer grains",
-    "The blob, because it holds more heat; likely finer grains",
-    "Both cool at the same rate",
-    "The thin sheet, but it will have larger crystals",
-    "The blob, and it will be glassy"
-   ],
-   "answer": 0,
-   "why": "For the same volume, a pancake shape has more surface area and cools faster. Faster cooling gives smaller crystals."
-  },
-  {
-   "id": "ign-25",
-   "q": "Which statement about dikes and sills is INCORRECT?",
-   "options": [
-    "A dike runs vertically and cuts across layers",
-    "A sill cuts vertically across layers and a dike runs horizontally between them",
-    "A sill runs horizontally between layers",
-    "Both are younger than the rock they intrude",
-    "Both are intrusive bodies"
+    "silica",
+    "magnesium and iron",
+    "sodium and potassium",
+    "both A and B",
+    "all of the above"
    ],
    "answer": 1,
-   "why": "It is the other way round: dikes are vertical and cut across layers; sills are horizontal and run parallel to layers."
+   "why": "Olivine and pyroxene carry off magnesium and iron. The shares of silica, sodium and potassium go up in the liquid that is left.",
+   "source": "Slides 31-33"
   },
-  {"id": "ign-42", "q": "A mountain range has coarse-grained granite exposed over hundreds of square kilometres. Mapping shows that the granite is many separate plutons joined together. Which history best explains it?", "options": ["Many felsic lava flows piled up at the surface, and later burial made their crystals grow much larger", "One laccolith domed the layers near the surface, and later heating melted away the whole roof above it", "One thick sill spread out between the layers, and later folding carried it up to the surface", "Many magma bodies cooled at depth to form a batholith, and later erosion removed the rock above", "Many dikes fed a lava plateau at the surface, and the thick lava then cooled very slowly"], "answer": 3, "why": "Coarse grains mean slow cooling underground, and many plutons merged over more than 100 km² make a batholith. Erosion strips away the cover and exposes it. A laccolith is a small blister squeezed between layers, not many joined plutons.", "source": "Slides 50-62"},
-  {"id": "ign-43", "q": "Volcano X is very broad with gentle slopes. Volcano Y is a tall, steep, symmetrical cone made of layers of lava and ash. Which description fits both?", "options": ["X is a shield volcano fed by runny mafic magma; Y is a stratovolcano fed by viscous magma", "X is a shield volcano fed by viscous felsic magma; Y is a stratovolcano fed by runny magma", "X is a stratovolcano fed by viscous felsic magma; Y is a cinder cone fed by runny magma", "X is a lava dome fed by very viscous felsic magma; Y is a shield volcano fed by runny magma", "X is a cinder cone fed by gas-rich mafic magma; Y is a lava dome fed by very viscous magma"], "answer": 0, "why": "Runny mafic lava spreads far before it freezes, so it builds a broad shield volcano. Viscous magma piles up near the vent and erupts explosively, so lava and ash build a steep stratovolcano. Viscous felsic magma could not spread out into gentle slopes.", "source": "Slide 26"}
+  {
+   "id": "ign-134",
+   "q": "Use the following figure to pick rock names for the following mineral composition of a rock: quartz 40%; olivine 35%; pyroxene 25%.",
+   "options": [
+    "rhyolite or granite",
+    "komatiite or peridotite",
+    "basalt or gabbro",
+    "andesite or diorite",
+    "that rock composition is not included in the figure"
+   ],
+   "answer": 4,
+   "why": "No bar holds both quartz and olivine. The quartz suggests granite and the olivine suggests basalt or peridotite, but those two minerals crystallize from very different magmas.",
+   "source": "Slide 38",
+   "img": {
+    "src": "img/igneous/s38.webp",
+    "slide": "38",
+    "alt": "Classification chart for crystalline igneous rocks with fine and coarse rock names, side arrows for temperature, density and silica, and mineral percentage bars."
+   }
+  },
+  {
+   "id": "ign-135",
+   "q": "Use the following figure to name a coarse-grained rock made of plagioclase 58%; amphibole 28%; biotite 6%; quartz 5%; pyroxene 3%.",
+   "options": [
+    "andesite",
+    "granite",
+    "gabbro",
+    "diorite",
+    "that rock composition is not included in the figure"
+   ],
+   "answer": 3,
+   "why": "Mostly plagioclase with about a quarter amphibole is the intermediate row. Coarse-grained, that is diorite. Andesite has the same minerals but is fine-grained.",
+   "source": "Slide 38",
+   "img": {
+    "src": "img/igneous/s38.webp",
+    "slide": "38",
+    "alt": "Classification chart for crystalline igneous rocks with fine and coarse rock names, side arrows for temperature, density and silica, and mineral percentage bars."
+   }
+  },
+  {
+   "id": "ign-136",
+   "q": "Use the following figure: magma with 50% silica that freezes slowly below ground becomes...?",
+   "options": [
+    "gabbro, with a density of about 3.0 g/cm3",
+    "gabbro, with a density of about 2.5 g/cm3",
+    "basalt, with a density of about 3.0 g/cm3",
+    "diorite, with a density of about 2.8 g/cm3",
+    "basalt, with a density of about 3.4 g/cm3"
+   ],
+   "answer": 0,
+   "why": "50% silica lines up with the mafic row, where the density is about 3.0. Slow freezing gives the coarse rock, gabbro. Basalt is the same magma frozen quickly.",
+   "source": "Slide 38",
+   "img": {
+    "src": "img/igneous/s38.webp",
+    "slide": "38",
+    "alt": "Classification chart for crystalline igneous rocks with fine and coarse rock names, side arrows for temperature, density and silica, and mineral percentage bars."
+   }
+  },
+  {
+   "id": "ign-137",
+   "q": "Gabbro and basalt have the same...?",
+   "options": [
+    "main minerals",
+    "grain size",
+    "silica content",
+    "all of the above",
+    "both A and C"
+   ],
+   "answer": 4,
+   "why": "They are the coarse and the fine version of the same mafic composition. Only the cooling rate, and so the grain size, is different.",
+   "source": "Slide 38"
+  },
+  {
+   "id": "ign-138",
+   "q": "Five bodies of magma have the same volume. Which ends up with the smallest crystals?",
+   "options": [
+    "a round ball near the surface",
+    "a thin sheet at great depth",
+    "a round ball at great depth",
+    "a thin sheet near the surface",
+    "a thick sheet at great depth"
+   ],
+   "answer": 3,
+   "why": "A thin sheet has more surface to lose heat through, and wall rock near the surface is cooler. Both speed up cooling, and fast cooling means small crystals.",
+   "source": "Slides 36, 37"
+  },
+  {
+   "id": "ign-139",
+   "q": "Compared with the fine grains around them, the phenocrysts in a porphyritic lava crystallized...?",
+   "options": [
+    "earlier",
+    "deeper",
+    "faster",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "Porphyritic texture records two stages. The big crystals grew first, slowly, at depth. Then the magma rose and the rest froze quickly into the fine groundmass.",
+   "source": "Slide 41"
+  },
+  {
+   "id": "ign-140",
+   "q": "Pumice and obsidian can form from the same magma. They differ in...?",
+   "options": [
+    "how well ordered their atoms are",
+    "how many gas bubbles they hold",
+    "how large their crystals are",
+    "whether they are intrusive",
+    "how much silica they hold"
+   ],
+   "answer": 1,
+   "why": "Both are volcanic glass, so neither has crystals or ordered atoms. Pumice froze as a froth full of vesicles and can float, while obsidian is solid glass.",
+   "source": "Slides 39, 42"
+  },
+  {
+   "id": "ign-141",
+   "q": "A hot 4 cm fragment thrown out in an explosive eruption is called...?",
+   "options": [
+    "a bomb",
+    "a block",
+    "lapilli",
+    "a phenocryst",
+    "ash"
+   ],
+   "answer": 2,
+   "why": "4 cm is 40 mm, inside the 2 to 64 mm range of lapilli. Ash is under 2 mm, and bombs and blocks are over 64 mm.",
+   "source": "Slides 43, 44"
+  },
+  {
+   "id": "ign-142",
+   "q": "Rock layers with a sill between them are later tilted until they stand upright. The sheet is now...?",
+   "options": [
+    "still a sill, because it is horizontal",
+    "a dike, because it cuts across the layers",
+    "a laccolith, because it lifted the layers",
+    "still a sill, because it is parallel to the layers",
+    "a dike, because it is vertical"
+   ],
+   "answer": 3,
+   "why": "What counts is the relation to the layers, not to the ground. The sheet tilted together with the layers, so it is still concordant, which makes it a sill.",
+   "source": "Slides 45-49"
+  },
+  {
+   "id": "ign-143",
+   "q": "A dike cuts across a sill and the sandstone beds around it. From oldest to youngest they are...?",
+   "options": [
+    "sandstone, dike, sill",
+    "sill, dike, sandstone",
+    "sandstone, sill, dike",
+    "dike, sill, sandstone",
+    "sill, sandstone, dike"
+   ],
+   "answer": 2,
+   "why": "An intrusion is younger than any rock it cuts or pushes into. The sill entered the sandstone, and the dike cut both.",
+   "source": "Slides 45-49"
+  },
+  {
+   "id": "ign-144",
+   "q": "Unlike a laccolith, a batholith...?",
+   "options": [
+    "cuts across the rock layers",
+    "is made of many plutons",
+    "covers more than 100 km2",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "A batholith is a huge, discordant mass of merged plutons. A laccolith is one small, concordant blister between layers.",
+   "source": "Slides 52, 59-60"
+  },
+  {
+   "id": "ign-145",
+   "q": "The Bugaboos in British Columbia are peaks of coarse-grained granite. This shows that...?",
+   "options": [
+    "they are the cone of an old stratovolcano",
+    "the rock that once covered them is gone",
+    "granite lava cooled slowly at the surface",
+    "they cooled near the top of a lava dome",
+    "felsic magma is still rising below them"
+   ],
+   "answer": 1,
+   "why": "Coarse granite crystallizes slowly, deep below ground. To see it at the surface, erosion must have removed all the rock above it. Felsic lava at the surface would be fine-grained rhyolite or glass.",
+   "source": "Slides 52-54, 61"
+  },
+  {
+   "id": "ign-146",
+   "q": "A xenolith inside a granite is...?",
+   "options": [
+    "a gas bubble filled by crystals",
+    "younger than the granite",
+    "the last of the granite to crystallize",
+    "the first of the granite to crystallize",
+    "older than the granite"
+   ],
+   "answer": 4,
+   "why": "A xenolith is a piece of wall rock that fell into the magma and did not melt. It was solid rock before the granite formed, so it is older.",
+   "source": "Slides 30, 50"
+  },
+  {
+   "id": "ign-147",
+   "q": "Which magma would build the broadest, flattest volcano?",
+   "options": [
+    "50% silica at 1,150 degrees C",
+    "50% silica at 1,000 degrees C",
+    "60% silica at 1,000 degrees C",
+    "72% silica at 850 degrees C",
+    "72% silica at 650 degrees C"
+   ],
+   "answer": 0,
+   "why": "The runniest magma spreads the farthest, and that means low silica and high temperature. This is the mafic magma of shield volcanoes. The same magma would be stickier when cooler.",
+   "source": "Slides 25, 26"
+  },
+  {
+   "id": "ign-148",
+   "q": "Cinder cones and shield volcanoes are both mafic. Cinder cones are steeper because their magma...?",
+   "options": [
+    "holds far more silica",
+    "comes from sinking slabs",
+    "erupts as loose cinders",
+    "holds far less gas",
+    "flows much farther"
+   ],
+   "answer": 2,
+   "why": "Gas-rich mafic magma sprays out as loose cinders that pile up around the vent. In a shield volcano the same kind of magma pours out gently as runny lava.",
+   "source": "Slide 26"
+  },
+  {
+   "id": "ign-149",
+   "q": "From the runniest to the stickiest magma, the volcanoes they build are...?",
+   "options": [
+    "shield, lava dome, stratovolcano",
+    "shield, stratovolcano, lava dome",
+    "stratovolcano, lava dome, shield",
+    "lava dome, stratovolcano, shield",
+    "stratovolcano, shield, lava dome"
+   ],
+   "answer": 1,
+   "why": "Shields are mafic, stratovolcanoes are mostly intermediate, and lava domes are very viscous felsic lava that piles up at the vent.",
+   "source": "Slide 26"
+  },
+  {
+   "id": "ign-150",
+   "q": "Basaltic magma at the base of a continent can melt the granite there because...?",
+   "options": [
+    "basaltic magma is much hotter than felsic magma",
+    "granite begins to melt at a low temperature",
+    "the basaltic magma lowers the pressure on the granite",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "Basalt freezes at about 1,160 degrees C, while felsic rock can melt at 600 to 900 degrees C. So the heat of the basalt is enough to melt granite. The pressure does not change: this is heat-transfer melting.",
+   "source": "Slides 14, 25, 38"
+  }
  ],
  "games": [
   "match"

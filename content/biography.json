@@ -1171,8 +1171,8 @@
  },
  "quiz": [
   {
-   "id": "bio-1",
-   "q": "The iron in the steel in a car was probably deposited during a(n) ______?",
+   "id": "bio-101",
+   "q": "The iron in the steel in my car was probably deposited during an ______?",
    "options": [
     "ocean turnover event",
     "ocean magnetic reversal",
@@ -1181,7 +1181,8 @@
     "oceanic stellar explosion"
    ],
    "answer": 3,
-   "why": "Dissolved iron rusted out of the ocean when oxygen appeared, forming banded iron formations, the main source of iron ore."
+   "why": "When cyanobacteria released oxygen, iron dissolved in seawater rusted out and settled as banded iron formations. Most of our iron ore comes from them.",
+   "source": "Slide 60 (review question)"
   },
   {
    "id": "bio-2",
@@ -1194,7 +1195,8 @@
     "Cenozoic"
    ],
    "answer": 1,
-   "why": "A graph of continental growth shows about 80% of present continental area already existed by the end of the Archean."
+   "why": "The growth curve of the continents climbs fastest in the Archean. About 80% of today's continental area existed by 2.5 Ga.",
+   "source": "Slide 61 (review question)"
   },
   {
    "id": "bio-3",
@@ -1207,283 +1209,715 @@
     "large impacts"
    ],
    "answer": 2,
-   "why": "Water-rich subduction melts mantle rock into felsic magma, which builds island arcs that merge into continents."
+   "why": "Subduction zones feed volcanic arcs, and arcs pile up into continents. Hot spots mostly make oceanic plateaus, and collisions only crumple crust that already exists.",
+   "source": "Slide 62 (review question)"
   },
   {
-   "id": "bio-4",
-   "q": "Which statements about the Hadean Eon are correct? I. It began with planetesimal accretion. II. Iron sank to form the core. III. Banded iron formations formed then.",
+   "id": "bio-102",
+   "q": "Coal seams aren't found in the Proterozoic because...?",
    "options": [
-    "I only",
-    "I and II only",
-    "I and III only",
-    "II and III only",
+    "most of the rocks of this age have been destroyed",
+    "no one has looked for them",
+    "large plants had not yet evolved to live on the land",
+    "continents were not yet thick enough to rise above the top of the ocean",
+    "swamps were easily destroyed in the Proterozoic"
+   ],
+   "answer": 2,
+   "why": "Coal is made from buried land plants. The first forests grew in the Silurian and Devonian, long after the Proterozoic ended.",
+   "source": "admin-only: 2026 second midterm examples, question 8"
+  },
+  {
+   "id": "bio-103",
+   "q": "The oldest minerals that record liquid water formed about how long after Earth's birth?",
+   "options": [
+    "~20 million years",
+    "~170 million years",
+    "~770 million years",
+    "~1.1 billion years",
+    "~2.1 billion years"
+   ],
+   "answer": 1,
+   "why": "Earth formed at 4.57 Ga and the minerals are dated at 4.4 Ga, which is 0.17 billion years later. So a planet that was partly molten at 4.5 Ga soon had liquid water.",
+   "source": "Slides 3, 5, 6"
+  },
+  {
+   "id": "bio-104",
+   "q": "If the early Earth had never melted, it would most likely have...?",
+   "options": [
+    "an iron core and no mantle",
+    "a larger iron core",
+    "a felsic mantle around an iron core",
+    "iron spread all through its interior",
+    "a liquid inner core"
+   ],
+   "answer": 3,
+   "why": "Melting let the dense iron sink to the centre while the lighter ultramafic rock stayed outside as the mantle. Without melting the iron would still be mixed in with the rock.",
+   "source": "Slide 3"
+  },
+  {
+   "id": "bio-105",
+   "q": "Which heat source of the Hadean Earth still makes most of the new heat in Earth's interior today?",
+   "options": [
+    "gravitational collapse",
+    "impacts",
+    "radioactive decay",
+    "both A and C",
     "all of the above"
    ],
-   "answer": 1,
-   "why": "I and II describe how Earth formed and sorted its iron. BIFs need oxygen, which built up in the Proterozoic, so III is wrong."
+   "answer": 2,
+   "why": "Radioactive atoms are still decaying inside Earth. Gravitational collapse and the big impacts heated Earth while it was forming, and that stage is over.",
+   "source": "Slide 3"
   },
   {
-   "id": "bio-5",
-   "q": "Banded iron formations are evidence for:",
+   "id": "bio-106",
+   "q": "Use the following figure. As the first continents form, the rocks made at C and at D will become, respectively...?",
    "options": [
-    "early glaciers",
-    "oxygen build-up",
-    "supercontinent breakup",
-    "the first land plants",
-    "a meteorite impact"
+    "greenstone, and granite or gneiss",
+    "greenstone, and greenstone",
+    "granite or gneiss, and greenstone",
+    "granite or gneiss, and granite or gneiss",
+    "sediment, and greenstone"
    ],
-   "answer": 1,
-   "why": "BIFs preserve evidence of oxygen build-up in the oceans."
+   "answer": 2,
+   "why": "C is a volcanic arc, and arc rock becomes granite or gneiss. D is an oceanic plateau above a hot spot, and its basalt becomes greenstone.",
+   "source": "Slide 7",
+   "img": {
+    "src": "img/biography/s7.webp",
+    "slide": "7",
+    "alt": "Cross-section of an early ocean showing a rift, two volcanic arcs and an oceanic plateau labelled A to E."
+   }
   },
   {
-   "id": "bio-6",
-   "q": "Pannotia was a supercontinent that:",
+   "id": "bio-107",
+   "q": "A greenstone belt between two blocks of gneiss is...?",
    "options": [
-    "lasted for over a billion years",
-    "formed about 600 Ma and broke apart soon after",
-    "formed in the Cenozoic",
-    "is the same as Pangaea",
-    "formed before the Archean"
+    "granite that rose where the blocks rifted apart",
+    "ocean mud baked by a large impact",
+    "platform sediment that covers both blocks",
+    "basalt caught between the blocks as they were squeezed together",
+    "mantle rock left behind after the blocks melted"
    ],
-   "answer": 1,
-   "why": "Pannotia was short-lived, forming ~600 Ma at the end of the Proterozoic."
+   "answer": 3,
+   "why": "Greenstone is metamorphosed basalt, green from chlorite. The belts are the seams between arcs and plateaus that were pushed together into one block.",
+   "source": "Slides 7, 9"
   },
   {
-   "id": "bio-7",
-   "q": "Tiktaalik is important because it:",
+   "id": "bio-108",
+   "q": "Which of the following ended up inside the first continents?",
    "options": [
-    "was the first flowering plant",
-    "is a fossil transitional between fish and amphibians",
-    "was a Permian reptile",
-    "proves Pangaea existed",
-    "was the first dinosaur"
-   ],
-   "answer": 1,
-   "why": "It was a lobe-finned fish that could do push-ups and look around on a swivel-jointed neck, a mix of fish and land traits."
-  },
-  {
-   "id": "bio-8",
-   "q": "Which statements about the Cenozoic are correct? I. It is known as the Age of Mammals. II. Glacial advances lowered sea level by more than 100 m. III. Birds are descendants of dinosaurs.",
-   "options": [
-    "I only",
-    "I and II only",
-    "I and III only",
-    "II and III only",
-    "all of the above"
-   ],
-   "answer": 4,
-   "why": "All three are correct: the Cenozoic is the Age of Mammals, glacial advances lowered sea level by more than 100 m, and birds descend from dinosaurs."
-  },
-  {
-   "id": "bio-9",
-   "q": "Reasoning: Land bridges between continents appeared during glacial advances because:",
-   "options": [
-    "continents moved together",
-    "ice locked up water so sea level fell",
-    "volcanoes built new land",
-    "the mantle rose",
+    "volcanic arcs",
+    "oceanic plateaus",
+    "rifts filled with volcanic rock",
+    "all of the above",
     "none of the above"
    ],
-   "answer": 1,
-   "why": "Water trapped as ice lowers sea level, exposing shallow continental shelves as dry land."
+   "answer": 3,
+   "why": "Subduction kept pressing all three kinds of pieces together. Arcs supplied most of the felsic rock, and plateaus and rift basalt became greenstone belts.",
+   "source": "Slides 7, 9"
   },
   {
-   "id": "bio-10",
-   "q": "The Permian extinction eradicated about what share of marine species?",
+   "id": "bio-109",
+   "q": "About 80% of today's continental area formed between 3.8 and 2.5 Ga and 20% since then. How many times as fast was the average Archean growth?",
    "options": [
-    "10%",
-    "30%",
-    "50%",
-    "70%",
-    "90%"
+    "~2 times",
+    "~4 times",
+    "~8 times",
+    "~20 times",
+    "~40 times"
+   ],
+   "answer": 2,
+   "why": "In the Archean 80% formed in 1.3 billion years, about 62% per billion years. Since then 20% formed in 2.5 billion years, or 8% per billion years. That is about 8 times as fast.",
+   "source": "Slides 10, 11"
+  },
+  {
+   "id": "bio-110",
+   "q": "The curved layers inside a 3.5 Ga stromatolite record...?",
+   "options": [
+    "yearly bands in a coral skeleton",
+    "flat mud that was folded after burial",
+    "iron oxide and silica settling from the sea",
+    "one microbial mat growing on top of another",
+    "lava flows cooling one after another"
+   ],
+   "answer": 3,
+   "why": "Each layer was a mat of photosynthesizing microbes, and the next mat grew on top of it. Iron oxide and silica layers are banded iron formations.",
+   "source": "Slides 12, 13, 14"
+  },
+  {
+   "id": "bio-111",
+   "q": "The name Proterozoic ('first life') is misleading because...?",
+   "options": [
+    "the first life appeared in the Cambrian",
+    "life already existed in the Archean",
+    "the first animals appeared in the Paleozoic",
+    "life appeared before Earth melted",
+    "life disappeared during the Proterozoic"
+   ],
+   "answer": 1,
+   "why": "The name was chosen before Archean life was discovered. Stromatolites show that microbes were alive a billion years before the Proterozoic began.",
+   "source": "Slides 12, 15"
+  },
+  {
+   "id": "bio-112",
+   "q": "On which part of North America could you most easily walk on rock that is 3 billion years old?",
+   "options": [
+    "the western platform",
+    "the eastern platform",
+    "the Coastal Plain",
+    "the Appalachians",
+    "the shield"
    ],
    "answer": 4,
-   "why": "The Permian extinction wiped out about 90% of marine species."
+   "why": "The shield is where the crystalline basement, much of it Archean, is at the surface. On the platforms the same old rock is hidden under Paleozoic and Mesozoic sediment.",
+   "source": "Slides 17, 18"
   },
   {
-   "id": "bio-11",
-   "q": "Which of the following is NOT labelled on a cross-section of an early ocean showing arcs, a plateau and a rift?",
+   "id": "bio-113",
+   "q": "Use the following figure. What happened along the Trans-Hudson orogen (THO)?",
    "options": [
-    "mid-ocean ridge",
-    "volcanic arc",
-    "oceanic plateau",
-    "rift filled with volcanic rocks",
-    "lithospheric mantle"
+    "Archean blocks split apart and stayed apart",
+    "new Archean crust came out of the mantle",
+    "Archean blocks collided and were joined",
+    "an island arc was added to the craton's outer edge",
+    "the Grenville belt was squeezed against the Yavapai"
+   ],
+   "answer": 2,
+   "why": "The THO is a collisional orogen (1.9 to 1.8 Ga) with Archean provinces on both sides. Two old blocks met there and have stayed together inside the craton.",
+   "source": "Slide 18",
+   "img": {
+    "src": "img/biography/s18.webp",
+    "slide": "18",
+    "alt": "Map of North America showing belts of crust that get younger moving outward from the Archean core."
+   }
+  },
+  {
+   "id": "bio-114",
+   "q": "Crystalline basement rock is found in which part of a craton?",
+   "options": [
+    "the shield",
+    "the platform",
+    "the passive margin",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "The shield has basement at the surface. The platform has the same basement under a cover of sedimentary rock. A passive margin lies outside the craton.",
+   "source": "Slides 16, 17"
+  },
+  {
+   "id": "bio-115",
+   "q": "Deep drilling is planned through the Grenville, Yavapai and Superior belts, in that order. The basement reached will be...?",
+   "options": [
+    "older each time",
+    "younger each time",
+    "older, then younger",
+    "younger, then older",
+    "the same age each time"
    ],
    "answer": 0,
-   "why": "The cross-section labels volcanic arcs, an oceanic plateau, a rift, lithospheric mantle, oceanic crust, magma and sediment, but no mid-ocean ridge."
+   "why": "Grenville is 1.3 to 1.0 Ga, Yavapai 1.8 to 1.7 Ga and Superior more than 2.5 Ga. The continent grew outward, so crust gets older toward its Archean core.",
+   "source": "Slide 18"
   },
   {
-   "id": "bio-12",
-   "q": "Reasoning: On a map of the assembly of North America, the crust gets younger moving out from the Archean core. What does this tell you about how the continent grew?",
+   "id": "bio-116",
+   "q": "Great banded iron formations stopped forming once...?",
    "options": [
-    "It formed all at once from a single magma ocean at 4.5 Ga.",
-    "It grew by repeated meteorite impacts in its centre.",
-    "It grew by adding younger crust around an older Archean core.",
-    "Sea-floor spreading split the Archean core apart.",
+    "the cyanobacteria had died out",
+    "O2 had left the atmosphere",
+    "most of the iron had rusted out of the sea",
+    "land plants had taken up the iron",
+    "the iron had all sunk into the core"
+   ],
+   "answer": 2,
+   "why": "The bands need iron dissolved in seawater. Once oxygen had turned most of it into rust on the sea floor, there was little left to settle, and O2 could build up instead.",
+   "source": "Slide 21"
+  },
+  {
+   "id": "bio-117",
+   "q": "Which of the following belongs to the Proterozoic?",
+   "options": [
+    "the rise of oxygen",
+    "the Huron Glaciation",
+    "the supercontinent Rodinia",
+    "the Ediacara fauna",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "The Proterozoic runs from 2.5 Ga to 542 Ma. The rise of oxygen and the Huron Glaciation came early (by about 2.1 Ga), Rodinia at about 750 Ma and the Ediacara fauna near the end.",
+   "source": "Slides 19, 20, 21, 23, 24"
+  },
+  {
+   "id": "bio-118",
+   "q": "Which supercontinents are in the right order, oldest first?",
+   "options": [
+    "Pannotia, Rodinia, Pangea",
+    "Rodinia, Pangea, Pannotia",
+    "Rodinia, Pannotia, Pangea",
+    "Pangea, Rodinia, Pannotia",
+    "Pannotia, Pangea, Rodinia"
+   ],
+   "answer": 2,
+   "why": "Rodinia is shown at about 750 Ma, Pannotia formed about 600 Ma and soon broke apart, and Pangea came together in the late Paleozoic.",
+   "source": "Slides 19, 20, 36"
+  },
+  {
+   "id": "bio-119",
+   "q": "How did cyanobacteria help to start the Huron Glaciation?",
+   "options": [
+    "their mats reflected sunlight back into space",
+    "their oxygen turned CO2 into methane",
+    "their oxygen turned methane into CO2",
+    "their methane blocked the sunlight",
+    "their oxygen cooled the sea by rusting its iron"
+   ],
+   "answer": 2,
+   "why": "Methane traps heat better than carbon dioxide does. Once free oxygen had turned methane into CO2, the greenhouse effect was weaker and the planet cooled.",
+   "source": "Slides 21, 24"
+  },
+  {
+   "id": "bio-120",
+   "q": "Tropical limestone interbedded with glacial deposits at about 700 Ma suggests that...?",
+   "options": [
+    "ice once reached the tropics",
+    "coral reefs once grew at the poles",
+    "sea level was at its highest",
+    "the Huron Glaciation had never ended",
+    "the sea was too warm for any ice"
+   ],
+   "answer": 0,
+   "why": "The limestone shows warm, low latitudes, and the glacial beds between its layers show ice in the same place. That is the main evidence for Snowball Earth, which is still debated.",
+   "source": "Slides 24, 25"
+  },
+  {
+   "id": "bio-121",
+   "q": "Slushball Earth keeps some ocean near the equator ice-free. What would support it over Snowball Earth?",
+   "options": [
+    "glacial clasts in tropical mudstone",
+    "glacial deposits at both poles",
+    "a sea level more than 100 m lower",
+    "sea life that needs sunlight living through it",
+    "limestone forming before the ice came"
+   ],
+   "answer": 3,
+   "why": "Photosynthesizing life needs sunlit water, which an ocean sealed by thick ice would not have. Glacial deposits in the tropics fit both ideas.",
+   "source": "Slide 24"
+  },
+  {
+   "id": "bio-122",
+   "q": "Paleozoic seas flooded and left the middle of North America four times. A drill hole there should cross...?",
+   "options": [
+    "one thick limestone without any gaps",
+    "four lava flows separated by limestone",
+    "four sets of marine beds separated by erosion surfaces",
+    "four slices of ocean crust separated by limestone",
+    "four coal beds with no marine beds between them"
+   ],
+   "answer": 2,
+   "why": "Each rise of the sea left marine beds such as limestone with corals, and each fall exposed them to erosion. The sea lay on top of the continent, so there is no ocean crust.",
+   "source": "Slide 28"
+  },
+  {
+   "id": "bio-123",
+   "q": "Which of the following was not part of Gondwana?",
+   "options": [
+    "Africa",
+    "India",
+    "Baltica",
+    "Antarctica",
     "none of the above"
    ],
    "answer": 2,
-   "why": "The legend shows Archean provinces (>2.5 Ga) in the middle and belts of 2.0 to 1.0 Ga added toward the edge, so the continent grew outward by accretion."
+   "why": "About 510 Ma Gondwana held South America, Africa, India, Antarctica and Australia. Baltica, Laurentia and Siberia were separate continents.",
+   "source": "Slides 26, 27"
   },
   {
-   "id": "bio-13",
-   "q": "Which statements about a craton are correct? I. It has a shield and a platform. II. The shield is crystalline basement rock near the surface. III. The platform is sedimentary rock covering the shield.",
+   "id": "bio-124",
+   "q": "A block of B.C. holds fossils of animals that never lived near North America. The block is most likely...?",
    "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I and III only",
-    "all of the above"
-   ],
-   "answer": 4,
-   "why": "All three are correct: a craton has a shield of exposed crystalline basement and a platform of sedimentary rock covering it."
-  },
-  {
-   "id": "bio-14",
-   "q": "Strata contain large clasts surrounded by mudstone. This suggests deposition by:",
-   "options": [
-    "wind in a hot desert",
-    "a quiet deep ocean with no currents",
-    "a lava flow",
-    "glaciers, which carry clasts of all sizes",
-    "a meteorite impact"
-   ],
-   "answer": 3,
-   "why": "Glaciers can carry clasts of all sizes, so big clasts in fine mud point to glaciers."
-  },
-  {
-   "id": "bio-15",
-   "q": "Which statement about Paleozoic geography is INCORRECT?",
-   "options": [
-    "The Antler orogeny accreted a volcanic island arc onto the east coast of North America.",
-    "The Taconic orogen was a relict of an Ordovician collision.",
-    "Shallow seas repeatedly covered much of North America.",
-    "Pangea was assembled by the late Paleozoic.",
-    "Coal swamps existed in the Carboniferous."
-   ],
-   "answer": 0,
-   "why": "The Antler orogeny was on the west coast. The east coast had the Taconic, Acadian, Caledonian and Alleghanian orogenies."
-  },
-  {
-   "id": "bio-16",
-   "q": "Reasoning: Marine limestone with fossil corals is found in the middle of North America. This most likely records:",
-   "options": [
-    "mountain building",
-    "a glacier",
-    "a rise in sea level that flooded the continent with a shallow tropical sea",
-    "a dry desert",
-    "Siberian Traps volcanism"
-   ],
-   "answer": 2,
-   "why": "Paleozoic sea-level rises put shallow tropical seas over North America, recorded as limestone with fossil corals."
-  },
-  {
-   "id": "bio-17",
-   "q": "Which statements are correct? I. Pangea was completed by the late Paleozoic. II. The Tethys Sea eventually divided Pangea into Laurasia and Gondwana. III. Pangea was surrounded by the Tethys Ocean.",
-   "options": [
-    "I only",
-    "II only",
-    "I and III only",
-    "I and II only",
-    "all of the above"
-   ],
-   "answer": 3,
-   "why": "I and II are correct. Pangea was surrounded by Panthalassa, while the Tethys was a bay cut into it, so III is wrong."
-  },
-  {
-   "id": "bio-18",
-   "q": "A map shows a trench, the Sierran arc and the Sevier fold-thrust belt. What does this tell you about the western margin of North America in the Cretaceous?",
-   "options": [
-    "a passive margin with no volcanism",
-    "a transform boundary like the San Andreas",
-    "a rift opening a new ocean",
-    "a mid-ocean ridge",
-    "a convergent boundary with subduction"
-   ],
-   "answer": 4,
-   "why": "A trench with a volcanic arc and a thrust belt is a subduction setting, and the map legend marks the boundary as convergent."
-  },
-  {
-   "id": "bio-19",
-   "q": "Reasoning: Why did a shallow sea (the Western Interior Seaway) flood the middle of North America in the Cretaceous?",
-   "options": [
-    "Sea level was high and shallow subduction of the Farallon plate downwarped the interior.",
-    "The Atlantic Ocean closed.",
-    "A giant impact dug a basin.",
-    "Pangea was assembling.",
-    "Glaciers melted at the end of the Cenozoic ice age."
-   ],
-   "answer": 0,
-   "why": "Shallow subduction downwarped central North America and high sea levels let the sea flood it."
-  },
-  {
-   "id": "bio-20",
-   "q": "Which of the following is NOT evidence linking the K-Pg extinction to an impact?",
-   "options": [
-    "a worldwide iridium-rich layer",
-    "melted rock spheres",
-    "banded iron formations laid down at the boundary",
-    "a crater about 180 km wide on the Yucatan Peninsula",
-    "shocked quartz"
-   ],
-   "answer": 2,
-   "why": "Banded iron formations record ocean oxygenation in the Proterozoic. The other four are all impact evidence."
-  },
-  {
-   "id": "bio-21",
-   "q": "Reasoning: Why was the Chicxulub crater hard to find?",
-   "options": [
-    "It is only about 18 m wide.",
-    "The extinction happened too recently.",
-    "It contains no iridium.",
-    "It is partly underwater and hidden under dense forest, so geophysical data were needed.",
-    "It is on Antarctica."
-   ],
-   "answer": 3,
-   "why": "The crater is about 180 km wide but partly underwater and obscured by forest, so it was confirmed in 1991 using petroleum-company geophysical data."
-  },
-  {
-   "id": "bio-22",
-   "q": "Which statements about Cenozoic geography are correct? I. At 50 Ma the southern continents were moving north. II. Closing the Tethys Sea built mountain belts such as the Alps and Himalaya. III. The Himalaya collision began about 57 Ma and continues today.",
-   "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I and III only",
-    "all of the above"
-   ],
-   "answer": 4,
-   "why": "All three are correct: the southern continents were moving north at 50 Ma, closing the Tethys Sea built the Alps and Himalaya, and the Himalaya collision began about 57 Ma and continues today."
-  },
-  {
-   "id": "bio-23",
-   "q": "Reasoning: The Basin and Range province of the western US formed mainly because:",
-   "options": [
-    "India collided with Asia",
-    "east-west stretching spread across the west after the subduction zone became the San Andreas transform",
-    "glaciers carved valleys",
-    "a large impact stretched the crust",
-    "Laramide compression thickened the crust"
+    "a slice of the Canadian Shield",
+    "a terrane brought in by plate motion",
+    "a thrust slice of the old platform",
+    "sediment from the interior seaway",
+    "the eroded root of the Ancestral Rockies"
    ],
    "answer": 1,
-   "why": "As the San Andreas grew, east-west extension spread over the western US and made the Basin and Range. Laramide was compression, not stretching."
+   "why": "Terranes are pieces such as island arcs that ride on a plate and get stuck onto the edge of a continent. Their fossils belong to the place where they formed.",
+   "source": "Slides 31, 42"
   },
   {
-   "id": "bio-24",
-   "q": "A geologist finds abundant coal deposits in younger rocks but none in known Proterozoic rocks. Which evolutionary change best explains this pattern?",
+   "id": "bio-125",
+   "q": "The Antler orogeny differed from the Taconic and Alleghanian orogenies because it...?",
    "options": [
-    "Large land plants that supplied much of the material for coal had not yet evolved.",
-    "The Proterozoic had no sedimentary basins or buried organic matter of any kind.",
-    "Coal can form only after dinosaurs evolve.",
-    "All Proterozoic rocks have been destroyed worldwide.",
-    "Earth's continents were entirely beneath the ocean throughout the Proterozoic."
+    "closed an ocean between two continents",
+    "happened while Pangea was splitting",
+    "stretched the crust instead of squeezing it",
+    "added an island arc to western North America",
+    "built the mountains that are now the Appalachians"
+   ],
+   "answer": 3,
+   "why": "The Antler orogeny took place in the west, from the Devonian to the Pennsylvanian. The Taconic and Alleghanian orogenies helped to build the Appalachians in the east.",
+   "source": "Slides 31, 36"
+  },
+  {
+   "id": "bio-126",
+   "q": "Panthalassa and the Tethys were, respectively...?",
+   "options": [
+    "the sea that split Pangea and the ocean around it",
+    "the northern and southern halves of Pangea",
+    "the oceans that closed to build the Appalachians",
+    "the ocean around Pangea and a sea over Laurentia",
+    "the ocean around Pangea and the sea that split it"
+   ],
+   "answer": 4,
+   "why": "Panthalassa means 'all sea' and surrounded Pangea. The Tethys Sea later divided Pangea into Laurasia in the north and Gondwana in the south.",
+   "source": "Slides 36, 40"
+  },
+  {
+   "id": "bio-127",
+   "q": "Carboniferous coal swamps and 2.5 m long millipedes are linked because the buried plants...?",
+   "options": [
+    "left more CO2 in the air",
+    "used up O2 as they decayed",
+    "left more O2 in the air",
+    "warmed the air with methane",
+    "cooled the swamps by shading them"
+   ],
+   "answer": 2,
+   "why": "Plants release O2 as they grow, and decay uses it up again. Plants that were buried as coal did not decay, so the O2 stayed in the air, and very high O2 allowed giant arthropods.",
+   "source": "Slides 35, 37"
+  },
+  {
+   "id": "bio-128",
+   "q": "In which order did these move onto the land or first appear there, oldest first?",
+   "options": [
+    "insects, vascular plants, amphibians, dinosaurs",
+    "vascular plants, insects, amphibians, dinosaurs",
+    "vascular plants, amphibians, insects, dinosaurs",
+    "amphibians, vascular plants, insects, dinosaurs",
+    "insects, amphibians, vascular plants, dinosaurs"
+   ],
+   "answer": 1,
+   "why": "Plants came first and gave food and shelter. Scorpions, spiders and insects followed them, amphibians walked out at the end of the Devonian, and dinosaurs came in the Triassic.",
+   "source": "Slides 32, 33, 41"
+  },
+  {
+   "id": "bio-129",
+   "q": "A fossil like Tiktaalik should be found in rocks that are...?",
+   "options": [
+    "older than the first fish",
+    "younger than the first amphibians and older than the first dinosaurs",
+    "older than the first vascular plants",
+    "younger than the first fish and older than the first amphibians",
+    "the same age as the first dinosaurs"
+   ],
+   "answer": 3,
+   "why": "Tiktaalik (about 385 Ma) is a lobe-finned fish with a neck and push-up fins, between fish and amphibians. A fossil in between should also lie in between in age.",
+   "source": "Slide 33"
+  },
+  {
+   "id": "bio-130",
+   "q": "Use the following figure. The largest drop took about half of the families but 90% of marine species. Why the difference?",
+   "options": [
+    "a species survives if its family survives",
+    "families are counted on land and species in the sea",
+    "new families evolve faster than new species",
+    "a family survives if even one of its species does",
+    "families with hard skeletons have only one species"
+   ],
+   "answer": 3,
+   "why": "To lose a family you must lose every species in it. So the same event, the end-Permian extinction, always looks smaller when families are counted.",
+   "source": "Slides 38, 39",
+   "img": {
+    "src": "img/biography/s39.webp",
+    "slide": "39",
+    "alt": "Graph of the number of marine animal families through time with five arrows marking mass extinctions."
+   }
+  },
+  {
+   "id": "bio-131",
+   "q": "Which ocean opened when Pangea broke up?",
+   "options": [
+    "the Atlantic",
+    "the Iapetus",
+    "the Rheic",
+    "both A and B",
+    "all of the above"
    ],
    "answer": 0,
-   "why": "Most coal forms from abundant terrestrial plant material buried in wet environments. Large land plants and forests evolved later, so their absence helps explain why coal seams are not found in Proterozoic rocks."
+   "why": "The Atlantic began to open in the Mesozoic along a new mid-ocean ridge. The Iapetus and Rheic are older oceans that closed as Pangea was put together.",
+   "source": "Slides 31, 40"
   },
-  {"id": "bio-25", "q": "Rock about 3.5 billion years old contains mounds made of thin, curved layers. Very similar mounds still grow in shallow water today. What do the ancient mounds show?", "options": ["Microbial mats were already living in the Archean", "Coral reefs were already growing in the Archean", "Glaciers were already spreading in the Archean", "Shelled animals were already common in the Archean", "Land plants were already growing in the Archean"], "answer": 0, "why": "The mounds are stromatolites. Each thin layer is a mat of photosynthetic microbes that grew on top of the last one, and they are the first well-preserved fossils. Corals can also build mounds, but they appeared billions of years later.", "source": "Slides 12-14"},
-  {"id": "bio-26", "q": "Which statement about life in the Mesozoic is correct?", "options": ["Dinosaurs reached their largest sizes early in the Triassic", "Trackways show that some grazing dinosaurs lived in herds", "Mammals first appeared after the last dinosaurs had died out", "Dinosaurs lived only in warm, swampy lowlands near the sea", "Flowering plants had spread widely before the first dinosaurs"], "answer": 1, "why": "Trackways record herds of grazing dinosaurs on the plains, and dinosaurs lived in nearly every environment. They were small in the Triassic and became massive in the Jurassic. Small mammals lived beside them, and flowering plants spread only in the Cretaceous.", "source": "Slides 41, 47-48"}
+  {
+   "id": "bio-132",
+   "q": "The Atlantic opened first in the middle, then the south, then the north. Its oldest sea floor should lie off...?",
+   "options": [
+    "Brazil",
+    "Norway",
+    "Argentina",
+    "the eastern United States",
+    "Iceland"
+   ],
+   "answer": 3,
+   "why": "Sea floor next to a continent formed when that part of the ocean first opened. The middle part, between North America and northwest Africa, opened first.",
+   "source": "Slides 40, 46"
+  },
+  {
+   "id": "bio-133",
+   "q": "Use the following figure. The west coast of North America at 90 Ma was most like which coast today?",
+   "options": [
+    "the west coast of South America",
+    "the east coast of South America",
+    "the coast of California",
+    "the west coast of Africa",
+    "the east coast of Canada"
+   ],
+   "answer": 0,
+   "why": "The map shows a trench, a volcanic arc and a fold-thrust belt, the same pattern as the Andes. California today is a transform margin, and the others are passive margins.",
+   "source": "Slide 42",
+   "img": {
+    "src": "img/biography/s42.webp",
+    "slide": "42",
+    "alt": "Map of North America in the Late Cretaceous with a seaway, a volcanic arc and a fold-thrust belt, plus a cross-section."
+   }
+  },
+  {
+   "id": "bio-134",
+   "q": "The Western Interior Seaway flooded North America because of...?",
+   "options": [
+    "shallow subduction that pulled the interior down",
+    "the melting of the Quaternary ice sheets",
+    "a high global sea level",
+    "both A and C",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "The young, light Farallon plate slid in at a shallow angle and bent the interior down while sea level was high. The Quaternary ice age came more than 60 million years later.",
+   "source": "Slides 42, 44, 46"
+  },
+  {
+   "id": "bio-135",
+   "q": "Fast sea-floor spreading raised Cretaceous sea level because young ocean floor is...?",
+   "options": [
+    "cold and deep, so the basins held less water",
+    "hot and deep, so the basins held more water",
+    "hot and high, so the basins held less water",
+    "cold and high, so the basins held more water",
+    "hot and thin, so water leaked into the mantle"
+   ],
+   "answer": 2,
+   "why": "New ocean floor is hot and stands high. Fast spreading makes a lot of it, so the basins are shallower and the water spills over the edges of the continents.",
+   "source": "Slides 42, 46"
+  },
+  {
+   "id": "bio-136",
+   "q": "Compared with the Sevier belt, the Laramide uplifts were...?",
+   "options": [
+    "older, farther west and thin-skinned",
+    "younger, farther east and thick-skinned",
+    "younger, farther east and thin-skinned",
+    "older, farther east and thick-skinned",
+    "younger, farther west and thick-skinned"
+   ],
+   "answer": 1,
+   "why": "The Sevier belt (Cretaceous) is thin-skinned: shallow thrust slices. Laramide uplift (latest Cretaceous to early Cenozoic) reached farther inland and lifted deep basement blocks.",
+   "source": "Slides 42, 44"
+  },
+  {
+   "id": "bio-137",
+   "q": "Which of the following is not true of the Mesozoic?",
+   "options": [
+    "mammals lived beside the dinosaurs",
+    "birds were diversifying before the impact",
+    "modern kinds of fish became dominant",
+    "dinosaurs were at their largest in the Triassic",
+    "the end-Triassic extinction helped the dinosaurs"
+   ],
+   "answer": 3,
+   "why": "Dinosaurs were small in the Triassic and became truly massive in the Jurassic, after the end-Triassic extinction. The other four statements are true.",
+   "source": "Slides 41, 47, 48"
+  },
+  {
+   "id": "bio-138",
+   "q": "A painting of a Triassic dinosaur resting among flowers is wrong because flowering plants...?",
+   "options": [
+    "spread only in the Cretaceous",
+    "died out at the end of the Permian",
+    "grew only where dinosaurs did not live",
+    "spread only after the dinosaurs died out",
+    "lived only in the sea until the Jurassic"
+   ],
+   "answer": 0,
+   "why": "Angiosperms appeared and spread rapidly in the Cretaceous, long after the Triassic. The last dinosaurs did live among flowers, so the Cenozoic is too late.",
+   "source": "Slides 41, 47"
+  },
+  {
+   "id": "bio-139",
+   "q": "Which of the following is the best evidence that some dinosaurs moved in herds?",
+   "options": [
+    "many skeletons of one species in different beds",
+    "many trackways running side by side in one bed",
+    "one long trackway in each of many beds",
+    "many flat teeth in one bed",
+    "many footprints that cross at all angles"
+   ],
+   "answer": 1,
+   "why": "Tracks in one bed were made at nearly the same time, and side by side means the animals walked together. Tracks in different beds were made at different times.",
+   "source": "Slide 48"
+  },
+  {
+   "id": "bio-140",
+   "q": "Which of the following points to an impact and not to the Deccan Traps?",
+   "options": [
+    "the loss of many plankton species",
+    "a change in climate",
+    "shocked quartz",
+    "flood basalt",
+    "gases added to the air"
+   ],
+   "answer": 2,
+   "why": "Quartz is shocked only by the sudden huge pressure of an impact. Flood basalt is the Deccan Traps, and both events could change the air and climate and kill plankton.",
+   "source": "Slides 49, 51"
+  },
+  {
+   "id": "bio-141",
+   "q": "Iridium is found at the K-Pg boundary worldwide, but the tsunami beds only around the Gulf of Mexico. This is because...?",
+   "options": [
+    "ocean currents carried the iridium, but not the waves",
+    "the iridium came from India, but the waves from Mexico",
+    "the waves came long before the iridium",
+    "dust spread through the air, but waves hit nearby coasts",
+    "the waves washed the iridium out of other coasts"
+   ],
+   "answer": 3,
+   "why": "The bolide turned to dust that went high into the air and settled over the whole planet. The waves were largest near the impact, so their beds lie from Texas to Alabama.",
+   "source": "Slides 49, 50, 51"
+  },
+  {
+   "id": "bio-142",
+   "q": "Granite in the peak ring of the Chicxulub crater shows that the impact...?",
+   "options": [
+    "melted limestone into granite",
+    "was made by a granite bolide",
+    "lifted rock from the deep basement",
+    "let granite magma fill the crater",
+    "hit rock that had no sedimentary cover"
+   ],
+   "answer": 2,
+   "why": "Granite belongs to the basement far below the sediment of the Yucatan. The rebound after the impact brought it up near the surface in minutes.",
+   "source": "Slide 51"
+  },
+  {
+   "id": "bio-143",
+   "q": "Besides the impact, what may have added to the K-Pg extinction?",
+   "options": [
+    "eruption of the Siberian Traps",
+    "eruption of the Deccan Traps",
+    "falling sea level",
+    "both B and C",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "The Deccan Traps in India erupted at about the same time, and sea level was falling. The Siberian Traps erupted about 250 Ma and are linked to the end-Permian extinction.",
+   "source": "Slides 49, 51"
+  },
+  {
+   "id": "bio-144",
+   "q": "Which of these groups died out completely at the K-Pg boundary?",
+   "options": [
+    "birds",
+    "mammals",
+    "flowering plants",
+    "plankton",
+    "none of the above"
+   ],
+   "answer": 4,
+   "why": "About 90% of plankton species and 75% of plant species died, but each group had survivors. Birds, the descendants of dinosaurs, and mammals then spread everywhere.",
+   "source": "Slides 49, 54, 55"
+  },
+  {
+   "id": "bio-145",
+   "q": "Which order is correct for western North America, oldest first?",
+   "options": [
+    "Basin and Range, Sevier belt, Laramide uplift, San Andreas fault",
+    "Sevier belt, San Andreas fault, Laramide uplift, Basin and Range",
+    "Laramide uplift, Sevier belt, Basin and Range, San Andreas fault",
+    "Sevier belt, Laramide uplift, San Andreas fault, Basin and Range",
+    "San Andreas fault, Basin and Range, Sevier belt, Laramide uplift"
+   ],
+   "answer": 3,
+   "why": "Subduction squeezed the west first: Sevier, then Laramide. When the trench met the ridge the coast became a transform (San Andreas), and as it grew the west was stretched into the Basin and Range.",
+   "source": "Slides 42, 44, 53"
+  },
+  {
+   "id": "bio-146",
+   "q": "Limestone with sea fossils high in the Himalaya is there because...?",
+   "options": [
+    "beds from the Iapetus sea floor were pushed up",
+    "the Tethys flooded the finished mountains",
+    "the high Cretaceous sea covered the finished mountains",
+    "beds from the Tethys sea floor were pushed up",
+    "beds from the Panthalassa sea floor were pushed up"
+   ],
+   "answer": 3,
+   "why": "As India moved north the Tethys Sea closed, and sediment from its floor was squeezed and lifted between India and Asia. The Iapetus had closed long before, as Pangea was put together, and the mountains are younger than the Cretaceous.",
+   "source": "Slide 52"
+  },
+  {
+   "id": "bio-147",
+   "q": "At the peak of the last ice age...?",
+   "options": [
+    "the Bering Strait was dry land",
+    "New York City was under ice",
+    "large lakes filled Basin and Range valleys",
+    "all of the above",
+    "none of the above"
+   ],
+   "answer": 3,
+   "why": "Ice sheets held so much water that sea level fell more than 100 m, which exposed the Bering land bridge. Ice reached New York, and the Basin and Range held large lakes.",
+   "source": "Slides 56, 57"
+  },
+  {
+   "id": "bio-148",
+   "q": "A continental shelf drops 1 m for every 1.5 km from shore. If sea level falls 100 m, the coast moves seaward by about...?",
+   "options": [
+    "15 km",
+    "67 km",
+    "100 km",
+    "150 km",
+    "1,500 km"
+   ],
+   "answer": 3,
+   "why": "Each metre of fall uncovers 1.5 km of shelf, so 100 m uncovers 150 km. That is why ice-age coastlines lay so far out and land bridges appeared.",
+   "source": "Slide 57"
+  },
+  {
+   "id": "bio-149",
+   "q": "If the 65 million years of the Cenozoic were a 65-minute film, the genus Homo would appear with how much time left?",
+   "options": [
+    "20 minutes",
+    "4 minutes",
+    "2.4 minutes",
+    "30 seconds",
+    "11 seconds"
+   ],
+   "answer": 2,
+   "why": "One minute stands for 1 million years, and Homo appeared 2.4 Ma. Twenty minutes is for ape-like primates, 4 for the first human-like primate, 30 seconds for Homo sapiens and 11 seconds for modern humans.",
+   "source": "Slides 58, 59"
+  },
+  {
+   "id": "bio-150",
+   "q": "Which of the following could not be seen 60 million years ago?",
+   "options": [
+    "birds in flowering trees",
+    "small mammals in a forest",
+    "India moving toward Asia",
+    "herds grazing on wide grasslands",
+    "a sea between Africa and Europe"
+   ],
+   "answer": 3,
+   "why": "The first grasses appeared only in the middle Cenozoic, so grazing herds came later. Birds, mammals and flowering trees had all survived the extinction at 66 Ma.",
+   "source": "Slides 52, 54, 55"
+  }
  ],
  "games": [
   "match",

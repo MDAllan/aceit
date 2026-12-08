@@ -1213,20 +1213,8 @@
     "Earth's surface adjusted for the centrifugal effect"
    ],
    "answer": 1,
-   "why": "The geoid is the surface of uniform gravity. It is lumpy because mass is not spread evenly, so it is not a constant-radius surface."
-  },
-  {
-   "id": "int-2",
-   "q": "The S-wave shadow zone shows that one of Earth's layers is liquid. Which layer?",
-   "options": [
-    "The crust",
-    "The upper mantle",
-    "The outer core",
-    "The inner core",
-    "The lower mantle"
-   ],
-   "answer": 2,
-   "why": "S waves cannot pass through liquid, so the region where they are missing outlines the liquid outer core."
+   "why": "The geoid is the surface of uniform gravity. It is lumpy because mass is not spread evenly, so it is not a constant-radius surface.",
+   "source": "Slide 37 (review question)"
   },
   {
    "id": "int-3",
@@ -1239,245 +1227,8 @@
     "are uniform"
    ],
    "answer": 0,
-   "why": "Density and velocity generally rise with depth, which is why rays curve back to the surface (with some dips like the LVZ)."
-  },
-  {
-   "id": "int-4",
-   "q": "S-waves do not pass through the outer core. What does this tell us?",
-   "options": [
-    "The outer core is hotter than the inner core",
-    "The outer core is made of silicate rock",
-    "The outer core is solid iron",
-    "The outer core is liquid, and S-waves cannot travel through liquids",
-    "S-waves are too slow to reach the core"
-   ],
-   "answer": 3,
-   "why": "Shear waves need a solid to push against. A liquid cannot carry them, so a missing S-wave zone means liquid."
-  },
-  {
-   "id": "int-5",
-   "q": "Which statement about Earth's interior is NOT correct?",
-   "options": [
-    "The Moho separates the crust from the mantle",
-    "The lithosphere includes the crust and the uppermost mantle",
-    "The inner core is solid even though it is extremely hot, because of enormous pressure",
-    "Oceanic crust is denser than continental crust",
-    "The asthenosphere is mostly liquid magma"
-   ],
-   "answer": 4,
-   "why": "The asthenosphere is solid rock that is soft and flows slowly, not liquid magma. The other four statements are correct."
-  },
-  {
-   "id": "int-6",
-   "q": "Where is Earth's crust thickest?",
-   "options": [
-    "Beneath large mountain ranges such as the Himalayas and Tibet",
-    "Beneath mid-ocean ridges",
-    "Beneath abyssal plains",
-    "Beneath continental shelves",
-    "Beneath hotspot volcanoes in the ocean"
-   ],
-   "answer": 0,
-   "why": "Oceanic crust is about 5 km thick, continental 30 to 40 km, and near large mountain belts the Moho depth is roughly doubled.",
-   "source": "Textbook 2.2.1"
-  },
-  {
-   "id": "int-7",
-   "q": "Thousands of years after a thick ice sheet melted off the Hudson Bay region, what is the land surface doing?",
-   "options": [
-    "Sinking, because the mantle is cooling",
-    "Rising slowly, as the lithosphere rebounds isostatically",
-    "Staying exactly level",
-    "Rising only during earthquakes",
-    "Sinking, because water replaced the ice"
-   ],
-   "answer": 1,
-   "why": "The ice pushed the crust down into the asthenosphere. With the load gone, the crust floats slowly back up (isostatic rebound), which is still happening in Canada."
-  },
-  {
-   "id": "int-8",
-   "q": "Where does the energy that drives mantle convection and plate tectonics mainly come from?",
-   "options": [
-    "Solar radiation",
-    "Tides from the Moon",
-    "Radioactive decay plus heat left over from Earth's formation",
-    "Friction at plate boundaries",
-    "Both (a) and (c)"
-   ],
-   "answer": 2,
-   "why": "Earth's interior heat comes from leftover formation heat and radioactive decay. Sunlight warms only the surface, so (e) is wrong.",
-   "source": "Textbook 4.3.1, 8.3"
-  },
-  {
-   "id": "int-9",
-   "q": "Consider these statements about seismic body waves:\nI. P waves are compressional and can travel through solids and liquids. II. S waves are shear waves that move rock side to side. III. P waves are slower than S waves.",
-   "options": [
-    "I and II only",
-    "I and III only",
-    "II and III only",
-    "all of the above",
-    "none of the above"
-   ],
-   "answer": 0,
-   "why": "I and II are true. P waves are the fastest body waves, so III is false."
-  },
-  {
-   "id": "int-10",
-   "q": "Why do seismic rays curve back up toward the surface instead of travelling in straight lines?",
-   "options": [
-    "Because Earth is spinning",
-    "Because the core reflects every ray",
-    "Because S waves are slower than P waves",
-    "Because gravity pulls the rays down",
-    "Because wave velocity generally increases with depth, so rays are refracted away from the vertical"
-   ],
-   "answer": 4,
-   "why": "Density increases with depth, velocity increases with density, and refraction keeps bending the ray back toward the surface."
-  },
-  {
-   "id": "int-11",
-   "q": "Which statement best explains the P-wave shadow zone between about 103 and 143 degrees?",
-   "options": [
-    "P waves cannot travel through liquids",
-    "P waves are absorbed completely by the crust",
-    "S waves interfere with the P waves",
-    "P waves bend (refract) at the core-mantle boundary, where their speed changes",
-    "The inner core stops all P waves"
-   ],
-   "answer": 3,
-   "why": "P waves can travel through liquid, so (a) is false. P speed drops at the core-mantle boundary and P waves are refracted there, leaving a ring-shaped gap."
-  },
-  {
-   "id": "int-12",
-   "q": "The inner core is the hottest part of Earth, yet it is solid. Why?",
-   "options": [
-    "It is cooler than the outer core",
-    "Immense pressure keeps its metal in a solid phase",
-    "It is made of silicate rock",
-    "S waves have solidified it",
-    "It is too far from the Sun to melt"
-   ],
-   "answer": 1,
-   "why": "Heat alone would melt it, but the extreme pressure of the overlying layers keeps it solid."
-  },
-  {
-   "id": "int-13",
-   "q": "Which of these is NOT one of the physical layers of the Earth?",
-   "options": [
-    "Lithosphere",
-    "Asthenosphere",
-    "Crust",
-    "Mesosphere",
-    "Outer core"
-   ],
-   "answer": 2,
-   "why": "The crust is a chemical layer (with mantle and core). Physical layers are lithosphere, asthenosphere, mesosphere, outer core and inner core."
-  },
-  {
-   "id": "int-14",
-   "q": "Consider these statements about the Moho:\nI. It is the boundary between crust and mantle, marked by a jump in seismic velocity. II. It was discovered by Andrija Mohorovicic in 1909. III. It lies about 5 km below the ocean floor and about 30 to 40 km below the continents.",
-   "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I and III only",
-    "all of the above"
-   ],
-   "answer": 4,
-   "why": "All three are true: a velocity jump at the crust base, discovered in 1909 in Croatia, 5 km under the ocean and 30 to 40 km under the continents.",
-   "source": "Textbook 2.2.1"
-  },
-  {
-   "id": "int-15",
-   "q": "If temperature rises about 25 degrees C per km in the upper crust, about how much hotter is the rock 8 km down than at the surface?",
-   "options": [
-    "8 degrees C",
-    "25 degrees C",
-    "100 degrees C",
-    "200 degrees C",
-    "2000 degrees C"
-   ],
-   "answer": 3,
-   "why": "8 km x 25 degrees C per km = 200 degrees C.",
-   "source": "Textbook 4.3.1"
-  },
-  {
-   "id": "int-16",
-   "q": "An empty ship floats high and a loaded ship floats lower. What is the equivalent for a continent when a thick ice sheet grows and later melts?",
-   "options": [
-    "The continent rises when the ice grows, then sinks when it melts",
-    "The continent does not move at all",
-    "The continent breaks into plates",
-    "The crust sinks into the asthenosphere under the load, then rebounds upward after melting",
-    "The asthenosphere becomes solid"
-   ],
-   "answer": 3,
-   "why": "The ice is the cargo. More weight pushes the crust down into the asthenosphere, and when the weight is removed the crust floats back up slowly."
-  },
-  {
-   "id": "int-17",
-   "q": "Which layer's circulation of molten iron and nickel is believed to generate Earth's magnetic field?",
-   "options": [
-    "The inner core",
-    "The outer core",
-    "The asthenosphere",
-    "The lower mantle",
-    "The lithosphere"
-   ],
-   "answer": 1,
-   "why": "The field is generated by circulation of molten iron and nickel in the outer core. Only the outer core is liquid."
-  },
-  {
-   "id": "int-18",
-   "q": "Consider these statements:\nI. The lithosphere includes the crust and the uppermost mantle. II. The asthenosphere is broken into plates just like the lithosphere. III. The asthenosphere flows because of convection.",
-   "options": [
-    "I only",
-    "II only",
-    "I and III only",
-    "II and III only",
-    "all of the above"
-   ],
-   "answer": 2,
-   "why": "The asthenosphere is relatively unbroken, so II is false. I and III are true."
-  },
-  {
-   "id": "int-19",
-   "q": "Earth's magnetic north pole has wandered, and the field has reversed in the past. What does this tell us?",
-   "options": [
-    "The magnetic field is fixed to the crust",
-    "The inner core has stopped spinning",
-    "The mantle is liquid",
-    "The flow in the outer core changes over time",
-    "Earth's rotation axis flips"
-   ],
-   "answer": 3,
-   "why": "The field comes from outer-core circulation, so a changing field means the flow is changing."
-  },
-  {
-   "id": "int-20",
-   "q": "Which order lists Earth's chemical layers from LEAST dense to MOST dense?",
-   "options": [
-    "Crust, mantle, core",
-    "Mantle, core, crust",
-    "Core, mantle, crust",
-    "Crust, core, mantle",
-    "They all have the same density"
-   ],
-   "answer": 0,
-   "why": "Crust is 2.7 to 3.3, mantle 3.3 to 5.7, core 9.9 to 13.0 g/cm3. Density rises toward the centre."
-  },
-  {
-   "id": "int-21",
-   "q": "Which of the following is NOT one of the probes of Earth's interior?",
-   "options": [
-    "Xenoliths",
-    "Heat flow",
-    "Seismic studies",
-    "Magnetic field generation",
-    "Drilling a hole to the core"
-   ],
-   "answer": 4,
-   "why": "The probes are samples (xenoliths, intrusions, meteorites), gravity, moment of inertia, oscillations, heat flow, seismic and magnetic probes. Nobody has drilled to the core."
+   "why": "Density and velocity generally rise with depth, which is why rays curve back to the surface (with some dips like the LVZ).",
+   "source": "Slide 39 (review question)"
   },
   {
    "id": "int-22",
@@ -1493,7 +1244,562 @@
    "why": "Oceanic crust is thinner and denser (basalt) than continental crust (granitic), so by isostasy it floats lower on the mantle. The low-standing oceanic crust forms the deep basins that the ocean fills.",
    "source": "admin-only: 2026 final exam examples, question 13"
   },
-  {"id": "int-23", "q": "A ship tows air guns over the sea floor to make a seismic reflection cross-section. Layer B is drawn lower on it than layer A. Which measurement put layer B lower?", "options": ["The echo from B was weaker when it reached the ship", "A drill core reached B only after passing through A", "The echo from B took longer to travel down and back", "The S waves from B were stopped by a liquid layer", "The earthquake under B began deeper than the one under A"], "answer": 2, "why": "Reflection imaging sends down a human-made pulse and times the round trip of each echo, so layers with a longer two-way travel time are drawn lower. The strength of an echo does not set its position, and no earthquake or drill hole is needed.", "source": "Slides 35-36"}
+  {
+   "id": "int-101",
+   "q": "What does the s wave shadow zone map out?",
+   "options": [
+    "the crust-mantle boundary",
+    "the upper mantle-lower mantle boundary",
+    "the outer core",
+    "the inner core",
+    "the core-mantle boundary"
+   ],
+   "answer": 2,
+   "why": "S waves cannot cross liquid, so the zone where none arrive is the 'shadow' of the whole liquid outer core. The core-mantle boundary is only the top edge of that layer.",
+   "source": "Slide 38 (review question)"
+  },
+  {
+   "id": "int-102",
+   "q": "The core is thought to be mostly iron, although no one has sampled it, because of...?",
+   "options": [
+    "the iron-rich make-up of many meteorites",
+    "the iron-rich xenoliths carried up from the core",
+    "the high density of the core",
+    "both A and C",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "Meteorites hint at the material Earth formed from, and iron fits the core's high density. Xenoliths do not come from the core: they are pieces of rock from shallower down, mostly mantle peridotite.",
+   "source": "Slides 3-5"
+  },
+  {
+   "id": "int-103",
+   "q": "After a very large earthquake, spheroidal and toroidal oscillations, respectively,...?",
+   "options": [
+    "squeeze and stretch Earth; twist its two halves",
+    "ring the crust alone; ring the whole planet",
+    "travel as P waves; travel as S waves",
+    "flatten Earth at the poles; shift its rotation axis",
+    "twist Earth's two halves; squeeze and stretch it"
+   ],
+   "answer": 0,
+   "why": "Spheroidal oscillation moves Earth's outline in and out. Toroidal oscillation twists the two halves back and forth. Both are the whole planet ringing like a bell.",
+   "source": "Slides 9, 10"
+  },
+  {
+   "id": "int-104",
+   "q": "A basalt lava contains a solid chunk of peridotite from below the crust. This is evidence that...?",
+   "options": [
+    "the mantle is a sea of ultramafic magma",
+    "basalt turns ultramafic as it cools",
+    "the lower continental crust is ultramafic",
+    "the oceanic crust is ultramafic",
+    "the mantle contains solid ultramafic rock"
+   ],
+   "answer": 4,
+   "why": "The chunk is a xenolith: solid mantle rock carried up in the magma. Peridotite is ultramafic, while oceanic crust is mafic (basalt-like). The mantle is solid, not a sea of magma.",
+   "source": "Slide 3"
+  },
+  {
+   "id": "int-105",
+   "q": "How thick is the crust of the deep ocean floor, a stable continent and the Himalayas, respectively?",
+   "options": [
+    "about 5, 35 and 70 km",
+    "about 35, 5 and 70 km",
+    "about 5, 70 and 35 km",
+    "about 35, 70 and 5 km",
+    "about 5, 35 and 35 km"
+   ],
+   "answer": 0,
+   "why": "Oceanic crust is about 5 km thick and continental crust 30 to 40 km. Under big mountain belts the thickness is roughly doubled.",
+   "source": "Slide 4"
+  },
+  {
+   "id": "int-106",
+   "q": "Seismic waves suddenly speed up at the Moho because the rock changes...?",
+   "options": [
+    "in state, from solid to liquid",
+    "in strength, to soft and flowing rock",
+    "in composition, to iron alloy",
+    "in composition, to ultramafic rock",
+    "in temperature, to rock close to melting"
+   ],
+   "answer": 3,
+   "why": "The Moho is a chemical boundary: crust above, ultramafic peridotite below. The change to soft, flowing rock comes deeper, at the base of the lithosphere, and the change to iron is at the core-mantle boundary.",
+   "source": "Slides 4, 21"
+  },
+  {
+   "id": "int-107",
+   "q": "A block of rock 10 cm by 10 cm by 10 cm from just below the Moho has a mass of about...?",
+   "options": [
+    "2.7 kg",
+    "3.3 kg",
+    "5.7 kg",
+    "9.9 kg",
+    "33 kg"
+   ],
+   "answer": 1,
+   "why": "Just below the Moho is the top of the mantle, at 3.3 g/cm3. The block is 1,000 cm3, so its mass is 3,300 g, or 3.3 kg. Continental crust would give 2.7 kg and the base of the mantle 5.7 kg.",
+   "source": "Slides 4, 5"
+  },
+  {
+   "id": "int-108",
+   "q": "Which two belong to the same chemical layer?",
+   "options": [
+    "oceanic crust and the rock just below it",
+    "the mesosphere and the outer core",
+    "the asthenosphere and the mesosphere",
+    "continental crust and the rest of its plate",
+    "the lithosphere and the asthenosphere"
+   ],
+   "answer": 2,
+   "why": "The asthenosphere and the mesosphere are both mantle. They differ in stiffness, not in rock type. The lithosphere does not fit in one chemical layer, because it is crust plus the top of the mantle.",
+   "source": "Slides 4, 11, 21"
+  },
+  {
+   "id": "int-109",
+   "q": "If an oceanic plate and a continental plate are each 100 km thick, about how much of each is mantle rock?",
+   "options": [
+    "95 km and 65 km",
+    "5 km and 35 km",
+    "65 km and 95 km",
+    "35 km and 5 km",
+    "0 km and 0 km"
+   ],
+   "answer": 0,
+   "why": "A plate is crust plus the top of the mantle. Take away about 5 km of oceanic crust or 35 km of continental crust, and the rest is mantle. Most of any plate is mantle rock.",
+   "source": "Slides 4, 11"
+  },
+  {
+   "id": "int-110",
+   "q": "Which of the following is not true of the asthenosphere?",
+   "options": [
+    "it is weaker than the mesosphere",
+    "it lies just above the Moho",
+    "it is almost entirely solid",
+    "it is not broken into plates",
+    "it is made of peridotite"
+   ],
+   "answer": 1,
+   "why": "The Moho is the base of the crust, inside the lithosphere. The asthenosphere starts below the lithosphere, so it is well below the Moho. The other four are true.",
+   "source": "Slides 11, 21"
+  },
+  {
+   "id": "int-111",
+   "q": "The mantle part of a plate and the asthenosphere just below it differ in...?",
+   "options": [
+    "temperature",
+    "strength",
+    "rock type",
+    "all of the above",
+    "both A and B"
+   ],
+   "answer": 4,
+   "why": "Both are peridotite. The asthenosphere is hotter, so it is weak enough to flow, while the mantle in the plate is cooler and rigid.",
+   "source": "Slides 11, 21"
+  },
+  {
+   "id": "int-112",
+   "q": "Which of the following stops direct P waves completely?",
+   "options": [
+    "the inner core",
+    "the outer core",
+    "the low-velocity zone",
+    "the core-mantle boundary",
+    "none of the above"
+   ],
+   "answer": 4,
+   "why": "P waves travel through solids and liquids, so nothing inside Earth blocks them. Their shadow zone exists because they are bent at the core, not because they are stopped.",
+   "source": "Slides 22, 23"
+  },
+  {
+   "id": "int-113",
+   "q": "In the following figure (P-wave velocity in km/s along the top), a P wave travels straight down from 700 to 1,000 km depth in about...?",
+   "options": [
+    "3 seconds",
+    "27 seconds",
+    "4.5 minutes",
+    "27 minutes",
+    "55 minutes"
+   ],
+   "answer": 1,
+   "why": "The red line shows about 11 km/s at that depth. Time = 300 km divided by 11 km/s, which is about 27 seconds. Multiplying instead of dividing gives 55 minutes.",
+   "source": "Slide 21",
+   "img": {
+    "src": "img/interior/s21.webp",
+    "slide": "21",
+    "alt": "Graph of seismic wave speed against depth in the upper mantle, marking the lithosphere, low-velocity zone, transition zone and lower mantle."
+   }
+  },
+  {
+   "id": "int-114",
+   "q": "In the following figure, the outer core is liquid because its temperature is...?",
+   "options": [
+    "above the melting curve for iron alloy",
+    "below the melting curve for iron alloy",
+    "higher than that of the inner core",
+    "lower than that of the lower mantle",
+    "above the melting curve for mantle rock"
+   ],
+   "answer": 0,
+   "why": "A layer is liquid where the geotherm lies on the hot side of its own melting curve. The outer core is iron alloy, so only the iron curve counts. In the inner core the two lines cross and the metal is solid.",
+   "source": "Slides 11, 25",
+   "img": {
+    "src": "img/interior/s11.webp",
+    "slide": "11",
+    "alt": "Graph of temperature against depth with colour bands for the lithosphere, mantle, liquid outer core and solid inner core."
+   }
+  },
+  {
+   "id": "int-115",
+   "q": "Compared with the outer core, the inner core is...?",
+   "options": [
+    "hotter",
+    "denser",
+    "under more pressure",
+    "both B and C",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "Temperature, density and pressure all rise toward the centre. The inner core is solid because of its pressure, not because it is cooler.",
+   "source": "Slides 5, 11"
+  },
+  {
+   "id": "int-116",
+   "q": "If the pressure on the inner core dropped to that of the outer core, with no change in temperature, the inner core would...?",
+   "options": [
+    "stop conducting electricity",
+    "become denser",
+    "stay solid",
+    "turn into silicate rock",
+    "melt"
+   ],
+   "answer": 4,
+   "why": "Pressure is the one thing keeping that very hot metal solid. The outer core is cooler and still liquid, so at the same pressure the hotter inner core would melt too.",
+   "source": "Slides 11, 25"
+  },
+  {
+   "id": "int-117",
+   "q": "If the average gradient of the upper 100 km continued downward, rock would reach 5,000 degrees C at a depth of about...?",
+   "options": [
+    "50 km",
+    "200 km",
+    "1,250 km",
+    "2,900 km",
+    "5,150 km"
+   ],
+   "answer": 1,
+   "why": "The average gradient there is about 25 degrees C per km, and 5,000 divided by 25 is 200 km. Earth's centre, over 6,000 km down, is only about that hot, so the real gradient must be far smaller below the lithosphere.",
+   "source": "Slide 11"
+  },
+  {
+   "id": "int-118",
+   "q": "S waves stop at the outer core because a liquid...?",
+   "options": [
+    "is too dense for waves to cross",
+    "does not resist a change in shape",
+    "is too hot for waves to cross",
+    "does not resist a change in volume",
+    "resists a change in shape too strongly"
+   ],
+   "answer": 1,
+   "why": "S waves are sideways (shear) motion, and a liquid just flows when it is sheared. A liquid does resist being squeezed (a change in volume), which is why P waves get through.",
+   "source": "Slide 12"
+  },
+  {
+   "id": "int-119",
+   "q": "A P wave that passes from the mantle into the outer core...?",
+   "options": [
+    "keeps both its speed and its direction",
+    "speeds up and bends toward the vertical",
+    "speeds up and bends away from the vertical",
+    "slows down and bends away from the vertical",
+    "slows down and bends toward the vertical"
+   ],
+   "answer": 4,
+   "why": "P-wave speed drops sharply at the core-mantle boundary. Going into a slower layer, a ray bends toward the vertical. This bending is what makes the P-wave shadow zone.",
+   "source": "Slides 14-18, 22"
+  },
+  {
+   "id": "int-120",
+   "q": "If P waves had the same speed everywhere inside Earth, their rays would...?",
+   "options": [
+    "curve upward, with no P-wave shadow zone",
+    "be straight, with a wider P-wave shadow zone",
+    "be straight, with no P-wave shadow zone",
+    "stop at the core, as S waves do",
+    "curve downward, with a wider P-wave shadow zone"
+   ],
+   "answer": 2,
+   "why": "Rays bend only where the speed changes. With one speed everywhere they would be straight lines, and P waves would not be bent at the core, so no band would be missed.",
+   "source": "Slides 13, 18, 22"
+  },
+  {
+   "id": "int-121",
+   "q": "Which of the following is not true of P waves?",
+   "options": [
+    "they pass through the inner core",
+    "they can be reflected as well as refracted",
+    "they arrive before S waves from the same earthquake",
+    "they move rock at right angles to their path",
+    "they slow down on entering the outer core"
+   ],
+   "answer": 3,
+   "why": "P waves push and pull rock forward and back along their path. Motion at right angles to the path is the S wave. The other four are true.",
+   "source": "Slides 12, 21"
+  },
+  {
+   "id": "int-122",
+   "q": "Seismometers 90, 120 and 160 degrees from an earthquake receive which direct waves, respectively?",
+   "options": [
+    "P and S; S; P",
+    "P and S; P; neither",
+    "P and S; neither; P",
+    "P; neither; P and S",
+    "P and S; neither; S"
+   ],
+   "answer": 2,
+   "why": "S waves are blocked everywhere beyond about 103 degrees. P waves miss only the band from 103 to 143 degrees. So 90 degrees gets both, 120 gets neither, and 160 gets P alone.",
+   "source": "Slides 22, 23"
+  },
+  {
+   "id": "int-123",
+   "q": "If the liquid outer core had a smaller radius, the S-wave shadow zone would...?",
+   "options": [
+    "become a ring, like the P-wave shadow zone",
+    "begin closer to the earthquake",
+    "disappear",
+    "begin farther from the earthquake",
+    "keep its present size"
+   ],
+   "answer": 3,
+   "why": "With a smaller core, S waves could dive deeper through solid mantle and come up farther away before any were blocked. A smaller liquid layer casts a smaller shadow.",
+   "source": "Slide 23"
+  },
+  {
+   "id": "int-124",
+   "q": "Which of the following shows that the inner core is solid?",
+   "options": [
+    "P waves slow down at the core-mantle boundary",
+    "S waves do not arrive beyond 103 degrees",
+    "S waves can travel through it",
+    "it is hotter than the outer core",
+    "P waves can travel through it"
+   ],
+   "answer": 2,
+   "why": "Only solids carry S waves, and S-wave speeds appear again below about 5,155 km. P waves cross liquids too, so they alone do not prove a solid. The 103 degree limit tells us about the liquid outer core.",
+   "source": "Slides 24, 25"
+  },
+  {
+   "id": "int-125",
+   "q": "The highs and lows of the geoid, compared with the smooth spheroid, are caused by...?",
+   "options": [
+    "uneven mass inside Earth",
+    "Earth's rotation",
+    "ocean tides",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 0,
+   "why": "Rotation flattens the whole planet, and the spheroid already includes that. The bumps that are left come from mass that is not spread evenly below.",
+   "source": "Slides 6, 7"
+  },
+  {
+   "id": "int-126",
+   "q": "Where the geoid dips lowest, the Earth below has...?",
+   "options": [
+    "average mass but a faster rotation",
+    "more mass than average and stronger gravity",
+    "more mass than average and weaker gravity",
+    "less mass than average and weaker gravity",
+    "less mass than average and stronger gravity"
+   ],
+   "answer": 3,
+   "why": "Where mass is missing, gravity is slightly weaker and the surface of uniform gravity dips. Extra mass makes it rise.",
+   "source": "Slide 7"
+  },
+  {
+   "id": "int-127",
+   "q": "The geoid rises above and dips below the spheroid by up to...?",
+   "options": [
+    "~1 m",
+    "~10 m",
+    "~100 m",
+    "~1 km",
+    "~10 km"
+   ],
+   "answer": 2,
+   "why": "The map of geoid height runs from about -100 m to +50 m. That is tiny next to mountains and trenches, which are measured in kilometres.",
+   "source": "Slide 7"
+  },
+  {
+   "id": "int-128",
+   "q": "If the asthenosphere became denser and nothing else changed, the continents would...?",
+   "options": [
+    "float lower",
+    "begin to subduct",
+    "become thicker",
+    "float higher",
+    "stay at the same height"
+   ],
+   "answer": 3,
+   "why": "Crust floats on the mantle below it. The denser the material underneath, the higher a block floats, just as a ship rides higher in denser water.",
+   "source": "Slide 40"
+  },
+  {
+   "id": "int-129",
+   "q": "Hudson Bay is still rising, thousands of years after its ice sheet melted, because...?",
+   "options": [
+    "a plume is pushing up the lithosphere",
+    "the asthenosphere flows back very slowly",
+    "the crust there is still getting thicker",
+    "the crust is still warming and expanding",
+    "none of the above"
+   ],
+   "answer": 1,
+   "why": "The ice pushed the crust down and the soft rock below flowed aside. That rock is solid and flows back very slowly, so the rebound is not finished yet.",
+   "source": "Slide 40"
+  },
+  {
+   "id": "int-130",
+   "q": "As erosion wears down a high mountain range, its deep crustal root...?",
+   "options": [
+    "melts, so the Moho disappears",
+    "rises, so the Moho gets shallower",
+    "sinks, so the Moho gets deeper",
+    "stays put, so the Moho stays where it is",
+    "grows, so the Moho gets deeper"
+   ],
+   "answer": 1,
+   "why": "Erosion removes load from the top, so the thick crust floats back up, like a ship being unloaded. The base of the crust, the Moho, rises with it.",
+   "source": "Slides 4, 40"
+  },
+  {
+   "id": "int-131",
+   "q": "Heated mantle rock rises because it...?",
+   "options": [
+    "expands",
+    "melts",
+    "becomes less dense",
+    "both A and C",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "Heat makes the rock expand, so it is a little less dense than the rock around it and floats up. It does this while still solid: the convecting mantle is not molten.",
+   "source": "Slide 28"
+  },
+  {
+   "id": "int-132",
+   "q": "Which source of heat warmed the early Earth and still makes new heat today?",
+   "options": [
+    "gravitational compression",
+    "asteroid impacts",
+    "radioactive decay",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 2,
+   "why": "Compression and impacts heated Earth as it formed, and what remains of that is leftover heat. Radioactive decay is the source still making new heat.",
+   "source": "Slide 28"
+  },
+  {
+   "id": "int-133",
+   "q": "If all radioactive decay inside Earth stopped today, mantle convection would...?",
+   "options": [
+    "speed up as the cooling mantle became stiffer",
+    "continue unchanged, as decay heats the crust alone",
+    "stop at once, as the leftover heat is long gone",
+    "continue on leftover heat, but weaken with time",
+    "continue unchanged, powered by sunlight"
+   ],
+   "answer": 3,
+   "why": "Earth's heat is leftover heat plus radioactive decay, and decay warms the mantle as well as the crust. Without it the leftover heat would keep the mantle moving for a long time, but nothing would replace what escapes.",
+   "source": "Slides 28, 29"
+  },
+  {
+   "id": "int-134",
+   "q": "What would happen if the whole outer core froze solid?",
+   "options": [
+    "Earth's magnetic field would disappear",
+    "S waves could pass through the core",
+    "gases and water would be lost from Earth",
+    "both A and C",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "The field needs moving liquid metal, and without the field Earth would lose gases and water, as Mars did. A solid core would also let S waves through, because only liquid stops them.",
+   "source": "Slides 23, 32"
+  },
+  {
+   "id": "int-135",
+   "q": "The north magnetic pole has moved at about 55 km per year. How many times faster is that than a plate moving 5 cm per year?",
+   "options": [
+    "1,100",
+    "11,000",
+    "110,000",
+    "1.1 million",
+    "110 million"
+   ],
+   "answer": 3,
+   "why": "55 km is 5,500,000 cm, and 5,500,000 divided by 5 is 1.1 million. A field that changes this fast must come from a fast-flowing liquid, the outer core, not from slow solid rock.",
+   "source": "Slide 34"
+  },
+  {
+   "id": "int-136",
+   "q": "A buried rift filled with 15 km of basalt lies beneath flat land. It could be found by mapping...?",
+   "options": [
+    "the magnetic field",
+    "the S-wave shadow zone",
+    "the strength of gravity",
+    "all of the above",
+    "both A and C"
+   ],
+   "answer": 4,
+   "why": "Basalt is more magnetic and denser than the granite-like crust around it, so both the magnetic field and gravity change above it. The S-wave shadow zone maps the outer core, not the crust.",
+   "source": "Slides 6, 41"
+  },
+  {
+   "id": "int-137",
+   "q": "An echo returns from a rock layer after 2 seconds. If the waves travel at 3 km/s, how deep is the layer?",
+   "options": [
+    "0.7 km",
+    "1.5 km",
+    "3 km",
+    "6 km",
+    "12 km"
+   ],
+   "answer": 2,
+   "why": "The 2 seconds is two-way time: 1 second down and 1 second back. At 3 km/s the layer is 3 km deep. Using the whole 2 seconds gives 6 km, which is the round trip.",
+   "source": "Slides 35, 36"
+  },
+  {
+   "id": "int-138",
+   "q": "A flat rock layer looks lower on one side of a seismic reflection cross-section. This can happen if, on that side, the waves...?",
+   "options": [
+    "reflect from more layers above",
+    "travel faster through the rock above",
+    "come from a stronger source",
+    "travel more slowly through the rock above",
+    "are bent as they cross the outer core"
+   ],
+   "answer": 3,
+   "why": "The vertical axis is two-way travel time, not depth. Slower rock above delays the echo, so the layer is drawn lower even though it is no deeper.",
+   "source": "Slide 35"
+  },
+  {
+   "id": "int-139",
+   "q": "As Earth slowly loses heat, the inner core...?",
+   "options": [
+    "stays the same size under its pressure",
+    "grows as liquid iron freezes onto it",
+    "grows as mantle rock sinks into it",
+    "shrinks as its surface melts",
+    "none of the above"
+   ],
+   "answer": 1,
+   "why": "Cooling lets a little of the liquid outer core freeze onto the inner core, so the solid part slowly grows. Mantle rock is far too light to sink into the core.",
+   "source": "Slides 11, 28"
+  }
  ],
  "games": [
   "match"

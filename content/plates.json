@@ -785,84 +785,6 @@
  ],
  "quiz": [
   {
-   "id": "plt-1",
-   "q": "Continents contain rocks over 4 billion years old, but almost no oceanic crust is older than about 200 million years. Why?",
-   "options": [
-    "Old, cold, dense oceanic lithosphere is recycled into the mantle at subduction zones",
-    "Ocean currents erode old seafloor away",
-    "Old oceanic crust melts at hotspots",
-    "Old oceanic crust slowly turns into continental crust",
-    "The ocean basins only formed 200 million years ago"
-   ],
-   "answer": 0,
-   "why": "New oceanic crust is made at ridges and old, denser oceanic lithosphere sinks back into the mantle at subduction zones, so it is always being recycled. Buoyant continents are not subducted, so they keep very old rocks."
-  },
-  {
-   "id": "plt-2",
-   "q": "Which plate boundary typically has shallow earthquakes but almost no volcanism?",
-   "options": [
-    "Mid-ocean ridge",
-    "Transform fault",
-    "Ocean-continent subduction zone",
-    "Ocean-ocean subduction zone",
-    "Hotspot"
-   ],
-   "answer": 1,
-   "why": "Sliding sideways neither drops pressure nor adds water, so no magma forms, but the grinding makes quakes. Ridges and subduction zones make magma; hotspots have no quakes."
-  },
-  {
-   "id": "plt-3",
-   "q": "Plates with long subducting edges (like the Pacific plate) move much faster than plates with little or no subducting edge (like the North American plate). This observation best supports which idea?",
-   "options": [
-    "Ridge push is the main force driving plates",
-    "Mantle plumes push plates sideways",
-    "Slab pull is the main force driving plates",
-    "Earth's rotation drags plates westward",
-    "Both (a) and (b)"
-   ],
-   "answer": 2,
-   "why": "More sinking edge means more pulling, and the plates with more of it go faster. That is slab pull, which current evidence favours as the dominant force."
-  },
-  {
-   "id": "plt-4",
-   "q": "A seafloor magnetic stripe sits 40 km from the axis of a mid-ocean ridge. Each plate moves away from the ridge at 2 cm/yr. About how old is the rock in that stripe?",
-   "options": [
-    "0.5 million years",
-    "1 million years",
-    "4 million years",
-    "2 million years",
-    "20 million years"
-   ],
-   "answer": 3,
-   "why": "40 km = 4,000,000 cm. Age = distance / rate = 4,000,000 cm / 2 cm/yr = 2,000,000 years. One plate moves 2 cm/yr, so use that rate."
-  },
-  {
-   "id": "plt-5",
-   "q": "In a hotspot island chain, the volcanoes get progressively older toward the northwest. If the mantle plume is stationary, which way is the plate moving?",
-   "options": [
-    "Toward the southeast",
-    "Toward the northeast",
-    "Toward the southwest",
-    "The plate is stationary; the plume is moving",
-    "Toward the northwest"
-   ],
-   "answer": 4,
-   "why": "A volcano forms over the plume and is then carried away by the moving plate. The oldest volcanoes have travelled farthest, so the older end shows where the plate is going: northwest."
-  },
-  {
-   "id": "plt-6",
-   "q": "The Himalayas sit on a convergent plate boundary, yet they have very few active volcanoes. Why?",
-   "options": [
-    "Continental crust is too buoyant to subduct deeply, so no slab releases water into the mantle",
-    "The crust there is too cold to melt",
-    "The Himalayas are actually a transform boundary",
-    "All the magma escapes through nearby hotspots",
-    "The mountains are too tall for magma to reach the top"
-   ],
-   "answer": 0,
-   "why": "This is a continent-continent collision. Neither plate sinks, so no water is carried into the mantle wedge, no flux melting, no magma."
-  },
-  {
    "id": "plt-7",
    "q": "A triple junction is ...?",
    "options": [
@@ -873,7 +795,8 @@
     "a point where students streaming out of three classrooms collide in the hall."
    ],
    "answer": 1,
-   "why": "A triple junction is where three plate boundaries meet, for example the Afar Triangle where three rift arms meet about 120 degrees apart."
+   "why": "A triple junction is where three plate boundaries meet, for example the Afar Triangle where three rift arms meet about 120 degrees apart.",
+   "source": "admin-only: 2026 first midterm examples, question 1"
   },
   {
    "id": "plt-8",
@@ -886,7 +809,8 @@
     "40%"
    ],
    "answer": 2,
-   "why": "The lithosphere is broken into segments called plates, so a plate is lithosphere all the way through (crust plus uppermost mantle). It is not a thin layer sitting on a bigger plate."
+   "why": "The lithosphere is broken into segments called plates, so a plate is lithosphere all the way through (crust plus uppermost mantle). It is not a thin layer sitting on a bigger plate.",
+   "source": "admin-only: 2026 first midterm examples, question 2"
   },
   {
    "id": "plt-9",
@@ -899,7 +823,8 @@
     "only in the northern hemisphere"
    ],
    "answer": 3,
-   "why": "Plate motion is driven by convection in the mantle from Earth's internal heat, plus gravity and density differences, not by sunlight."
+   "why": "Plate motion is driven by convection in the mantle from Earth's internal heat, plus gravity and density differences, not by sunlight.",
+   "source": "admin-only: 2026 first midterm examples, question 3"
   },
   {
    "id": "plt-10",
@@ -912,189 +837,686 @@
     "hotspots"
    ],
    "answer": 4,
-   "why": "Hotspots are the only volcanism unrelated to plate boundaries (no link to subduction or rifting)."
+   "why": "Hotspots are the only volcanism unrelated to plate boundaries (no link to subduction or rifting).",
+   "source": "admin-only: 2026 first midterm examples, question 4"
   },
   {
-   "id": "plt-11",
-   "q": "Which of the following is NOT evidence supporting seafloor spreading?",
+   "id": "plt-101",
+   "q": "Old land bridges could have explained which of Wegener's clues?",
    "options": [
-    "Sediment is thickest right at the ridge axis",
-    "Rock age increases with distance from the ridge",
-    "Magnetic stripes are symmetric on both sides of the ridge",
-    "Sediment is thinner near ridges than far from them",
-    "Heezen and Tharp found a basaltic mountain range along the Mid-Atlantic"
+    "the same land reptile on several continents",
+    "glacial deposits in India and Africa",
+    "the fit of the continental shelves",
+    "both A and B",
+    "all of the above"
    ],
    "answer": 0,
-   "why": "Sediment is THINNER near ridges because the crust is young and has had little time to collect it. The other statements are all evidence."
+   "why": "Animals could have walked across a land bridge. A land bridge cannot move a warm place to a cold one or make two shelves match, so those clues needed moving continents.",
+   "source": "Slides 1-2"
   },
   {
-   "id": "plt-12",
-   "q": "Consider these statements about Wegener:\nI. He proposed that continents were once joined and then drifted apart. II. He had a credible mechanism for how continents moved. III. He improved the coastline fit by using the continental shelf.",
+   "id": "plt-102",
+   "q": "South America and Africa fit together better at the continental shelf than at the coastline because the coastline...?",
    "options": [
-    "I only",
-    "I and III only",
-    "II and III only",
-    "all of the above",
-    "none of the above"
-   ],
-   "answer": 1,
-   "why": "I and III are true. II is false: his biggest flaw was having no credible mechanism (he tried centrifugal force and precession)."
-  },
-  {
-   "id": "plt-13",
-   "q": "Fossils of Lystrosaurus, a land reptile, are found in Africa, India and Antarctica. What does this tell you?",
-   "options": [
-    "Lystrosaurus could swim across oceans easily",
-    "Antarctica was always cold and dry",
-    "These continents were once joined, since a land animal could not cross oceans",
-    "Land bridges as tall as oceans once existed",
-    "The fossils were all moved by glaciers"
-   ],
-   "answer": 2,
-   "why": "A land reptile could not have swum across oceans, and a land bridge long and tall enough to span an ocean is physically implausible. Joined continents is the simplest explanation."
-  },
-  {
-   "id": "plt-14",
-   "q": "Which statement about subduction zones is INCORRECT?",
-   "options": [
-    "A denser oceanic plate sinks beneath a more buoyant plate",
-    "Water released from the slab lowers the melting point of the mantle wedge",
-    "They produce the largest earthquakes and tsunamis on Earth",
-    "Magma forms mainly by decompression melting",
-    "Trenches can be more than twice as deep as a typical ocean basin"
+    "marks the edge of the plates",
+    "was shaped when the two continents split",
+    "is made of oceanic crust",
+    "moves as sea level changes",
+    "is far older than the shelf"
    ],
    "answer": 3,
-   "why": "Subduction magma forms by flux melting (volatiles added). Decompression melting is for rifts and ridges."
+   "why": "The coastline is only where the sea happens to meet the land today. The true edge of the continent is the continental shelf, so that is the edge to match.",
+   "source": "Slide 1"
   },
   {
-   "id": "plt-15",
-   "q": "Consider these statements about transform boundaries:\nI. No crust is created or destroyed. II. Most occur on the ocean floor around mid-ocean ridges. III. In dextral motion the opposing plate appears to move to the right.",
+   "id": "plt-103",
+   "q": "Which of the following did Wegener not have as evidence?",
    "options": [
-    "I only",
-    "II only",
-    "I and II only",
-    "II and III only",
+    "reptile fossils shared by two continents",
+    "tropical plant fossils in the Arctic",
+    "glacial deposits in warm countries",
+    "the fit of the continental shelves",
+    "magnetic stripes on the ocean floor"
+   ],
+   "answer": 4,
+   "why": "Wegener died in 1930. The ocean floor was not mapped until after 1947, and the magnetic stripes were explained in 1963.",
+   "source": "Slides 1-3"
+  },
+  {
+   "id": "plt-104",
+   "q": "If the seafloor never moved and was as old as the continents, its sediment would be...?",
+   "options": [
+    "thick almost everywhere",
+    "thinnest at the ridges",
+    "thin almost everywhere",
+    "missing away from the ridges",
+    "thickest at the ridges"
+   ],
+   "answer": 0,
+   "why": "Sediment falls like slow snow, so an old, fixed seafloor would carry a thick blanket everywhere. What was found instead is sediment that is thinnest at the ridges, so the crust there is young.",
+   "source": "Slide 3"
+  },
+  {
+   "id": "plt-105",
+   "q": "The inclination and declination frozen into an old lava record, respectively,...?",
+   "options": [
+    "its latitude and the direction of magnetic north",
+    "the direction of magnetic north and its latitude",
+    "its age and the direction of magnetic north",
+    "its age and its latitude",
+    "its latitude and its longitude"
+   ],
+   "answer": 0,
+   "why": "Inclination is the tilt of the frozen field, which changes with latitude. Declination is the compass direction to magnetic north. Neither one gives an age.",
+   "source": "Slide 3"
+  },
+  {
+   "id": "plt-106",
+   "q": "Which order of ideas is right, oldest first?",
+   "options": [
+    "ocean-floor mapping, seafloor spreading, continental drift, Wilson Cycle",
+    "continental drift, Wilson Cycle, ocean-floor mapping, seafloor spreading",
+    "continental drift, ocean-floor mapping, seafloor spreading, Wilson Cycle",
+    "continental drift, seafloor spreading, ocean-floor mapping, Wilson Cycle",
+    "ocean-floor mapping, continental drift, seafloor spreading, Wilson Cycle"
+   ],
+   "answer": 2,
+   "why": "Wegener worked from 1910. SONAR mapping began in 1947, Hess proposed seafloor spreading in 1959, and Wilson put the opening and closing of oceans together in 1966.",
+   "source": "Slides 1-3"
+  },
+  {
+   "id": "plt-107",
+   "q": "The bottom of a tectonic plate is where rock changes from...?",
+   "options": [
+    "solid to liquid",
+    "rigid to weak",
+    "peridotite to iron",
+    "granite-like to basalt-like",
+    "crust to mantle"
+   ],
+   "answer": 1,
+   "why": "Plates are lithosphere, a layer defined by strength, and the weak asthenosphere is below it. The change from crust to mantle (the Moho) is inside the plate. The asthenosphere is solid, not liquid.",
+   "source": "Slides 4-5"
+  },
+  {
+   "id": "plt-108",
+   "q": "Use the following figure: the layer that generates Earth's magnetic field is about how thick?",
+   "options": [
+    "1,280 km",
+    "2,200 km",
+    "2,900 km",
+    "3,480 km",
+    "5,100 km"
+   ],
+   "answer": 1,
+   "why": "The field comes from the liquid outer core, which runs from 2,900 to 5,100 km depth: 5,100 - 2,900 = 2,200 km. The inner core is about 1,280 km thick and the whole core about 3,480 km.",
+   "source": "Slides 4-5",
+   "img": {
+    "src": "img/plates/s4.webp",
+    "slide": "4",
+    "alt": "Cutaway diagram of Earth showing the crust, mantle, outer core and inner core, with the lithosphere and asthenosphere labelled."
+   }
+  },
+  {
+   "id": "plt-109",
+   "q": "Compared with the lithosphere of a continent, the lithosphere at a mid-ocean ridge is...?",
+   "options": [
+    "thinner",
+    "hotter",
+    "younger",
+    "both A and C",
     "all of the above"
    ],
    "answer": 4,
-   "why": "All three are true: conservative boundaries, mostly at ridges as fracture zones, and dextral = right-lateral."
+   "why": "New lithosphere is made at the ridge, so it is young, hot and close to 0 km thick. Continental lithosphere is 40 to 280 km thick and can be billions of years old.",
+   "source": "Slides 5, 11"
   },
   {
-   "id": "plt-16",
-   "q": "Why can a supercontinent trigger its own rifting?",
+   "id": "plt-110",
+   "q": "The Atlantic coast of Canada has...?",
    "options": [
-    "Continental plates reflect heat back into the mantle better than oceanic plates, so convection strengthens and rifts the continent",
-    "Continents are heavier than the mantle and fall into it",
-    "Sunlight warms the continent until it cracks",
-    "Hotspots always form under supercontinents first",
-    "Oceans push against the edge of the supercontinent"
-   ],
-   "answer": 0,
-   "why": "Clustered continents reflect more heat into the mantle, giving stronger convection that softens and stretches the plate. This is the proposed rifting mechanism."
-  },
-  {
-   "id": "plt-17",
-   "q": "Gravitational sliding refers to ...?",
-   "options": [
-    "sinking slabs pulling the rest of the plate along",
-    "gravity pulling lithosphere down from the elevated mid-ocean ridges across the asthenosphere",
-    "mantle plumes pushing plates sideways",
-    "continents sliding along transform faults",
-    "sediment sliding into trenches"
-   ],
-   "answer": 1,
-   "why": "Option (a) is slab pull. Gravitational sliding is gravity pulling lithosphere down from the high ridges across the weak asthenosphere."
-  },
-  {
-   "id": "plt-18",
-   "q": "In continental rifting, blocks that drop between normal faults are called ...?",
-   "options": [
-    "horsts",
-    "aulacogens",
-    "grabens",
-    "terranes",
-    "foreland basins"
-   ],
-   "answer": 2,
-   "why": "Down-dropped blocks are grabens; the raised blocks beside them are horsts."
-  },
-  {
-   "id": "plt-19",
-   "q": "Hotspot volcano A is 500 km from the active hotspot and is 5 million years old. Assuming a stationary plume, about how fast is the plate moving?",
-   "options": [
-    "1 cm/yr",
-    "5 cm/yr",
-    "2.5 cm/yr",
-    "10 cm/yr",
-    "100 cm/yr"
-   ],
-   "answer": 3,
-   "why": "500 km = 50,000,000 cm. Rate = distance / age = 50,000,000 / 5,000,000 = 10 cm/yr. (The numbers are made up for practice.)"
-  },
-  {
-   "id": "plt-20",
-   "q": "Yellowstone eruptions are less frequent but far more violent than Hawaii's. Why?",
-   "options": [
-    "Yellowstone is on a transform boundary",
-    "Hawaii has no magma",
-    "Yellowstone is at a mid-ocean ridge",
-    "Hawaii is much older",
-    "The magma has to get through thick, tough continental lithosphere"
+    "a plate boundary along the shore",
+    "a volcanic arc near the shore",
+    "a deep trench offshore",
+    "all of the above",
+    "none of the above"
    ],
    "answer": 4,
-   "why": "Continental crust is a much tougher barrier than thin oceanic lithosphere, so pressure builds longer before eruption."
+   "why": "It is a passive margin: the continent and the Atlantic floor beside it belong to the same plate. The nearest boundary is the Mid-Atlantic Ridge, far offshore.",
+   "source": "Slide 6"
   },
   {
-   "id": "plt-21",
-   "q": "The Hawaii-Emperor seamount chain has a sharp 60 degree bend. What does it mark?",
+   "id": "plt-111",
+   "q": "Plate A moves east at 5 cm per year. Plate B, just east of it, moves east at 3 cm per year. Their boundary is...?",
    "options": [
-    "A change in plate motion direction about 50 million years ago",
-    "The edge of a subduction zone",
-    "The start of the Wilson Cycle",
-    "A transform fault",
-    "A collision with Asia"
-   ],
-   "answer": 0,
-   "why": "The bend is usually attributed to a change in plate motion direction ~50 Ma. Plume migration is sometimes suggested as an alternative."
-  },
-  {
-   "id": "plt-22",
-   "q": "Which statement about margins is correct?",
-   "options": [
-    "Active margins have no relative plate motion",
-    "On a passive margin, continental and oceanic lithosphere belong to the same plate",
-    "The eastern coasts of the Americas are active margins",
-    "Passive margins have the most earthquakes",
-    "A passive margin is always a convergent boundary"
-   ],
-   "answer": 1,
-   "why": "Passive margins have no relative motion: the continent gradually becomes ocean on the same plate (e.g. eastern coasts of the Americas)."
-  },
-  {
-   "id": "plt-23",
-   "q": "Which of the following is NOT associated with continental collision?",
-   "options": [
-    "Tall non-volcanic mountains",
-    "Broad zones of large earthquakes",
-    "A chain of volcanoes formed by flux melting",
-    "A foreland basin",
-    "Obduction of ophiolites (rare)"
-   ],
-   "answer": 2,
-   "why": "Collision means no subduction, so no flux melting and no volcanic arc. The other features all occur in collision zones."
-  },
-  {
-   "id": "plt-24",
-   "q": "Why are the magnetic stripes on either side of a mid-ocean ridge symmetric mirror images?",
-   "options": [
-    "Earth's magnetic field is different on each side of the ridge",
-    "The stripes are made by hydrothermal vents",
-    "Sediment piles up evenly on both sides",
-    "New rock forms at the ridge, locks in the field direction as it cools, then splits and moves away in both directions",
-    "Plates only move on one side of the ridge"
+    "a passive margin",
+    "divergent",
+    "transform",
+    "convergent",
+    "not a plate boundary"
    ],
    "answer": 3,
-   "why": "Magma cools below the Curie point at the ridge, locks in the current field direction, then both halves move away. Reversals of Earth's field make the alternating stripes."
+   "why": "What counts is the motion of one plate relative to the other. Plate A catches up with plate B by 2 cm per year, so they converge even though both move the same way.",
+   "source": "Slide 6"
+  },
+  {
+   "id": "plt-112",
+   "q": "If Earth stays the same size, faster seafloor spreading must be matched by faster...?",
+   "options": [
+    "continental rifting",
+    "hotspot volcanism",
+    "subduction",
+    "erosion",
+    "transform motion"
+   ],
+   "answer": 2,
+   "why": "Ridges add new lithosphere, so the same area must be destroyed somewhere else. Subduction does that. Transform faults neither make nor destroy crust, and rifting adds even more.",
+   "source": "Slides 6, 11"
+  },
+  {
+   "id": "plt-113",
+   "q": "Where two oceanic plates converge, the one that sinks is usually...?",
+   "options": [
+    "older",
+    "colder",
+    "thinner",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "Oceanic lithosphere cools, thickens and gets denser with age, so the older, colder plate sinks. The thinner plate is the younger, more buoyant one, and it stays on top.",
+   "source": "Slide 7"
+  },
+  {
+   "id": "plt-114",
+   "q": "How does a subduction zone make most of its magma?",
+   "options": [
+    "the mantle wedge melts, the slab releases water, magma rises",
+    "the slab cools, the pressure on it drops, magma rises",
+    "the slab releases water, the slab itself melts, magma rises",
+    "the slab melts, the mantle wedge releases water, magma rises",
+    "the slab releases water, the mantle wedge melts, magma rises"
+   ],
+   "answer": 4,
+   "why": "Heat and pressure drive water out of the sinking slab. The water lowers the melting point of the mantle wedge above, which melts. It is mostly the wedge that melts, not the cold slab.",
+   "source": "Slide 7"
+  },
+  {
+   "id": "plt-115",
+   "q": "In the following figure, the green block ends up on the overriding plate because it is...?",
+   "options": [
+    "too buoyant to sink with its plate",
+    "moving faster than its plate",
+    "pushed up by magma from the slab",
+    "too dense to ride on its plate",
+    "too old to be melted by the slab"
+   ],
+   "answer": 0,
+   "why": "The block is a piece of continental crust, which is too light to follow the dense oceanic plate down. It is scraped off onto the wedge as a terrane. Much of California was added this way.",
+   "source": "Slide 7",
+   "img": {
+    "src": "img/plates/s7a.webp",
+    "slide": "7",
+    "alt": "Two cross sections of a subduction zone: in the top picture a green crustal fragment rides the sinking oceanic plate toward the trench, and in the bottom picture it has been added to the wedge of scraped-up sediment on the overriding plate."
+   }
+  },
+  {
+   "id": "plt-116",
+   "q": "Going from a trench onto the overriding plate, you cross, in order,...?",
+   "options": [
+    "forearc basin, accretionary wedge, volcanic arc, backarc basin",
+    "backarc basin, volcanic arc, forearc basin, accretionary wedge",
+    "accretionary wedge, backarc basin, volcanic arc, forearc basin",
+    "accretionary wedge, forearc basin, volcanic arc, backarc basin",
+    "accretionary wedge, volcanic arc, forearc basin, backarc basin"
+   ],
+   "answer": 3,
+   "why": "The scraped-up wedge is right at the trench. 'Fore' and 'back' are measured from the arc: the forearc basin is between the trench and the arc, and the backarc basin is behind it.",
+   "source": "Slides 7-8"
+  },
+  {
+   "id": "plt-117",
+   "q": "Shallow-angle subduction can build mountains far inland because the two plates...?",
+   "options": [
+    "are pulled apart behind the arc",
+    "belong to the same continent",
+    "melt over a wider area",
+    "are in contact over a wider area",
+    "move toward each other faster"
+   ],
+   "answer": 3,
+   "why": "A slab that sinks at a low angle stays against the bottom of the overriding plate for a long way inland, so deformation reaches far from the boundary. This happened in the Laramide Orogeny.",
+   "source": "Slide 8"
+  },
+  {
+   "id": "plt-118",
+   "q": "The largest earthquakes happen at subduction zones because the faults there...?",
+   "options": [
+    "reach the outer core",
+    "carry the most magma",
+    "contain the hottest rock",
+    "have the fastest plates",
+    "have the largest surfaces"
+   ],
+   "answer": 4,
+   "why": "The bigger the area of fault that slips at once, the bigger the earthquake. Only the long, gently sloping faults of subduction zones are large enough for magnitude 9.",
+   "source": "Slide 8"
+  },
+  {
+   "id": "plt-119",
+   "q": "Rocks over 4 billion years old survive on continents but not on the ocean floor because continental crust is...?",
+   "options": [
+    "too strong to deform",
+    "too far from the ridges",
+    "too buoyant to subduct",
+    "too thick to erode",
+    "too dense to melt"
+   ],
+   "answer": 2,
+   "why": "Old ocean floor is recycled into the mantle, so almost none is over 200 million years old. Continental crust is too light to sink, so pieces of it last for billions of years.",
+   "source": "Slides 5, 7"
+  },
+  {
+   "id": "plt-120",
+   "q": "Before India reached Asia, the southern edge of Asia probably had...?",
+   "options": [
+    "a quiet passive margin",
+    "a trench and a volcanic arc",
+    "a rift valley and normal faults",
+    "a mid-ocean ridge and black smokers",
+    "a foreland basin and a high plateau"
+   ],
+   "answer": 1,
+   "why": "The ocean between India and Asia had to close, and oceans close by subduction. So the edge of Asia had a trench and arc volcanoes, which died out once the continents collided.",
+   "source": "Slides 7, 9"
+  },
+  {
+   "id": "plt-121",
+   "q": "Subduction zones and continental collision zones both have...?",
+   "options": [
+    "large earthquakes",
+    "volcanic arcs",
+    "deep trenches",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 0,
+   "why": "Both squeeze plates together, so both have large earthquakes. In a collision neither continent sinks, so there is no trench and almost no magma.",
+   "source": "Slides 8, 9"
+  },
+  {
+   "id": "plt-122",
+   "q": "Slices of seafloor and mantle rock high in a mountain belt between two continents show that...?",
+   "options": [
+    "a failed rift lies under the mountains",
+    "a new ocean is opening there",
+    "an ocean basin closed there",
+    "a hotspot lies under the mountains",
+    "none of the above"
+   ],
+   "answer": 2,
+   "why": "These slices are ophiolites. They are caught up and hauled to the surface when an ocean closes and continents collide, so they mark where the old ocean used to be.",
+   "source": "Slide 9"
+  },
+  {
+   "id": "plt-123",
+   "q": "A foreland basin, like the one Calgary sits on, forms where the lithosphere is...?",
+   "options": [
+    "pulled down at a trench by a sinking slab",
+    "pulled apart at a bend in a transform fault",
+    "stretched and dropped along normal faults",
+    "cooled and lowered far from a ridge",
+    "bent down by the weight of mountains"
+   ],
+   "answer": 4,
+   "why": "A mountain belt is a heavy load that presses down the lithosphere beside it. Normal faults make a graben, cooling makes an abyssal plain, and a bend that pulls apart makes a basin like the Dead Sea.",
+   "source": "Slide 9"
+  },
+  {
+   "id": "plt-147",
+   "q": "Which of the following fits a continental collision?",
+   "options": [
+    "mountains without active volcanoes",
+    "a foreland basin beside the mountains",
+    "earthquakes far from the boundary",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "No slab sinks, so there is almost no magma. The heavy mountains bend the plate down beside them, and the soft, thick continental lithosphere spreads the earthquakes over hundreds of kilometres.",
+   "source": "Slide 9"
+  },
+  {
+   "id": "plt-124",
+   "q": "Three rift arms meet inside a continent, and one of them fails. The result is...?",
+   "options": [
+    "one new ocean, with a young arc leading inland",
+    "two new oceans, with a trench between them",
+    "a wider continent with three rift valleys",
+    "one new ocean, with an old rift leading inland",
+    "three new continents around one ocean"
+   ],
+   "answer": 3,
+   "why": "The two arms that keep spreading join up and open an ocean. The arm that stops is left as a low, faulted trough running into the continent, like the one under the Mississippi Valley.",
+   "source": "Slides 10-11"
+  },
+  {
+   "id": "plt-125",
+   "q": "Which order turns one continent into two?",
+   "options": [
+    "flooding by the sea, stretching, mid-ocean ridge, grabens",
+    "stretching, grabens, flooding by the sea, mid-ocean ridge",
+    "stretching, mid-ocean ridge, grabens, flooding by the sea",
+    "mid-ocean ridge, stretching, flooding by the sea, grabens",
+    "grabens, mid-ocean ridge, stretching, flooding by the sea"
+   ],
+   "answer": 1,
+   "why": "The plate first stretches and thins, and blocks drop along normal faults. When the rift splits the plate the sea floods in, and the two pieces drift apart with a ridge between them.",
+   "source": "Slides 10-11"
+  },
+  {
+   "id": "plt-126",
+   "q": "Decompression melting makes the magma at...?",
+   "options": [
+    "mid-ocean ridges",
+    "continental rifts",
+    "volcanic arcs",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "At ridges and rifts the plates pull apart, hot mantle rises, and the drop in pressure melts it. Arc magma forms because water from the slab lowers the melting point (flux melting).",
+   "source": "Slides 7, 11"
+  },
+  {
+   "id": "plt-127",
+   "q": "Stretching a continent produces...?",
+   "options": [
+    "normal faults",
+    "horsts",
+    "grabens",
+    "both A and C",
+    "all of the above"
+   ],
+   "answer": 4,
+   "why": "Tension makes normal faults. The blocks that drop between them are grabens, and the blocks left standing beside them are horsts.",
+   "source": "Slide 10"
+  },
+  {
+   "id": "plt-128",
+   "q": "Two matching magnetic stripes, one on each side of a ridge, are 120 km apart and 3 million years old. Each plate moves away from the ridge at...?",
+   "options": [
+    "1 cm per year",
+    "2 cm per year",
+    "4 cm per year",
+    "20 cm per year",
+    "40 cm per year"
+   ],
+   "answer": 1,
+   "why": "Each stripe is half of 120 km, so 60 km, from the ridge. 6,000,000 cm divided by 3,000,000 years is 2 cm per year. The full 120 km gives 4 cm per year, the rate for both plates together.",
+   "source": "Slide 12"
+  },
+  {
+   "id": "plt-129",
+   "q": "The Atlantic is about 5,000 km wide and widens by 2.5 cm per year. At that rate it began to open about...?",
+   "options": [
+    "2 million years ago",
+    "20 million years ago",
+    "200 million years ago",
+    "500 million years ago",
+    "2 billion years ago"
+   ],
+   "answer": 2,
+   "why": "5,000 km is 500,000,000 cm. Divided by 2.5 cm per year, that is 200 million years, which matches the time when Pangaea began to separate.",
+   "source": "Slides 9, 12"
+  },
+  {
+   "id": "plt-130",
+   "q": "In the following figure of seafloor age, the red band is much wider in the eastern Pacific than in the Atlantic because the Pacific ridge...?",
+   "options": [
+    "lies in a wider ocean",
+    "spreads more slowly",
+    "is much older",
+    "spreads faster",
+    "is closer to a trench"
+   ],
+   "answer": 3,
+   "why": "Red marks crust of about the same young age in both oceans. A wider red band means more new crust was made in the same time, so the Pacific ridge spreads faster.",
+   "source": "Slide 11",
+   "img": {
+    "src": "img/plates/s11b.webp",
+    "slide": "11",
+    "alt": "World map coloured by seafloor age, with the youngest red crust along the mid-ocean ridges and older green, blue and purple crust farther away."
+   }
+  },
+  {
+   "id": "plt-131",
+   "q": "Seafloor basalt locks in the direction of Earth's magnetic field when it...?",
+   "options": [
+    "is split in two by the ridge",
+    "sinks to the abyssal plain",
+    "first forms as magma",
+    "cools below the Curie point",
+    "is covered by sediment"
+   ],
+   "answer": 3,
+   "why": "Very hot rock and magma cannot hold a magnetic field. As the rock cools below the Curie point, the field direction of that moment is frozen in. Splitting at the ridge only copies the record to both sides.",
+   "source": "Slide 12"
+  },
+  {
+   "id": "plt-132",
+   "q": "If Earth's magnetic field had never reversed, the seafloor would...?",
+   "options": [
+    "have no alternating stripes, but still spread",
+    "have thick sediment at the ridges",
+    "have no magnetism, and not spread",
+    "have wider stripes, and spread faster",
+    "have stripes on just one side of each ridge"
+   ],
+   "answer": 0,
+   "why": "The stripes are a record of reversals. Without reversals all the rock would have the same polarity. Spreading is driven by Earth's heat and gravity, not by the field, so it would go on.",
+   "source": "Slides 3, 12"
+  },
+  {
+   "id": "plt-133",
+   "q": "The seafloor gets deeper away from a ridge because the lithosphere...?",
+   "options": [
+    "cools",
+    "becomes denser",
+    "becomes thinner",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "New lithosphere is hot and buoyant, so the ridge stands high. As it moves away it cools, gets denser and sinks. It also gets thicker, not thinner.",
+   "source": "Slide 11"
+  },
+  {
+   "id": "plt-134",
+   "q": "If a ridge spreads at a steady rate, a very wide magnetic stripe means that Earth's field...?",
+   "options": [
+    "reversed many times in a row",
+    "had almost disappeared",
+    "was weaker on that side of the ridge",
+    "was very strong at that time",
+    "kept one polarity for a long time"
+   ],
+   "answer": 4,
+   "why": "At a steady rate, width measures time. A wide stripe is a long stretch between two reversals. Many quick reversals would make many narrow stripes.",
+   "source": "Slide 12"
+  },
+  {
+   "id": "plt-135",
+   "q": "A transform fault has offset a rock unit by 225 km in 20 million years. Its average rate is about...?",
+   "options": [
+    "1 mm per year",
+    "1 cm per year",
+    "5 cm per year",
+    "11 cm per year",
+    "1 m per year"
+   ],
+   "answer": 1,
+   "why": "225 km is 22,500,000 cm. Divided by 20,000,000 years, that is about 1.1 cm per year. These are the numbers for the San Andreas Fault.",
+   "source": "Slide 13"
+  },
+  {
+   "id": "plt-136",
+   "q": "You walk across a dextral fault, then turn and look back. The side you came from appears to have moved...?",
+   "options": [
+    "upward",
+    "to your left",
+    "toward you",
+    "to your right",
+    "away from you"
+   ],
+   "answer": 3,
+   "why": "On a dextral (right-lateral) fault the far side appears to move right whichever side you stand on. Crossing over does not change it to the left.",
+   "source": "Slide 12"
+  },
+  {
+   "id": "plt-137",
+   "q": "The Salton Sea basin and the mountains of the Big Bend, both on the San Andreas Fault, formed at, respectively,...?",
+   "options": [
+    "a releasing bend and a restraining bend",
+    "a restraining bend and a releasing bend",
+    "a spreading centre and a collision zone",
+    "a hotspot and a restraining bend",
+    "a releasing bend and a subduction zone"
+   ],
+   "answer": 0,
+   "why": "A releasing bend adds pulling apart (transtension), so the land drops into a basin. A restraining bend adds squeezing (transpression), which builds mountains.",
+   "source": "Slide 13"
+  },
+  {
+   "id": "plt-138",
+   "q": "Transform boundaries have almost no volcanoes because sideways motion does not...?",
+   "options": [
+    "lower the pressure on the mantle",
+    "build up stress in the rock",
+    "add water to the mantle",
+    "all of the above",
+    "both A and C"
+   ],
+   "answer": 4,
+   "why": "Mantle rock melts where pressure drops (ridges, rifts) or where water is added (subduction). Sideways motion does neither. It does build up stress, which is why transforms have earthquakes.",
+   "source": "Slides 7, 11, 13"
+  },
+  {
+   "id": "plt-139",
+   "q": "If the sinking edge of the Pacific plate broke off, the rest of the plate would most likely...?",
+   "options": [
+    "keep its present speed",
+    "slow down",
+    "speed up",
+    "reverse direction",
+    "begin to sink as a whole"
+   ],
+   "answer": 1,
+   "why": "Slab pull is thought to be the main force on plates: the heavy sinking edge drags the rest along. Plates with little or no sinking edge, like the North American plate, move slowly.",
+   "source": "Slide 13"
+  },
+  {
+   "id": "plt-140",
+   "q": "For the Atlantic Ocean to close, which must form first?",
+   "options": [
+    "a collision between its continents",
+    "subduction zones along its edges",
+    "transform faults along its edges",
+    "a second ridge down its middle",
+    "a chain of hotspot islands"
+   ],
+   "answer": 1,
+   "why": "Most of the Atlantic's edges are passive margins today. In the Wilson Cycle an ocean closes by subduction, and the continents collide only at the end.",
+   "source": "Slides 6, 13"
+  },
+  {
+   "id": "plt-141",
+   "q": "Supercontinents tend to break up because...?",
+   "options": [
+    "heat builds up in the mantle beneath them",
+    "their mountains are removed by erosion",
+    "ocean ridges push on them from all sides",
+    "slabs sink beneath their centres",
+    "their weight makes them sink into the mantle"
+   ],
+   "answer": 0,
+   "why": "A huge continent sends heat back into the mantle better than ocean floor does. Convection below gets stronger, softens the plate, and stretches it until it rifts.",
+   "source": "Slide 13"
+  },
+  {
+   "id": "plt-142",
+   "q": "If Earth's interior cooled completely but the Sun kept shining, which of these would continue?",
+   "options": [
+    "streams eroding mountains",
+    "black smokers on the seafloor",
+    "slabs pulling on plates",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 0,
+   "why": "Sunlight drives the weather, so rain and streams would go on wearing down the land. Plate motion runs on Earth's internal heat, and black smokers need hot crust to heat the seawater, so both would stop.",
+   "source": "Slides 12, 13"
+  },
+  {
+   "id": "plt-143",
+   "q": "The Hawaii-Emperor chain is about 6,000 km long and took about 80 million years to form. The plate's average speed was about...?",
+   "options": [
+    "0.75 cm per year",
+    "1.3 cm per year",
+    "7.5 cm per year",
+    "13 cm per year",
+    "75 cm per year"
+   ],
+   "answer": 2,
+   "why": "6,000 km is 600,000,000 cm. Divided by 80,000,000 years, that is 7.5 cm per year. Dividing age by distance gives the 1.3 and 13 values.",
+   "source": "Slide 15"
+  },
+  {
+   "id": "plt-144",
+   "q": "If the Pacific plate began to move due north, the next Hawaiian volcano would form in which direction from today's active island?",
+   "options": [
+    "southeast",
+    "east",
+    "north",
+    "south",
+    "northwest"
+   ],
+   "answer": 3,
+   "why": "The hotspot stays in place while the island is carried north, so the next volcano breaks through to the south of it. Today the plate moves northwest, so the newest volcanoes form to the southeast.",
+   "source": "Slides 14-15"
+  },
+  {
+   "id": "plt-145",
+   "q": "Yellowstone erupts more violently than Hawaii because its magma...?",
+   "options": [
+    "comes up through thick continental lithosphere",
+    "comes from a hotter plume",
+    "comes from a subducting slab",
+    "both A and B",
+    "none of the above"
+   ],
+   "answer": 0,
+   "why": "Both are hotspots. At Yellowstone the magma has to get through thick, tough continental lithosphere, so eruptions are rare but huge. A hotter plume is not the reason.",
+   "source": "Slide 15"
+  },
+  {
+   "id": "plt-146",
+   "q": "In the following figure (blue lines are plate boundaries), Iceland differs from Hawaii because Iceland lies on...?",
+   "options": [
+    "a hotspot and a spreading centre",
+    "a hotspot and a subduction zone",
+    "a spreading centre but no hotspot",
+    "a subduction zone but no hotspot",
+    "a hotspot in the middle of a plate"
+   ],
+   "answer": 0,
+   "why": "The Mid-Atlantic Ridge runs through Iceland, so it has both a hotspot and a spreading centre. Hawaii's dot is far from any line, in the middle of a plate.",
+   "source": "Slides 11, 14",
+   "img": {
+    "src": "img/plates/s14.webp",
+    "slide": "14",
+    "alt": "World map of hotspot locations, with large red dots for major hotspots such as Iceland, Hawaii and Tristan, smaller dots for others, and plate boundaries drawn as lines."
+   }
   }
  ],
  "games": [

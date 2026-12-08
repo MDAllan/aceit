@@ -108,7 +108,7 @@
      "img": {
       "src": "img/groundwater/canada_7.webp",
       "slide": "slide 7",
-      "alt": "A map of Canada with sedimentary basins in pink, a graph of salinity against depth where a red curve rises from near sea-water salinity at the surface to about 600 grams per litre at 4 km depth, and a cross-section of layered rock under the prairies."
+      "alt": "A map of Canada with sedimentary basins in pink, a graph of salinity against depth with a straight blue line for sea water and a red groundwater curve that rises from near zero at the surface to about 600 grams per litre at 4 km depth, and a cross-section of layered rock under the prairies."
      },
      "title": "Deep groundwater is salty",
      "bullets": [
@@ -175,7 +175,7 @@
     {
      "src": "img/groundwater/canada_7.webp",
      "slide": "slide 7",
-     "alt": "A map of Canada with sedimentary basins in pink, a graph of salinity against depth where a red curve rises from near sea-water salinity at the surface to about 600 grams per litre at 4 km depth, and a cross-section of layered rock under the prairies."
+     "alt": "A map of Canada with sedimentary basins in pink, a graph of salinity against depth with a straight blue line for sea water and a red groundwater curve that rises from near zero at the surface to about 600 grams per litre at 4 km depth, and a cross-section of layered rock under the prairies."
     },
     {
      "src": "img/groundwater/withdrawals_8.webp",
@@ -2018,576 +2018,6 @@
  ],
  "quiz": [
   {
-   "id": "gw-1",
-   "q": "Which reservoir holds the most water after the ocean?",
-   "options": [
-    "Ice",
-    "Groundwater",
-    "Lakes and rivers",
-    "The atmosphere",
-    "Soil moisture"
-   ],
-   "answer": 0,
-   "why": "Ice holds 2.07% of Earth's water, groundwater 1.1%, lakes and rivers only 0.014%.",
-   "source": "Slide 3"
-  },
-  {
-   "id": "gw-2",
-   "q": "Most of the groundwater on Earth is...",
-   "options": [
-    "fresh",
-    "sweetwater",
-    "salty",
-    "above ground",
-    "in unknown locations"
-   ],
-   "answer": 2,
-   "why": "Deep groundwater in sedimentary basins becomes saltier with depth, far saltier than sea water.",
-   "source": "Slide 60; slide 7",
-   "img": {
-    "src": "img/groundwater/canada_7.webp",
-    "alt": "A map of Canada with sedimentary basins in pink, a graph of salinity against depth where a red curve rises from near sea-water salinity at the surface to about 600 grams per litre at 4 km depth, and a cross-section of layered rock under the prairies."
-   }
-  },
-  {
-   "id": "gw-3",
-   "q": "Which use takes the largest share of water withdrawals, worldwide and in Alberta?",
-   "options": [
-    "Industry",
-    "Agriculture",
-    "Reservoir losses",
-    "Municipal supply",
-    "Power generation"
-   ],
-   "answer": 1,
-   "why": "Agriculture takes 63% of world withdrawals and 66% in Alberta. Industry is next at 23% (21% in Alberta).",
-   "source": "Slide 8",
-   "img": {
-    "src": "img/groundwater/withdrawals_8.webp",
-    "alt": "A stacked graph of world water withdrawals from 1900 to 2000 rising to about 5000 cubic km per year, split into agriculture, industry, municipal use and reservoir losses, with percentages for the world and for Alberta."
-   }
-  },
-  {
-   "id": "gw-4",
-   "q": "What is porosity?",
-   "options": [
-    "How easily water flows through a rock or sediment",
-    "The pressure of the water standing in a well",
-    "The depth from the land surface down to the water table",
-    "The total volume of open space in a rock or sediment",
-    "The amount of mineral cement holding the grains"
-   ],
-   "answer": 3,
-   "why": "Porosity is the total volume of open space. How easily water flows through is permeability.",
-   "source": "Slide 9"
-  },
-  {
-   "id": "gw-5",
-   "q": "Which is an example of SECONDARY porosity?",
-   "options": [
-    "Gaps between sand grains",
-    "Vesicles in basalt",
-    "Cavities in reef limestone",
-    "Spaces in fresh gravel",
-    "Fractures in granite"
-   ],
-   "answer": 4,
-   "why": "Secondary porosity forms after the rock: fractures, fault breccia, solution cavities. The others formed with the material (primary).",
-   "source": "Slides 10-11"
-  },
-  {
-   "id": "gw-6",
-   "q": "Porosity and permeability are...",
-   "options": [
-    "exactly the same property",
-    "usually independent of each other",
-    "potentially independent, but permeability often depends on porosity",
-    "mostly independent, but porosity depends slightly on permeability",
-    "both unimportant for groundwater"
-   ],
-   "answer": 2,
-   "why": "A rock can hold water but pass it slowly, so they can differ; but water needs connected open pores to flow, so permeability often depends on porosity.",
-   "source": "Slide 61"
-  },
-  {
-   "id": "gw-7",
-   "q": "Which layer is most easily contaminated by human activity?",
-   "options": [
-    "An unconfined aquifer at the surface",
-    "A confined aquifer under an aquitard",
-    "A continuous impermeable layer",
-    "The deepest saline aquifer",
-    "A perched aquitard"
-   ],
-   "answer": 0,
-   "why": "An unconfined aquifer lies at the surface and is in contact with human activities. A confined aquifer is isolated beneath an aquitard.",
-   "source": "Slide 13",
-   "img": {
-    "src": "img/groundwater/aquifers_13.webp",
-    "alt": "Block diagram of layered ground: an unconfined aquifer at the top, a dark aquitard in the middle and a confined aquifer below, with arrows for flowing water and close-ups of high and low porosity and permeability."
-   }
-  },
-  {
-   "id": "gw-8",
-   "q": "Below the water table, the pore spaces are...",
-   "options": [
-    "partly air and partly water",
-    "empty",
-    "completely filled with water",
-    "filled only with cement",
-    "filled with natural gas"
-   ],
-   "answer": 2,
-   "why": "Below the water table is the saturated zone, where all pore space is filled with water. Above it, air pockets remain.",
-   "source": "Slide 14",
-   "img": {
-    "src": "img/groundwater/watertable_14.webp",
-    "alt": "Block of ground with soil and plants on top: an upper unsaturated zone where moisture sticks to grains and air pockets remain, a thin capillary fringe, and a lower saturated zone where all pore space is filled with water."
-   }
-  },
-  {
-   "id": "gw-9",
-   "q": "In a dry region, what usually happens to ponds and streams?",
-   "options": [
-    "They connect to a shallow water table and stay full",
-    "They turn into perched water tables",
-    "They become artesian wells",
-    "They are disconnected from a deep water table and dry up",
-    "They freeze in winter only"
-   ],
-   "answer": 3,
-   "why": "In dry regions the water table sinks deep below the surface, so ponds and streams are cut off from it and dry up.",
-   "source": "Slide 15",
-   "img": {
-    "src": "img/groundwater/climate_15.webp",
-    "alt": "Two block diagrams. In a humid region the water table lies near the surface and fills a pond. In a dry region the water table sits deep below a dry valley."
-   }
-  },
-  {
-   "id": "gw-10",
-   "q": "What is the shape of the water table under hills and valleys?",
-   "options": [
-    "Perfectly flat",
-    "Highest under rivers",
-    "The exact reverse of the land surface",
-    "Always at sea level",
-    "A subdued copy of the land surface"
-   ],
-   "answer": 4,
-   "why": "The water table is a subdued replica of the topography: high under high land and low under low land.",
-   "source": "Slide 16"
-  },
-  {
-   "id": "gw-11",
-   "q": "A perched water table forms above...",
-   "options": [
-    "a confined aquifer, below a continuous aquitard",
-    "the regional water table, on a discontinuous aquitard",
-    "the bottom of a cone of depression around a well",
-    "a geyser chamber heated by shallow magma",
-    "a saltwater wedge beneath coastal land"
-   ],
-   "answer": 1,
-   "why": "A perched water table is a mound of groundwater trapped above a discontinuous aquitard that lies above the regional water table.",
-   "source": "Slide 17",
-   "img": {
-    "src": "img/groundwater/perched_17.webp",
-    "alt": "Block diagram with a local aquitard lens holding a perched water table above the regional water table, over an unconfined aquifer, a continuous impermeable layer and a confined aquifer."
-   }
-  },
-  {
-   "id": "gw-12",
-   "q": "Groundwater always flows from...",
-   "options": [
-    "low to high elevation",
-    "deep to shallow",
-    "discharge areas to recharge areas",
-    "high to low hydraulic head",
-    "the ocean toward the land"
-   ],
-   "answer": 3,
-   "why": "Flow always moves from high to low hydraulic head, which depends on elevation and the pressure of the water above.",
-   "source": "Slide 18"
-  },
-  {
-   "id": "gw-13",
-   "q": "What is a piezometer used for?",
-   "options": [
-    "Pumping water to the surface",
-    "Injecting steam into an aquifer",
-    "Filtering well water",
-    "Measuring rainfall",
-    "Measuring hydraulic head"
-   ],
-   "answer": 4,
-   "why": "A piezometer is a small well used to measure hydraulic head.",
-   "source": "Slide 18",
-   "img": {
-    "src": "img/groundwater/head_18.webp",
-    "alt": "Cross-section of a hill with a dashed water table, points h1 and h2 on the water table and p1 and p2 below them, beside a photo of a small white well pipe in the grass."
-   }
-  },
-  {
-   "id": "gw-14",
-   "q": "Where are recharge areas usually found?",
-   "options": [
-    "At higher elevations",
-    "In valleys, at lower elevations",
-    "Along coastlines only",
-    "Under lakes",
-    "Next to every pumping well"
-   ],
-   "answer": 0,
-   "why": "Water infiltrates at recharge areas at higher elevations and leaves at discharge areas at lower elevations.",
-   "source": "Slide 19",
-   "img": {
-    "src": "img/groundwater/recharge_19.webp",
-    "alt": "Cross-section of two hills and a valley with curving black flow lines that start under the hilltops (recharge) and rise into the stream and lake in the valleys (discharge), with a drainage divide between."
-   }
-  },
-  {
-   "id": "gw-15",
-   "q": "Why is groundwater so much slower than surface water?",
-   "options": [
-    "It is much colder and thicker than the water in rivers",
-    "It is pulled straight down by gravity and nothing else",
-    "It percolates through pores, slowed by friction and electrostatic forces",
-    "It only moves during and right after heavy rainstorms",
-    "It always has to flow uphill against the slope of the land"
-   ],
-   "answer": 2,
-   "why": "Groundwater percolates through pore openings and is slowed by friction and electrostatic forces: about 0.00002 km/h versus 30 km/h in a steep river.",
-   "source": "Slide 20"
-  },
-  {
-   "id": "gw-16",
-   "q": "Darcy's law describes...",
-   "options": [
-    "how groundwater flow depends on the Coriolis effect",
-    "the rate at which groundwater will flow",
-    "the rate at which surface water will flow",
-    "the recharge time of an aquifer",
-    "how to calculate the age of the water"
-   ],
-   "answer": 1,
-   "why": "Darcy's law: groundwater flow rate = permeability × hydraulic gradient.",
-   "source": "Slide 62"
-  },
-  {
-   "id": "gw-17",
-   "q": "Two wells are 500 m apart along a flow path. The head is 60 m in one and 50 m in the other. What is the hydraulic gradient?",
-   "options": [
-    "0.01",
-    "0.02",
-    "0.05",
-    "0.2",
-    "10"
-   ],
-   "answer": 1,
-   "why": "Gradient = (h1 − h2) ÷ j = (60 − 50) ÷ 500 = 10 ÷ 500 = 0.02.",
-   "source": "Slide 21"
-  },
-  {
-   "id": "gw-18",
-   "q": "According to Darcy's law, which change makes groundwater flow FASTER?",
-   "options": [
-    "Lower permeability",
-    "A flatter water table",
-    "A longer flow path for the same drop in head",
-    "A steeper hydraulic gradient",
-    "Smaller, poorly linked pores"
-   ],
-   "answer": 3,
-   "why": "Flow rate = permeability × gradient. A steeper gradient (or higher permeability) increases the rate.",
-   "source": "Slide 21",
-   "img": {
-    "src": "img/groundwater/darcy_21.webp",
-    "alt": "Cross-section of a slope with two drillholes reaching the water table at heads h1 and h2, a flow path length j between them, dashed flow paths, and the formulas delta h equals h1 minus h2 and HG equals delta h over j."
-   }
-  },
-  {
-   "id": "gw-19",
-   "q": "Groundwater on the deepest flow paths across a sedimentary basin can take...",
-   "options": [
-    "minutes",
-    "days",
-    "only a few months",
-    "exactly one year",
-    "up to millennia"
-   ],
-   "answer": 4,
-   "why": "Transit time depends on the flow path. Shallow paths take years, deeper ones centuries, the deepest millennia.",
-   "source": "Slide 22",
-   "img": {
-    "src": "img/groundwater/scales_22.webp",
-    "alt": "Cross-section about 100 km across of a sedimentary basin: blue flow paths start at a recharge area in the hills and reach discharge areas after years on short shallow paths, centuries on longer ones and millennia on the deepest, with a fault."
-   }
-  },
-  {
-   "id": "gw-20",
-   "q": "What forms around a well that pumps water faster than it is replaced?",
-   "options": [
-    "A perched water table",
-    "A cone of depression",
-    "A potentiometric surface",
-    "A contaminant plume",
-    "A capillary fringe"
-   ],
-   "answer": 1,
-   "why": "Extracting groundwater faster than it is replaced lowers the water table into a cone of depression around the well.",
-   "source": "Slide 24",
-   "img": {
-    "src": "img/groundwater/cone_24.webp",
-    "alt": "Two block diagrams: a big well and a small well before and after pumping, with the water table sagging into a cone around the big well, and a later view where the small well is dry; a photo of crop irrigation."
-   }
-  },
-  {
-   "id": "gw-21",
-   "q": "When does an artesian well flow without a pump?",
-   "options": [
-    "When it taps an unconfined aquifer at the surface",
-    "When the regional water table is completely flat",
-    "When its top is below the potentiometric surface",
-    "Whenever the well is drilled deeper than 100 m",
-    "When it is drilled right next to a natural spring"
-   ],
-   "answer": 2,
-   "why": "Water rises to the potentiometric surface; a well casing below that surface flows without pumping.",
-   "source": "Slide 25",
-   "img": {
-    "src": "img/groundwater/artesian_25.webp",
-    "alt": "Cross-section of a tilted confined aquifer recharged in the hills, with a potentiometric surface above it, a flowing artesian well and a nonflowing artesian well; below, a town water tower setting the water level for houses."
-   }
-  },
-  {
-   "id": "gw-22",
-   "q": "Where does a seep form?",
-   "options": [
-    "Where a confined aquifer is pumped",
-    "Where a geyser chamber empties",
-    "At the bottom of every cone of depression",
-    "Where salt water meets fresh water",
-    "Where a perched water table meets the surface"
-   ],
-   "answer": 4,
-   "why": "A seep develops where a perched water table intersects the surface.",
-   "source": "Slide 27",
-   "img": {
-    "src": "img/groundwater/fault_spring_27.webp",
-    "alt": "Two block diagrams: groundwater blocked by a steep impermeable fault is pushed up into a spring, and a perched water table above a lens of rock seeps out on a hillside."
-   }
-  },
-  {
-   "id": "gw-23",
-   "q": "What keeps the hot water in a geyser from boiling until it erupts?",
-   "options": [
-    "The weight of the overlying water",
-    "Cold rain falling into the chamber",
-    "A layer of ice on top",
-    "Bacteria in the water",
-    "The geothermal gradient being too small"
-   ],
-   "answer": 0,
-   "why": "Shallow magma heats the water, but the weight of the overlying water prevents boiling. When bubbles form, pressure drops and it all boils at once.",
-   "source": "Slide 32",
-   "img": {
-    "src": "img/groundwater/geyser_32.webp",
-    "alt": "Photo of a tall white column of steam and water erupting from a geyser under a blue sky."
-   }
-  },
-  {
-   "id": "gw-24",
-   "q": "Long-term heavy pumping lowers a water table that used to feed a swamp and a stream. What happens to them?",
-   "options": [
-    "They overflow",
-    "They dry up",
-    "They become artesian",
-    "They turn salty",
-    "Nothing changes"
-   ],
-   "answer": 1,
-   "why": "Once the falling water table no longer meets the surface, the swamp and stream dry up.",
-   "source": "Slide 34",
-   "img": {
-    "src": "img/groundwater/depletion_34.webp",
-    "alt": "Two block diagrams. Before: a high water table feeds a flowing river and a swamp. After: pumping wells under irrigated land and a city have lowered the water table, leaving a dry river and a dry swamp."
-   }
-  },
-  {
-   "id": "gw-25",
-   "q": "How can a large irrigation well contaminate a nearby home well with septic waste?",
-   "options": [
-    "Its pump leaks oil into the ground",
-    "It pushes the septic plume out to sea",
-    "It raises the water table above the septic tank",
-    "Its cone of depression reverses the hydraulic gradient",
-    "It cools the groundwater"
-   ],
-   "answer": 3,
-   "why": "The big cone of depression reverses the natural gradient, so the septic plume flows toward the home well instead of away.",
-   "source": "Slide 37",
-   "img": {
-    "src": "img/groundwater/reversal_37.webp",
-    "alt": "Two block diagrams of a home with a septic tank and well. Before: regional groundwater carries the septic plume away from the home well. After: a large irrigation well's cone of depression pulls the plume into the home well."
-   }
-  },
-  {
-   "id": "gw-26",
-   "q": "Why does pumping near the coast make a well salty?",
-   "options": [
-    "Sea spray blows inland and falls into the well",
-    "Septic waste from nearby homes adds salt to it",
-    "The pumped aquifer dissolves salt out of the rock",
-    "Rainwater that falls near the sea is already salty",
-    "The fresh/salt water boundary rises toward the well"
-   ],
-   "answer": 4,
-   "why": "Fresh water floats on salt water under coastal land. Pumping makes the fresh/salt boundary rise and contaminates the well.",
-   "source": "Slide 38",
-   "img": {
-    "src": "img/groundwater/saline_38.webp",
-    "alt": "Two block diagrams of a coast. Before: fresh groundwater floats on salty groundwater under the land. After: a pumping well pulls the saltwater boundary up into the well."
-   }
-  },
-  {
-   "id": "gw-27",
-   "q": "Why does land subside when groundwater is pumped out?",
-   "options": [
-    "The water was holding the grains apart, so pores collapse",
-    "The rock slowly dissolves into the water that is pumped",
-    "Every pumping well triggers small earthquakes nearby",
-    "The water table rises and the land floats up, then drops",
-    "Salt water fills the empty pores and weighs the land down"
-   ],
-   "answer": 0,
-   "why": "Water in pore spaces holds grains apart. Remove it and grains compress and pores collapse, so the surface cracks and subsides irreversibly.",
-   "source": "Slide 40",
-   "img": {
-    "src": "img/groundwater/subsidence_40.webp",
-    "alt": "Two block diagrams. Before: water in the pore spaces holds the grains apart. After: with groundwater removed, the grains are compressed, and cracks, fissures and scarps form at the surface."
-   }
-  },
-  {
-   "id": "gw-28",
-   "q": "Where is a contaminant plume most concentrated?",
-   "options": [
-    "Far downstream of the source",
-    "Evenly throughout",
-    "Near the pollutant source",
-    "At the water table only",
-    "Upstream of the source"
-   ],
-   "answer": 2,
-   "why": "Concentrations are high near the source and decrease with distance as groundwater carries the plume away.",
-   "source": "Slide 51",
-   "img": {
-    "src": "img/groundwater/plume_51.webp",
-    "alt": "Block diagram of a pollutant source leaking into the ground, forming a pink plume in the groundwater that is most concentrated near the source and fades with distance in the direction of flow, with an inset of a pipe leaking between grains."
-   }
-  },
-  {
-   "id": "gw-29",
-   "q": "Cave formation is mostly due to...",
-   "options": [
-    "dissolution by carbonic acid",
-    "physical erosion by underground streams",
-    "faulting",
-    "folding",
-    "burial of surface canyons"
-   ],
-   "answer": 0,
-   "why": "Caves develop when weakly acidic groundwater (carbonic acid, from CO₂ + water) dissolves limestone.",
-   "source": "Slides 53, 63"
-  },
-  {
-   "id": "gw-30",
-   "q": "In karst, when do the caves drain and speleothems start to grow?",
-   "options": [
-    "Before any dissolution of the limestone has started",
-    "When the limestone is buried deeper under new layers",
-    "Only after the cave roofs collapse into sinkholes",
-    "When a nearby river cuts down and lowers the water table",
-    "When the water table rises and floods the passages"
-   ],
-   "answer": 3,
-   "why": "Dissolution happens near the water table; downcutting by an adjacent river lowers the water table, the caves drain and speleothems grow; later, roof collapse makes sinkholes.",
-   "source": "Slide 56",
-   "img": {
-    "src": "img/groundwater/karst_stages_56.webp",
-    "alt": "Three block diagrams of limestone beside a river valley: dissolution near the water table, then the river cuts down and the caves drain, then roofs collapse to make sinkholes."
-   }
-  },
-  {
-   "id": "gw-31",
-   "q": "Water rises to 85 m in well A and to 70 m in well B, which is 300 m away along the flow path. What is the hydraulic gradient, and which way does the groundwater flow?",
-   "options": [
-    "0.05, from B toward A",
-    "0.005, from A toward B",
-    "0.05, from A toward B",
-    "15, from A toward B",
-    "0.5, from B toward A"
-   ],
-   "answer": 2,
-   "why": "HG = (85 − 70) ÷ 300 = 15 ÷ 300 = 0.05. Groundwater always flows from high to low hydraulic head, so it flows from A (85 m) toward B (70 m).",
-   "source": "admin-only: final exam challenge set"
-  },
-  {
-   "id": "gw-32",
-   "q": "A clay layer has a higher porosity than the sand below it, yet a well screened in the clay yields almost no water. What best explains this?",
-   "options": [
-    "The clay's pores are filled with air, not water",
-    "Porosity is always lower in clay than in sand",
-    "Water flows only through secondary porosity",
-    "The clay sits above the water table, so it is unsaturated by definition",
-    "The clay's tiny pores are poorly connected, so its permeability is low"
-   ],
-   "answer": 4,
-   "why": "Porosity is how much water a material holds; permeability is how easily water flows, which depends on how well pores connect. A material can hold a lot of water but let it through very slowly.",
-   "source": "admin-only: final exam challenge set"
-  },
-  {
-   "id": "gw-33",
-   "q": "A gas station's underground tank leaks on a hillside above a river valley. Which water well is most at risk from the contaminant plume?",
-   "options": [
-    "A well downhill, between the tank and the river",
-    "A well farther uphill, near the top of the ridge",
-    "A well across the ridge, in the next valley over",
-    "All wells equally, because plumes spread evenly in every direction",
-    "None, because groundwater filters out petroleum completely"
-   ],
-   "answer": 0,
-   "why": "The water table is a subdued replica of the land, so groundwater flows from the hill (recharge area) toward the valley (discharge area). The plume travels in the flow direction and is most concentrated near the source.",
-   "source": "admin-only: final exam challenge set"
-  },
-  {
-   "id": "gw-34",
-   "q": "Which of these is NOT a problem caused by pumping groundwater faster than it is replaced?",
-   "options": [
-    "Land subsidence as pores collapse",
-    "Saltwater intrusion into coastal wells",
-    "Nearby wells starting to flow at the surface without a pump",
-    "A reversed gradient that pulls septic waste toward a well",
-    "Swamps and streams drying up as the water table falls"
-   ],
-   "answer": 2,
-   "why": "Overpumping lowers the water table and hydraulic head, so it causes depletion, reversed flow, saltwater intrusion and subsidence. A well flows without a pump only when it taps a pressurized (artesian) aquifer; pumping reduces that pressure.",
-   "source": "admin-only: final exam challenge set"
-  },
-  {
-   "id": "gw-35",
-   "q": "After decades of heavy pumping, a farming valley has sunk several metres. If pumping stops and the water table recovers, what happens to the land surface?",
-   "options": [
-    "It rises back to its original height within a few years",
-    "It stays sunk, because the collapsed pores do not reopen",
-    "It rises higher than before, because extra water is stored",
-    "It keeps sinking at the same rate, because recovery has no effect",
-    "It turns into karst, because the water dissolves the sediment"
-   ],
-   "answer": 1,
-   "why": "Water in pores holds the grains apart. Once it is removed, grains compress and pores collapse, and this subsidence is irreversible.",
-   "source": "admin-only: final exam challenge set"
-  },
-  {
    "id": "gw-36",
    "q": "The water table...?",
    "options": [
@@ -2628,6 +2058,693 @@
    "answer": 4,
    "why": "Karst landscapes form where groundwater dissolves limestone, leaving caves, sinkholes, disappearing streams and towers.",
    "source": "admin-only: 2026 final exam examples, question 8"
+  },
+  {
+   "id": "gw-101",
+   "q": "Most of the groundwater on Earth is...?",
+   "options": [
+    "Sweetwater",
+    "Fresh",
+    "Salty",
+    "Above ground",
+    "In unknown locations"
+   ],
+   "answer": 2,
+   "why": "Only the shallow part of the groundwater is fresh. Deep in sedimentary basins it gets saltier with depth, far saltier than sea water.",
+   "source": "Slide 60 (review question)"
+  },
+  {
+   "id": "gw-102",
+   "q": "Porosity and permeability are:",
+   "options": [
+    "The same thing",
+    "Usually independent of each other",
+    "Potentially independent but permeability is often dependent upon porosity",
+    "Mostly independent but porosity is slightly dependent upon permeability",
+    "Both unimportant for groundwater"
+   ],
+   "answer": 2,
+   "why": "A rock can have many pores that don't connect, so the two can be independent. But water needs pores to flow through, so permeability often depends on porosity.",
+   "source": "Slide 61 (review question)"
+  },
+  {
+   "id": "gw-103",
+   "q": "Darcy's Law describes...",
+   "options": [
+    "The way that groundwater flow is dependent upon the Coriolis Effect",
+    "The rate at which groundwater will flow",
+    "The rate at which surface water will flow",
+    "The recharge time of an aquifer",
+    "A means of calculating the age of water in an aquifer"
+   ],
+   "answer": 1,
+   "why": "Darcy's law gives the groundwater flow rate: permeability multiplied by the hydraulic gradient.",
+   "source": "Slide 62 (review question)"
+  },
+  {
+   "id": "gw-104",
+   "q": "Cave formation is mostly due to:",
+   "options": [
+    "Dissolution by carbonic acid",
+    "Physical erosion by underground streams",
+    "Faulting",
+    "Folding",
+    "Burial of surface canyons"
+   ],
+   "answer": 0,
+   "why": "Water picks up CO₂ from air and soil and becomes weak carbonic acid, which dissolves limestone. Underground streams use caves, but they don't make most of them.",
+   "source": "Slide 63 (review question)"
+  },
+  {
+   "id": "gw-105",
+   "q": "Most groundwater is salty, yet groundwater is 95% of Earth's liquid fresh water. How can both be true?",
+   "options": [
+    "ice is counted as part of the groundwater",
+    "lakes and rivers hold very little water",
+    "lakes and rivers are mostly salty",
+    "salty groundwater turns fresh when it is pumped",
+    "soil holds more fresh water than lakes do"
+   ],
+   "answer": 1,
+   "why": "Lakes and rivers hold only 0.014% of Earth's water. Even the small fresh part of the groundwater is far more than that. Most fresh water is ice, but ice isn't liquid.",
+   "source": "Slides 3, 7, 33"
+  },
+  {
+   "id": "gw-106",
+   "q": "Groundwater holds about how many times as much water as all lakes and rivers?",
+   "options": [
+    "2 times",
+    "8 times",
+    "80 times",
+    "8,000 times",
+    "80,000 times"
+   ],
+   "answer": 2,
+   "why": "Groundwater is 1.1% of Earth's water and lakes and rivers are 0.014%. Dividing gives about 80.",
+   "source": "Slide 3"
+  },
+  {
+   "id": "gw-107",
+   "q": "Each year 110,000 km³ of water falls on land and 70,000 km³ evaporates from it again. The renewable supply of fresh water is...?",
+   "options": [
+    "180,000 km³ a year",
+    "110,000 km³ a year",
+    "70,000 km³ a year",
+    "40,000 km³ a year",
+    "0 km³ a year"
+   ],
+   "answer": 3,
+   "why": "What doesn't evaporate runs off to the sea: 110,000 - 70,000 = 40,000 km³. That runoff is the supply that comes back every year, only about 0.003% of the world's water.",
+   "source": "Slide 5"
+  },
+  {
+   "id": "gw-108",
+   "q": "Use the following figure. Compared with sea water, groundwater 2 km deep in a sedimentary basin is...?",
+   "options": [
+    "about half as salty",
+    "about as salty",
+    "about 5 times as salty",
+    "about 50 times as salty",
+    "about 500 times as salty"
+   ],
+   "answer": 2,
+   "why": "At 2 km the red curve is near 180 g/L. Sea water (the blue line) is about 35 g/L, so the deep water is about 5 times as salty.",
+   "source": "Slide 7",
+   "img": {
+    "src": "img/groundwater/canada_7.webp",
+    "slide": "slide 7",
+    "alt": "A map of Canada with sedimentary basins in pink, a graph of salinity (0 to 600 grams per litre) against depth (0 to 4 km) with a straight blue line for sea water and a red groundwater curve that starts near zero at the surface and rises with depth, and a cross-section of layered rock under the prairies."
+   }
+  },
+  {
+   "id": "gw-109",
+   "q": "Which of these would save the most water in Alberta?",
+   "options": [
+    "cutting farm use by a fifth",
+    "cutting industrial use by a quarter",
+    "cutting municipal use by half",
+    "ending all reservoir losses",
+    "ending all municipal use"
+   ],
+   "answer": 0,
+   "why": "Agriculture takes 66% of Alberta's withdrawals, so a fifth of it is about 13%. A quarter of industry is 5%, half of municipal use is 4%, reservoir losses are 5% and all municipal use is only 8%.",
+   "source": "Slide 8"
+  },
+  {
+   "id": "gw-110",
+   "q": "Which of the following is primary porosity?",
+   "options": [
+    "cracks in a faulted granite",
+    "gas bubbles in basalt",
+    "gaps left as a reef grew",
+    "both A and B",
+    "both B and C"
+   ],
+   "answer": 4,
+   "why": "Primary porosity forms with the rock: bubbles freeze into lava, and a reef grows with holes in it. Cracks come later, so they are secondary.",
+   "source": "Slides 10, 11"
+  },
+  {
+   "id": "gw-111",
+   "q": "A sandstone is buried deeply and later broken by faults. Its porosity changes how?",
+   "options": [
+    "primary rises, then secondary falls",
+    "secondary falls, then primary rises",
+    "primary falls, then secondary rises",
+    "primary rises, then secondary rises",
+    "primary falls, then secondary falls"
+   ],
+   "answer": 2,
+   "why": "Burial compacts and cements the grains, which closes primary pores. Faulting then makes new openings (fractures and breccia), which are secondary porosity.",
+   "source": "Slides 10, 11"
+  },
+  {
+   "id": "gw-112",
+   "q": "Which of the following has a low porosity but lets water through fairly easily?",
+   "options": [
+    "loose, well-sorted gravel",
+    "basalt full of sealed gas bubbles",
+    "granite cut by connected cracks",
+    "a thick layer of soft clay",
+    "both A and C"
+   ],
+   "answer": 2,
+   "why": "A few open cracks take up little space, but they connect, so water gets through. Clay and bubbly basalt are the opposite: lots of pore space, poorly connected. Gravel is high in both.",
+   "source": "Slides 10, 11, 12"
+  },
+  {
+   "id": "gw-113",
+   "q": "A layer of clay is full of water, but it is still called an aquitard because of its low...?",
+   "options": [
+    "porosity",
+    "permeability",
+    "salinity",
+    "both A and B",
+    "both B and C"
+   ],
+   "answer": 1,
+   "why": "An aquitard is a layer that hinders flow. Clay can hold a lot of water, but its tiny pores pass it on very slowly.",
+   "source": "Slide 13"
+  },
+  {
+   "id": "gw-114",
+   "q": "Polluted rainwater gets into a tilted confined aquifer most easily where...?",
+   "options": [
+    "the aquitard above it is thickest",
+    "the aquifer is deepest",
+    "an artesian well flows out of it",
+    "the aquifer comes up to the surface",
+    "its water is under the most pressure"
+   ],
+   "answer": 3,
+   "why": "The aquitard protects a confined aquifer, except in its recharge area, where the tilted layer reaches the surface in the uplands. At a flowing well the water moves out, not in.",
+   "source": "Slides 13, 25"
+  },
+  {
+   "id": "gw-115",
+   "q": "Compared with an unconfined aquifer, a confined aquifer is usually...?",
+   "options": [
+    "harder to pollute and quicker to recharge",
+    "easier to pollute and slower to recharge",
+    "harder to pollute and slower to recharge",
+    "easier to pollute and quicker to recharge",
+    "as easy to pollute but slower to recharge"
+   ],
+   "answer": 2,
+   "why": "The aquitard on top keeps out pollution, but it keeps out rain too. A confined aquifer gets most of its new water only where the layer reaches the surface, often far away in the uplands.",
+   "source": "Slides 13, 25"
+  },
+  {
+   "id": "gw-116",
+   "q": "Why does a well that ends just above the water table stay dry, even in damp soil?",
+   "options": [
+    "the water there is under too much pressure",
+    "the water there clings to the grains",
+    "the pores there have filled with cement",
+    "the pores there hold no water at all",
+    "the water there has too high a head"
+   ],
+   "answer": 1,
+   "why": "In the unsaturated zone a film of water sticks to the grains and air fills the rest of the pores, so it doesn't flow into a well. Wells must reach the saturated zone.",
+   "source": "Slide 14"
+  },
+  {
+   "id": "gw-117",
+   "q": "Use the following figure. Just below the local aquitard, the pores are...?",
+   "options": [
+    "saturated, as part of the perched water",
+    "saturated, as part of the confined aquifer",
+    "partly filled with air",
+    "sealed by a capillary fringe",
+    "saturated with salty water"
+   ],
+   "answer": 2,
+   "why": "The perched water sits on top of the local aquitard. Below it, down to the regional water table, the ground is unsaturated: damp, with air in the pores.",
+   "source": "Slides 14, 17",
+   "img": {
+    "src": "img/groundwater/perched_17.webp",
+    "slide": "slide 17",
+    "alt": "Block diagram with a local aquitard lens holding a perched water table above the regional water table, over an unconfined aquifer, a continuous impermeable layer and a confined aquifer."
+   }
+  },
+  {
+   "id": "gw-118",
+   "q": "If it stopped raining for good, the water table under a hill would slowly...?",
+   "options": [
+    "stay put, because it copies the land surface",
+    "rise, because the hill would get lighter",
+    "steepen, because the valley would dry out first",
+    "flatten, because the water would drain to the valleys",
+    "become perched, because the hill would dry out below"
+   ],
+   "answer": 3,
+   "why": "Rain keeps the water table high under hills. Without it, groundwater keeps flowing from high head to low head until the water table is nearly flat.",
+   "source": "Slides 16, 19"
+  },
+  {
+   "id": "gw-119",
+   "q": "In humid regions and in deserts, respectively, streams mostly...?",
+   "options": [
+    "lose water to the ground and gain water from it",
+    "gain water from the ground and lose water to it",
+    "gain water from the ground, in both cases",
+    "lose water to the ground, in both cases",
+    "flow below the water table, in both cases"
+   ],
+   "answer": 1,
+   "why": "In humid regions the water table is high and feeds the streams. In deserts it lies deep below the channel, so stream water soaks down into the ground until the stream dries up.",
+   "source": "Slide 15"
+  },
+  {
+   "id": "gw-120",
+   "q": "Use the following figure. Points p1 and p2 are at the same elevation. Groundwater there flows...?",
+   "options": [
+    "from p2 to p1, because p2 is nearer the surface",
+    "from p2 to p1, because p2 has less water above it",
+    "from p1 to p2, because p1 has more water above it",
+    "in neither direction, because both are saturated",
+    "in neither direction, because they are at the same elevation"
+   ],
+   "answer": 2,
+   "why": "Head comes from elevation plus the pressure of the water above. The elevations are equal, but the water table is higher above p1, so its pressure and its head are higher.",
+   "source": "Slide 18",
+   "img": {
+    "src": "img/groundwater/head_18.webp",
+    "slide": "slide 18",
+    "alt": "Cross-section of a hill with a dashed water table, points h1 and h2 on the water table and p1 and p2 below them, beside a photo of a small white well pipe in the grass."
+   }
+  },
+  {
+   "id": "gw-121",
+   "q": "Why can groundwater flow upward beneath a river?",
+   "options": [
+    "the head is lower at the river than below it",
+    "the water table is highest under the river",
+    "the deep water is warmer and so it floats",
+    "the friction is weaker close to the surface",
+    "the river pulls it up through the capillary fringe"
+   ],
+   "answer": 0,
+   "why": "Water always moves from high to low head, even if that means going up. The hills on both sides press on the deep water, and the river is the lowest place it can reach.",
+   "source": "Slides 18, 19"
+  },
+  {
+   "id": "gw-122",
+   "q": "Groundwater moves 0.5 m a day. About how long does it take to carry gasoline to a well 900 m away?",
+   "options": [
+    "5 days",
+    "5 months",
+    "5 years",
+    "50 years",
+    "500 years"
+   ],
+   "answer": 2,
+   "why": "900 ÷ 0.5 = 1,800 days, and 1,800 ÷ 365 is about 5 years. That is why a leak can go unnoticed for so long.",
+   "source": "Slides 20, 51"
+  },
+  {
+   "id": "gw-123",
+   "q": "Which of the following would make groundwater take longer to reach a river?",
+   "options": [
+    "a deeper flow path",
+    "a lower permeability",
+    "a steeper gradient",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "A deep path is longer, and a low permeability slows the flow. A steeper gradient speeds it up.",
+   "source": "Slides 21, 22"
+  },
+  {
+   "id": "gw-124",
+   "q": "Water stands at 240 m in one drillhole and at 225 m in another, 3 km away along the flow path. The hydraulic gradient is...?",
+   "options": [
+    "5",
+    "0.5",
+    "0.05",
+    "0.005",
+    "0.0005"
+   ],
+   "answer": 3,
+   "why": "The drop in head is 240 - 225 = 15 m over 3,000 m, and 15 ÷ 3,000 = 0.005. Using 3 instead of 3,000 gives 5, which mixes up metres and kilometres.",
+   "source": "Slide 21"
+  },
+  {
+   "id": "gw-125",
+   "q": "Rock A has 6 times the permeability of rock B, but a third of its hydraulic gradient. Compared with B, groundwater in A flows...?",
+   "options": [
+    "18 times as fast",
+    "3 times as fast",
+    "2 times as fast",
+    "at the same rate",
+    "half as fast"
+   ],
+   "answer": 2,
+   "why": "Darcy's law multiplies permeability by gradient: 6 × 1/3 = 2.",
+   "source": "Slide 21"
+  },
+  {
+   "id": "gw-126",
+   "q": "The heads in two wells are 60 m and 50 m. Pumping lowers the second one to 30 m. The flow rate between them is now...?",
+   "options": [
+    "half as great",
+    "2 times as great",
+    "3 times as great",
+    "5 times as great",
+    "10 times as great"
+   ],
+   "answer": 2,
+   "why": "The drop in head was 60 - 50 = 10 m and is now 60 - 30 = 30 m over the same distance. The gradient is 3 times as steep, so by Darcy's law the flow rate is 3 times as great.",
+   "source": "Slides 15, 21"
+  },
+  {
+   "id": "gw-127",
+   "q": "The same amount of groundwater flows through two layers of the same size. The water table is much steeper in one. That layer has...?",
+   "options": [
+    "a higher permeability",
+    "a lower permeability",
+    "a higher porosity",
+    "a lower hydraulic gradient",
+    "a higher recharge rate"
+   ],
+   "answer": 1,
+   "why": "Flow rate is permeability × gradient. If the flow is equal and one gradient is steeper, its permeability must be lower: water needs a harder push to get through tight rock.",
+   "source": "Slide 21"
+  },
+  {
+   "id": "gw-128",
+   "q": "Two wells tap the same confined aquifer. One flows by itself and the other needs a pump, because the second one...?",
+   "options": [
+    "ends below the aquitard",
+    "opens below the potentiometric surface",
+    "opens above the potentiometric surface",
+    "ends above the regional water table",
+    "opens above a perched water table"
+   ],
+   "answer": 2,
+   "why": "Water in a confined aquifer rises to the potentiometric surface. If the top of the well is lower than that, it flows. If it is higher, the water stops partway up and must be pumped.",
+   "source": "Slide 25"
+  },
+  {
+   "id": "gw-129",
+   "q": "A house on a hill stands higher than the water level in the town's water tower. Its taps will...?",
+   "options": [
+    "run with extra pressure",
+    "run like a flowing artesian well",
+    "run, because the tower pushes water uphill",
+    "not run without a pump",
+    "not run, because the water table is too low"
+   ],
+   "answer": 3,
+   "why": "The water level in the tower sets the potentiometric surface for the town. Water can't rise above it by itself, so a tap above that level needs a pump, just like an artesian well that doesn't flow.",
+   "source": "Slide 25"
+  },
+  {
+   "id": "gw-130",
+   "q": "Which of the following would make a cone of depression smaller?",
+   "options": [
+    "pumping faster",
+    "pumping more slowly",
+    "more rain soaking in",
+    "both A and C",
+    "both B and C"
+   ],
+   "answer": 4,
+   "why": "A cone grows when water is pumped out faster than it is replaced. Pumping less or replacing more lets the water table recover.",
+   "source": "Slide 24"
+  },
+  {
+   "id": "gw-131",
+   "q": "A line of springs halfway up a canyon wall, far above the river, most likely marks...?",
+   "options": [
+    "the bottom of an impermeable layer",
+    "the top of an impermeable layer",
+    "the top of the regional water table",
+    "the level of a potentiometric surface",
+    "none of the above"
+   ],
+   "answer": 1,
+   "why": "Water sinking through permeable rock can't pass the tight layer, so it flows sideways along the top of it and comes out at the canyon wall.",
+   "source": "Slides 17, 27, 28"
+  },
+  {
+   "id": "gw-132",
+   "q": "Springs can form where...?",
+   "options": [
+    "the land surface dips below the water table",
+    "a fault blocks the flow of groundwater",
+    "a perched water table meets a hillside",
+    "all of the above",
+    "none of the above"
+   ],
+   "answer": 3,
+   "why": "In all three places something brings groundwater to the surface: low land, a barrier that forces water up, or a local aquitard that holds it up.",
+   "source": "Slides 26, 27"
+  },
+  {
+   "id": "gw-133",
+   "q": "Banff has hot springs but no magma below it. The water gets its heat from...?",
+   "options": [
+    "friction on the fault it flows along",
+    "sunlight stored in the limestone",
+    "carbonic acid reacting with the limestone",
+    "the rise of temperature with depth",
+    "lava flows buried near the surface"
+   ],
+   "answer": 3,
+   "why": "Rain soaks deep into the mountains, warms up along the normal geothermal gradient and rises quickly along a fault while it is still hot. Magma is needed only in geothermal regions such as Iceland.",
+   "source": "Slide 29"
+  },
+  {
+   "id": "gw-134",
+   "q": "All the hot water in a geyser boils at once when...?",
+   "options": [
+    "the pressure on it drops",
+    "magma adds a burst of heat",
+    "cold water refills the chamber",
+    "both A and B",
+    "both B and C"
+   ],
+   "answer": 0,
+   "why": "The water is already hot enough, but the weight of the water above keeps it liquid. Bubbles push some water out, the pressure drops, and the rest flashes to steam. No extra heat is needed.",
+   "source": "Slide 32"
+  },
+  {
+   "id": "gw-135",
+   "q": "Which of the following would bring salt water closer to a coastal well?",
+   "options": [
+    "pumping the well harder",
+    "less rain in the recharge area",
+    "injecting fresh water beside it",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "Fresh groundwater floats on salt water and holds it down. Pumping it out or replacing less of it lets the boundary rise. Adding fresh water pushes the boundary back down.",
+   "source": "Slides 38, 39"
+  },
+  {
+   "id": "gw-136",
+   "q": "Pumping makes the land sink. Later the water table rises back to its old level. The aquifer now holds...?",
+   "options": [
+    "as much water as before, because the level is back",
+    "less water than before, because pores have collapsed",
+    "more water than before, because the land is lower",
+    "less water than before, because the water is saltier",
+    "no water, because its pores have been cemented"
+   ],
+   "answer": 1,
+   "why": "Pore water helped hold the grains apart. Once the grains are squashed together, the pores don't reopen, so the lost storage is gone for good and the land stays low.",
+   "source": "Slide 40"
+  },
+  {
+   "id": "gw-137",
+   "q": "The head is 100 m at a home well and 98 m at its septic tank. Pumping next door lowers the well to 95 m and the tank to 97 m. The waste now flows...?",
+   "options": [
+    "away from the well, because the tank has a lower head",
+    "away from the well, because pumping dilutes it",
+    "toward the well, because the well has a lower head",
+    "toward the well, because the well has a higher head",
+    "straight down, because the cone pulls it under"
+   ],
+   "answer": 2,
+   "why": "Flow goes from high to low head. Before pumping it ran from the well (100 m) to the tank (98 m). Now the well (95 m) is lower than the tank (97 m), so the flow has reversed.",
+   "source": "Slide 37"
+  },
+  {
+   "id": "gw-138",
+   "q": "Wells in a line from west to east contain 5, 50 and 500 units of solvent. The groundwater most likely flows...?",
+   "options": [
+    "east, away from a source in the west",
+    "east, toward a source in the east",
+    "west, away from a source in the east",
+    "west, toward a source in the west",
+    "evenly in both directions from the middle well"
+   ],
+   "answer": 2,
+   "why": "A plume is strongest near its source and fades in the direction of flow. The highest value is in the east, so the source is there and the water carries the solvent west.",
+   "source": "Slide 51"
+  },
+  {
+   "id": "gw-139",
+   "q": "Most cleanups of a contaminant plume start by...?",
+   "options": [
+    "injecting steam below the plume",
+    "feeding bacteria in the plume",
+    "pumping out the far end of the plume",
+    "removing the source of the plume",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "As long as the tank keeps leaking, the plume keeps growing. Steam, pumping wells and bacteria come after the source is gone.",
+   "source": "Slide 52"
+  },
+  {
+   "id": "gw-140",
+   "q": "Which of the following is NOT found naturally in some groundwater?",
+   "options": [
+    "arsenic",
+    "hydrogen sulfide",
+    "manganese",
+    "iron",
+    "none of the above"
+   ],
+   "answer": 4,
+   "why": "All four can come from the rocks themselves, so groundwater can need treatment even where there is no pollution.",
+   "source": "Slide 42"
+  },
+  {
+   "id": "gw-141",
+   "q": "Heavy pumping from an aquifer can make...?",
+   "options": [
+    "a permanent stream dry up",
+    "a flowing artesian well stop flowing",
+    "groundwater turn and flow the other way",
+    "all of the above",
+    "none of the above"
+   ],
+   "answer": 3,
+   "why": "A falling water table cuts off streams, a cone of depression can reverse the gradient, and pumping a confined aquifer lowers its potentiometric surface below the tops of its wells.",
+   "source": "Slides 25, 34, 37"
+  },
+  {
+   "id": "gw-142",
+   "q": "Parts of the Everglades dried up mainly because...?",
+   "options": [
+    "its peat compacted and the land sank",
+    "salt water rose into its wells",
+    "canals diverted water from its recharge areas",
+    "its limestone collapsed into sinkholes",
+    "a continuous aquitard blocked its recharge"
+   ],
+   "answer": 2,
+   "why": "Water that used to soak in and feed the Everglades was led away in canals. Cut off the recharge and the water table falls, just as it does with too much pumping.",
+   "source": "Slides 38, 39, 40"
+  },
+  {
+   "id": "gw-143",
+   "q": "If Earth's soils had no life in them, limestone caves would form...?",
+   "options": [
+    "faster, because no roots would block the water",
+    "more slowly, because the water would hold less CO₂",
+    "just as fast, because pure water dissolves limestone",
+    "not at all, because carbonic acid comes from soil",
+    "more slowly, because the water would hold less oxygen"
+   ],
+   "answer": 1,
+   "why": "Decaying organic matter in soil adds a lot of CO₂ to water, which makes it more acidic. Rain also picks up some CO₂ from the air, so caves could still form, only more slowly.",
+   "source": "Slide 53"
+  },
+  {
+   "id": "gw-144",
+   "q": "Stalactites are found in a cave that is now completely under water. This shows that the water table...?",
+   "options": [
+    "was once higher than it is now",
+    "was once lower than it is now",
+    "has never reached the cave",
+    "has stayed at the same level",
+    "is perched above the cave"
+   ],
+   "answer": 1,
+   "why": "Stalactites grow only where water drips into an air-filled cave. The cave must have drained first, when the water table was lower, and flooded again later.",
+   "source": "Slides 55, 56"
+  },
+  {
+   "id": "gw-145",
+   "q": "A drop of water dissolves limestone in a joint but deposits calcite in the cave below, because in the cave it...?",
+   "options": [
+    "takes up CO₂ from the air",
+    "loses CO₂ to the air",
+    "becomes more acidic",
+    "cools and freezes",
+    "mixes with salty water"
+   ],
+   "answer": 1,
+   "why": "Water holds dissolved calcite as long as it is rich in CO₂. In the cave the CO₂ escapes, the water gets less acidic and calcite comes out as dripstone.",
+   "source": "Slides 53, 55"
+  },
+  {
+   "id": "gw-146",
+   "q": "Why doesn't the granite of the Canadian Shield have karst?",
+   "options": [
+    "granite has no joints for water to enter",
+    "the Shield has no groundwater",
+    "weak carbonic acid barely dissolves granite",
+    "rain there doesn't pick up any CO₂",
+    "all of the above"
+   ],
+   "answer": 2,
+   "why": "Karst needs a rock that dissolves in weak acid, such as limestone. Granite is jointed and holds groundwater, but quartz and feldspar don't dissolve away like calcite.",
+   "source": "Slides 53, 56"
+  },
+  {
+   "id": "gw-147",
+   "q": "Which karst feature is built by precipitation instead of dissolution?",
+   "options": [
+    "a sinkhole",
+    "a column",
+    "a natural bridge",
+    "both A and B",
+    "both B and C"
+   ],
+   "answer": 1,
+   "why": "A column forms where a stalactite and a stalagmite meet, both made of calcite that came out of dripping water. Sinkholes and natural bridges are what is left after limestone dissolves and roofs collapse.",
+   "source": "Slides 54, 55, 56, 57"
+  },
+  {
+   "id": "gw-148",
+   "q": "A river beside a limestone plateau cuts its valley deeper. What happens in the caves just above the new river level?",
+   "options": [
+    "they flood, and dissolving speeds up",
+    "they flood, and dripstone starts to grow",
+    "they drain, and dripstone starts to grow",
+    "they drain, and their walls are cemented shut",
+    "they stay full, because the rock is permeable"
+   ],
+   "answer": 2,
+   "why": "The river sets the level of the water table nearby. When it cuts down, the water table drops, caves fill with air, and dripping water can build speleothems. Roof collapse and sinkholes follow.",
+   "source": "Slide 56"
   }
  ],
  "games": [

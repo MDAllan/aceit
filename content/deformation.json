@@ -732,7 +732,7 @@
     },
     {
      "type": "trap",
-     "text": "This is ambiguous. Ductile is a behaviour while displacement, rotation and distortion are types of deformation, so the options mix two lists. The quiz rewrites it as 'Which behaviour of the rock does a fold show?', with the single answer ductile. If you meet the original wording, ask which answer the instructor wants."
+     "text": "The question on slide 60 is ambiguous: 'Folds are the result of what kind of deformation?' Ductile is a behaviour, while displacement, rotation and distortion are types of deformation, so its options mix two lists. It is not in the quiz for that reason. Ductile is the safest answer, but ask the instructor which one is wanted."
     }
    ],
    "images": [
@@ -1519,446 +1519,752 @@
  ],
  "quiz": [
   {
-   "id": "def-1",
+   "id": "def-101",
+   "q": "The brittle and ductile deformation regimes are distinguished by:",
+   "options": [
+    "faults in the former and folds in the latter",
+    "folds in the former and faults in the latter",
+    "strike slip faults in the former and thrust faults in the latter",
+    "normal faults in the former and thrust faults in the latter",
+    "representing mountain building for the former and subduction for the latter"
+   ],
+   "answer": 0,
+   "why": "Brittle rock breaks, which makes faults. Ductile rock bends and flows, which makes folds. All kinds of faults belong to the brittle regime.",
+   "source": "admin-only: 2026 second midterm examples, question 1"
+  },
+  {
+   "id": "def-102",
+   "q": "Which of the following doesn't help determine brittle vs. ductile behaviour?",
+   "options": [
+    "anisotropy",
+    "rock composition",
+    "temperature",
+    "deformation rate",
+    "pressure"
+   ],
+   "answer": 0,
+   "why": "Four things control the behaviour: temperature, pressure, deformation rate and rock composition. Anisotropy (properties that differ with direction) is not one of them.",
+   "source": "admin-only: 2026 second midterm examples, question 2"
+  },
+  {
+   "id": "def-103",
+   "q": "If you were high above Nuevo Leon near Monterrey, Mexico, looking down at the outcrop patterns of the Sierra Madre Oriental mountains, the patterns would reflect...?",
+   "options": [
+    "depositional systems",
+    "thrusting",
+    "folds",
+    "joints",
+    "faults"
+   ],
+   "answer": 2,
+   "why": "From above, the same beds appear again and again in long curved bands. That is the pattern of folds cut by erosion.",
+   "source": "admin-only: 2026 second midterm examples, question 3"
+  },
+  {
+   "id": "def-104",
+   "q": "Most mountains are built by deformation related to (plate) tectonics, but an additional type of mountain results from a different process...?",
+   "options": [
+    "glaciation",
+    "erosion",
+    "continental collision",
+    "volcanism",
+    "isostatic rebound"
+   ],
+   "answer": 3,
+   "why": "Lava and ash can pile up into a mountain without any squeezing or faulting of the crust. Glaciers and erosion only carve mountains that already exist.",
+   "source": "admin-only: 2026 second midterm examples, question 4"
+  },
+  {
+   "id": "def-105",
    "q": "What is stress?",
    "options": [
     "force divided by volume",
     "force divided by area",
-    "force multiplied by distance",
-    "pressure from a gas only",
-    "both (a) and (b)"
+    "what I feel before exams",
+    "pressure from a gas",
+    "both A and B"
    ],
    "answer": 1,
-   "why": "Stress is force per unit area, so it is force divided by area. Dividing by volume is wrong, and gas pressure is only one kind of stress."
+   "why": "Stress is force per unit area. The same force on a smaller area makes a larger stress.",
+   "source": "Slide 56 (review question)"
   },
   {
-   "id": "def-2",
+   "id": "def-106",
    "q": "What is strain?",
    "options": [
-    "the force applied to each unit of area",
-    "the result of failure on fault planes",
-    "deformation expressed as a proportional amount of the original body geometry",
+    "what happened to my ankle last summer",
+    "deformation expressed as a proportional amount of original body geometry",
+    "results from failure on fault planes",
     "what happens along joints",
-    "both (b) and (c)"
+    "both B and C"
    ],
-   "answer": 2,
-   "why": "Strain is the change in a body caused by stress, expressed as a proportion of the original. Force per unit area is stress, and failure on faults or joints is a result of brittle deformation, not the definition of strain."
+   "answer": 1,
+   "why": "Strain is the change in size or shape as a proportion of the original. Rock can be strained by bending or stretching with no fault at all.",
+   "source": "Slide 57 (review question)"
   },
   {
-   "id": "def-3",
+   "id": "def-107",
    "q": "What is isostasy?",
    "options": [
-    "when the height of crustal pieces is controlled by their strength",
-    "when the height of crustal pieces is governed by strain",
-    "when rocks break along a fault",
-    "when rock layers are bent into folds",
-    "when the height of crustal pieces is governed by buoyancy"
+    "when restaurants have 2 for 1 burger nights",
+    "when pubs have 2 for 1 beer nights",
+    "when the height of crustal components is governed by buoyancy",
+    "when the height of crustal components is controlled by strength",
+    "when the height of crustal components is governed by strain"
    ],
-   "answer": 4,
-   "why": "Isostasy is the balance of floating crust: the height of crustal pieces is set by buoyancy, like blocks floating in water."
+   "answer": 2,
+   "why": "Pieces of crust float on the weaker rock below, like blocks in water. Thick crust stands high and also reaches deep.",
+   "source": "Slide 58 (review question)"
   },
   {
-   "id": "def-4",
-   "q": "If a rock has deformed by faulting, this is an indication that the deformation occurred in which regime?",
+   "id": "def-108",
+   "q": "If a rock has deformed by faulting this is an indication that the deformation occurred in?",
    "options": [
     "the ductile regime",
     "the isostatic regime",
-    "the elastic regime",
+    "a totalitarian regime",
     "the brittle regime",
     "the asthenosphere"
    ],
    "answer": 3,
-   "why": "A fault is a fracture, so the rock broke. Breaking is brittle behaviour. Ductile rock bends and flows, and elastic strain disappears when the stress is removed."
+   "why": "Faulting is breaking and slipping, which is brittle behaviour. In the ductile regime the rock would bend or flow instead.",
+   "source": "Slide 59 (review question)"
   },
   {
-   "id": "def-5",
-   "q": "Layers of rock have been bent into a fold without breaking apart. Which behaviour of the rock does this show?",
+   "id": "def-109",
+   "q": "If the force on a rock is doubled and the area it acts on is cut in half, the stress is...?",
    "options": [
-    "ductile behaviour",
-    "brittle behaviour",
-    "elastic behaviour (fully reversible)",
-    "isostatic behaviour",
-    "no deformation at all"
-   ],
-   "answer": 0,
-   "why": "Bending without breaking is ductile behaviour. Brittle rock would fracture into joints or faults, and a fold is permanent, so it is not elastic."
-  },
-  {
-   "id": "def-6",
-   "q": "Which of the following are types of deformation? I. Displacement\nII. Rotation\nIII. Distortion",
-   "options": [
-    "I only",
-    "I and II only",
-    "all of the above",
-    "II and III only",
-    "none of the above"
+    "the same",
+    "twice as large",
+    "four times as large",
+    "eight times as large",
+    "half as large"
    ],
    "answer": 2,
-   "why": "Deformation can be displacement (a block moves), rotation (it turns) or distortion (it changes shape), so all three are types."
+   "why": "Stress is force divided by area. Twice the force doubles the stress, and half the area doubles it again: 2 x 2 = 4.",
+   "source": "Slides 6, 7"
   },
   {
-   "id": "def-7",
-   "q": "In panel (b) of the picture, red sandstone beds that were horizontal when they were deposited are now tilted. Which type of deformation does this show?",
+   "id": "def-110",
+   "q": "A 5 cm shell is squeezed to 4 cm, and a 50 cm bed is squeezed to 45 cm. Which has more strain?",
+   "options": [
+    "the bed, because 5 cm is more than 1 cm",
+    "the shell, because 20% is more than 10%",
+    "the bed, because 10% is more than 5%",
+    "both the same, because both were squeezed",
+    "the shell, because 25% is more than 11%"
+   ],
+   "answer": 1,
+   "why": "Strain is the change divided by the original size. The shell lost 1 of 5 cm (20%) and the bed lost 5 of 50 cm (10%). The larger change in centimetres is not the larger strain.",
+   "source": "Slides 6, 8"
+  },
+  {
+   "id": "def-111",
+   "q": "A flat bed is carried 2 km along a flat fault without tilting or bending. It has undergone...?",
    "options": [
     "displacement",
     "rotation",
     "distortion",
-    "a joint",
-    "a fold"
-   ],
-   "answer": 1,
-   "why": "The beds were flat and now lean, so the rock has turned: rotation. Displacement would move the block without turning it, and distortion would change its shape."
-  },
-  {
-   "id": "def-8",
-   "q": "In panel (c) of the picture, the fossil shell is squeezed from both sides until it becomes narrow. What kind of strain is this?",
-   "options": [
-    "shortening (contraction)",
-    "stretching (elongation)",
-    "shear",
-    "no strain (unstrained)",
-    "isostatic uplift"
-   ],
-   "answer": 0,
-   "why": "Pushing from both sides makes the shell shorter and narrower, which is shortening (contraction). Stretching would pull it long, and shear would slant it sideways."
-  },
-  {
-   "id": "def-9",
-   "q": "A boot presses with the same force first on the top of one soda can and then on a board resting on a long row of cans. Only the single can is crushed. Why?",
-   "options": [
-    "A single can is always weaker than a can in a row.",
-    "A larger area gives a larger stress.",
-    "The boot pushes with a bigger force on one can.",
-    "The same force on a smaller area gives a larger stress.",
-    "Stress does not depend on area."
-   ],
-   "answer": 3,
-   "why": "Stress is force divided by area. The same force on one can acts on a small area, so the stress is large. Spread over many cans the area is large, so the stress on each is small."
-  },
-  {
-   "id": "def-10",
-   "q": "Under pressure, a block of rock shrinks from a volume of 200 cm³ to 180 cm³. If strain is the fraction of volume change, what is the strain?",
-   "options": [
-    "0.05",
-    "0.11",
-    "0.90",
-    "20",
-    "0.10"
-   ],
-   "answer": 4,
-   "why": "The volume change is 200 - 180 = 20 cm³. As a fraction of the original volume, 20 / 200 = 0.10 (10 percent). Using the new volume gives 0.11, and 20 is only the raw change."
-  },
-  {
-   "id": "def-11",
-   "q": "Which of these statements about kinds of stress are correct? I. Compression pushes rock together, so it shortens and thickens. II. Tension pulls rock apart, so it stretches and thins. III. Pressure squeezes a body from one direction only.",
-   "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
-    "I and III only",
+    "both A and B",
     "all of the above"
    ],
-   "answer": 1,
-   "why": "Compression shortens and thickens, and tension stretches and thins. Pressure squeezes a body equally from all directions, so statement III is wrong."
-  },
-  {
-   "id": "def-12",
-   "q": "Why are rocks deep in the crust more likely to bend and flow, while rocks near the surface tend to break?",
-   "options": [
-    "Deep rock is hotter and under higher pressure, which favours ductile behaviour.",
-    "Deep rock is colder, so it is more flexible.",
-    "Deep rock is deformed faster than rock at the surface.",
-    "Rock near the surface is under higher pressure.",
-    "Brittle behaviour happens only in sedimentary rock."
-   ],
    "answer": 0,
-   "why": "Temperature and pressure both rise with depth, and hot rock under high pressure flows instead of breaking. Cold, shallow rock tends to be brittle."
+   "why": "The bed moved from one place to another, which is displacement. Rotation would tilt it and distortion would change its shape.",
+   "source": "Slide 5"
   },
   {
-   "id": "def-13",
-   "q": "A geologist squeezes a piece of cold rock very quickly instead of very slowly, with everything else unchanged. How does the rock's behaviour most likely change?",
+   "id": "def-112",
+   "q": "Compression and distortion are, respectively...?",
    "options": [
-    "It becomes more ductile and more likely to fold.",
-    "It turns into a different kind of rock.",
-    "Its behaviour does not depend on how fast it is deformed.",
-    "It becomes elastic and always returns to its original shape.",
-    "It becomes more brittle and more likely to fracture."
-   ],
-   "answer": 4,
-   "why": "Deformation rate is one of the four controls, and a faster rate favours brittle behaviour. A slow push gives rock time to flow."
-  },
-  {
-   "id": "def-14",
-   "q": "Which statements about joints are correct? I. Layers are displaced (offset) across a joint. II. A joint is a brittle fracture. III. Joints can form by cooling, by loss of pressure or by folding.",
-   "options": [
-    "I only",
-    "II only",
-    "I and III only",
-    "II and III only",
-    "all of the above"
+    "a kind of deformation and a kind of stress",
+    "two kinds of stress",
+    "two kinds of deformation",
+    "a kind of stress and a kind of deformation",
+    "a kind of strain and a kind of stress"
    ],
    "answer": 3,
-   "why": "A joint is a brittle crack with no offset, so statement I is wrong. Joints can form when rock cools, loses pressure or is folded."
+   "why": "Compression, tension, shear and pressure are stresses, the cause. Displacement, rotation and distortion are what happens to the rock, the result.",
+   "source": "Slides 5, 10"
   },
   {
-   "id": "def-15",
-   "q": "In the picture, the reverse fault and the thrust fault both have the hanging wall moving up. How do they differ?",
+   "id": "def-113",
+   "q": "Deep in the crust, pressure equal from all sides would change a round, uniform grain into...?",
    "options": [
-    "The thrust fault is formed by tension.",
-    "The reverse fault moves sideways.",
-    "The thrust fault has a gentler dip than the reverse fault.",
-    "The thrust fault has its hanging wall moving down.",
-    "They do not differ in any way."
+    "an oval lying flat",
+    "an oval standing upright",
+    "a slanted oval",
+    "a smaller round grain",
+    "a larger round grain"
+   ],
+   "answer": 3,
+   "why": "Equal squeezing can change the volume but not the shape. A grain turns into an oval only if the stress is stronger in one direction, as in compression or shear.",
+   "source": "Slides 8, 9, 10"
+  },
+  {
+   "id": "def-114",
+   "q": "Crust that is 36 km thick is stretched from 100 km wide to 120 km wide. If no rock is added or lost, it is now about...?",
+   "options": [
+    "16 km thick",
+    "29 km thick",
+    "30 km thick",
+    "36 km thick",
+    "43 km thick"
    ],
    "answer": 2,
-   "why": "Both are made by compression and both move the hanging wall up. The difference is the dip: steep for a reverse fault and gentle for a thrust fault."
+   "why": "The same rock is spread over 1.2 times the width, so 36 / 1.2 = 30 km. Tension stretches and thins. Getting 43 km means it was thickened, which is compression.",
+   "source": "Slide 11"
   },
   {
-   "id": "def-16",
-   "q": "Along a fault the hanging wall has moved down relative to the footwall. Which fault is this, and which stress usually forms it?",
+   "id": "def-115",
+   "q": "Which rock is most likely to fold instead of break?",
    "options": [
-    "normal fault, formed by tension",
-    "reverse fault, formed by compression",
-    "normal fault, formed by compression",
-    "thrust fault, formed by shear",
-    "strike-slip fault, formed by tension"
+    "hot granite, squeezed slowly",
+    "hot shale, squeezed quickly",
+    "cold shale, squeezed slowly",
+    "hot shale, squeezed slowly",
+    "cold granite, squeezed quickly"
    ],
-   "answer": 0,
-   "why": "Hanging wall down is a normal fault, and normal faults form where the crust is pulled apart (tension). Reverse and thrust faults have the hanging wall up."
+   "answer": 3,
+   "why": "Heat, weak rock and a slow rate all favour ductile behaviour. Each of the others has at least one thing that pushes it toward breaking.",
+   "source": "Slides 13, 14"
   },
   {
-   "id": "def-17",
-   "q": "The picture shows a creek bed cut and shifted sideways along the San Andreas fault, so that point A was once next to point B. What type of fault is this?",
+   "id": "def-116",
+   "q": "Raising which of the following makes a rock more ductile?",
+   "options": [
+    "temperature",
+    "deformation rate",
+    "pressure",
+    "both A and C",
+    "all of the above"
+   ],
+   "answer": 3,
+   "why": "Hot rock under high pressure bends and flows. A higher deformation rate works the other way: fast stress makes rock snap.",
+   "source": "Slide 14"
+  },
+  {
+   "id": "def-117",
+   "q": "Folds in a cliff are cut by a younger fault. Between the folding and the faulting, the rock most likely...?",
+   "options": [
+    "was buried deeper and got hotter",
+    "rose nearer the surface and cooled",
+    "came under higher pressure",
+    "began to deform more slowly",
+    "stayed hot but lost its bedding"
+   ],
+   "answer": 1,
+   "why": "Folds record ductile behaviour and the fault records brittle behaviour. Rock becomes brittle when it is colder and under less pressure, as when erosion brings it up.",
+   "source": "Slides 4, 14"
+  },
+  {
+   "id": "def-118",
+   "q": "Few earthquakes start in the lower part of the continental crust because the rock there is...?",
+   "options": [
+    "too strong to deform",
+    "completely melted",
+    "under too little pressure to break",
+    "hot enough to flow instead of break",
+    "made of sediment that slips easily"
+   ],
+   "answer": 3,
+   "why": "Earthquakes need brittle rock that snaps and slips. The lower crust is solid, but hot and under high pressure, so it flows slowly.",
+   "source": "Slides 14, 17, 18"
+  },
+  {
+   "id": "def-119",
+   "q": "A crack filled with calcite cuts a red bed, and the red bed does not line up across it. The crack is...?",
+   "options": [
+    "a joint",
+    "a vein that never slipped",
+    "a fault with a vein along it",
+    "a bedding plane",
+    "a cleavage plane"
+   ],
+   "answer": 2,
+   "why": "The filling makes it a vein, and the offset bed shows that the two sides slipped, which makes it a fault. In a joint the bed would still line up.",
+   "source": "Slides 19, 21, 24"
+  },
+  {
+   "id": "def-120",
+   "q": "Which of the following can make joints?",
+   "options": [
+    "the cooling of lava",
+    "erosion of the rock above",
+    "the bending of stiff beds",
+    "all of the above",
+    "none of the above"
+   ],
+   "answer": 3,
+   "why": "Joints form when rock shrinks as it cools, expands as the load above is removed, or cracks while it is being folded. None of these needs slip along the crack.",
+   "source": "Slides 19, 20"
+  },
+  {
+   "id": "def-121",
+   "q": "Quartz veins cut straight across the bedding of a sandstone. Which order is correct, first to last?",
+   "options": [
+    "cracking, bedding, quartz filling",
+    "bedding, quartz filling, cracking",
+    "quartz filling, cracking, bedding",
+    "cracking, quartz filling, bedding",
+    "bedding, cracking, quartz filling"
+   ],
+   "answer": 4,
+   "why": "The beds must exist before they can be cut, and the crack must open before a mineral can fill it.",
+   "source": "Slide 21"
+  },
+  {
+   "id": "def-122",
+   "q": "A fault dips to the east, and the rock on its west side has moved up. The fault is...?",
    "options": [
     "normal",
     "reverse",
     "thrust",
-    "strike-slip",
-    "dip-slip"
+    "left-lateral",
+    "right-lateral"
    ],
-   "answer": 3,
-   "why": "The blocks moved sideways past each other (right-lateral), which is strike-slip motion. Normal, reverse and thrust faults are dip-slip: they move up or down."
+   "answer": 0,
+   "why": "The fault slopes down to the east, so the east side lies above it: that is the hanging wall. If the west side (footwall) went up, the hanging wall went down, and that is a normal fault.",
+   "source": "Slide 23"
   },
   {
-   "id": "def-18",
-   "q": "Which of the following statements about faults is INCORRECT?",
+   "id": "def-123",
+   "q": "A vertical drill hole in flat-lying beds crosses a fault and then meets the same bed a second time. The fault is...?",
    "options": [
-    "The hanging wall lies above the fault plane.",
-    "Normal faults form where the crust is pulled apart.",
-    "A thrust fault is a reverse fault with a gentle dip.",
-    "Oblique-slip faults combine dip-slip and strike-slip motion.",
-    "Strike-slip faults mainly move blocks up and down."
-   ],
-   "answer": 4,
-   "why": "Strike-slip faults move blocks sideways, not up and down. The other four statements are correct."
-  },
-  {
-   "id": "def-19",
-   "q": "On a hillside the oldest rocks are in the middle of a fold and younger rocks lie on both sides, with the beds dipping away from the centre. What is the fold?",
-   "options": [
-    "a syncline",
-    "an anticline",
-    "a monocline",
-    "a basin",
-    "a normal fault"
+    "a normal fault",
+    "a thrust fault",
+    "a left-lateral strike-slip fault",
+    "a right-lateral strike-slip fault",
+    "a fault that dips straight down"
    ],
    "answer": 1,
-   "why": "An anticline is an arch whose beds dip away from the axis, with the oldest rock in the centre. A syncline would have the youngest rock in the middle."
+   "why": "A thrust fault pushes the hanging wall up and over the footwall, so the same bed is stacked twice. A normal fault pulls the beds apart, so part of the stack would be missing.",
+   "source": "Slides 23, 42"
   },
   {
-   "id": "def-20",
-   "q": "Which statements about domes and basins are correct? I. A dome is an upward bulge of layers shaped like an upside-down bowl. II. In a basin the layers dip toward the centre. III. In a dome the layers dip toward the centre.",
+   "id": "def-124",
+   "q": "Horizontal tension in the crust should make which kind of fault?",
    "options": [
-    "I only",
-    "II only",
-    "I and II only",
-    "II and III only",
+    "reverse",
+    "thrust",
+    "left-lateral strike-slip",
+    "right-lateral strike-slip",
     "none of the above"
    ],
-   "answer": 2,
-   "why": "A dome bulges up, and a basin is the inverse: its layers dip toward the centre. In a dome the layers dip away from the centre, so statement III is wrong."
+   "answer": 4,
+   "why": "Tension lets the hanging wall drop, which is a normal fault. Reverse and thrust faults need compression, and strike-slip faults need shear.",
+   "source": "Slides 11, 23"
   },
   {
-   "id": "def-21",
-   "q": "Intense folding can produce cleavage planes in a rock. What happens inside the rock to cause this?",
+   "id": "def-125",
+   "q": "The main faults of the Himalaya, the Basin and Range and the San Andreas system are, respectively...?",
    "options": [
-    "Sand grains are flattened and clay flakes are turned to line up in the same direction.",
-    "Sand grains stay round and clay flakes stay parallel to the original bedding.",
-    "The rock melts and recrystallizes without being squeezed.",
-    "Joints open and fill with a different mineral.",
-    "Blocks slip sideways along a strike-slip fault."
+    "normal, thrust and strike-slip",
+    "strike-slip, normal and thrust",
+    "thrust, normal and strike-slip",
+    "thrust, strike-slip and normal",
+    "normal, strike-slip and thrust"
+   ],
+   "answer": 2,
+   "why": "Collision squeezes (thrust faults), rifting pulls apart (normal faults) and a transform boundary shears sideways (strike-slip faults).",
+   "source": "Slides 23, 25, 42, 47"
+  },
+  {
+   "id": "def-126",
+   "q": "Use the following figure. At 3 cm per year, about how long did the fault take to shift the creek bed this far?",
+   "options": [
+    "50 years",
+    "500 years",
+    "5,000 years",
+    "50,000 years",
+    "500,000 years"
+   ],
+   "answer": 2,
+   "why": "With the scale bar, A and B are about 150 m apart. That is 15,000 cm, and 15,000 / 3 = 5,000 years.",
+   "source": "Slide 25",
+   "img": {
+    "src": "img/deformation/sanandreas_25.webp",
+    "slide": "slide 25",
+    "alt": "Aerial photo of the San Andreas fault with a creek bed shifted sideways, next to a sketch showing points A and B and the two plates."
+   }
+  },
+  {
+   "id": "def-127",
+   "q": "Use the following figure. The fault and the stress that made it are...?",
+   "options": [
+    "normal, and tension",
+    "normal, and compression",
+    "reverse, and compression",
+    "reverse, and tension",
+    "strike-slip, and shear"
    ],
    "answer": 0,
-   "why": "Deformation flattens the grains and reorients the clay flakes so they line up, which creates planes along which the rock splits. Undeformed rock keeps round grains and flakes parallel to the bedding."
+   "why": "The fault slopes down to the right, so the right-hand block lies above it and is the hanging wall. That block moved down, which is a normal fault made by tension.",
+   "source": "Slide 24",
+   "img": {
+    "src": "img/deformation/faultoffset_24.webp",
+    "slide": "slide 24",
+    "alt": "Photo of a cliff with a red layer shifted along a fault, next to a sketch labelling the marker bed, drag fold, fault zone and displacement."
+   }
   },
   {
-   "id": "def-22",
-   "q": "Which statement about a continental collision is INCORRECT?",
+   "id": "def-128",
+   "q": "Grooves on a steep fault surface run diagonally, halfway between level and straight down. The fault is...?",
    "options": [
-    "Neither continent sinks easily, because continental crust is buoyant.",
-    "The crust is shortened and thickened into tall mountains.",
-    "Fold-thrust belts form beside the mountain range.",
-    "A volcanic arc is the main feature that forms along the suture.",
-    "A crustal root forms beneath the mountains."
+    "a normal fault",
+    "a reverse fault",
+    "a strike-slip fault",
+    "an oblique-slip fault",
+    "a joint"
    ],
    "answer": 3,
-   "why": "Volcanic arcs form at subduction zones, where a sinking plate makes magma. In a collision neither continent sinks, so there is very little volcanism."
+   "why": "Striations run along the direction of slip. Diagonal grooves mean that the blocks moved sideways and up or down at once. Level grooves would mean strike-slip.",
+   "source": "Slides 23, 28"
   },
   {
-   "id": "def-23",
-   "q": "Why do tall mountain ranges built by continental collision have deep crustal roots?",
+   "id": "def-129",
+   "q": "Facing a fault, you see that the road on the far side has shifted to your right. Seen from the far side, your part of the road has shifted...?",
    "options": [
-    "The root is made of ocean-floor sediment scraped off a sinking plate.",
-    "Tension pulls the crust down under the range.",
-    "A volcanic arc builds the root.",
-    "Delamination always removes the root.",
-    "The crust floats like a block in water, so a thicker block sits higher and also sinks deeper."
-   ],
-   "answer": 4,
-   "why": "Isostasy: crust floats on the mantle by buoyancy. The thickest block floats highest and sinks deepest, so a high range must have a deep root."
-  },
-  {
-   "id": "def-24",
-   "q": "The Nazca Plate moves toward South America at about 7 cm per year. About how far does it move in 2 million years?",
-   "options": [
-    "14 km",
-    "70 km",
-    "140 km",
-    "1,400 km",
-    "14,000 km"
+    "to the left, so the fault is left-lateral from there",
+    "to the left, so the fault is still right-lateral",
+    "to the right, so the fault is right-lateral",
+    "to the right, so the fault is left-lateral",
+    "neither way, because that side did not move"
    ],
    "answer": 2,
-   "why": "7 cm per year × 2,000,000 years = 14,000,000 cm = 140,000 m = 140 km. Forgetting to convert centimetres to kilometres is the common slip."
+   "why": "When you turn around, left and right swap, but so does the direction of the other block. A right-lateral fault looks right-lateral from both sides.",
+   "source": "Slides 23, 25"
   },
   {
-   "id": "def-25",
-   "q": "In the picture of a convergent boundary with subduction, which labelled feature is the pile of sediment scraped off the sinking plate at the trench?",
+   "id": "def-130",
+   "q": "If you could follow a large fault down into the deep crust, its breccia should give way to...?",
    "options": [
-    "the volcanic arc",
-    "the active accretionary prism",
-    "the fold-thrust belt",
-    "the thrust slice",
-    "the detachment fault"
+    "larger and sharper pieces",
+    "rock smeared out by flow",
+    "open joints without slip",
+    "loose sand and clay",
+    "flat, unbroken beds"
    ],
    "answer": 1,
-   "why": "Ocean-floor sediment is scraped together and compressed at the trench to form the accretionary prism. The volcanic arc is the line of volcanoes farther inland."
+   "why": "Breccia is angular because cold, brittle rock shatters. At depth the rock is hot and under high pressure, so the slip is spread through rock that flows.",
+   "source": "Slides 14, 18, 27"
   },
   {
-   "id": "def-26",
-   "q": "In the Basin and Range region long mountain ranges alternate with flat basins. What process produced this pattern?",
+   "id": "def-131",
+   "q": "Which of the following can bend a flat bed into folds?",
    "options": [
-    "Horizontal tension, which stretches the crust and breaks it into fault-bounded blocks",
-    "Horizontal compression, as in a continental collision",
-    "Horizontal shear, which moves blocks sideways",
-    "Pressure squeezing the rock equally from all sides",
-    "Isostatic rebound after a glacier melts"
+    "tension along the bed",
+    "compression along the bed",
+    "shear along the bed",
+    "both B and C",
+    "none of the above"
+   ],
+   "answer": 3,
+   "why": "Compression makes the bed buckle into waves, and shear can drag a wavy bed into a tight curl. Tension along the bed stretches and thins it.",
+   "source": "Slides 31, 32"
+  },
+  {
+   "id": "def-132",
+   "q": "A flat bed 10 km long is folded until its two ends are only 8 km apart. The area has been shortened by...?",
+   "options": [
+    "2%",
+    "20%",
+    "25%",
+    "80%",
+    "125%"
+   ],
+   "answer": 1,
+   "why": "It lost 2 km of its original 10 km, which is 20%. Dividing by the new length (2 / 8 = 25%) is the common mistake.",
+   "source": "Slides 8, 31"
+  },
+  {
+   "id": "def-133",
+   "q": "Flat, young sediment lies across the worn-off tops of folded beds. Which order is correct, first to last?",
+   "options": [
+    "deposition, erosion, folding, deposition",
+    "folding, deposition, erosion, deposition",
+    "deposition, folding, erosion, deposition",
+    "deposition, deposition, folding, erosion",
+    "erosion, deposition, deposition, folding"
+   ],
+   "answer": 2,
+   "why": "The lower beds were laid down flat, then folded, then worn off. The young sediment came last, because it is not folded.",
+   "source": "Slide 30"
+  },
+  {
+   "id": "def-134",
+   "q": "Across a fold cut flat by erosion, the beds are 300, 250, 200, 250 and 300 million years old. It is...?",
+   "options": [
+    "an anticline, with beds dipping away from the centre",
+    "an anticline, with beds dipping toward the centre",
+    "a syncline, with beds dipping away from the centre",
+    "a syncline, with beds dipping toward the centre",
+    "a dome, with beds dipping away from the centre"
+   ],
+   "answer": 3,
+   "why": "The youngest bed is in the middle, so the beds sag down there: a syncline, with both limbs dipping inward. Anticlines and domes have the oldest rock in the middle.",
+   "source": "Slides 33, 35"
+  },
+  {
+   "id": "def-135",
+   "q": "Use the following figure. If erosion wore the land down further, the curved nose of the grey ridge would move...?",
+   "options": [
+    "in the direction of the red arrow",
+    "against the direction of the red arrow",
+    "sideways, across the red arrow",
+    "nowhere, because the hinge is level",
+    "nowhere, because the beds stand vertical"
    ],
    "answer": 0,
-   "why": "Tension stretches the crust, which breaks along normal faults. Some blocks drop to form basins that fill with sediment, and the exposed blocks form the ranges."
+   "why": "The hinge goes down into the ground in the direction of the arrow. A lower surface meets the same bed farther along the plunge, so the nose moves that way.",
+   "source": "Slide 37",
+   "img": {
+    "src": "img/deformation/plunge_37.webp",
+    "slide": "slide 37",
+    "alt": "Block diagram of a fold whose hinge plunges into the ground, with a red dashed arrow marking the hinge."
+   }
   },
   {
-   "id": "def-27",
-   "q": "Which statements about a craton are correct? I. A craton is the old, stable core of a continent. II. It has a shield of old crystalline rock and a platform of sedimentary rock covering the shield. III. Most mountain building happens in the middle of the craton.",
+   "id": "def-136",
+   "q": "Seen from above, eroded ridges of the same beds that zigzag back and forth show...?",
    "options": [
-    "I only",
-    "I and II only",
-    "II and III only",
+    "folds with level hinges",
+    "flat beds cut by joints",
+    "domes side by side",
+    "folds with plunging hinges",
+    "fault blocks in a rift"
+   ],
+   "answer": 3,
+   "why": "Where a hinge plunges into the ground, the beds curve around its end, first one way and then the other. Level hinges leave straight, parallel ridges, and domes leave rings.",
+   "source": "Slides 29, 37, 38"
+  },
+  {
+   "id": "def-137",
+   "q": "Oil floats on the water in rock pores. In folded beds it should collect along...?",
+   "options": [
+    "the hinge of a syncline",
+    "the hinge of an anticline",
+    "the lowest part of a basin",
+    "the limbs of a syncline",
+    "the outer ring of a dome"
+   ],
+   "answer": 1,
+   "why": "Oil moves up the limbs until it can rise no farther, at the arch of an anticline. A syncline hinge and the bottom of a basin are the lowest points.",
+   "source": "Slide 35"
+  },
+  {
+   "id": "def-138",
+   "q": "Use the following figure. The youngest beds at the surface of (e) and (f) are, respectively...?",
+   "options": [
+    "in the centre and in the outer ring",
+    "in the centre and in the centre",
+    "in the outer ring and in the outer ring",
+    "in the outer ring and in the centre",
+    "in no one place, because rings have one age"
+   ],
+   "answer": 3,
+   "why": "In (e), a dome, the beds arch up and erosion exposes the oldest rock in the centre. In (f), a basin, the beds sag and the youngest rock is kept in the centre.",
+   "source": "Slides 29, 38",
+   "img": {
+    "src": "img/deformation/domebasin_29.webp",
+    "slide": "slide 29 (panels e and f); slide 38 enlarges panel f",
+    "alt": "Two block diagrams: a dome with layers arching up and a basin with layers sagging down, both with ring-shaped outcrops."
+   }
+  },
+  {
+   "id": "def-139",
+   "q": "Vertical slaty cleavage cuts through nearly flat bedding. The rock was squeezed most strongly...?",
+   "options": [
+    "from the sides",
+    "from above",
+    "equally from all directions",
+    "along the cleavage planes",
+    "when the bedding formed"
+   ],
+   "answer": 0,
+   "why": "Flat clay flakes turn until they lie at right angles to the squeeze. Upright flakes mean a horizontal push. The weight of rock above would leave them lying flat.",
+   "source": "Slide 39"
+  },
+  {
+   "id": "def-140",
+   "q": "Which of the following formed while the sediment was still being deposited?",
+   "options": [
+    "bedding",
+    "slaty cleavage",
+    "joints",
+    "both A and B",
+    "all of the above"
+   ],
+   "answer": 0,
+   "why": "Bedding is the original layering. Cleavage is a new set of planes made later by squeezing, and joints need solid rock that can crack.",
+   "source": "Slides 19, 21, 39"
+  },
+  {
+   "id": "def-141",
+   "q": "As erosion wears down a mountain range, its crustal root...?",
+   "options": [
+    "grows deeper, because the range gets lower",
+    "becomes shallower, because the lighter crust floats up",
+    "stays at one depth, because the Moho cannot move",
+    "sinks, because the sediment makes it heavier",
+    "peels off, because the crust gets too thick"
+   ],
+   "answer": 1,
+   "why": "This is isostasy: a thinner block floats with less below the surface. The crust rises as rock is removed, so the bottom of the root rises too.",
+   "source": "Slides 43, 44"
+  },
+  {
+   "id": "def-142",
+   "q": "In a collision belt the Moho lies at 70 km instead of 35 km. If no rock was lost, the belt's width is now...?",
+   "options": [
+    "a quarter of the original",
+    "half of the original",
+    "two thirds of the original",
+    "the same as the original",
+    "twice the original"
+   ],
+   "answer": 1,
+   "why": "The same rock is twice as thick, so it must be half as wide. Compression shortens and thickens the crust, and the extra thickness is the root.",
+   "source": "Slides 10, 43"
+  },
+  {
+   "id": "def-143",
+   "q": "Before India reached Asia, the southern edge of Asia most likely had...?",
+   "options": [
+    "a passive margin without volcanoes",
+    "a volcanic arc above a sinking ocean plate",
+    "a rift with normal faults",
+    "a transform fault like the San Andreas",
+    "a continental suture without volcanoes"
+   ],
+   "answer": 1,
+   "why": "There was an ocean between the two continents, and its floor had to sink under Asia for them to meet. That feeds a volcanic arc, as in the Andes. The arc died when no ocean floor was left.",
+   "source": "Slides 41, 42, 45"
+  },
+  {
+   "id": "def-144",
+   "q": "The land surface can rise by buoyancy after...?",
+   "options": [
+    "an ice sheet melts",
+    "a mountain range is eroded",
+    "a dense mantle root peels off",
     "all of the above",
     "none of the above"
    ],
-   "answer": 1,
-   "why": "A craton is the stable core and has a shield plus a platform. Mountain belts such as the Cordillera and the Appalachians lie around the craton, so statement III is wrong."
+   "answer": 3,
+   "why": "Each one takes a load off the floating lithosphere, so it bobs up. The first two are isostatic rebound, and the third is delamination.",
+   "source": "Slides 44, 51"
   },
   {
-   "id": "def-28",
-   "q": "When the deep lithospheric mantle root under a mountain range peels off and sinks into the asthenosphere (delamination), what happens to the mountains?",
+   "id": "def-145",
+   "q": "Going inland from a trench, you cross...?",
    "options": [
-    "They become lower.",
-    "They stay exactly the same.",
-    "They become higher.",
-    "They turn into a foreland basin.",
-    "They split along a rift valley."
+    "a volcanic arc, an accretionary prism, a fold-thrust belt",
+    "an accretionary prism, a volcanic arc, a fold-thrust belt",
+    "a fold-thrust belt, a volcanic arc, an accretionary prism",
+    "an accretionary prism, a fold-thrust belt, a volcanic arc",
+    "a volcanic arc, a fold-thrust belt, an accretionary prism"
+   ],
+   "answer": 1,
+   "why": "Sediment is scraped off right at the trench. Magma rises farther in, above the sinking plate, and the crust behind the arc is squeezed into thrust slices.",
+   "source": "Slide 45"
+  },
+  {
+   "id": "def-146",
+   "q": "At 7 cm per year, how long does the Nazca Plate take to carry its ocean floor 350 km toward the trench?",
+   "options": [
+    "0.5 million years",
+    "2 million years",
+    "5 million years",
+    "25 million years",
+    "50 million years"
    ],
    "answer": 2,
-   "why": "The picture shows lower mountains over the deep root and higher mountains after the root has been delaminated. The surface rises once the dense root is gone."
+   "why": "Seven cm per year is 70 km per million years, and 350 / 70 = 5 million years.",
+   "source": "Slide 46"
   },
   {
-   "id": "def-29",
-   "q": "In the picture, rock layers are thinner over the dome and thicker in the basin. What does this suggest?",
+   "id": "def-147",
+   "q": "Comparing rift ranges and fold-thrust belts, which of the following is true?",
    "options": [
-    "The dome sank while the basin stood still.",
-    "The basin and the dome sank by equal amounts.",
-    "The basin was squeezed by compression, which thickened its layers.",
-    "The basin sank while sediment was being deposited, so it collected more layers.",
-    "The layers formed after the basin and dome were already complete."
-   ],
-   "answer": 3,
-   "why": "Thicker layers in the basin mean it had more room to collect sediment as it sank. These interior uplifts and downdrops are linked to thermal expansion and contraction, not to compression."
-  },
-  {
-   "id": "def-30",
-   "q": "Why does a foreland basin form along the edge of a mountain belt?",
-   "options": [
-    "Tension from rifting stretches the crust at the edge.",
-    "A deep root peels off during delamination.",
-    "Sediment is scraped off a sinking plate.",
-    "Cooling of the rock makes it expand upward.",
-    "The weight of the mountains pushes the lithosphere down."
+    "the crust is thickened under both",
+    "the crust is thinned under both",
+    "rift ranges are stacked on thrust faults",
+    "fold-thrust belts are dropped along normal faults",
+    "the crust is thinned under rifts and thickened under fold-thrust belts"
    ],
    "answer": 4,
-   "why": "Mountains are heavy, so the lithosphere bends down beside them, like a weight on a plate. Sediment eroded from the range then fills the basin."
+   "why": "Both stand high, but a rift is stretched by tension and a fold-thrust belt is shortened by compression. So rift ranges are blocks between normal faults.",
+   "source": "Slides 42, 47, 48"
   },
   {
-   "id": "def-31",
-   "q": "A core from deep, hot crust contains a folded layer with no fractures. A nearby shallow, cool outcrop of the same rock is cut by faults. Which explanation best fits both observations?",
+   "id": "def-149",
+   "q": "Delamination can make mountains higher without...?",
    "options": [
-    "Higher temperature at depth favors ductile folding; cooler, shallower conditions favor brittle faulting.",
-    "The deeper rock is brittle because pressure always makes rocks fracture.",
-    "The shallow rock is ductile because low pressure lets it flow.",
-    "The two structures prove that the rocks have different ages.",
-    "Folds form only through erosion, while faults form only through deposition."
-   ],
-   "answer": 0,
-   "why": "Rock can bend without breaking under warmer, deeper conditions, but fracture under cooler, shallower conditions. Both temperature and confining pressure help control brittle versus ductile behavior."
-  },
-  {
-   "id": "def-32",
-   "q": "Two otherwise similar rocks are deformed at the same pressure. Which change would most strongly favor ductile behavior in the warmer sample?",
-   "options": [
-    "Lower its temperature and increase its deformation rate.",
-    "Raise its temperature and decrease its deformation rate.",
-    "Raise its temperature and increase its deformation rate.",
-    "Lower its temperature and decrease its deformation rate.",
-    "Change its surface color while leaving its composition and conditions unchanged."
-   ],
-   "answer": 1,
-   "why": "Higher temperature and slower deformation give minerals more opportunity to deform gradually rather than fracture. Composition, pressure, and anisotropy also matter, so the comparison holds other conditions constant."
-  },
-  {
-   "id": "def-33",
-   "q": "Aerial photographs of a mountain belt show repeated, curved bands of the same rock layers at the surface. Which structure most directly explains this pattern?",
-   "options": [
-    "A set of undeformed horizontal beds",
-    "A single joint with no displacement",
-    "Folded rock layers exposed by erosion",
-    "A modern river delta",
-    "A transform fault with only horizontal motion"
+    "any change in the mantle below",
+    "any loss of rock from the lithosphere",
+    "any thickening of the crust",
+    "any change in buoyancy",
+    "any movement in the asthenosphere"
    ],
    "answer": 2,
-   "why": "Folding bends layers into curved shapes. Erosion can cut across the folded beds and expose repeated curved outcrop patterns when viewed from above."
+   "why": "The dense root that sinks away is lithospheric mantle, not crust. The crust stays as thick as before and rises because the weight under it is gone.",
+   "source": "Slide 51"
   },
   {
-   "id": "def-34",
-   "q": "Most major mountain belts are associated with tectonic deformation. Which process can build a mountain without compressing or faulting a plate boundary?",
+   "id": "def-150",
+   "q": "The basin beside the Canadian Rockies and the Michigan basin sank because of, respectively...?",
    "options": [
-    "Volcanic material accumulating around an erupting vent",
-    "A thrust fault stacking crust during collision",
-    "A fold formed by crustal compression",
-    "A foreland basin sinking under the weight of a mountain belt",
-    "A transform fault sliding two blocks past one another"
+    "cooling of the rock below and the weight of mountains",
+    "the weight of mountains and warming of the rock below",
+    "a pull from tension and cooling of the rock below",
+    "warming of the rock below and the weight of mountains",
+    "the weight of mountains and cooling of the rock below"
    ],
-   "answer": 0,
-   "why": "Repeated eruptions can build a volcanic mountain from accumulated lava and other volcanic material. The other choices describe tectonic deformation or a basin rather than a separate volcanic mountain-building process."
+   "answer": 4,
+   "why": "A foreland basin is bent down by the load of the mountains beside it. The Michigan basin is far from any plate edge and sank as rock cooled and contracted.",
+   "source": "Slides 52, 53, 54"
+  },
+  {
+   "id": "def-151",
+   "q": "The same layers are thick in a basin and thin on the dome beside it. The basin sank...?",
+   "options": [
+    "before the first layer was laid down",
+    "after the last layer was laid down",
+    "while the layers were being laid down",
+    "only after the dome was eroded",
+    "only while the basement was folding"
+   ],
+   "answer": 2,
+   "why": "Sinking kept making room for more sediment as each layer formed. A later sag would bend layers of even thickness.",
+   "source": "Slide 52"
+  },
+  {
+   "id": "def-152",
+   "q": "If the Rockies were completely eroded away, the crust under Calgary would...?",
+   "options": [
+    "sink, because the basin would fill with water",
+    "sink, because the mountains no longer hold it up",
+    "stay put, because basins do not float",
+    "rise, because the load that bent it down is gone",
+    "rise, because the crust would become thicker"
+   ],
+   "answer": 3,
+   "why": "Calgary sits in a foreland basin, where the weight of the mountains bent the lithosphere down. Without that load it would float back up.",
+   "source": "Slides 44, 54"
+  },
+  {
+   "id": "def-153",
+   "q": "The middle of a continent warms from below and later sediment covers it. The land would first...?",
+   "options": [
+    "sink, and the sediment would be thicker there",
+    "sink, and the sediment would be thinner there",
+    "rise, and the sediment would be thinner there",
+    "rise, and the sediment would be thicker there",
+    "stay level, and the sediment would be even"
+   ],
+   "answer": 2,
+   "why": "Warm rock expands, so the land rises into a dome. A high area collects less sediment than the basins around it.",
+   "source": "Slide 52"
   }
  ],
  "games": [
