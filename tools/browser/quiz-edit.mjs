@@ -55,10 +55,14 @@ try {
 
   await a.p.evaluate(async () => { const s = await import("/js/store.js"); s.setPref("student", true); }); await a.go("#/practice"); await a.tap("10 questions", 900);
   chk("View as a student hides the buttons", !!(await a.q()) && !(await a.has("Edit question")) && !(await a.has("Delete question")));
+  await a.p.screenshot({ path: path.join(SHOTS, "quiz_student_view.png") });
+  const wide = await a.p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  await a.tap("Student view", 1500); await a.tap("Start new (10)", 900);
+  chk("the Student view button in the top bar brings them back", wide <= 0 && (await a.has("Edit question")) && !(await a.has("Student view")), `overflow ${wide}`);
   await a.close();
   for (const role of ["", "&role=teacher"]) {
     const s = await open(`/?demo${role}#/s/biol305`); await s.go("#/practice"); await s.tap("10 questions", 900);
-    chk(`${role ? "an instructor outside quick edit" : "a student"} sees no buttons`, !!(await s.q()) && !(await s.has("Edit question")) && !(await s.has("Delete question")));
+    chk(`${role ? "an instructor outside quick edit" : "a student"} sees no buttons`, !!(await s.q()) && !(await s.has("Edit question")) && !(await s.has("Delete question")) && !(await s.has("Student view")));
     await s.close();
   }
   chk("no page errors", errs.length === 0, errs.slice(0, 3).join(" | "));

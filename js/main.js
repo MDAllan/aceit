@@ -319,6 +319,7 @@ function shell(parts, query) {
       h("button.brand", { "aria-label": "ACEIT home", onclick: () => (location.hash = "#/") }, logo(22)),
       h("span.grow"),
       (admin || (cc && teacherRow(cc.id))) && !S.pref("student") ? h("button.chip.editpill" + (S.pref("edit") ? ".on" : ""), { "aria-pressed": String(S.pref("edit")), title: admin ? "Edit the course for everyone" : "Fix mistakes for your class", onclick: () => { S.setPref("edit", !S.pref("edit")); route(); } }, ic("pencil", 14), "Edit") : "", // instructors: quick edit inside a class they teach
+      admin && S.pref("student") ? h("button.chip.studentpill", { title: "You see the app as students do, so the editing tools are hidden", onclick: () => { S.setPref("student", false); route(); } }, ic("x", 14), "Student view") : "", // without this nothing tells the admin why the tools are gone
       h("button.chip.wide-only", { "aria-label": "Search your class", onclick: () => (location.hash = "#/search") }, ic("zoom", 16)),
       h("button.lvl", { "aria-label": `Lv ${x.lvl}, open your profile`, onclick: () => (location.hash = "#/profile") }, "Lv " + x.lvl),
       h("button.me", { onclick: () => (location.hash = "#/profile") }, first ? h("span.nm", first) : "", h("span.avatar", { style: avatarStyle(), "aria-hidden": "true" }, avatarNode(18)), h("span.sr", first ? ", your profile" : "Your profile"),

@@ -405,7 +405,7 @@ input[type=file]{padding:8px;min-height:0}
 :root[data-bars=compact] .lvl{height:26px;font-size:.74rem}
 :root[data-bars=compact] .me .nm{max-width:0;opacity:0}
 :root[data-bars=compact] .me .avatar{width:28px;height:28px}
-.editpill{min-height:32px;padding:0 10px;font-size:.78rem}
+.editpill,.studentpill{min-height:32px;padding:0 10px;font-size:.78rem}
 .nav button .lbl{display:block;max-height:16px;transition:max-height .2s var(--ease),opacity .15s}
 .nav button svg{transition:width .2s var(--ease),height .2s var(--ease)}
 :root[data-bars=compact] .nav button{min-height:44px;margin:3px}
