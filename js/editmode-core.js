@@ -213,7 +213,7 @@ const VERBS = {
   "add-step": "Added a picture step", "delete-step": "Deleted a picture step",
   "replace-picture": "Replaced a picture", "add-picture": "Added a picture", "remove-picture": "Removed a picture", "edit-alt": "Changed a picture description",
   "add-topic": "Added a topic", "delete-topic": "Deleted a topic",
-  "add-question": "Added a question", "edit-question": "Edited a question", "delete-question": "Deleted a question",
+  "add-question": "Added a question", "edit-question": "Edited a question", "delete-question": "Deleted a question", "restore-question": "Put back a question",
   "add-card": "Added a flashcard", "edit-card": "Edited a flashcard", "delete-card": "Deleted a flashcard",
   "add-term": "Added a glossary term", "edit-term": "Edited a glossary term", "delete-term": "Deleted a glossary term", "hide-term": "Removed a term from the glossary",
 };
@@ -240,6 +240,24 @@ export function describeChange(before, after) {
   if (!parts.length) return JSON.stringify(before) === JSON.stringify(after) ? "No changes" : "Edited";
   const s = parts.join("; ");
   return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+/* ---------- the admin's question changes survive a new publish ---------- */
+// A question the admin changed in the app carries edited: true, one the admin added edited: "new", and the ids of deleted ones are in
+// body.removedQuestions. When a lecture or the practice tests are published again (js/admin.js), next is the new file and saved what the database
+// holds: deleted questions stay away, changed ones keep the admin's wording and added ones stay. Everything else comes from the file.
+export function noteRemoved(body, q) { if (q.edited !== "new") body.removedQuestions = [...new Set([...(body.removedQuestions || []), q.id])]; }
+export function noteRestored(body, id) { const left = (body.removedQuestions || []).filter((x) => x !== id); if (left.length) body.removedQuestions = left; else delete body.removedQuestions; }
+export function keepQuestionEdits(next, saved) {
+  const removed = new Set(Array.isArray(saved?.removedQuestions) ? saved.removedQuestions : []), out = { ...next };
+  const merge = (list, old) => {
+    const mine = (Array.isArray(old) ? old : []).filter((q) => q?.edited), byId = new Map(mine.map((q) => [q.id, q])), ids = new Set(list.map((q) => q.id));
+    return [...list.filter((q) => !removed.has(q.id)).map((q) => byId.get(q.id) || q), ...mine.filter((q) => q.edited === "new" && !ids.has(q.id))];
+  };
+  if (Array.isArray(next.quiz)) out.quiz = merge(next.quiz, saved?.quiz);
+  if (Array.isArray(next.tests)) out.tests = next.tests.map((t) => (Array.isArray(t.questions) ? { ...t, questions: merge(t.questions, saved?.tests?.find?.((x) => x.id === t.id)?.questions) } : t));
+  if (removed.size) out.removedQuestions = [...removed];
+  return out;
 }
 
 /* ---------- the whole lecture, before it is sent ---------- */

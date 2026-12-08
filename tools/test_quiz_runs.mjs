@@ -49,5 +49,17 @@ for (const [name, m] of [["opening the app again", S.mergeProgress(local, cloud)
 S.saveQuizRun("practice:biol305:all:2", active);
 ok(!S.quizRun("practice:biol305:all:2").completed, "the same quiz can be started again after it was deleted");
 
+// a question the admin deletes or changes never blocks a started quiz
+{
+  const { resumableRun } = await import("../js/practice-questions.js");
+  const run = { title: "x", questionIds: ["a", "b", "c", "d"], answers: { a: 1, b: 0, c: 3 }, index: 3 }, Q = (...ids) => new Map(ids.map((id) => [id, { id, options: ["1", "2", "3", "4"] }]));
+  ok(resumableRun(run, Q("a", "b", "c", "d")).run === run, "an unchanged quiz goes on as it was saved");
+  const gone = resumableRun(run, Q("a", "c", "d"));
+  ok(gone.changed && gone.run.questionIds.join() === "a,c,d" && gone.run.index === 2 && !("b" in gone.run.answers) && gone.run.answers.c === 3 && run.questionIds.length === 4, "a deleted question is taken out and the place in the quiz is kept");
+  const short = Q("a", "b", "c", "d"); short.get("c").options = ["1", "2"];
+  ok(!("c" in resumableRun(run, short).run.answers) && resumableRun(run, short).run.answers.a === 1, "an answer that is no longer an option can be given again");
+  ok(resumableRun(run, Q("z")) === null, "a quiz with no question left cannot be continued");
+}
+
 if (fails) process.exit(1);
 console.log("quiz run tests passed");

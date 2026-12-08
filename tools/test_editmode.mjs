@@ -225,5 +225,25 @@ const goodQ = () => ({ q: "What is stress?", options: ["force per area", "force 
   ok(l.cards.every((c) => C.checkCard({ front: c.front, back: c.back, short: c.short }).ok), "every existing card of a lecture still passes checkCard unchanged");
 }
 
+/* ---------- the admin's question changes survive a new publish ---------- */
+{
+  const file = { title: "New title", quiz: [{ id: "q1", q: "one" }, { id: "q2", q: "two" }, { id: "q3", q: "three, better" }, { id: "q4", q: "four" }] };
+  const saved = { title: "Old title", quiz: [{ id: "q1", q: "my one", edited: true }, { id: "q3", q: "three" }, { id: "q-a1", q: "mine", edited: "new" }, { id: "q0", q: "taken out of the course", edited: true }], removedQuestions: ["q2"] };
+  const r = C.keepQuestionEdits(file, saved);
+  ok(r.quiz.map((q) => q.q).join("|") === "my one|three, better|four|mine" && r.title === "New title", "edited and added questions stay, deleted ones stay away, the rest comes from the file");
+  ok(r.removedQuestions.join() === "q2" && C.keepQuestionEdits(file, r).quiz.length === 4, "publishing twice changes nothing more");
+  ok(JSON.stringify(C.keepQuestionEdits(file, null)) === JSON.stringify(file) && file.quiz.length === 4, "without saved changes the file is published as it is");
+  const e = C.keepQuestionEdits({ tests: [{ id: "t1", questions: [{ id: "e1", q: "a" }, { id: "e2", q: "b" }] }, { id: "t2", questionIds: ["q1"] }] }, { tests: [{ id: "t1", questions: [{ id: "e2", q: "B", edited: true }] }], removedQuestions: ["e1"] });
+  ok(e.tests[0].questions.map((q) => q.q).join() === "B" && e.tests[1].questionIds.length === 1, "practice tests keep the admin's question changes too");
+  const b = {}; C.noteRemoved(b, { id: "x" }); C.noteRemoved(b, { id: "x" }); C.noteRemoved(b, { id: "y", edited: "new" });
+  ok(b.removedQuestions.join() === "x", "a deleted course question is remembered once, one the admin added is not"); C.noteRestored(b, "x");
+  ok(!("removedQuestions" in b), "putting the question back forgets the deletion");
+  // every question, in lectures and practice tests, can be opened and saved in the question form
+  const J = (id) => JSON.parse(readFileSync(new URL(`../content/${id}.json`, import.meta.url), "utf8"));
+  for (const sj of J("subjects")) for (const q of [...sj.lectures.flatMap((id) => J(id).quiz), ...(sj.exams ? J(sj.exams).tests.flatMap((t) => t.questions || []) : [])]) ok(C.checkQuestion({ q: q.q, options: q.options, answer: q.answer, why: q.why }).ok, `${q.id} can be saved in the question form`);
+  // the app leaves out a listed question that was deleted, so a misspelt id in a practice test is caught here
+  for (const sj of J("subjects")) { const pool = new Set(sj.lectures.flatMap((id) => J(id).quiz.map((q) => q.id))); for (const t of sj.exams ? J(sj.exams).tests : []) for (const id of t.questionIds || []) ok(pool.has(id) || (t.questions || []).some((q) => q.id === id), `${sj.id} ${t.id}: ${id} exists`); }
+}
+
 if (fails) { console.error(fails + " of " + n + " edit mode check(s) failed"); process.exit(1); }
 console.log(`all ${n} edit mode checks passed`);

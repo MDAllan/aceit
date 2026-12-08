@@ -2,6 +2,7 @@
 // Every change is saved to the database at once (supabase/patch8.sql: admin_save_lecture) and everyone sees it; every save is kept in a history
 // that can be undone. Switched on by the "Edit" pill in the top bar (or Admin tools in the profile): S.pref("edit"). Nobody else ever gets any of
 // this: every entry point answers with nothing unless editing() is true, so students and instructors get the same page as before.
+// Only quizTools() does not wait for the Edit pill: the admin can edit or delete any question right where it is being answered.
 // Texts are plain text with the **bold** / *italic* marks; they are shown with md() (never as HTML). The rules live in editmode-core.js.
 import * as S from "./store.js";
 import { h, md, ic, toast, openModal, pic } from "./ui.js";
@@ -12,8 +13,9 @@ import { diffBody } from "./fixes-core.js";
 /* ---------- who may, and what the page gives us ---------- */
 // main.js registers: route() draws the screen again, rebuild(l) refills the lecture's lists from its body, adopt(l, body) replaces the body,
 // gotoPage(l, i) selects a topic of the notes, fixClass(l) the class an instructor's fixes to this lecture are for (or null),
-// fixesSaved(l) tells the page the fixes it shows are the saved ones
-const host = { route: async () => {}, rebuild: () => {}, adopt: () => {}, gotoPage: () => {}, fixClass: () => null, fixesSaved: () => {} };
+// fixesSaved(l) tells the page the fixes it shows are the saved ones, ready(l) loads the newest course version of a lecture for the admin to change,
+// lectures() lists the lectures, exams(cid) answers a course's practice tests and setExams(cid, body) replaces them
+const host = { route: async () => {}, rebuild: () => {}, adopt: () => {}, gotoPage: () => {}, fixClass: () => null, fixesSaved: () => {}, ready: async () => {}, lectures: () => [], exams: () => null, setExams: () => {} };
 export const setHost = (o) => Object.assign(host, o);
 
 // the stylesheet of edit mode is loaded the first time it is needed, so nobody else ever downloads it
@@ -22,7 +24,8 @@ function ensureCss() { if (cssAdded) return; cssAdded = true; if (!document.quer
 // Two kinds of editing: the platform admin changes the course for everyone (with a history); an instructor fixes mistakes in the text of a course
 // lecture for their own class only (quick edit: no adding, deleting, moving or pictures; their fixes go to the admin as a notice).
 export const full = () => S.isAdmin();
-export const editing = () => { const on = (S.isAdmin() || S.isTeacher()) && !S.pref("student") && S.pref("edit"); if (on) ensureCss(); return on; };
+let quick = false; // the admin opened a question from a quiz: the same rights as edit mode until that dialog is closed
+export const editing = () => { const on = (S.isAdmin() || S.isTeacher()) && !S.pref("student") && (S.pref("edit") || (quick && S.isAdmin())); if (on) ensureCss(); return on; };
 // a course lecture loaded from its body (not an instructor's own lecture, which is edited in the Workspace)
 export const canEdit = (l) => editing() && !!l && !l.custom && !!l._raw && Array.isArray(l._raw.sections) && (full() || !!host.fixClass(l));
 export const rerender = async () => { const y = window.scrollY; await host.route(); window.scrollTo(0, y); };
@@ -173,14 +176,14 @@ export function editableText(el, spec) {
 
 /* ---------- dialogs: delete confirmation, a note ---------- */
 // answers "delete", "alt" (the extra button, when one is given) or null (cancelled). Cancel has the first focus.
-export function confirmDelete(what, { detail = "", alt = "", title = "" } = {}) {
+export function confirmDelete(what, { detail = "", alt = "", title = "", hint = "If you change your mind, Change history can undo it." } = {}) {
   return new Promise((resolve) => {
     let m;
     const cancel = h("button.btn.alt.ed-btn", { type: "button", autofocus: "", onclick: () => { resolve(null); m.close(); } }, "Cancel");
     const del = h("button.btn.warn.ed-btn", { type: "button", onclick: () => { resolve("delete"); m.close(); } }, ic("trash", 16), "Delete");
     const altBtn = alt ? h("button.btn.alt.ed-btn", { type: "button", onclick: () => { resolve("alt"); m.close(); } }, alt) : "";
     const did = nid("ed-d");
-    m = openModal(h("div.ed-sheet", h("h2", title || `Delete this ${what}?`), detail ? h("p", { id: did }, detail) : "", h("p.ed-hint", "If you change your mind, Change history can undo it."), actions(cancel, altBtn, del)), { label: title || `Delete this ${what}?`, onClose: () => resolve(null) });
+    m = openModal(h("div.ed-sheet", h("h2", title || `Delete this ${what}?`), detail ? h("p", { id: did }, detail) : "", h("p.ed-hint", hint), actions(cancel, altBtn, del)), { label: title || `Delete this ${what}?`, onClose: () => resolve(null) });
     m.el.setAttribute("role", "alertdialog"); if (detail) m.el.setAttribute("aria-describedby", did);
   });
 }
@@ -395,8 +398,9 @@ export function forPage(l, sec, again) {
 }
 
 /* ---------- questions ---------- */
+// o.after(q) runs when it is saved, o.onClose() when the form closes. o.commit(q) saves a question of a practice test (it has no topic and keeps its picture).
 export function questionEditor(l, q, o = {}) {
-  if (!canEdit(l) || (!q && !full())) return;
+  if (!canEdit(l) || (!q && !full())) { o.onClose?.(); return; }
   const isNew = !q, sectionIds = l._raw.sections.map((s) => s.id);
   const qText = h("textarea", { rows: "4", maxlength: String(C.LIMITS.question[1] + 200), autofocus: "" }); qText.value = q?.q || "";
   const fq = fieldBox("Question", qText, { hint: "Put two stars on each side of a word to highlight it." });
@@ -422,11 +426,11 @@ export function questionEditor(l, q, o = {}) {
   const topic = h("select"); topic.append(h("option", { value: "" }, "No topic"), ...l._raw.sections.map((s, k) => h("option", { value: s.id }, `${k + 1}. ${C.clip(C.plain(s.title), 60)}`)));
   topic.value = q?.topic && sectionIds.includes(q.topic) ? q.topic : "";
   const ft = fieldBox("Topic (optional)", topic, { hint: "Which topic of the lecture the question is about." });
-  const ctl = full() ? pictureControl(l, q?.img, { removable: true, label: "Picture (optional)" }) : { node: "", validate: () => true, commit: async () => ({ img: q?.img || null }), dispose() {} }; // an instructor keeps the picture as it is
+  const ctl = full() && !o.commit ? pictureControl(l, q?.img, { removable: true, label: "Picture (optional)" }) : { node: "", validate: () => true, commit: async () => ({ img: q?.img || null }), dispose() {} }; // an instructor keeps the picture as it is
   const err = h("p.ed-msg", { role: "alert" }), save = h("button.btn.ed-btn", { type: "button" }, ic("check", 16), isNew ? "Add question" : "Save question");
   const m = openSheet(isNew ? "Add a question" : "Edit question", fq.node,
     h(".ed-field", h("label", { id: gid }, "Answer options"), h("p.ed-hint", "Choose the correct answer with the round button. Use 2 to 6 options."), group, gerr, addOpt),
-    fw.node, full() ? ft.node : "", ctl.node, err, actions(textBtn("Cancel", "", () => m.close()), save), sheetOpts({ onClose: ctl.dispose }));
+    fw.node, full() && !o.commit ? ft.node : "", ctl.node, err, actions(textBtn("Cancel", "", () => m.close()), save), sheetOpts({ onClose: () => { ctl.dispose(); o.onClose?.(); } }));
   save.onclick = () => busy(save, async () => {
     err.textContent = "";
     const rows = opts.map((t, i) => ({ t, i })).filter((r) => r.t.trim()), kept = rows.map((r) => r.t), ans = rows.findIndex((r) => r.i === correct);
@@ -442,24 +446,88 @@ export function questionEditor(l, q, o = {}) {
     if (!ok || !res.ok) { err.textContent = "Fix the problems marked above, then save."; focusInvalid(m.el) ; if (!m.el.querySelector("[aria-invalid=true]")) gerr.scrollIntoView?.({ block: "center" }); return; }
     const pr = await ctl.commit(); if (pr.error) { err.textContent = pr.error; return; }
     const v = res.value;
+    if (o.commit) {
+      const nq = { ...q, q: v.q, options: v.options, answer: v.answer, why: v.why, edited: q.edited || true }, r = await o.commit(nq);
+      if (r.error) { err.textContent = r.error; return; }
+      m.close(); o.after?.(nq); return;
+    }
     if (isNew) {
-      const quiz = l._raw.quiz, id = C.makeId(C.idPrefix(quiz.map((x) => x.id), l.id), quiz.map((x) => x.id)), nq = { id, q: v.q, options: v.options, answer: v.answer, why: v.why };
+      const quiz = l._raw.quiz, id = C.makeId(C.idPrefix(quiz.map((x) => x.id), l.id), quiz.map((x) => x.id)), nq = { id, q: v.q, options: v.options, answer: v.answer, why: v.why, edited: "new" };
       if (v.topic) nq.topic = v.topic; if (pr.img) nq.img = pr.img;
       quiz.push(nq); host.rebuild(l);
     } else {
       q.q = v.q; q.options = v.options; q.answer = v.answer; q.why = v.why;
       if (v.topic) q.topic = v.topic; else delete q.topic;
       if (pr.img) q.img = pr.img; else delete q.img;
+      if (full()) q.edited ||= true;
     }
-    m.close(); saveLecture(l, C.summaryFor(isNew ? "add-question" : "edit-question", v.q)); (o.after || rerender)();
+    m.close(); saveLecture(l, C.summaryFor(isNew ? "add-question" : "edit-question", v.q)); (o.after || rerender)(q);
   });
 }
 export async function deleteQuestion(l, q, after) {
   if (!canEdit(l) || !full()) return;
   if ((await confirmDelete("question", { detail: C.clip(C.plain(String(q.q).split("\n")[0]), 160) })) !== "delete") return;
   const i = l._raw.quiz.indexOf(q); if (i < 0) return;
-  l._raw.quiz.splice(i, 1); host.rebuild(l);
-  saveLecture(l, C.summaryFor("delete-question", q.q)); (after || rerender)();
+  l._raw.quiz.splice(i, 1); C.noteRemoved(l._raw, q); host.rebuild(l);
+  saveLecture(l, C.summaryFor("delete-question", q.q));
+  (after || rerender)(() => asAdmin(l, () => { // Undo: the question goes back where it was
+    if (l._raw.quiz.some((x) => x.id === q.id)) return { ok: true };
+    l._raw.quiz.splice(Math.min(i, l._raw.quiz.length), 0, q); C.noteRestored(l._raw, q.id); host.rebuild(l);
+    return saveLecture(l, C.summaryFor("restore-question", q.q));
+  }));
+}
+
+/* ---------- the question being answered: Edit and Delete in every quiz, practice and practice test ---------- */
+// runs fn with the admin's editing rights on the newest course version of the lecture (an instructor keeps the rights quick edit gives)
+async function asAdmin(l, fn) {
+  if (!full()) return fn();
+  quick = true;
+  try { if (l) await host.ready(l); return await fn(); } finally { quick = false; }
+}
+const hasQ = (list, id) => Array.isArray(list) && list.some((x) => x.id === id);
+// Changes a course's practice tests. The database copy is read again first, so a change made on another device is never written over.
+async function changeExams(cid, change) {
+  const r = await S.examBody(cid); if (r.error) return { error: friendly(r.error) };
+  const body = JSON.parse(JSON.stringify(r.data || host.exams(cid)));
+  if (change(body) === false) return { error: "That question is not in the practice tests any more." };
+  const w = await S.saveExams(cid, body); if (w.error) return { error: friendly(w.error) };
+  host.setExams(cid, body); toast("Saved. Everyone sees this now.");
+  return { ok: true };
+}
+// q: the question on the screen. done.edited(q) gets the changed question, done.deleted(undo) runs after it is gone; undo() puts it back.
+export function quizTools(q, cid, done) {
+  const admin = full() && !S.pref("student");
+  if (q.custom || (!admin && !editing())) return "";
+  const l = host.lectures().find((x) => !x.custom && !x.own && x._raw && hasQ(x._raw.quiz, q.id));
+  const test = !l && admin && cid ? host.exams(cid)?.tests?.find((t) => hasQ(t.questions, q.id)) : null;
+  if (!test && (!l || (!admin && !canEdit(l)))) return "";
+  ensureCss();
+  const gone = () => toast("That question was already deleted.");
+  const editIt = () => asAdmin(l, () => new Promise((onClose) => {
+    if (l) { const own = l._raw.quiz.find((x) => x.id === q.id); if (!own) { gone(); return onClose(); } return questionEditor(l, own, { after: (x) => done.edited(x), onClose }); }
+    questionEditor({ id: "exam", subject: cid, _raw: { sections: [], cards: [], quiz: [] } }, q, { onClose, after: (x) => done.edited(x),
+      commit: (nq) => changeExams(cid, (b) => { let n = 0; for (const t of b.tests) (t.questions || []).forEach((x, i, all) => { if (x.id === nq.id) { all[i] = { ...x, q: nq.q, options: nq.options, answer: nq.answer, why: nq.why, edited: nq.edited }; n++; } }); return n > 0; }) });
+  }));
+  const deleteIt = () => asAdmin(l, async () => {
+    if (l) { const own = l._raw.quiz.find((x) => x.id === q.id); return own ? deleteQuestion(l, own, done.deleted) : gone(); }
+    if ((await confirmDelete("question", { detail: C.clip(C.plain(String(q.q).split("\n")[0]), 160), hint: "Students stop getting it at once. You can undo it right after." })) !== "delete") return;
+    let spots = [];
+    const r = await changeExams(cid, (b) => {
+      spots = b.tests.flatMap((t) => { const i = (t.questions || []).findIndex((x) => x.id === q.id); return i < 0 ? [] : [{ id: t.id, i, q: t.questions.splice(i, 1)[0] }]; });
+      if (!spots.length) return false;
+      C.noteRemoved(b, q);
+    });
+    if (r.error) { toast("Not deleted. " + r.error); return; }
+    done.deleted(() => changeExams(cid, (b) => {
+      for (const s of spots) { const t = b.tests.find((x) => x.id === s.id); if (t && !hasQ(t.questions, q.id)) (t.questions ||= []).splice(s.i, 0, s.q); }
+      C.noteRestored(b, q.id);
+    }).then((x) => { if (x.error) toast("Not saved. " + x.error); return x; }));
+  });
+  const what = C.clip(C.plain(String(q.q).split("\n")[0]), 60), status = h("span.ed-status", { role: "status" }), retry = textBtn("Try saving again", "refresh", () => { for (const x of failed()) asAdmin(x, () => saveLecture(x, "Saved earlier changes")); });
+  const failed = () => host.lectures().filter((x) => x._failed), node = h("div", h(".ed-cardtools", qBtn(`Edit question: ${what}`, "Edit question", "edit", editIt), admin ? qBtn(`Delete question: ${what}`, "Delete question", "trash", deleteIt) : ""), status, retry);
+  const paint = () => { const f = failed(); status.textContent = f.length ? "Not saved: " + f[0]._failed : ""; status.className = "ed-status" + (f.length ? " bad" : ""); retry.hidden = !f.length; };
+  bars.add({ node, paint }); paint();
+  return node;
 }
 // the "Edit questions" list above the quiz menu
 export function questionPanel(l) {

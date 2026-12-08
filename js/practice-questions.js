@@ -217,3 +217,16 @@ export function importantQuestionSample(lectures, count, { random = Math.random,
   const picked = [...back, ...circle([...fresh, ...extra], back).slice(0, count - back.length)];
   return ids([...circle(picked), ...circle(done, picked, leastRepeated).slice(0, count - picked.length)]); // a set is never short: passed ones fill it
 }
+
+// A started quiz after the admin deleted or changed some of its questions (byId: the questions there are now). Deleted ones are taken out and an answer
+// that is no longer an option can be given again, so the rest can always be finished. Answers { run, changed }, or null when no question is left.
+export function resumableRun(saved, byId) {
+  const ids = saved.questionIds || [], kept = ids.filter((id) => byId.has(id)), answers = { ...saved.answers };
+  if (!kept.length) return null;
+  let changed = kept.length < ids.length;
+  for (const id of ids) {
+    const a = answers[id];
+    if (a !== undefined && !(byId.has(id) && Number.isInteger(a) && a >= 0 && a < byId.get(id).options.length)) { delete answers[id]; changed = true; }
+  }
+  return { changed, run: changed ? { ...saved, questionIds: kept, answers, index: ids.slice(0, saved.index || 0).filter((id) => byId.has(id)).length } : saved };
+}

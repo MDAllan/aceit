@@ -20,7 +20,7 @@ import { loadBadgeConfig, evaluateBadges, badgesSection, celebrate } from "./bad
 import { inlineCourseFigures, needsPublishedFigures, stripSvgFigures } from "./lecture-source.js";
 import { geologyVisual } from "./geology-visuals.js";
 import { prepareOptions, refersToLetters } from "./quiz-options.js";
-import { balancedQuestionSample, importantQuestionSample, questionsLeft } from "./practice-questions.js";
+import { balancedQuestionSample, importantQuestionSample, questionsLeft, resumableRun } from "./practice-questions.js";
 import { viewSurvey } from "./survey.js";
 import { applyFixes } from "./fixes-core.js";
 import { lookForCourse } from "./classlook.js";
@@ -195,7 +195,8 @@ async function boot() {
   BADGE_CFG = await loadBadgeConfig();
   SUBJECTS.forEach((sj) => (sj.color = CLASS_COLORS[sj.id] || "#324586"));
   E.setHost({ route, rebuild: rebuildLecture, adopt: (l, body, fromDb = true) => adopt(l, body, fromDb), gotoPage: (l, i) => { pageIdx[l.id] = i; },
-    fixClass: (l) => (S.isAdmin() ? null : teacherRow(l.subject)), fixesSaved: (l) => { l._fixKey = fixKey(l); } });
+    fixClass: (l) => (S.isAdmin() ? null : teacherRow(l.subject)), fixesSaved: (l) => { l._fixKey = fixKey(l); },
+    ready: async (l) => { await loadFull(l); if (l._raw !== l._course) derive(l); }, lectures: () => LECS, exams: (cid) => EXAMS[cid] || null, setExams: (cid, body) => { EXAMS[cid] = stripSvgFigures(body); } });
   if (S.DEMO) { S.setDemoContent(() => Demo.items(), (p) => Demo.media(p)); await S.loadClassItems(); await S.loadOwn(); }
   buildLecs();
   baselineBadges();
@@ -639,8 +640,8 @@ function viewSubject(v, id) {
           const courseQuestions = ls.flatMap((l) => (l.quiz || []).map((q) => ({ ...q, lec: l.id })));
           if (t.questionIds) { // the ids may name questions in the lecture pools or the test's own questions
             const byId = new Map([...courseQuestions, ...(t.questions || [])].map((q) => [q.id, q]));
-            questions = t.questionIds.map((id) => byId.get(id));
-            if (questions.some((q) => !q)) throw new Error(`The question pool is missing an item from ${t.title}.`);
+            questions = t.questionIds.map((id) => byId.get(id)).filter(Boolean); // a question the admin deleted is left out (the tests check that the files themselves are complete)
+            if (!questions.length) throw new Error(`The question pool has no item from ${t.title}.`);
           } else {
             if (courseQuestions.length < 24) throw new Error("The BIOL 305 question pool has fewer than 24 questions.");
             questions = balancedQuestionSample(courseQuestions, 24, shuffle, (q) => q.options.some(refersToLetters));
@@ -947,18 +948,13 @@ async function resumeQuizRun(b, runKey, availableQuestions, back, options = {}) 
     catch { toast("Couldn't load this quiz. Try again when you're online."); return false; }
     if (location.hash !== page) return false; // the student went to another page meanwhile
   }
-  const questions = (saved.questionIds || []).map((id) => byId.get(id));
-  if (!questions.length || questions.some((q) => !q)) {
-    toast("Some saved questions are no longer available. Start a new quiz to continue.");
+  const left = resumableRun(saved, byId);
+  if (!left) {
+    toast("The questions of this quiz are no longer available. Start a new quiz to continue.");
     return false;
   }
-  for (const q of questions) {
-    const answer = saved.answers?.[q.id];
-    if (answer !== undefined && (!Number.isInteger(answer) || answer < 0 || answer >= q.options.length)) {
-      toast("A saved answer could not be restored. Start a new quiz to continue.");
-      return false;
-    }
-  }
+  if (left.changed) S.saveQuizRun(runKey, left.run);
+  const questions = left.run.questionIds.map((id) => byId.get(id));
   runQuiz(b, questions, saved.title, saved.color || options.color || "var(--brand)", back, {
     ...options,
     exam: !!saved.exam,
@@ -969,11 +965,13 @@ async function resumeQuizRun(b, runKey, availableQuestions, back, options = {}) 
   return true;
 }
 export function runQuiz(b, list, title, color, back, examOpts = {}) {
+  list = list.slice(); // the admin can delete a question while answering, which must not change the caller's list
   const runKey = examOpts.runKey;
   const saved = examOpts.resume && runKey ? S.quizRun(runKey) : null;
   const answers = { ...(saved?.answers || {}) };
   let i = saved ? Math.min(saved.index || 0, list.length) : 0;
-  let score = list.filter((q) => answers[q.id] === q.answer).length, combo = 0, reported = false;
+  const countScore = () => list.filter((q) => answers[q.id] === q.answer).length;
+  let score = countScore(), combo = 0, reported = false, undo = null;
   const saveRun = (completed = false) => {
     if (!runKey) return;
     S.saveQuizRun(runKey, {
@@ -990,6 +988,8 @@ export function runQuiz(b, list, title, color, back, examOpts = {}) {
   if (!saved) saveRun();
   const draw = () => {
     b.replaceChildren();
+    if (undo) b.append(h(".card.row", { role: "status", style: "justify-content:space-between;margin-bottom:10px" }, h("span", "Question deleted."), h("button.btn.alt.sm", { onclick: (e) => undo?.(e.currentTarget) }, ic("history", 16), "Undo")));
+    if (!list.length) return b.append(h(".card", h("p", "This quiz has no questions left."), h("button.btn", { onclick: back }, "Done")));
     if (i >= list.length) {
       const pct = score / list.length;
       if (!reported) {
@@ -1027,7 +1027,7 @@ export function runQuiz(b, list, title, color, back, examOpts = {}) {
         combo >= 3 && !alreadyAnswered ? h("span.combo", `\u{1F525} ${combo} in a row! `) : "",
         md(q.why || "No explanation is available for this question."),
         S.canSeeRefs() && q.source ? h(".src.admin", "Source: " + q.source) : "",
-        h("button.btn", { style: "margin-top:10px", onclick: () => { i++; saveRun(i >= list.length); draw(); } },
+        h("button.btn", { style: "margin-top:10px", onclick: () => { i++; undo = null; saveRun(i >= list.length); draw(); } },
           i + 1 === list.length ? "See score" : "Next", ic("right", 18))));
     };
     const opts = presented.options.map((option, k) => {
@@ -1046,8 +1046,27 @@ export function runQuiz(b, list, title, color, back, examOpts = {}) {
       return bt;
     });
     if (alreadyAnswered) showFeedback(savedAnswer === q.answer, picked);
+    const was = JSON.stringify([q.answer, q.options]);
+    const tools = E.quizTools(q, examOpts.courseId, { // "" for students
+      edited: (x) => {
+        const k = list.findIndex((y) => y.id === q.id); if (k < 0) return;
+        if (JSON.stringify([x.answer, x.options]) !== was) delete answers[q.id]; // other options: it can be answered again
+        list[k] = { ...x, ...(q.lec ? { lec: q.lec } : {}) }; score = countScore(); saveRun();
+        if (b.isConnected) draw();
+      },
+      deleted: (putBack) => {
+        const k = list.findIndex((y) => y.id === q.id), old = answers[q.id]; if (k < 0) return;
+        list.splice(k, 1); delete answers[q.id]; if (k < i) i--; score = countScore();
+        undo = async (button) => {
+          button.disabled = true; const r = await putBack();
+          if (r?.error || r?.ok === false) { button.disabled = false; return; }
+          undo = null; list.splice(k, 0, q); if (old !== undefined) answers[q.id] = old; i = k; score = countScore(); saveRun(); if (b.isConnected) draw();
+        };
+        saveRun(!list.length); if (b.isConnected) draw();
+      },
+    });
     b.append(h(".src", `${title} · Question ${i + 1} of ${list.length}`), h(".bar", { style: `--c:${color}` }, h("i", { style: `width:${(i / list.length) * 100}%` })),
-      h(".card", { style: "margin-top:10px" }, q.custom ? h(".src", { style: "margin:0 0 6px" }, q.auto ? "Made from your flashcards" : q.source === "Your own question" ? "Your own question" : "From your instructor" + (q.draft ? " (draft)" : "")) : "", examOpts.biol305 ? h(".src", { style: "margin:0 0 6px" }, "Select the single best response for each of the following questions:") : "", q.img ? h(".qimg", { role: "button", tabindex: 0, "aria-label": "Enlarge picture", onclick: () => lightbox(q.img) }, pic({ ...q.img, alt: q.img.alt || "Figure for the question" }, { loading: "lazy" })) : "", h(".q", md(q.q)), opts, fb));
+      h(".card", { style: "margin-top:10px" }, q.custom ? h(".src", { style: "margin:0 0 6px" }, q.auto ? "Made from your flashcards" : q.source === "Your own question" ? "Your own question" : "From your instructor" + (q.draft ? " (draft)" : "")) : "", examOpts.biol305 ? h(".src", { style: "margin:0 0 6px" }, "Select the single best response for each of the following questions:") : "", q.img ? h(".qimg", { role: "button", tabindex: 0, "aria-label": "Enlarge picture", onclick: () => lightbox(q.img) }, pic({ ...q.img, alt: q.img.alt || "Figure for the question" }, { loading: "lazy" })) : "", h(".q", md(q.q)), opts, fb), tools);
   };
   draw();
 }

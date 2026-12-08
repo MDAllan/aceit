@@ -2,6 +2,7 @@
 import * as S from "./store.js";
 import { h, md, ic, symOf, toast } from "./ui.js";
 import { shareSurveyBox, feedbackSummary } from "./survey.js";
+import { keepQuestionEdits } from "./editmode-core.js";
 
 export function download(name, text, type) {
   const url = URL.createObjectURL(new Blob([text], { type })), a = h("a", { href: url, download: name });
@@ -149,7 +150,9 @@ export function publishPanel(LECS, SUBJECTS) {
         try {
           const response = await fetch(j.url, { cache: "no-store" });
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
-          const body = await response.json();
+          const file = await response.json(), held = j.exam ? await S.examBody(j.cls) : await S.lectureBody(j.id);
+          if (held.error) throw held.error;
+          const body = keepQuestionEdits(file, held.data); // questions the admin edited, added or deleted in the app stay that way
           const r = j.exam ? await S.publishExam(j.cls, body) : await S.publishLecture(j.id, j.cls, body);
           if (r.error) throw r.error;
           done++;
@@ -172,7 +175,7 @@ export function publishPanel(LECS, SUBJECTS) {
     return b;
   });
   buttons.push(go, biology, ...perClass);
-  return panel("Protect lecture content", h(".src", { style: "margin:0 0 6px" }, "Signed-in students read saved copies from the database. Publish all content to replace every saved lecture and exam, or publish only the skeletal and muscular lessons to leave other saved content unchanged. Run the relevant action again after changing a lesson. Publish one class to update only that class's lectures and exams."), h(".row", go, biology), h(".row", { style: "margin-top:6px" }, ...perClass), status);
+  return panel("Protect lecture content", h(".src", { style: "margin:0 0 6px" }, "Signed-in students read saved copies from the database. Publish all content to replace every saved lecture and exam, or publish only the skeletal and muscular lessons to leave other saved content unchanged. Run the relevant action again after changing a lesson. Publish one class to update only that class's lectures and exams. Questions you edited, added or deleted in the app stay that way; changes you made in the app to notes, pictures and flashcards are replaced."), h(".row", go, biology), h(".row", { style: "margin-top:6px" }, ...perClass), status);
 }
 function auditPanel() {
   const box = h("div", h(".src", "Loading..."));

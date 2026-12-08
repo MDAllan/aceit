@@ -560,6 +560,19 @@ export async function dbExam(classId) {
 }
 export const publishLecture = (lecture_id, class_id, body) => sb.from("lecture_content").upsert({ lecture_id, class_id, body, updated_at: new Date().toISOString() });
 export const publishExam = (class_id, body) => sb.from("exam_content").upsert({ class_id, body, updated_at: new Date().toISOString() });
+// what the database holds now: { data: the body, or null when it holds no copy } or { error }. Unlike dbLecture and dbExam an error is never "no copy",
+// so saving on top of it cannot throw away changes that could not be read.
+const heldBody = async (table, key, id) => {
+  if (DEMO) return { data: null };
+  if (!sb || !session) return { error: { message: "You are not signed in." } };
+  try { const r = await sb.from(table).select("body").eq(key, id).maybeSingle(); return r.error ? { error: r.error } : { data: r.data?.body || null }; } catch (e) { return { error: { message: e?.message || "Something went wrong." } }; }
+};
+export const lectureBody = (id) => heldBody("lecture_content", "lecture_id", id);
+export const examBody = (classId) => heldBody("exam_content", "class_id", classId);
+export async function saveExams(classId, body) {
+  if (DEMO) return demoRole() === "admin" ? {} : { error: { message: "admin only" } };
+  try { const r = await publishExam(classId, body); return r.error ? { error: r.error } : {}; } catch (e) { return { error: { message: e?.message || "Something went wrong." } }; }
+}
 
 /* ---------- the platform admin edits the course lectures (supabase/patch8.sql, section 5): saves keep a history that can be undone ---------- */
 // every call answers { data } or { error: { message, code } }; the local preview answers from js/demo.js (memory)
