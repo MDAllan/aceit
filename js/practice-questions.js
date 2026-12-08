@@ -28,19 +28,21 @@ export function balancedQuestionSample(questions, count, shuffle, required = () 
   return shuffle(selected);
 }
 
-/* ---------- practice exams that cover the most important objectives first ----------
-   Every quiz question is placed under a notes topic (the topic its slide numbers belong to, otherwise the topic whose words it
-   shares most) and every topic under a learning objective (by shared words, the topic's title counting twice, keeping the
+/* ---------- practice that goes round the learning objectives, most important first ----------
+   Every quiz question belongs to one learning objective of its unit: the one named in content/question-goals.json (in the
+   manifest, so it also works for lectures read from the database), or q.goal. A question without either (an instructor's own,
+   for example) is placed under a notes topic (the topic its slide numbers belong to, otherwise the topic whose words it
+   shares most) and every topic under an objective (by shared words, the topic's title counting twice, keeping the
    objectives in the order the topics teach them). An objective counts as more important when more of
    the unit teaches it (topics and questions) and, most of all, when the instructor's own questions test it: review and clicker
    questions, exam examples, challenge items and questions picked for the class's practice tests.
-   That gives every unit one fixed ranking from most to least important (rankedQuestions): the best question of each objective,
-   top objective first, then each objective's second best, and so on, going round the objective's topics too. A set takes the
-   next questions down that ranking, so with 30 questions three sets of 10 are the top 10, the next 10 and the last 10. Several
-   units together go rank by rank (weakest units first): 10 questions are the top question of 10 units.
-   What a student got right stays away while there are others left to ask; when too few are left to fill a set, the most
-   important passed ones fill it up. Once everything has been passed the ranking starts again. Missed questions may come back, the most important first, but fill at most MISSED_SHARE of a set
-   while there are still new ones. All of this is worked out from the saved answers (progress.quiz), so nothing extra is stored. */
+   Every set, of any size up to "All", is a circle (see circle): first one question for each objective, the most important
+   objective of every unit first, then second questions, and so on, with the units kept even. A set smaller than the number of
+   objectives takes as many as fit, and the next set goes on with the rest. A student who stops halfway has had the most important ones.
+   What a student got right stays away while there are others left to ask; when too few are left to fill a set, passed ones fill
+   it up ("All" has them at the end). Once everything has been passed the circle starts again. Missed questions may come back,
+   the most important first, but fill at most MISSED_SHARE of a set while there are still new ones (more only when an objective
+   has nothing else left). All of this is worked out from the saved answers (progress.quiz), so nothing extra is stored. */
 
 const STOP = new Set(("about above after again against also among another because been before being below between both cannot could does doing down during each either else from further have having here into itself just like made make many more most much must only other over same should since some such than that their them then there these they this those through under until very were what when where which while whom whose will with within would your following true false describe explain identify understand compare define list name").split(" "));
 export function words(text) {
@@ -142,14 +144,15 @@ export function questionWeight(q, topic, examIds = new Set()) {
 // a fixed, well mixed order for questions that are otherwise equal (the same on every visit and every device)
 const mix = (id) => { let x = 2166136261; for (const c of String(id)) x = Math.imul(x ^ c.codePointAt(0), 16777619); x = Math.imul(x ^ (x >>> 15), 2246822507); return (x ^ (x >>> 13)) >>> 0; };
 
-// one unit's questions from most to least important, going round its objectives: [{ q, weight }]
+// one unit's questions from most to least important, going round its objectives
+// [{ q, weight, obj, turn, place }]  turn: the how-manieth question of its objective, place: the objective's rank in the unit (0 = most important)
 export function rankedQuestions(lec, examIds = new Set()) {
   const quiz = (lec.quiz || []).filter((q) => q && q.id && Array.isArray(q.options));
   if (!quiz.length) return [];
-  const plan = lectureTopics(lec), objectives = new Map();
+  const plan = lectureTopics(lec), objectives = new Map(), named = new Set((lec.learningObjectives || []).map((o) => o.id));
   for (const raw of quiz) {
-    const q = { ...raw, lec: lec.id }, topic = topicOf(q, plan), key = topic ? topic.obj : "all";
-    if (!objectives.has(key)) objectives.set(key, { items: [], topics: new Set(), important: 0 });
+    const q = { ...raw, lec: lec.id }, topic = topicOf(q, plan), goal = q.goal || lec.questionGoals?.[q.id], key = named.has(goal) ? goal : topic ? topic.obj : "all";
+    if (!objectives.has(key)) objectives.set(key, { key, items: [], topics: new Set(), important: 0 });
     const o = objectives.get(key), weight = questionWeight(q, topic, examIds);
     o.items.push({ q, weight, topic: topic?.id || "", mix: mix(q.id) });
     if (topic) o.topics.add(topic.id);
@@ -165,7 +168,24 @@ export function rankedQuestions(lec, examIds = new Set()) {
   }
   list.sort((a, b) => b.score - a.score);
   const out = [];
-  for (let k = 0; out.length < quiz.length; k++) for (const o of list) if (o.items[k]) out.push({ q: o.items[k].q, weight: o.items[k].weight });
+  for (let k = 0; out.length < quiz.length; k++) list.forEach((o, place) => { const it = o.items[k]; if (it) out.push({ q: it.q, weight: it.weight, obj: lec.id + "|" + o.key, turn: k, place }); });
+  return out;
+}
+
+// Puts questions in circle order. First lap: one question of every objective that is not in `before` yet. After that the next question
+// always comes from the unit with the fewest so far (the weakest unit first), from that unit's objective with the fewest so far.
+function circle(items, before = [], first = () => 0) {
+  const units = new Map(), objs = new Map(), n = (m, k) => m.get(k) || 0, out = [];
+  const take = (x) => { units.set(x.q.lec, n(units, x.q.lec) + 1); objs.set(x.obj, n(objs, x.obj) + 1); };
+  before.forEach(take);
+  const order = (a, b) => first(a, b) || a.turn - b.turn || a.place - b.place || b.need - a.need || a.tie - b.tie;
+  let rest = [];
+  for (const x of items.slice().sort(order)) if (n(objs, x.obj)) rest.push(x); else { take(x); out.push(x); }
+  while (rest.length) {
+    let best = rest[0];
+    for (const x of rest) if ((n(units, x.q.lec) - n(units, best.q.lec) || best.need - x.need || n(objs, x.obj) - n(objs, best.obj) || order(x, best)) < 0) best = x;
+    take(best); out.push(best); rest = rest.filter((x) => x !== best);
+  }
   return out;
 }
 
@@ -180,20 +200,20 @@ export function questionsLeft(questions, history = {}) {
   return { round, left: round ? questions.length : questions.filter((q) => !passes(history[q.id]) || missed(history[q.id])).length };
 }
 
-export function importantQuestionSample(lectures, count, { shuffle, random = Math.random, history = {}, examIds = new Set(), unitNeed = () => 0 } = {}) {
+export function importantQuestionSample(lectures, count, { random = Math.random, history = {}, examIds = new Set(), unitNeed = () => 0 } = {}) {
   const pool = lectures.flatMap((lec) => {
     const need = Math.floor(unitNeed(lec) / 25), tie = random(); // weakest units first (in steps of 25 so small differences don't matter)
-    return rankedQuestions(lec, examIds).map((x, rank) => ({ ...x, rank, need, tie, h: history[x.q.id] }));
+    return rankedQuestions(lec, examIds).map((x) => ({ ...x, need, tie, h: history[x.q.id] }));
   });
-  if (count >= pool.length) return shuffle(pool.map((x) => x.q)); // everything was asked for
-  const byRank = (a, b) => a.rank - b.rank || b.need - a.need || a.tie - b.tie;
-  pool.sort(byRank);
   const { round } = questionsLeft(pool.map((x) => x.q), history);
-  const again = pool.filter((x) => missed(x.h)).sort((a, b) => b.weight - a.weight || byRank(a, b));
-  const fresh = pool.filter((x) => !missed(x.h) && passes(x.h) === round);
-  const back = Math.min(again.length, Math.max(Math.ceil(count * MISSED_SHARE), count - fresh.length));
-  const picked = [...again.slice(0, back), ...fresh.slice(0, count - back)];
-  if (picked.length < count) // too few left: a set is never short, the most important passed ones fill it (the least repeated of them first)
-    picked.push(...pool.filter((x) => !missed(x.h) && passes(x.h) > round).sort((a, b) => b.weight - a.weight || passes(a.h) - passes(b.h) || byRank(a, b)).slice(0, count - picked.length));
-  return picked.sort(byRank).map((x) => x.q); // most important first
+  const open = pool.filter((x) => missed(x.h) || passes(x.h) === round), done = pool.filter((x) => !open.includes(x));
+  const leastRepeated = (a, b) => passes(a.h) - passes(b.h), ids = (list) => list.map((x) => x.q);
+  if (count >= pool.length) return ids([...circle(open), ...circle(done, [], leastRepeated)]); // everything was asked for
+  const fresh = open.filter((x) => !missed(x.h)), wrong = open.filter((x) => missed(x.h)), freshObjs = new Set(fresh.map((x) => x.obj));
+  const again = [...circle(wrong.filter((x) => x.weight > 1)), ...circle(wrong.filter((x) => x.weight === 1))];
+  const back = again.slice(0, Math.max(Math.ceil(count * MISSED_SHARE), count - fresh.length)), only = new Set(back.map((x) => x.obj));
+  // an objective with no new question left is still covered, by one that was missed
+  const extra = again.filter((x) => !back.includes(x) && !freshObjs.has(x.obj) && !only.has(x.obj) && only.add(x.obj));
+  const picked = [...back, ...circle([...fresh, ...extra], back).slice(0, count - back.length)];
+  return ids([...circle(picked), ...circle(done, picked, leastRepeated).slice(0, count - picked.length)]); // a set is never short: passed ones fill it
 }

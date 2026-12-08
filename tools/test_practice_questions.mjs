@@ -159,5 +159,42 @@ const idsOf = (qs) => qs.map((q) => q.id);
   }
   ok(!narrow.length, "every unit spreads its topics over at least 60% of its learning objectives: " + narrow.join(", "));
 }
+/* ---------- the circle round the learning objectives, in the three real courses ---------- */
+{
+  const root = new URL("../content/", import.meta.url), read = (f) => JSON.parse(readFileSync(new URL(f, root), "utf8"));
+  const map = read("question-goals.json"), problems = [];
+  for (const subject of read("subjects.json")) {
+    const lectures = subject.lectures.map((id) => {
+      const lec = read(`${id}.json`), goals = map[id] || {}, listed = Object.values(goals).flat(), ids = new Set(idsOf(lec.quiz)), known = new Set(idsOf(lec.learningObjectives));
+      if (listed.length !== new Set(listed).size || listed.some((q) => !ids.has(q))) problems.push(`${id}: a question is listed twice or does not exist`);
+      if (ids.size !== listed.length) problems.push(`${id}: not in question-goals.json: ${[...ids].filter((q) => !listed.includes(q)).join(" ")}`);
+      if (Object.keys(goals).some((g) => !known.has(g)) || [...known].some((g) => !goals[g]?.length)) problems.push(`${id}: an objective is unknown or has no question`);
+      return { ...lec, questionGoals: Object.fromEntries(Object.entries(goals).flatMap(([g, qs]) => qs.map((q) => [q, g]))) };
+    });
+    const goalOf = new Map(lectures.flatMap((l) => Object.entries(l.questionGoals).map(([q, g]) => [q, l.id + "|" + g])));
+    const total = lectures.reduce((n, l) => n + l.learningObjectives.length, 0), pool = lectures.flatMap((l) => l.quiz).length;
+    const goals = (qs) => new Set(qs.map((q) => goalOf.get(q.id))).size, units = (qs) => new Set(qs.map((q) => q.lec)).size, name = subject.id;
+    const take = (n, history = {}, from = lectures) => importantQuestionSample(from, n, { random, history });
+    for (const n of [10, 20, 30, 40, 100]) ok(goals(take(n)) === Math.min(n, total), `${name}: ${n} questions test ${Math.min(n, total)} different objectives`);
+    const all = take(pool);
+    ok(all.length === pool && new Set(idsOf(all)).size === pool, `${name}: "All" has every question once`);
+    ok(goals(all.slice(0, total)) === total, `${name}: "All" starts with one question for each of the ${total} objectives`);
+    ok(units(all.slice(0, lectures.length)) === lectures.length && units(take(20)) === Math.min(20, lectures.length), `${name}: the first questions reach every unit`);
+    const history = {}, seen = [];
+    while (seen.length < total) { const set = take(20, history); answer(history, set); seen.push(...set); }
+    ok(goals(seen) === total && new Set(idsOf(seen)).size === seen.length, `${name}: practices of 20 go on with the objectives not asked yet until all ${total} are covered`);
+    const later = take(pool, history);
+    ok(later.slice(-seen.length).every((q) => history[q.id]) && later.length === pool, `${name}: "All" leaves what was already passed for the end`);
+    for (const lec of lectures) { const k = lec.learningObjectives.length; if (goals(take(Math.min(20, lec.quiz.length), {}, [lec])) !== k) problems.push(`${lec.id}: 20 questions don't cover its ${k} objectives`); }
+  }
+  ok(!problems.length, "question-goals.json is complete: " + problems.join("; "));
+}
+{
+  // an objective whose only question was missed is still covered, even when the missed questions' share is used up
+  const lec = makeUnit(0, 5, 6); lec.quiz = lec.quiz.filter((q) => !q.id.endsWith("review") && !/^0-4-[1-5]$/.test(q.id));
+  const history = {}; answer(history, lec.quiz.filter((q) => /-[0-1]$/.test(q.id)), () => false);
+  const set = importantQuestionSample([lec], 10, { random, history });
+  ok(set.length === 10 && set.slice(0, 5).some((q) => q.id === "0-4-0") && new Set(set.slice(0, 5).map((q) => q.id.split("-")[1])).size === 5, "missed questions: the first five still test all five objectives");
+}
 if (fails) process.exit(1);
 console.log("practice question tests passed");

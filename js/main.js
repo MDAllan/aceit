@@ -63,7 +63,8 @@ const open_ = () => LECS.filter((l) => S.hasAccess(l.subject));
 
 const gamesFor = (x) => [...new Set([...DEFAULT_GAMES, ...(x.games || []), (Array.isArray(x.order) ? x.order.length : x.order) && "order", (Array.isArray(x.sort) ? x.sort.length : x.sort) && "sort", (Array.isArray(x.calc) ? x.calc.length : x.calc) && "calc"].filter(Boolean))];
 // a light "skeleton" (ids and counts only) is enough for class and lecture lists and for progress percentages
-const skeleton = (m, subject) => ({ id: m.id, title: m.title, chapter: m.chapter, icon: m.icon, subject, learningObjectives: m.learningObjectives || [], sections: m.sections.map((id) => ({ id })), cards: m.cards.map((id) => ({ id })), quiz: m.quiz.map((id) => ({ id })), games: gamesFor(m), _full: false });
+// questionGoals: the learning objective of every question, { question id: objective id }
+const skeleton = (m, subject) => ({ id: m.id, title: m.title, chapter: m.chapter, icon: m.icon, subject, learningObjectives: m.learningObjectives || [], questionGoals: Object.fromEntries((m.goals || []).map((g, i) => [m.quiz[i], m.learningObjectives[g]?.id])), sections: m.sections.map((id) => ({ id })), cards: m.cards.map((id) => ({ id })), quiz: m.quiz.map((id) => ({ id })), games: gamesFor(m), _full: false });
 // What instructors added to a course lecture is kept apart from the course's own arrays (_base) so it can be rebuilt at any time.
 // Lecture lists carry ids, objective text and counts until the lecture is opened.
 function applyExtras(l) {
@@ -699,7 +700,7 @@ function quizStatus(questions) {
   return round ? "You've passed them all, so it starts again from the most important." : left < total ? `${total - left} passed, ${left} to go.` : "";
 }
 const QUIZ_SIZE = 10; // a lecture's quiz; the Practice tab is for longer ones
-const SHORT_QUIZ = "You get the most important questions first, from different topics. Next time you get new ones, and ones you missed can come back.";
+const SHORT_QUIZ = "The most important questions come first, and every learning objective gets one before any gets a second. Next time you get new ones, and ones you missed can come back.";
 
 /* ---------- lecture ---------- */
 const TABS = [["notes", "notes", "Notes"], ["cards", "cards", "Cards"], ["quiz", "quiz", "Quiz"], ["games", "games", "Games"]];
@@ -1087,11 +1088,12 @@ function viewPractice(v) {
       v.append(h(".card", h("h2", "Continue where you left off"), rows));
     }
     const pool = sel ? all.filter((q) => sel.has(q.lec)) : all;
-    const status = quizStatus(pool);
+    const status = quizStatus(pool), goals = (sel ? LS.filter((l) => sel.has(l.id)) : LS).reduce((n, l) => n + (l.learningObjectives || []).length, 0);
     v.append(h(".swipe", { role: "group", "aria-label": "Lectures" }, h("button.chip" + (!sel ? ".on" : ""), { onclick: () => { sel = null; draw(); } }, "All lectures"),
       ...LS.map((l) => h("button.chip" + (sel?.has(l.id) ? ".on" : ""), { onclick: () => { sel = sel || new Set(); sel.has(l.id) ? sel.delete(l.id) : sel.add(l.id); if (!sel.size) sel = null; draw(); } }, [ic(symOf(l), 15), l.title]))),
-      h(".card", h("p", `${pool.length} questions available.` + (status ? " " + status : "")),
-        h(".row", [10, 20, 30, 40, pool.length].filter((n, k, a) => n && n <= pool.length && a.indexOf(n) === k).flatMap((n) => {
+      h(".card", h("p", `${pool.length} questions available` + (goals ? `, covering ${goals} learning objective${goals === 1 ? "" : "s"}.` : ".") + (status ? " " + status : "")),
+        goals > 10 ? h("p.src", `With fewer than ${goals} questions you get the most important objectives, and your next practice goes on with the rest.`) : "",
+        h(".row", [10, 20, 30, 40, 100, pool.length].filter((n, k, a) => n && n <= pool.length && a.indexOf(n) === k).flatMap((n) => {
           const scope = sel ? [...sel].sort().join(",") : "all";
           const runKey = `practice:${cls.id}:${scope}:${n}`, saved = S.quizRun(runKey);
           return [
