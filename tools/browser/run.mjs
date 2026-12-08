@@ -8,7 +8,7 @@ import { ensureSite } from "./common.mjs";
 const site = await ensureSite();
 const dir = path.dirname(fileURLToPath(import.meta.url));
 let failed = 0;
-for (const f of ["objectives.mjs", "notes-bar.mjs", "quiz-edit.mjs", "policy-and-fonts.mjs", "workspace-demo.mjs", "real-paths.mjs", "two-step.mjs", "authoring-demo.mjs", "edit-demo.mjs", "edit-real.mjs", "a11y.mjs", "a11y-states.mjs", "a11y-phone.mjs", "account-flows.mjs", "phone-shots.mjs", "own-demo.mjs"]) {
+for (const f of ["objectives.mjs", "notes-arrows.mjs", "quiz-edit.mjs", "policy-and-fonts.mjs", "workspace-demo.mjs", "real-paths.mjs", "two-step.mjs", "authoring-demo.mjs", "edit-demo.mjs", "edit-real.mjs", "a11y.mjs", "a11y-states.mjs", "a11y-phone.mjs", "account-flows.mjs", "phone-shots.mjs", "own-demo.mjs"]) {
   const run = () => new Promise((ok) => { const c = spawn(process.execPath, [path.join(dir, f)]); let out = ""; c.stdout.on("data", (d) => (out += d)); c.stderr.on("data", (d) => (out += d)); const t = setTimeout(() => c.kill(), 900000); c.on("close", (status) => { clearTimeout(t); ok({ status, stdout: out, stderr: "" }); }); });
   let r = await run(); // not spawnSync: this process serves the site to the test while it runs
   if (r.status !== 0) { console.log(`retrying ${f} once (browser tests can be slow on a busy machine)`); r = await run(); }

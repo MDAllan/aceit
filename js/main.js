@@ -213,12 +213,10 @@ async function boot() {
 }
 
 // both bars shrink while the page scrolls down and grow back when it scrolls up (CSS reads data-bars on the root element)
-let barsHeld = false; // set by a page that moves the scroll position itself (the notes' Back and Next): that move is not the reader scrolling
 function initBars() {
   const root = document.documentElement; let last = scrollY, ticking = false;
   const update = () => {
     ticking = false; const y = Math.max(0, scrollY), dy = y - last;
-    if (barsHeld) { barsHeld = false; last = y; return; }
     if (y < 24) { root.dataset.bars = ""; last = y; return; }
     const atEnd = y + innerHeight >= root.scrollHeight - 2; // the bounce at the very bottom is not "scrolling up"
     if (dy > 8) { root.dataset.bars = "compact"; last = y; } else if (dy < -8 && !atEnd) { root.dataset.bars = ""; last = y; } else if (Math.abs(dy) > 8) last = y;
@@ -741,8 +739,8 @@ function lightbox(im) {
   const lb = h(".lightbox", { onclick: () => lb.remove() }, h("button.chip.x", { "aria-label": "Close" }, ic("x", 18), "Close"), pic(im));
   document.body.append(lb);
 }
-// The parts of a topic: each is a picture with its own explanation (some have several diagrams for one explanation). The bar at the bottom of the
-// notes moves through them. On a phone the explanation is under the picture; on a wide screen it is beside it and the picture stays in view.
+// The parts of a topic: each is a picture with its own explanation (some have several diagrams for one explanation). The arrows on the left and right
+// side of the picture move through them, and the text changes with the picture. On a wide screen the explanation is beside the picture, which stays in view.
 // rest: what belongs to the whole topic, shown after the explanation.
 function stepper(sec, X, lectureId, rest) {
   const sourceSteps = sec.steps?.length ? sec.steps : (sec.images?.length ? sec.images.map((im) => ({ img: im, bullets: [] })) : []);
@@ -752,66 +750,47 @@ function stepper(sec, X, lectureId, rest) {
   const stops = () => steps.flatMap((st, i) => Array.from({ length: figuresOf(st).length || 1 }, (_, f) => [i, f])); // every picture is one stop
   let at = 0, dir = 1;
   const figcol = h(".figcol"), txt = h("div"), el = h(".split", figcol, h(".txtcol", txt, rest));
+  const go = (d) => { const list = stops(), from = list[at][0]; at = (at + d + list.length) % list.length; dir = d; draw(list[at][0] === from); };
+  const arrow = (d) => h("button.arrow.side" + (d < 0 ? ".l" : ".r"), { "aria-label": d < 0 ? "Previous picture" : "Next picture", onclick: () => go(d) }, ic(d < 0 ? "left" : "right", 20));
   const draw = (sameText) => {
-    const list = stops(); at = Math.max(0, Math.min(at, list.length - 1));
+    const list = stops(), n = list.length, held = figcol.contains(document.activeElement) && document.activeElement.getAttribute("aria-label"); at = Math.max(0, Math.min(at, n - 1));
     if (!list.length) { el.classList.add("nofig"); return; }
     const [i, f] = list[at], st = steps[i], figures = figuresOf(st), figure = figures[f], im = figure?.img, redraw = () => draw();
     el.classList.toggle("nofig", !im);
     const caption = figures.length > 1 ? `Diagram ${f + 1} of ${figures.length}${figure.title ? " · " + figure.title : ""}` : figure?.title && figure.title !== st.title ? figure.title : "";
     figcol.replaceChildren(
-      im ? h(".fig", h("button.figbtn", { "aria-label": X?.pic ? "Edit picture" : "Enlarge picture", onclick: () => (X?.pic ? X.pic(st, redraw) : lightbox(im)) }, pic({ ...im, alt: im.alt || figure.title || sec.title }), h("span.zoom", ic(X?.pic ? "pencil" : "zoom", 14), X?.pic ? "Edit" : "Enlarge"))) : X?.addPic ? X.addPic(st, redraw) : "",
+      im ? h(".figwrap", h(".fig", h("button.figbtn", { "aria-label": X?.pic ? "Edit picture" : "Enlarge picture", onclick: () => (X?.pic ? X.pic(st, redraw) : lightbox(im)) }, pic({ ...im, alt: im.alt || figure.title || sec.title }), h("span.zoom", ic(X?.pic ? "pencil" : "zoom", 14), X?.pic ? "Edit" : "Enlarge"))), n > 1 ? [arrow(-1), arrow(1)] : "") : X?.addPic ? X.addPic(st, redraw) : "",
+      n > 1 ? h(".stepdots" + (im ? "" : ".bare"), { "data-parts": n }, im ? "" : arrow(-1), h(".mid", list.map((_, k) => h("i" + (k === at ? ".on" : ""))), h("span.src", { "aria-live": "polite" }, `${at + 1} / ${n}`)), im ? "" : arrow(1)) : "",
       caption ? h(".src", caption) : "", S.canSeeRefs() && im?.slide ? h(".src.admin", "Slide " + im.slide) : "");
     if (sameText !== true) txt.replaceChildren(X ? X.stepText(st, redraw, dir < 0) : h(".steptxt" + (dir < 0 ? ".back" : ""),
       st.title ? h("h3", md(st.title)) : "",
       (st.bullets || []).length ? h("ul.pts", st.bullets.map((x) => h("li", md(x)))) : ""));
+    if (held) figcol.querySelector(`button[aria-label="${held}"]`)?.focus({ preventScroll: true }); // the arrow keeps the keyboard focus
     const after = list[at + 1]; if (after) preload(figuresOf(steps[after[0]])[after[1]]?.img);
   };
   draw();
-  return {
-    el, at: () => at, count: () => stops().length,
-    go(d) { const list = stops(), to = list[at + d]; if (!to) return false; const same = to[0] === list[at][0]; at += d; dir = d; draw(same); return true; },
-    end() { at = stops().length - 1; draw(); },
-  };
+  return el;
 }
-const preload = (im) => { if (im?.src) pic(im); }; // the next picture is ready before Next is tapped, so the text under it does not jump
+const preload = (im) => { if (im?.src) pic(im); }; // the next picture is ready before the arrow is tapped, so the text under it does not jump
 const pageIdx = {};
 function notes(b, l) {
   const pages = [...l.sections];
   if (!pages.length && !l.table) return b.append(h(".card", { style: "margin-top:10px" }, h("p", { style: "margin:0" }, "There are no notes in this lecture yet.")));
   if (l.table) pages.push({ id: "_glance", title: l.table.title || "At a glance", slides: "", bullets: [], boxes: [], table: l.table, glance: true });
-  let i = Math.min(pageIdx[l.id] || 0, pages.length - 1), dir = 1, parts;
+  let i = Math.min(pageIdx[l.id] || 0, pages.length - 1), dir = 1;
   const last = pages.length - 1, wrap = b.parentElement;
   const readSet = () => S.progress().read[l.id] || {};
   wrap?.classList.add("reading"); // the notes may use more of a wide screen
 
-  // One bar, always in the same place above the menu: Next goes to the next picture, then to the next topic, so nobody scrolls up to find a button.
-  const atEnd = () => i === last && parts.at() >= parts.count() - 1;
-  const next = () => { if (parts.go(1)) { paintBar(); land(); } else if (i < last) { go(i + 1); land(); } };
-  const prev = () => { if (parts.go(-1)) { paintBar(); land(); } else if (i > 0) { go(i - 1, true); land(); } };
-  const finish = () => { S.markRead(l.id, pages[i].id); location.hash = `#/l/${l.id}/cards`; };
-  const backBtn = h("button.btn.alt", { onclick: prev }, ic("left", 18), "Back"), nextBtn = h("button.btn", { onclick: () => (atEnd() ? finish() : next()) });
-  const where = h(".where", { "aria-live": "polite" });
-  const paintBar = () => {
-    const n = parts.count(), end = atEnd();
-    backBtn.disabled = i === 0 && parts.at() <= 0;
-    nextBtn.classList.toggle("ok", end); nextBtn.replaceChildren(end ? "Cards" : "Next", ic("right", 18));
-    if (end) nextBtn.setAttribute("aria-label", "Practice cards"); else nextBtn.removeAttribute("aria-label");
-    where.replaceChildren(n > 1 ? h("b", { "data-parts": n }, `${parts.at() + 1} of ${n}`) : "", h("span", `Topic ${i + 1} of ${pages.length}`));
-  };
-  const head = h("div"), slot = h(".notes-slot");
-  // puts the topic (or, when a long introduction is above it, the picture) right under the Notes/Cards/Quiz/Games row
-  const land = () => {
-    const root = document.documentElement; root.dataset.bars = "compact"; barsHeld = true;
-    const el = i === 0 && parts.at() > 0 ? parts.el : slot.firstElementChild, above = parseFloat(getComputedStyle(root).getPropertyValue("--bar-h")) + (wrap?.querySelector(".tabs")?.offsetHeight || 0);
-    window.scrollTo(0, el.getBoundingClientRect().top + scrollY - above);
-  };
-  const go = (k, toEnd) => {
+  const go = (k) => {
     if (k < 0 || k > last) return;
     if (!pages[i].glance && !readSet()[pages[i].id]) floatXP("+3 XP");
     if (!pages[i].glance) S.markRead(l.id, pages[i].id);
-    dir = k > i ? 1 : -1; i = k; draw(); if (toEnd) { parts.end(); paintBar(); }
+    dir = k > i ? 1 : -1; i = k; draw();
     if (i === last && pages.every((q) => q.glance || readSet()[q.id])) confetti(60);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
+  const finish = () => { S.markRead(l.id, pages[i].id); location.hash = `#/l/${l.id}/cards`; };
   const quickCheck = () => {
     window.__next = window.__prev = null; wrap?.classList.remove("reading");
     runQuiz(b, pickQuestions(l.subject, [l], 5), "Quick check", l.color, () => { b.replaceChildren(); notes(b, l); }, { biol305: l.subject === "biol305" });
@@ -819,7 +798,7 @@ function notes(b, l) {
   const draw = () => {
     pageIdx[l.id] = i;
     const p = pages[i], refs = S.canSeeRefs(), X = E.forPage(l, p, draw); // X: the admin edit mode tools for this topic (null for everyone else)
-    const sel = h("select", { "aria-label": "Jump to topic", onchange: (e) => { go(+e.target.value); land(); } }, pages.map((q, k) => h("option", { value: k, selected: k === i }, `${k + 1}. ${q.title}`)));
+    const sel = h("select", { "aria-label": "Jump to topic", onchange: (e) => go(+e.target.value) }, pages.map((q, k) => h("option", { value: k, selected: k === i }, `${k + 1}. ${q.title}`)));
     const boxes = (p.boxes || []).filter((x) => x.type !== "trap" || refs);
     const objectives = l.learningObjectives || [];
     const objectiveCount = objectives.filter((o) => S.objectiveDone(l.id, o.id)).length;
@@ -831,32 +810,32 @@ function notes(b, l) {
       } });
       return h("label.check.learning-objective", input, h("span", md(o.text)));
     })) : "";
-    parts = stepper(p, X, l.id, [
+    const parts = stepper(p, X, l.id, [
       l.subject === "erth209" ? geologyVisual(l.id, p) : "",
       X ? X.bullets() : (p.bullets || []).length ? h("ul.pts", p.bullets.map((x) => h("li", md(x)))) : "",
       boxes.map((x) => acc(x.type, ic(BOX[x.type][0], 18), BOX[x.type][1], X ? X.box(x) : md(x.text), !!X)),
     ]);
-    head.replaceChildren(
+    b.replaceChildren(
       h(".pager", h("button.arrow", { "aria-label": "Previous topic", disabled: i === 0, onclick: () => go(i - 1) }, ic("left", 22)), h(".mid", sel), h("button.arrow", { "aria-label": "Next topic", disabled: i === last, onclick: () => go(i + 1) }, ic("right", 22))),
-      h(".dots", pages.map((q, k) => h("i" + (k === i ? ".on" : readSet()[q.id] ? ".done" : "")))));
-    slot.replaceChildren(
+      h(".dots", pages.map((q, k) => h("i" + (k === i ? ".on" : readSet()[q.id] ? ".done" : "")))),
       h(".card.page" + (dir < 0 ? ".back" : ""),
         h("h2", X ? X.title() : p.title, refs && p.slides ? h("span.refchip", "Slides " + p.slides) : "", p.custom && !p.own ? h("span.pill.mute", { style: "font-size:.7rem" }, "Your instructor") : "", p.draft ? h("span.pill.bad", { style: "font-size:.7rem" }, "Draft") : ""),
         X && i === 0 ? X.intro() : i === 0 && l.intro ? h("p", { style: "color:var(--mute);margin:0 0 6px" }, md(l.intro)) : "",
-        parts.el,
+        parts,
         p.table ? (p.glance ? table(p.table) : acc("cmp", ic("chart", 18), "Compare table", table(p.table), false)) : "",
         objectives.length ? acc("objectives", ic("check", 18), h("span", "Learning objectives ", objectiveCountLabel), objectiveList, false) : "",
         X ? X.pageTools() : "",
         refs && p.sourceNotes ? h(".src.admin", "Source: " + p.sourceNotes.join(" · ")) : "",
       ),
-      i === last && l.quiz?.length >= 5 ? h(".row", { style: "justify-content:center;margin-top:12px" }, h("button.btn.alt", { onclick: quickCheck }, "⚡ Quick check")) : "",
+      h(".row", { style: "justify-content:space-between;margin-top:12px" },
+        h("button.btn.alt", { disabled: i === 0, onclick: () => go(i - 1) }, ic("left", 18), "Back"),
+        i === last && l.quiz?.length >= 5 ? h("button.btn.alt", { onclick: quickCheck }, "⚡ Quick check") : "",
+        i === last ? h("button.btn.ok", { onclick: finish }, "Practice cards", ic("right", 18)) : h("button.btn", { onclick: () => go(i + 1) }, "Next", ic("right", 18))),
     );
-    paintBar();
     preload(pages[i + 1]?.steps?.[0]?.img);
   };
-  window.__next = next; window.__prev = prev;
+  window.__next = () => go(i + 1); window.__prev = () => go(i - 1);
   draw();
-  b.append(h(".notes", head, slot, h(".notebar", { role: "group", "aria-label": "Move through the notes" }, backBtn, where, nextBtn)));
 }
 
 /* ----- flashcards ----- */
