@@ -137,7 +137,7 @@ export const SYM = {
   interior: "layers", plates: "plates", minerals: "gem", igneous: "volcano", sedimentary: "strata", metamorphism: "gear", strat: "hourglass", fossils: "spiral", biography: "globe",
   scale: "galaxy", timesky: "clock", motion: "rocket", conserve: "bolt", gravity: "orbit", light: "wave", matter: "atom",
   deformation: "mountain", streams: "wave", groundwater: "layers", resources: "gem", glaciers: "mountain", globalchange: "chart", oceans: "wave",
-  biol305: "heart", biobasics: "person", cellgrowth: "cell", nervous: "brain", digestive: "spiral", respiratory: "wind", cardio: "heart", endocrine: "bolt", immune: "shieldcheck", urinary: "spiral", reproductive: "cell", placenta: "heart", atmospheres: "wave", solarlife: "cell", jovian: "orbit", smallbodies: "orbit",
+  biol305: "heart", biobasics: "person", cellgrowth: "cell", nervous: "brain", digestive: "spiral", respiratory: "wind", cardio: "heart", endocrine: "bolt", immune: "shieldcheck", urinary: "spiral", reproductive: "cell", placenta: "heart", atmospheres: "wave", jovian: "orbit", smallbodies: "orbit",
 };
 export const symOf = (x) => x.sym || SYM[x.id] || "notes"; // x.sym: the symbol an instructor picked for their class
 export function symTile(x, size = 52) {
