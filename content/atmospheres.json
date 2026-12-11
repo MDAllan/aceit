@@ -3014,6 +3014,330 @@
  ],
  "quiz": [
   {
+   "id": "a7-atm-01",
+   "q": "Which of the following worlds has the most substantial atmosphere?",
+   "options": [
+    "Earth",
+    "the Moon",
+    "Mars",
+    "Mercury",
+    "Venus"
+   ],
+   "answer": 4,
+   "why": "Venus has by far the thickest atmosphere of the terrestrial planets.",
+   "source": "Assignment 7 Q1"
+  },
+  {
+   "id": "a7-atm-02",
+   "q": "Which of the following planets has the least substantial atmosphere?",
+   "options": [
+    "Neptune",
+    "Mercury",
+    "Mars",
+    "Earth",
+    "Venus"
+   ],
+   "answer": 1,
+   "why": "Mercury's low gravity cannot hold much atmosphere; it has only an exosphere.",
+   "source": "Assignment 7 Q2"
+  },
+  {
+   "id": "a7-atm-03",
+   "q": "Approximately how much more massive is Venus's atmosphere than Mars's?",
+   "options": [
+    "10",
+    "100",
+    "1000",
+    "10,000",
+    "10,000,000,000,000,000"
+   ],
+   "answer": 3,
+   "why": "Venus's thick CO₂ atmosphere is roughly 10,000 times more massive than Mars's thin one.",
+   "source": "Assignment 7 Q3"
+  },
+  {
+   "id": "a7-atm-04",
+   "q": "Which of the following best describes the nature and origin of the exospheres of the Moon and Mercury?",
+   "options": [
+    "Thin atmospheres produced by outgassing with troposphere and stratosphere layers",
+    "Thin exospheres with gas from solar wind and photon impacts",
+    "Only small amounts of gas left from early outgassing",
+    "Thin tropospheres from vaporization"
+   ],
+   "answer": 1,
+   "why": "The Moon and Mercury have exospheres—no troposphere or stratosphere.",
+   "source": "Assignment 7 Q4"
+  },
+  {
+   "id": "a7-atm-05",
+   "q": "Which of the following is NOT a way that atmospheres can lose mass?",
+   "options": [
+    "Impact blasting",
+    "Solar wind stripping",
+    "Gravitational pull from passing comets",
+    "Thermal escape"
+   ],
+   "answer": 2,
+   "why": "Passing comets have negligible gravitational effect.",
+   "source": "Assignment 7 Q5"
+  },
+  {
+   "id": "a7-atm-06",
+   "q": "Which correctly lists pressure units in order of increasing magnitude?",
+   "options": [
+    "1 bar, 1 psi, 1 kPa, 1 atm",
+    "1 kPa, 1 psi, 1 atm, 1 bar",
+    "1 kPa, 1 psi, 1 bar, 1 atm",
+    "1 bar, 1 kPa, 1 atm, 1 psi"
+   ],
+   "answer": 2,
+   "why": "1 kPa < 1 psi < 1 bar < 1 atm.",
+   "source": "Assignment 7 Q6"
+  },
+  {
+   "id": "a7-atm-07",
+   "q": "Which would decrease atmospheric pressure?",
+   "options": [
+    "Increasing particles",
+    "Increasing planet mass",
+    "Replacing heavy molecules with light ones",
+    "Increasing temperature"
+   ],
+   "answer": 2,
+   "why": "Lighter molecules mean less total mass of gas, lowering pressure.",
+   "source": "Assignment 7 Q7"
+  },
+  {
+   "id": "a7-atm-08",
+   "q": "Why does atmospheric pressure decrease with altitude?",
+   "options": [
+    "Temperature decreases",
+    "Gravity weakens",
+    "Less atmosphere above you",
+    "Fewer greenhouse gases"
+   ],
+   "answer": 2,
+   "why": "Pressure is caused by the weight of gas above. Higher up = less gas above.",
+   "source": "Assignment 7 Q8"
+  },
+  {
+   "id": "a7-atm-09",
+   "q": "What is a magnetosphere?",
+   "options": [
+    "Layer where magnetic field is generated",
+    "Uppermost atmosphere layer",
+    "Region where planet's field traps charged particles",
+    "Aurora region"
+   ],
+   "answer": 2,
+   "why": "Magnetosphere is where the planet's magnetic field dominates space.",
+   "source": "Assignment 7 Q9"
+  },
+  {
+   "id": "a7-atm-10",
+   "q": "Which does NOT affect planetary temperature?",
+   "options": [
+    "Atmosphere thickness",
+    "Axial tilt",
+    "Orbital period",
+    "Rotation rate",
+    "Albedo"
+   ],
+   "answer": 2,
+   "why": "Orbital period sets distance but not direct temperature effect.",
+   "source": "Assignment 7 Q10"
+  },
+  {
+   "id": "a7-atm-11",
+   "q": "About what fraction of Earth's atmosphere is CO₂?",
+   "options": [
+    "95%",
+    "Less than 0.1%",
+    "20%",
+    "80%",
+    "1%"
+   ],
+   "answer": 1,
+   "why": "About 78% N₂, 21% O₂, <0.1% CO₂.",
+   "source": "Assignment 7 Q11"
+  },
+  {
+   "id": "a7-atm-12",
+   "q": "Which are greenhouse gases: CO₂, H₂O, N₂, O₂?",
+   "options": [
+    "CO₂ and N₂",
+    "All except O₂",
+    "Only CO₂",
+    "All four",
+    "CO₂ and H₂O"
+   ],
+   "answer": 4,
+   "why": "CO₂ and H₂O absorb IR; N₂ and O₂ do not.",
+   "source": "Assignment 7 Q12"
+  },
+  {
+   "id": "a7-atm-13",
+   "q": "Which gas absorbs ultraviolet light best?",
+   "options": [
+    "O₂",
+    "Hydrogen",
+    "N₂",
+    "O₃ (ozone)",
+    "CO₂"
+   ],
+   "answer": 3,
+   "why": "Ozone in the stratosphere absorbs UV and protects the surface.",
+   "source": "Assignment 7 Q13"
+  },
+  {
+   "id": "a7-atm-14",
+   "q": "Rank by greenhouse effect strength, weakest to strongest: Mercury, Venus, Earth, Mars",
+   "options": [
+    "Mars, Mercury, Earth, Venus",
+    "Mercury, Venus, Earth, Mars",
+    "Mercury, Earth, Mars, Venus",
+    "Mars, Earth, Venus, Mercury",
+    "Mercury, Mars, Earth, Venus"
+   ],
+   "answer": 3,
+   "why": "Mercury: no atmosphere. Mars: weak. Earth: moderate. Venus: strongest.",
+   "source": "Assignment 7 Q14"
+  },
+  {
+   "id": "a7-atm-15",
+   "q": "Which correctly describes the greenhouse effect?",
+   "options": [
+    "Prevents convection like a greenhouse roof",
+    "Slows escape of infrared",
+    "Absorbs and re-emits IR back toward surface",
+    "Absorbs IR and heats atmosphere which warms surface"
+   ],
+   "answer": 2,
+   "why": "Correct: surface emits IR, greenhouse gases absorb and re-emit it in random directions, some returns to surface.",
+   "source": "Assignment 7 Q15"
+  },
+  {
+   "id": "a7-atm-16",
+   "q": "Layers of atmosphere lowest to highest altitude?",
+   "options": [
+    "Stratosphere, thermosphere, troposphere, exosphere",
+    "Troposphere, stratosphere, thermosphere, exosphere",
+    "Troposphere, stratosphere, exosphere, thermosphere",
+    "Exosphere, troposphere, stratosphere, thermosphere",
+    "Stratosphere, troposphere, exosphere, thermosphere"
+   ],
+   "answer": 1,
+   "why": "Troposphere (weather), stratosphere (ozone), thermosphere (hot), exosphere (escaping gas).",
+   "source": "Assignment 7 Q16"
+  },
+  {
+   "id": "a7-atm-17",
+   "q": "Why doesn't Mars have a stratosphere?",
+   "options": [
+    "No UV-absorbing gas",
+    "Weak magnetic field",
+    "No greenhouse gases",
+    "Too small",
+    "Too far from Sun"
+   ],
+   "answer": 0,
+   "why": "Stratosphere forms where ozone concentrates. Mars has no ozone.",
+   "source": "Assignment 7 Q17"
+  },
+  {
+   "id": "a7-atm-18",
+   "q": "What is a stratosphere?",
+   "options": [
+    "Absorbs UV",
+    "Lowest layer",
+    "Absorbs visible light",
+    "Highest layer",
+    "Absorbs X-rays"
+   ],
+   "answer": 0,
+   "why": "Stratosphere is defined by ozone which absorbs UV.",
+   "source": "Assignment 7 Q18"
+  },
+  {
+   "id": "a7-atm-19",
+   "q": "What is the ionosphere?",
+   "options": [
+    "Above exosphere",
+    "Has ozone",
+    "Part of troposphere with ions",
+    "Ionized part of thermosphere"
+   ],
+   "answer": 3,
+   "why": "Ionosphere is ionized thermosphere where UV/X-rays strip electrons.",
+   "source": "Assignment 7 Q19"
+  },
+  {
+   "id": "a7-atm-20",
+   "q": "Why convection in troposphere but not stratosphere?",
+   "options": [
+    "Ozone in stratosphere",
+    "Temperature changes reversed",
+    "Cloud formation differences",
+    "Pressure differences"
+   ],
+   "answer": 1,
+   "why": "Convection needs warm below, cool above. Troposphere: cools with altitude. Stratosphere: warms.",
+   "source": "Assignment 7 Q20"
+  },
+  {
+   "id": "a7-atm-21",
+   "q": "Role of global circulation cells?",
+   "options": [
+    "Create severe weather",
+    "Cause hurricanes",
+    "Transport heat to poles",
+    "Maintain polar caps"
+   ],
+   "answer": 2,
+   "why": "Circulation cells move warm air to poles and cool air back, distributing heat.",
+   "source": "Assignment 7 Q21"
+  },
+  {
+   "id": "a7-atm-22",
+   "q": "What is the Coriolis effect?",
+   "options": [
+    "Explains toilet flushing",
+    "Straight motion appears curved due to rotation",
+    "Atmospheric objects curve",
+    "Spinning objects curve"
+   ],
+   "answer": 1,
+   "why": "Coriolis effect is illusion from rotating reference frame.",
+   "source": "Assignment 7 Q22"
+  },
+  {
+   "id": "a7-atm-23",
+   "q": "NOT caused by Coriolis on Earth?",
+   "options": [
+    "Hurricane swirl direction",
+    "Drain swirl direction",
+    "Northward deflection",
+    "Circulation cell splitting"
+   ],
+   "answer": 1,
+   "why": "Drain swirl is too small-scale; depends on initial motion, not Coriolis.",
+   "source": "Assignment 7 Q23"
+  },
+  {
+   "id": "a7-atm-24",
+   "q": "Why is Coriolis effect weaker on Venus?",
+   "options": [
+    "Thicker atmosphere",
+    "Hotter",
+    "Rotates much slower",
+    "Rotates backward",
+    "Smaller"
+   ],
+   "answer": 2,
+   "why": "Coriolis depends on rotation rate. Venus rotates extremely slowly (243 Earth days).",
+   "source": "Assignment 7 Q24"
+  },
+  {
    "id": "atm-f1",
    "q": "Which of these is NOT one of the main things an atmosphere does for a world?",
    "options": [
@@ -3295,1652 +3619,6 @@
    "answer": 4,
    "why": "Carbon monoxide (and sulfur dioxide) are pollutants but not greenhouse gases. Methane, ozone and halocarbons are both; CO₂ is a greenhouse gas but not listed as a pollutant.",
    "source": "Ch10.1 pt1 slide 12"
-  },
-  {
-   "id": "atm-f9",
-   "q": "Which trace gas in Earth's air is BOTH a pollutant and a greenhouse gas?",
-   "options": [
-    "Carbon monoxide",
-    "Sulfur dioxide",
-    "Methane",
-    "Argon",
-    "Nitrogen"
-   ],
-   "answer": 2,
-   "why": "Methane, like ozone and the halocarbons, is both. Carbon monoxide and sulfur dioxide are pollutants but not greenhouse gases; argon and nitrogen are neither.",
-   "source": "Ch10.1 pt1 slide 12"
-  },
-  {
-   "id": "atm-f11",
-   "q": "Which statement about Earth's greenhouse gases is correct?",
-   "options": [
-    "Nitrogen is the most important one, because it is the most abundant",
-    "They are only trace gases, yet they cause all of Earth's greenhouse warming",
-    "Carbon dioxide is the main gas in Earth's air",
-    "They warm the planet by absorbing visible sunlight",
-    "Ozone is the only one, which is why Earth alone has a greenhouse effect"
-   ],
-   "answer": 1,
-   "why": "Water vapour, CO₂, methane, ozone and the halocarbons are all trace gases on Earth, yet they do all the warming because they absorb infrared. Nitrogen is the most abundant gas but not a greenhouse gas, CO₂ is only a trace on Earth, visible light passes through, and Venus and Mars have greenhouse effects too.",
-   "source": "Ch10.1 pt1 slide 12; pt4 slide 7"
-  },
-  {
-   "id": "atm-7",
-   "q": "Greenhouse gases warm a planet mainly by doing what?",
-   "options": [
-    "Absorbing and re-emitting infrared light from the surface",
-    "Absorbing visible sunlight before it ever reaches the ground",
-    "Reflecting incoming sunlight straight back out to space",
-    "Blocking the charged particles of the solar wind",
-    "Ionizing the thin gas molecules high in the thermosphere"
-   ],
-   "answer": 0,
-   "why": "Visible light passes through and warms the ground; the ground gives off infrared, which greenhouse gases absorb and re-emit, partly back down.",
-   "source": "Ch10.1 pt1 slide 12; pt3 slide 2"
-  },
-  {
-   "id": "atm-f10",
-   "q": "What property does every greenhouse gas share?",
-   "options": [
-    "It makes up most of the atmosphere",
-    "It is a pollutant made by people",
-    "It absorbs visible sunlight",
-    "It reflects sunlight back to space",
-    "It absorbs infrared light and re-emits it"
-   ],
-   "answer": 4,
-   "why": "A greenhouse gas is one that absorbs (and re-emits) infrared. Greenhouse gases are only trace gases on Earth, several are natural (water vapour, CO₂), and they let visible sunlight through rather than absorbing or reflecting it.",
-   "source": "Ch10.1 pt1 slide 12; pt3 slide 2"
-  },
-  {
-   "id": "atm-x8-6",
-   "q": "Which of the following correctly lists common pressure units in order of increasing magnitude?",
-   "options": [
-    "1 bar, 1 pound per square inch, 1 kilopascal, 1 atmosphere.",
-    "1 kilopascal, 1 pound per square inch, 1 atmosphere, 1 bar.",
-    "1 kilopascal, 1 pound per square inch, 1 bar, 1 atmosphere.",
-    "1 bar, 1 kilopascal, 1 atmosphere, 1 pound per square inch."
-   ],
-   "answer": 2,
-   "why": "A kilopascal is 1,000 Pa; a psi is several kPa; a bar is about 100 kPa; an atmosphere is slightly more than a bar. So kPa < psi < bar < atm.",
-   "source": "Owner's Practice Test 4 (Q6)"
-  },
-  {
-   "id": "atm-12",
-   "q": "Which statement about pressure units is correct?",
-   "options": [
-    "1 atm is slightly more than 1 bar",
-    "1 bar is slightly more than 1 atm",
-    "1 psi is more than 1 bar",
-    "1 kPa is more than 1 psi",
-    "1 Pa is about the air pressure at sea level"
-   ],
-   "answer": 0,
-   "why": "From smallest to largest: Pa < kPa < psi < bar < atm. A bar and an atmosphere are both about 100 kPa, with the atmosphere slightly larger. A psi is only several kPa, so it is far below a bar but above a kPa, and a single pascal is tiny; sea-level pressure is about 1 atm.",
-   "source": "Ch10.1 pt2 slides 1, 4"
-  },
-  {
-   "id": "atm-f13",
-   "q": "Which of these pressures is closest to the air pressure at sea level on Earth?",
-   "options": [
-    "1 kPa",
-    "1 bar",
-    "1 psi",
-    "1 Pa"
-   ],
-   "answer": 1,
-   "why": "Sea-level pressure is about 1 atm, and 1 bar is only slightly less than 1 atm. A psi is only several kPa, a kPa is a thousand pascals, and 1 Pa (one newton per square metre) is tiny.",
-   "source": "Ch10.1 pt2 slides 1, 4"
-  },
-  {
-   "id": "atm-f12",
-   "q": "A tire gauge shows both kilopascals and pounds per square inch. Why is the kilopascal reading a much bigger number than the psi reading?",
-   "options": [
-    "One kPa is several psi, so each kPa step on the dial is bigger",
-    "Kilopascals measure the force on the tire, while psi measure its pressure",
-    "The kPa scale also adds in the air pressure outside the tire",
-    "One psi is several kPa, so the same pressure needs a bigger number in kPa",
-    "The two scales measure the pressure in different parts of the tire"
-   ],
-   "answer": 3,
-   "why": "Both scales show the same pressure. The smaller the unit, the bigger the number: a kPa is smaller than a psi (one psi is several kPa), so the kPa reading is several times larger. Both are units of pressure.",
-   "source": "Ch10.1 pt2 slide 1",
-   "img": {
-    "src": "img/atmospheres/gauge_p2-1.webp",
-    "alt": "A round pressure gauge with two scales, kilopascals and pounds per square inch."
-   }
-  },
-  {
-   "id": "atm-x8-8",
-   "q": "Why does atmospheric pressure decrease as you go higher in altitude on Earth?",
-   "options": [
-    "Temperature decreases with altitude and lower temperature tends to mean lower pressure.",
-    "Gravity gets much weaker with altitude.",
-    "The weight of the atmosphere above you decreases with altitude.",
-    "There are fewer greenhouse gases at higher altitude."
-   ],
-   "answer": 2,
-   "why": "Pressure at any height comes from the weight of the air above it. The higher you go, the less air is left above you. Gravity barely changes over the height of the atmosphere.",
-   "source": "Owner's Practice Test 4 (Q8)"
-  },
-  {
-   "id": "atm-x8-7",
-   "q": "Which of the following would decrease the pressure of an atmosphere?",
-   "options": [
-    "Increasing the number of particles.",
-    "Increasing the mass of the planet.",
-    "Exchanging heavier molecules for lighter ones.",
-    "Increasing its temperature."
-   ],
-   "answer": 2,
-   "why": "Surface pressure is the weight of the air above. Lighter molecules make the same column weigh less. More particles, stronger gravity (a more massive planet) or higher temperature all raise pressure.",
-   "source": "Owner's Practice Test 4 (Q7)"
-  },
-  {
-   "id": "atm-f14",
-   "q": "Imagine Mars had exactly the same mass of air above each square metre as Earth. Why would its surface pressure still be lower than Earth's?",
-   "options": [
-    "Mars is colder, so its air has no weight",
-    "Its CO₂ molecules are lighter than nitrogen molecules",
-    "Mars's weaker gravity makes the same air weigh less",
-    "Mars has no magnetosphere to hold its air down",
-    "Pressure does not depend on the air above, only on temperature"
-   ],
-   "answer": 2,
-   "why": "Surface pressure is the weight of the air above. The same mass of air weighs less under weaker gravity, so Mars's pressure would be lower. Cold air still has weight, CO₂ molecules are actually heavier than N₂, and a magnetic field does not hold neutral gas down.",
-   "source": "Ch10.1 pt2 slides 2-4; Book 10.1"
-  },
-  {
-   "id": "atm-16",
-   "q": "Calgary sits well above sea level. How does its air pressure compare with sea level, and why?",
-   "options": [
-    "Lower, because there is less air above it pressing down",
-    "Higher, because it is closer to space",
-    "Lower, because gravity is much weaker there",
-    "The same, because air pressure does not change within the lowest layer",
-    "Higher, because the air there is colder and denser"
-   ],
-   "answer": 0,
-   "why": "Pressure at any height is the weight of the air above it. A higher place has less air overhead, so its pressure is lower than at sea level. Gravity barely changes over that height, and pressure falls steadily with altitude, even within the lowest layer.",
-   "source": "Ch10.1 pt2 slide 4"
-  },
-  {
-   "id": "atm-15",
-   "q": "An elephant and a person stand side by side at sea level. Which is true?",
-   "options": [
-    "Same pressure; more total force on the elephant",
-    "The air pressure on the person is greater",
-    "The air pressure on the elephant is greater",
-    "Both the pressure and the total force are equal",
-    "The air exerts no pressure on either of them"
-   ],
-   "answer": 0,
-   "why": "Air pressure is the same for both. The elephant has more surface, so the total force on it is larger.",
-   "source": "Ch10.1 pt2 slide 3",
-   "img": {
-    "src": "img/atmospheres/marbles_p2-3.webp",
-    "alt": "A large glass jug of marbles with red arrows pushing in from the top, bottom, left and right toward one point in the middle."
-   }
-  },
-  {
-   "id": "atm-13",
-   "q": "If the same force is spread over half the area, what happens to the pressure?",
-   "options": [
-    "Half as large",
-    "Unchanged",
-    "Twice as large",
-    "Four times as large",
-    "A quarter as large"
-   ],
-   "answer": 2,
-   "why": "P = F / A. Halving A with F unchanged doubles P. It does not halve: a smaller area concentrates the same force.",
-   "source": "Ch10.1 pt2 slide 1"
-  },
-  {
-   "id": "atm-17",
-   "q": "Why is air near the ground much denser than air high up?",
-   "options": [
-    "Air near the ground is colder, so it shrinks",
-    "Clouds push the air down toward the ground",
-    "Gravity is weaker near the ground than up high",
-    "Oxygen sinks to the bottom while nitrogen rises",
-    "Air is compressible; the air above squeezes it"
-   ],
-   "answer": 4,
-   "why": "Air can be compressed, so low air is squashed by everything above it and is denser. That is also why breathing is harder at high elevations.",
-   "source": "Ch10.1 pt2 slide 5"
-  },
-  {
-   "id": "atm-18",
-   "q": "By the ideal gas law PV = nRT, what mainly happens when air that is free to expand is heated?",
-   "options": [
-    "Decrease its volume and make it denser",
-    "Increase its volume, so it is less dense",
-    "Increase its density as it heats up",
-    "Lower its temperature as it expands",
-    "Remove gas particles from the air"
-   ],
-   "answer": 1,
-   "why": "Raising T raises P or V; with nothing holding the air in, the volume grows, so the air becomes less dense and rises.",
-   "source": "Ch10.1 pt2 slide 6"
-  },
-  {
-   "id": "atm-f15",
-   "q": "A balloon is warmed by a candle and grows larger. What does the ideal gas law say is happening?",
-   "options": [
-    "The heat adds new air molecules to the balloon until it is full",
-    "The warm rubber shrinks and squeezes the gas outward against the walls",
-    "Warm gas weighs more, so its extra weight stretches the balloon wider",
-    "Heating lowers the pressure inside, so the outside air pulls the walls out",
-    "Faster molecules push harder, so it grows until inside and outside pressures balance"
-   ],
-   "answer": 4,
-   "why": "PV = nRT: raising T raises P or V. Faster molecules push the walls out until the pressures balance again. No molecules are added (adding them is the other way to inflate a balloon), and heating raises, not lowers, the pressure inside.",
-   "source": "Ch10.1 pt2 slide 6",
-   "img": {
-    "src": "img/atmospheres/balloons_p2-6.webp",
-    "alt": "Three balloons with arrows for moving air molecules: one balanced, one being blown up with more molecules and one heated by a candle so its molecules move faster."
-   }
-  },
-  {
-   "id": "atm-f16",
-   "q": "Which sequence correctly describes convection in the atmosphere?",
-   "options": [
-    "Cold air rises because it is denser, then warms up and sinks again",
-    "Ground-warmed air expands and rises; high up it cools and sinks again",
-    "Warm air sinks because heat is heavy, then cools down and rises again",
-    "Air rises only where the solar wind heats it, then falls back as rain",
-    "Air sinks wherever the pressure is lowest and never comes back up"
-   ],
-   "answer": 1,
-   "why": "Warming makes air expand (PV = nRT), so it is less dense than the air around it and rises; higher up it cools, becomes denser and sinks back. Denser air sinks rather than rises, and 'heat' itself has no weight.",
-   "source": "Ch10.1 pt2 slide 6"
-  },
-  {
-   "id": "atm-14",
-   "q": "Why do pressure and density work well for describing the atmosphere?",
-   "options": [
-    "They are intensive: independent of size",
-    "They grow larger as the system grows",
-    "They stay the same at every altitude",
-    "They only apply to solids and liquids",
-    "They are measured in newtons and kilograms"
-   ],
-   "answer": 0,
-   "why": "Pressure and density are intensive partners of force and mass: the same property, but independent of the size of the system.",
-   "source": "Ch10.1 pt2 slide 2"
-  },
-  {
-   "id": "atm-x8-5",
-   "q": "Which of the following is NOT a way that atmospheres can lose mass?",
-   "options": [
-    "Impactors can blast out material from both the surface and the atmosphere into space.",
-    "The solar wind can knock atmospheric particles into space.",
-    "Gravitational forces exerted by passing comets and asteroids can pull material off of the atmosphere of a planet.",
-    "Cool temperatures can cause atmospheric particles to condense into solids on a planet's surface."
-   ],
-   "answer": 2,
-   "why": "Real loss processes are thermal escape, solar wind stripping, large impacts, condensation and chemical reactions with the surface. Passing comets and asteroids are far too small for their gravity to pull air away.",
-   "source": "Owner's Practice Test 4 (Q5)"
-  },
-  {
-   "id": "ah-9",
-   "q": "Which pair of processes removes gas from an atmosphere PERMANENTLY?",
-   "options": [
-    "Thermal escape and solar wind stripping",
-    "Condensation and chemical reactions",
-    "Outgassing and vaporization",
-    "Condensation and thermal escape",
-    "Chemical reactions and solar wind stripping"
-   ],
-   "answer": 0,
-   "why": "Thermal escape and solar wind stripping send gas into space. Condensation and chemical reactions only move gas to the surface or interior, and could be reversed if conditions change.",
-   "source": "Book 10.2, p. 292 (Figure 10.21)",
-   "img": {
-    "src": "img/atmhistory/gen_gas_losses.webp",
-    "alt": "Four ways a rocky world loses gas. Can be undone if conditions change: condensation (gas falls back as rain, snow or frost) and chemical reactions (gas locked into rock or metal). Permanent: thermal escape (fast particles high up reach escape velocity) and solar wind stripping where there is no magnetosphere."
-   }
-  },
-  {
-   "id": "atm-f57",
-   "q": "Which of these is NOT a way a planet's atmosphere gains gas?",
-   "options": [
-    "Volcanic outgassing",
-    "Evaporation of surface liquids",
-    "Photons and particles knocking atoms off the surface",
-    "The greenhouse effect producing new CO₂",
-    "Living things releasing gases"
-   ],
-   "answer": 3,
-   "why": "The greenhouse effect warms a surface; it creates no gas. The other four are real gains: outgassing, evaporation/sublimation, impacts of particles and photons, and (on Earth) life.",
-   "source": "Ch10.1 pt2 slide 7; practice final x9-4"
-  },
-  {
-   "id": "atm-f17",
-   "q": "Which kind of world loses atmospheric gas to thermal escape most easily?",
-   "options": [
-    "A large world far from the Sun",
-    "A large world close to the Sun",
-    "A small world far from the Sun",
-    "A small world close to the Sun",
-    "All worlds lose gas to thermal escape equally"
-   ],
-   "answer": 3,
-   "why": "Thermal escape is strongest where gravity is weak (small worlds have a low escape velocity) and where the gas is hot and fast (worlds near the Sun). A large, distant world holds its gas best; a small distant one or a large close one is in between.",
-   "source": "Ch10.1 pt2 slide 8; Book 10.2, p. 292"
-  },
-  {
-   "id": "atm-f18",
-   "q": "None of the rocky planets kept the hydrogen and helium they formed with, yet Venus, Earth and Mars still have heavier gases. Why?",
-   "options": [
-    "Light gases move fast and escape easily; heavier outgassed gases were held",
-    "Hydrogen and helium were all turned into carbon dioxide over time",
-    "The solar wind removes only light gases and never touches heavy ones",
-    "The heavier gases were all delivered later by impacts from the Moon",
-    "Hydrogen and helium sank down into the planets' metal cores"
-   ],
-   "answer": 0,
-   "why": "At the same temperature, lighter gases move faster, so small, warm rocky planets lost their hydrogen and helium to thermal escape. Heavier gases such as CO₂, N₂ and water vapour, released later by volcanoes, move slowly enough to be kept. Hydrogen and helium did not turn into CO₂ or sink into cores.",
-   "source": "Book 10.2, p. 292"
-  },
-  {
-   "id": "atm-f19",
-   "q": "Impacts appear both on the list of ways to gain gas and on the list of ways to lose it. How can that be?",
-   "options": [
-    "Impacts add gas in a planet's summer and remove gas in its winter",
-    "Impacts on the day side add gas, while impacts on the night side remove it",
-    "Small particle and photon impacts add atoms; large impacts blast gas away",
-    "Comet impacts always add gas, while asteroid impacts always remove gas",
-    "It is a mistake: impacts only ever remove gas from an atmosphere"
-   ],
-   "answer": 2,
-   "why": "Size makes the difference. Micrometeorites, solar wind particles and high-energy photons knock atoms off a surface and add them to the air (that is all the air Mercury and the Moon have). A large impact can blast gas away into space.",
-   "source": "Ch10.1 pt2 slides 7-8"
-  },
-  {
-   "id": "atm-f20",
-   "q": "Why does a strong magnetosphere help a planet keep its atmosphere?",
-   "options": [
-    "Its magnetic force pulls the gas molecules down toward the ground",
-    "It stops the gas from freezing and condensing onto the surface",
-    "It blocks sunlight, which keeps the upper atmosphere cool",
-    "It stops volcanoes from releasing gas into the air",
-    "It deflects the solar wind, which could otherwise strip away gas"
-   ],
-   "answer": 4,
-   "why": "Solar wind stripping is a permanent loss on worlds without a protective magnetosphere. A magnetic field acts on charged particles, not on neutral gas, and it does not block sunlight or affect volcanoes or condensation.",
-   "source": "Ch10.1 pt3 slide 9; Book 10.2, p. 292"
-  },
-  {
-   "id": "atm-f21",
-   "q": "On a cold planet, part of the atmosphere freezes onto the ground as frost. Which statement about this loss is correct?",
-   "options": [
-    "It is thermal escape, so the gas is gone for good",
-    "It is condensation, a loss that can be undone if the planet warms",
-    "It is solar wind stripping, so the gas has left the planet",
-    "It sends the gas back into the planet's interior forever",
-    "It is not a loss at all, because frost is still part of the atmosphere"
-   ],
-   "answer": 1,
-   "why": "Gas freezing onto the surface is condensation. The gas has left the air but is still on the planet, so warming can turn it back into gas. Thermal escape and solar wind stripping send gas into space for good, and frost on the ground is no longer part of the atmosphere.",
-   "source": "Ch10.1 pt2 slide 8; Book 10.2, p. 292"
-  },
-  {
-   "id": "atm-19",
-   "q": "Which process ADDS gas to an atmosphere?",
-   "options": [
-    "Thermal escape",
-    "Sweeping by the solar wind",
-    "Condensation onto the surface",
-    "Outgassing from volcanoes",
-    "Chemical reactions with surface rock"
-   ],
-   "answer": 3,
-   "why": "Outgassing adds gas. The other four are ways to lose gas.",
-   "source": "Ch10.1 pt2 slides 7-8"
-  },
-  {
-   "id": "atm-20",
-   "q": "Which process REMOVES gas from an atmosphere?",
-   "options": [
-    "Evaporation of liquid on the surface",
-    "Sublimation of ice on the surface",
-    "Outgassing from volcanoes",
-    "Chemical reactions with the surface",
-    "Biological processes on Earth"
-   ],
-   "answer": 3,
-   "why": "Chemical reactions with surface rock lock gas away. Evaporation, sublimation, outgassing and life all add gas.",
-   "source": "Ch10.1 pt2 slides 7-8"
-  },
-  {
-   "id": "atm-f22",
-   "q": "Which pairing of a kind of light with what it mainly does to the gas in an atmosphere is correct?",
-   "options": [
-    "Infrared: knocks electrons off atoms",
-    "Visible light: mostly absorbed, making molecules vibrate",
-    "X rays: mostly pass straight through to the ground",
-    "Ultraviolet: breaks molecules apart",
-    "Infrared: mostly scattered, making the sky blue"
-   ],
-   "answer": 3,
-   "why": "UV (like X rays) can dissociate molecules. Infrared only makes greenhouse molecules vibrate and rotate; most visible light passes straight through, with blue scattered more than red; and X rays are absorbed high up, in the thermosphere.",
-   "source": "Ch10.1 pt3 slides 1-2"
-  },
-  {
-   "id": "atm-22",
-   "q": "Which kind of light do greenhouse gas molecules absorb, making them vibrate and rotate?",
-   "options": [
-    "X rays",
-    "Infrared",
-    "Visible light",
-    "Ultraviolet",
-    "Radio waves"
-   ],
-   "answer": 1,
-   "why": "Infrared photons are absorbed by greenhouse molecules, making them vibrate and rotate. X rays and UV ionize or dissociate; most visible light passes through.",
-   "source": "Ch10.1 pt3 slides 1-2"
-  },
-  {
-   "id": "atm-21",
-   "q": "What does ionization mean?",
-   "options": [
-    "Breaking a molecule into separate pieces",
-    "Making a molecule vibrate and rotate",
-    "Changing the direction a photon travels",
-    "Knocking electrons off atoms or molecules",
-    "Turning surface ice directly into gas"
-   ],
-   "answer": 3,
-   "why": "Ionization ejects electrons. Breaking molecules is dissociation; changing direction is scattering.",
-   "source": "Ch10.1 pt3 slide 1"
-  },
-  {
-   "id": "atm-23",
-   "q": "What happens to most of the visible light that enters Earth's atmosphere?",
-   "options": [
-    "Is absorbed by nitrogen molecules",
-    "Ionizes the oxygen molecules it meets",
-    "Passes through, though some is scattered",
-    "Is turned into infrared by the air",
-    "Is blocked by the ozone layer"
-   ],
-   "answer": 2,
-   "why": "Most visible photons are simply transmitted; some are scattered, blue more than red.",
-   "source": "Ch10.1 pt3 slides 1-2"
-  },
-  {
-   "id": "atm-x8-13",
-   "q": "Which of the following gases absorbs ultraviolet light best?",
-   "options": [
-    "the oxygen we breathe (O2)",
-    "hydrogen",
-    "nitrogen (N2)",
-    "ozone (O3)",
-    "carbon dioxide"
-   ],
-   "answer": 3,
-   "why": "Ozone (O3) is the strong ultraviolet absorber. That absorption heats Earth's stratosphere.",
-   "source": "Owner's Practice Test 4 (Q13)"
-  },
-  {
-   "id": "atm-f23",
-   "q": "Why can ultraviolet light break molecules apart, while infrared light only makes them vibrate and rotate?",
-   "options": [
-    "Ultraviolet photons carry much more energy than infrared photons",
-    "Infrared travels faster, so it passes through molecules",
-    "Ultraviolet comes from the Sun, while infrared comes only from the ground",
-    "Infrared is scattered away before it reaches any molecules",
-    "Ultraviolet is absorbed only by nitrogen, which breaks easily"
-   ],
-   "answer": 0,
-   "why": "Higher-energy light can do more. X-ray and UV photons have enough energy to ionize or dissociate molecules; infrared, the lowest-energy light here, can only set them vibrating and rotating. All light travels at the same speed, the Sun gives off infrared too, and ozone, not nitrogen, is the main UV absorber.",
-   "source": "Ch10.1 pt3 slides 1-2"
-  },
-  {
-   "id": "atm-24",
-   "q": "Why is the daytime sky blue?",
-   "options": [
-    "N₂ and O₂ scatter blue more than red",
-    "Air reflects the blue of the oceans",
-    "Ozone absorbs the red part of sunlight",
-    "The Sun gives off mostly blue light",
-    "Water vapour in the air is blue"
-   ],
-   "answer": 0,
-   "why": "Rayleigh scattering: N₂ and O₂ scatter shorter (blue) wavelengths much more, so blue light comes at us from all over the sky.",
-   "source": "Ch10.1 pt3 slides 2-3"
-  },
-  {
-   "id": "atm-25",
-   "q": "Why do sunsets look red?",
-   "options": [
-    "The light crosses more air and loses blue",
-    "Dust adds extra red light at sunset",
-    "The Sun itself cools down each evening",
-    "Ozone absorbs blue only at sunset",
-    "Clouds reflect red light from the ground"
-   ],
-   "answer": 0,
-   "why": "Near the horizon sunlight travels through much more air, so Rayleigh scattering removes most of the blue and the remaining light looks red and orange.",
-   "source": "Ch10.1 pt3 slide 3",
-   "img": {
-    "src": "img/atmospheres/sunset_p3-3.webp",
-    "alt": "A sunset over a fjord: a deep blue sky overhead fading to bright orange and red near the horizon between snowy mountains."
-   }
-  },
-  {
-   "id": "atm-f24",
-   "q": "What colour would the daytime sky be, seen from the surface of a world with no atmosphere?",
-   "options": [
-    "Blue, because the Sun's light is mostly blue to begin with",
-    "Red, because only red light can reach a bare surface",
-    "Black, because there is no gas to scatter sunlight toward you",
-    "White, because every colour reflects equally off the ground",
-    "Yellow, the same colour as the Sun's own disk"
-   ],
-   "answer": 2,
-   "why": "The sky glows only because gas scatters sunlight toward you from every direction. With no air nothing scatters the light, so the sky is black even in daytime, as in photos taken on the Moon. The Sun's light is not mostly blue: blue is simply scattered most.",
-   "source": "Ch10.1 pt3 slide 3"
-  },
-  {
-   "id": "atm-f25",
-   "q": "If air molecules scattered red light more strongly than blue light, what would we see?",
-   "options": [
-    "A blue sky and red sunsets, just as now",
-    "A black sky by day",
-    "A white sky and colourless sunsets",
-    "A green sky, halfway between the two",
-    "A reddish sky by day and bluish sunsets"
-   ],
-   "answer": 4,
-   "why": "The colour that is scattered most fills the sky, and the colour left in the direct beam after a long path through the air is what we see at sunset. Swap which colour is scattered more and the two swap: a reddish sky and bluish sunsets.",
-   "source": "Ch10.1 pt3 slide 3"
-  },
-  {
-   "id": "atm-f26",
-   "q": "When a greenhouse gas molecule absorbs an infrared photon, what happens to the energy?",
-   "options": [
-    "All of it is sent straight back down to the ground as a new photon",
-    "Most becomes heat; the rest is re-emitted as a photon in a random direction",
-    "It is destroyed, so the photon simply vanishes without a trace",
-    "It is stored inside the molecule forever and never released",
-    "It knocks an electron off the molecule, leaving a charged ion"
-   ],
-   "answer": 1,
-   "why": "Absorption and re-emission: the energy is mostly turned into motion (heat), and the rest is re-emitted as a new photon in a random direction, which is why only part of the infrared heads back down. Energy is not destroyed or stored forever, and knocking off electrons is ionization, done by X rays and UV.",
-   "source": "Ch10.1 pt3 slide 1; pt4 slide 4"
-  },
-  {
-   "id": "atm-x8-16",
-   "q": "Which of the following lists the layers of a generic planetary atmosphere in the correct order from lowest to highest altitude?",
-   "options": [
-    "stratosphere, thermosphere, troposphere, exosphere",
-    "troposphere, stratosphere, thermosphere, exosphere",
-    "troposphere, stratosphere, exosphere, thermosphere",
-    "exosphere, troposphere, stratosphere, thermosphere",
-    "stratosphere, troposphere, exosphere, thermosphere"
-   ],
-   "answer": 1,
-   "why": "From the ground up: troposphere (weather), stratosphere (ozone, only on Earth), thermosphere (absorbs X rays), exosphere (fades into space).",
-   "source": "Owner's Practice Test 4 (Q16)"
-  },
-  {
-   "id": "atm-x8-17",
-   "q": "Why doesn't Mars have a stratosphere?",
-   "options": [
-    "Its atmosphere does not contain enough of an ultraviolet-absorbing gas.",
-    "It lacks a strong enough magnetic field.",
-    "Its atmosphere does not contain enough greenhouse gases.",
-    "It is too small in size.",
-    "It is too far from the Sun."
-   ],
-   "answer": 0,
-   "why": "A stratosphere forms where a gas such as ozone absorbs solar ultraviolet and warms that layer. Mars (and Venus) lack enough ozone, so neither has a stratosphere.",
-   "source": "Owner's Practice Test 4 (Q17)"
-  },
-  {
-   "id": "atm-x8-18",
-   "q": "What is a stratosphere?",
-   "options": [
-    "a part of the atmosphere that absorbs ultraviolet light",
-    "a lowest layer in the atmosphere",
-    "a part of the atmosphere that absorbs optical light",
-    "the highest layer in an atmosphere",
-    "a part of the atmosphere that absorbs x-rays"
-   ],
-   "answer": 0,
-   "why": "The stratosphere is the layer above the troposphere where ozone absorbs ultraviolet light, so temperature rises with height. X rays are absorbed higher, in the thermosphere.",
-   "source": "Owner's Practice Test 4 (Q18)"
-  },
-  {
-   "id": "atm-x8-19",
-   "q": "What is the ionosphere?",
-   "options": [
-    "a layer of the atmosphere that is above the exosphere",
-    "a layer of the atmosphere characterized by the presence of ozone",
-    "a portion of the troposphere in which ions are common",
-    "a portion of the thermosphere in which the gas is ionized"
-   ],
-   "answer": 3,
-   "why": "Solar X rays ionize gas in the thermosphere; that ionized region is the ionosphere. Ozone belongs to the stratosphere.",
-   "source": "Owner's Practice Test 4 (Q19)"
-  },
-  {
-   "id": "atm-x8-20",
-   "q": "All the following statements are true. Which one explains why convection can occur in the troposphere but not in the stratosphere?",
-   "options": [
-    "The stratosphere contains significant amounts of ozone but the troposphere does not.",
-    "Temperature declines with altitude in the troposphere but increases with altitude in the stratosphere.",
-    "Clouds tend to form in the troposphere but not the stratosphere.",
-    "Atmospheric pressure is much greater in the troposphere than in the stratosphere."
-   ],
-   "answer": 1,
-   "why": "Convection needs warm air below cooler air, so the warm air can rise. In the troposphere it gets colder with height; in the stratosphere it gets warmer, so rising air stops.",
-   "source": "Owner's Practice Test 4 (Q20)"
-  },
-  {
-   "id": "atm-x8-9",
-   "q": "What is a magnetosphere?",
-   "options": [
-    "the layer of a planet in which its magnetic field is generated",
-    "the uppermost layer of any planetary atmosphere",
-    "a region of space around a planet in which the planet's magnetic field can trap charged particles",
-    "the region in a planet's atmosphere in which auroras occur"
-   ],
-   "answer": 2,
-   "why": "A magnetosphere is the region of space around a planet where its magnetic field controls charged particles, deflecting the solar wind and trapping some particles. The field is made in the core; auroras glow in the thermosphere.",
-   "source": "Owner's Practice Test 4 (Q9)"
-  },
-  {
-   "id": "atm-f56",
-   "q": "Going up through Earth's atmosphere, which quantity does NOT generally decrease?",
-   "options": [
-    "Air density",
-    "Exposure to ionizing radiation",
-    "Air pressure",
-    "Total thermal energy of the air",
-    "Number of molecules per cubic metre"
-   ],
-   "answer": 1,
-   "why": "Density, pressure, the number of molecules and so the total thermal energy all fall with height. Ionizing radiation (X rays, UV) increases with height, which is why the thermosphere heats upward. Temperature itself goes down and up.",
-   "source": "Ch10.1 pt3 slides 4-7; practice final x9-5"
-  },
-  {
-   "id": "atm-27",
-   "q": "What causes the temperature peak (the 'knee') in the stratosphere?",
-   "options": [
-    "Infrared given off by the ground",
-    "Ozone absorbing ultraviolet light",
-    "X rays arriving from the Sun",
-    "Charged solar wind particles",
-    "Convection from the troposphere"
-   ],
-   "answer": 1,
-   "why": "The peak matches the highest concentration of ozone, which absorbs ultraviolet light.",
-   "source": "Ch10.1 pt3 slide 5",
-   "img": {
-    "src": "img/atmospheres/layer_strato_p3-5.webp",
-    "alt": "The same temperature graph with the next band up boxed: temperature rises to a peak and then falls again, making a knee in the curve, at the height where the ultraviolet arrows from the Sun stop."
-   }
-  },
-  {
-   "id": "atm-29",
-   "q": "Why is Earth the only terrestrial planet with a stratosphere?",
-   "options": [
-    "It has the thickest atmosphere",
-    "It has no thermosphere",
-    "It has the strongest gravity",
-    "It is closest to the Sun",
-    "It has UV-absorbing ozone"
-   ],
-   "answer": 4,
-   "why": "Ozone (O₃) absorbs UV and warms the stratosphere. Venus and Mars have no ozone layer, so no stratosphere, though both have thermospheres and exospheres.",
-   "source": "Ch10.1 pt3 slide 8",
-   "img": {
-    "src": "img/atmospheres/planet_temps_p3-8.webp",
-    "alt": "Temperature against altitude for Venus, Earth and Mars. Venus starts far hotter at the ground and cools over a deep troposphere; only Earth's curve has a warm bump from its ozone layer; Mars stays cold. Arrows mark where each surface would be with no greenhouse effect: all below freezing."
-   }
-  },
-  {
-   "id": "atm-f27",
-   "q": "Why does the thermosphere get hotter with height?",
-   "options": [
-    "It is warmed from below by infrared rising from the ground",
-    "Ozone there absorbs more and more ultraviolet light",
-    "Convection carries warm air up from the troposphere",
-    "The higher gas gets more exposure to X rays and the solar wind",
-    "It is closer to the Sun, so sunlight heats it more strongly"
-   ],
-   "answer": 3,
-   "why": "The thermosphere is heated from above by ionizing radiation (X rays) and the solar wind, so the higher you go, the more exposure and the hotter the gas. Ground infrared warms the troposphere, ozone warms the stratosphere, and convection cannot rise through the stratosphere.",
-   "source": "Ch10.1 pt3 slide 6"
-  },
-  {
-   "id": "atm-f29",
-   "q": "What marks the boundary between one atmospheric layer and the next?",
-   "options": [
-    "The height where the air becomes too thin to breathe",
-    "The height where clouds stop forming",
-    "A change in whether temperature rises or falls with height",
-    "A sudden change in which gases are present",
-    "The height where the magnetic field begins"
-   ],
-   "answer": 2,
-   "why": "Layers are defined by how temperature changes with altitude: falling in the troposphere, rising then falling in the stratosphere, rising in the thermosphere. Density just falls smoothly with height, and the layers are not set by breathing, clouds or the magnetic field.",
-   "source": "Ch10.1 pt1 slide 5; pt3 slides 4-7"
-  },
-  {
-   "id": "atm-f30",
-   "q": "Which pairing of a layer and the main source that heats it is correct?",
-   "options": [
-    "Troposphere: X rays from the Sun",
-    "Thermosphere: infrared from the ground",
-    "Stratosphere: the solar wind",
-    "Troposphere: ozone absorbing ultraviolet",
-    "Stratosphere: ozone absorbing ultraviolet"
-   ],
-   "answer": 4,
-   "why": "Ozone absorbing UV heats the stratosphere. The troposphere is heated from below by infrared from the ground, and the thermosphere from above by X rays and the solar wind.",
-   "source": "Ch10.1 pt3 slides 4-6"
-  },
-  {
-   "id": "atm-26",
-   "q": "In which layer does almost all of Earth's weather happen?",
-   "options": [
-    "Exosphere",
-    "Thermosphere",
-    "Stratosphere",
-    "Troposphere",
-    "Magnetosphere"
-   ],
-   "answer": 3,
-   "why": "The troposphere, the lowest and densest layer, holds almost all weather: it cools with height, so convection stirs it. The stratosphere and higher layers have little or no weather, and the magnetosphere is not a layer of the air.",
-   "source": "Ch10.1 pt3 slide 4",
-   "img": {
-    "src": "img/atmospheres/layer_tropo_p3-4.webp",
-    "alt": "Graph of temperature against altitude in Earth's atmosphere with the lowest band boxed: the temperature falls steadily from the ground upward, and a loop of rising warm air sits by the ground."
-   }
-  },
-  {
-   "id": "atm-28",
-   "q": "Which layer is the main region of the ionosphere?",
-   "options": [
-    "Troposphere",
-    "Stratosphere",
-    "Thermosphere",
-    "Exosphere",
-    "Mesosphere"
-   ],
-   "answer": 2,
-   "why": "High up, X rays and UV ionize the thin gas of the thermosphere, so the ionosphere lies in the thermosphere. The troposphere and stratosphere are lower and denser, the exosphere is the thin outer fringe, and 'mesosphere' is only a name for the upper stratosphere.",
-   "source": "Ch10.1 pt3 slide 6",
-   "img": {
-    "src": "img/atmospheres/layer_thermo_p3-6.webp",
-    "alt": "The same graph with the high band boxed: temperature climbs steeply with height, and the X-ray arrows from the Sun stop in this layer."
-   }
-  },
-  {
-   "id": "atm-30",
-   "q": "What produces the auroras?",
-   "options": [
-    "Lightning flashes in the troposphere",
-    "Sunlight reflecting off the polar ice caps",
-    "Moonlight lighting clouds of water droplets",
-    "Ozone glowing in the stratosphere at night",
-    "Solar wind energizing the polar thermosphere"
-   ],
-   "answer": 4,
-   "why": "Charged particles from the solar wind energize the thermosphere near the magnetic poles, making it glow.",
-   "source": "Ch10.1 pt3 slide 9",
-   "img": {
-    "src": "img/atmospheres/magnetosphere_p3-9.webp",
-    "alt": "The solar wind streams from the Sun and bends around Earth's magnetic field, which is squashed on the Sun side and stretched into a long tail; aurora rings sit around the poles and charged particle belts circle the planet."
-   }
-  },
-  {
-   "id": "atm-f28",
-   "q": "Venus's troposphere is much deeper than Earth's. Why?",
-   "options": [
-    "Venus's surface is much hotter",
-    "Venus has an ozone layer above its troposphere",
-    "Venus has no thermosphere",
-    "Venus spins much faster, stretching its air",
-    "Venus is farther from the Sun"
-   ],
-   "answer": 0,
-   "why": "The troposphere is the layer where temperature falls with height from the warm surface; Venus's surface is so much hotter that this layer reaches much higher. Venus has no ozone layer (no stratosphere), it does have a thermosphere, it spins very slowly, and it is closer to the Sun.",
-   "source": "Ch10.1 pt3 slide 8"
-  },
-  {
-   "id": "atm-f31",
-   "q": "If all the ozone in Earth's atmosphere were destroyed, which layer would disappear?",
-   "options": [
-    "The troposphere",
-    "The stratosphere",
-    "The thermosphere",
-    "The exosphere",
-    "None of them: ozone does not affect the layers"
-   ],
-   "answer": 1,
-   "why": "The stratosphere exists because ozone absorbs UV and warms that middle region. Without ozone, Earth's temperature profile would look like those of Venus and Mars: a troposphere, a thermosphere and an exosphere, but no stratosphere.",
-   "source": "Ch10.1 pt3 slides 5, 8"
-  },
-  {
-   "id": "atm-9",
-   "q": "What are clouds made of?",
-   "options": [
-    "Steam rising off warm oceans and lakes",
-    "A complicated mixture of rare gases",
-    "Tiny water droplets condensed in cool air",
-    "Dust and smoke lifted off the ground",
-    "Pure water vapour, a white-coloured gas"
-   ],
-   "answer": 2,
-   "why": "Clouds are patches of air cool enough for tiny water droplets to condense. They are not steam or a special gas mix.",
-   "source": "Ch10.1 pt1 slide 13",
-   "img": {
-    "src": "img/atmospheres/clouds_p1-13.webp",
-    "alt": "Earth seen from orbit: towers of white cloud over a blue ocean, with a thin glowing blue line of air along the edge of the planet."
-   }
-  },
-  {
-   "id": "atm-10",
-   "q": "How much of the atmosphere's mass lies above the orbit of the International Space Station?",
-   "options": [
-    "About half of it",
-    "About a tenth of it",
-    "A minuscule fraction of it",
-    "None at all: the station orbits in completely empty space",
-    "Most of it, because the thinnest air takes up the most room"
-   ],
-   "answer": 2,
-   "why": "The station orbits above almost all of the air: only a minuscule fraction of the atmosphere's mass lies above it. It is not zero, because the atmosphere has no sharp edge and fades gradually into space; and most of the mass is low down, where the air is densest.",
-   "source": "Ch10.1 pt1 slide 14"
-  },
-  {
-   "id": "atm-x8-10",
-   "q": "Which of the following factors does NOT affect planetary temperature?",
-   "options": [
-    "Atmosphere thickness",
-    "Axial tilt",
-    "Orbital period",
-    "Rotation rate",
-    "Albedo"
-   ],
-   "answer": 2,
-   "why": "Temperature depends on distance from the Sun, albedo (reflectivity) and the atmosphere's greenhouse effect; tilt sets seasons and rotation sets how much the day and night sides differ. How long the orbit takes does not change how much sunlight arrives.",
-   "source": "Owner's Practice Test 4 (Q10)"
-  },
-  {
-   "id": "atm-32",
-   "q": "Which factor is the MAIN one in setting a planet's temperature?",
-   "options": [
-    "Its rotation rate",
-    "Its axial tilt",
-    "Its distance from the Sun",
-    "The length of its year",
-    "The strength of its magnetic field"
-   ],
-   "answer": 2,
-   "why": "Distance from the Sun is the main factor: closer planets receive more intense sunlight. Rotation rate and tilt change the day-night and winter-summer differences; the length of the year and the magnetic field are not on the list.",
-   "source": "Ch10.1 pt4 slide 1"
-  },
-  {
-   "id": "atm-f55",
-   "q": "Which change would NOT raise a planet's maximum (daytime) temperature?",
-   "options": [
-    "Tilting its axis more",
-    "Lowering its albedo",
-    "Adding water vapour to its air",
-    "Moving it closer to the Sun",
-    "Spinning faster on its axis"
-   ],
-   "answer": 4,
-   "why": "Faster rotation shortens the day, so the sunlit side has less time to heat up: day-night differences shrink and the maximum falls. More tilt gives hotter summers; lower albedo, more greenhouse gas (water vapour) and a closer orbit all warm the planet.",
-   "source": "Ch10.1 pt4 slide 1; practice final x9-10"
-  },
-  {
-   "id": "atm-33",
-   "q": "A planet's rotation slows down until one day lasts several Earth months. Which change is most likely?",
-   "options": [
-    "A much bigger difference between summer and winter",
-    "A much stronger greenhouse effect",
-    "A much higher albedo",
-    "No change in its temperatures at all",
-    "A much bigger difference between day and night temperatures"
-   ],
-   "answer": 4,
-   "why": "Rotation rate sets the day-night temperature difference: a long day lets the sunlit side bake and the dark side freeze, as on Mercury and the Moon. Seasons depend on axial tilt, not rotation.",
-   "source": "Ch10.1 pt4 slide 1"
-  },
-  {
-   "id": "atm-f32",
-   "q": "Mercury and the Moon have scorching days and frigid nights. Which two facts together explain this?",
-   "options": [
-    "They are the closest worlds to the Sun and have high albedos",
-    "They have thick CO₂ atmospheres and spin quickly on their axes",
-    "They have strong magnetic fields and no axial tilt at all",
-    "They spin slowly and have almost no air to carry heat around",
-    "They have large axial tilts and very short years"
-   ],
-   "answer": 3,
-   "why": "Rotation rate sets the day-night difference: a long day lets the sunlit side bake and the dark side freeze, and with almost no air nothing carries heat to the night side. Both are dark (low albedo) with no thick air, a magnetic field does not set temperature, and tilt affects seasons, not day and night. Being close to the Sun makes Mercury hot by day but cannot explain its frigid nights.",
-   "source": "Ch10.1 pt4 slide 1; pt4 slide 6"
-  },
-  {
-   "id": "atm-f33",
-   "q": "Two planets orbit at the same distance and have the same albedo. Planet A has a thick atmosphere rich in CO₂; planet B has almost none. Which has the warmer average surface?",
-   "options": [
-    "A, because a thicker atmosphere gives a stronger greenhouse effect",
-    "B, because with no air there are no clouds to block sunlight",
-    "Neither: with the same distance and albedo they must be equally warm",
-    "A, because thick air absorbs visible sunlight before it reaches the ground",
-    "B, because A's air carries heat away from its surface"
-   ],
-   "answer": 0,
-   "why": "Distance and albedo set how much sunlight is absorbed, so the two have the same 'no greenhouse' temperature. Atmosphere thickness sets the strength of the greenhouse effect: A's greenhouse gases send part of its infrared back down, so A ends up warmer. The albedos are equal by assumption, and visible sunlight passes through the air.",
-   "source": "Ch10.1 pt4 slides 2, 6"
-  },
-  {
-   "id": "atm-34",
-   "q": "Two planets orbit at the same distance and have identical atmospheres. Planet A is covered in fresh snow; planet B in dark rock. Which is true?",
-   "options": [
-    "A has the higher albedo, so it is warmer",
-    "A has the higher albedo, so it is cooler",
-    "B has the higher albedo, so it is cooler",
-    "They have the same albedo, so the same temperature",
-    "B reflects more sunlight, so it is warmer"
-   ],
-   "answer": 1,
-   "why": "Snow reflects most of the sunlight that hits it; dark rock reflects little. Albedo is the fraction reflected, and a higher albedo means less sunlight absorbed, so planet A is cooler.",
-   "source": "Ch10.1 pt4 slide 2"
-  },
-  {
-   "id": "atm-f35",
-   "q": "Which factor would change how different a planet's summers and winters are, but not how different its days and nights are?",
-   "options": [
-    "Rotation rate",
-    "Albedo",
-    "The strength of its magnetic field",
-    "Orbital period",
-    "Axial tilt"
-   ],
-   "answer": 4,
-   "why": "Tilt sets the summer-winter difference; rotation rate sets the day-night difference; albedo changes the overall temperature. The magnetic field and the orbital period are not among the temperature factors.",
-   "source": "Ch10.1 pt4 slide 1"
-  },
-  {
-   "id": "atm-f34",
-   "q": "In bright sunshine, why does a hand under a black shirt warm faster than a hand under a white shirt?",
-   "options": [
-    "Black cloth reflects more of the sunlight back onto the skin",
-    "White cloth absorbs the infrared given off by the hand",
-    "Black cloth has a low albedo, so it absorbs more of the sunlight",
-    "Black cloth traps a layer of warm air like a greenhouse",
-    "White cloth lets more of the sunlight through to the skin"
-   ],
-   "answer": 2,
-   "why": "Albedo is the fraction of light reflected. Black cloth reflects little and absorbs most of the sunlight, so it warms; white cloth reflects most of it. The same idea makes high-albedo planets cooler.",
-   "source": "Ch10.1 pt4 slide 2; Book 10.1, p. 281"
-  },
-  {
-   "id": "atm-x8-15",
-   "q": "Each option below ends the same way: eventually the temperature stabilizes because the heat lost rises rapidly with surface temperature. Which of them correctly describes the greenhouse effect?",
-   "options": [
-    "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases in the troposphere act like the roof of a greenhouse, preventing convection from transporting the warm, infrared-heated air away from the surface, raising the surface temperature.",
-    "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases slow down the escape of infrared radiation, so the surface temperature builds up.",
-    "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases absorb and re-emit a portion of this light back towards Earth, causing it to heat up further.",
-    "Sunlight heats up the Earth's surface, causing it to emit infrared wavelengths. Greenhouse gases absorb this light, heating up the atmosphere, which conducts thermal energy to the surface, increasing its temperature, too."
-   ],
-   "answer": 2,
-   "why": "Greenhouse gases absorb the surface's infrared light and re-emit it in random directions, so part of it heads back down and is absorbed by the surface again. The surface then cannot cool as fast as sunlight heats it, so it warms until the energy it loses matches the sunlight it receives. 'Slowing the escape' is a common but wrong explanation: the light still leaves at the speed of light. A real greenhouse works by stopping convection, and air warmed by infrared does not noticeably heat the ground.",
-   "source": "Owner's Practice Test 4 (Q15)"
-  },
-  {
-   "id": "atm-35",
-   "q": "Which statement correctly describes how greenhouse gases warm a planet's surface?",
-   "options": [
-    "They noticeably slow infrared photons on their way out to space",
-    "They warm the air, and that warm air then heats the ground below",
-    "They trap warm air near the ground, like the glass roof of a greenhouse",
-    "They absorb the surface's infrared and re-emit part of it back down",
-    "They absorb visible sunlight high up, before it can reach the ground"
-   ],
-   "answer": 3,
-   "why": "Greenhouse gases absorb infrared photons from the surface and re-emit them in random directions, so some head back down. Photons move at the speed of light, so they are not noticeably slowed; warm air does not noticeably heat the ground; and a glass greenhouse works by stopping warm air from rising.",
-   "source": "Ch10.1 pt4 slides 3-4, 8"
-  },
-  {
-   "id": "atm-f36",
-   "q": "Which popular statement about the greenhouse effect is WRONG?",
-   "options": [
-    "The surface gives off infrared after sunlight warms it",
-    "Greenhouse gases warm the planet by noticeably slowing the escape of infrared photons",
-    "Greenhouse gases re-emit infrared in random directions",
-    "Some re-emitted infrared travels back toward the surface",
-    "The surface warms until the energy it loses matches the sunlight it absorbs"
-   ],
-   "answer": 1,
-   "why": "Infrared photons travel at the speed of light, so any delay in the air is negligible: 'slowing the escape' is one of the wrong explanations. The other four statements are steps of the correct explanation.",
-   "source": "Ch10.1 pt4 slide 3"
-  },
-  {
-   "id": "atm-36",
-   "q": "Which of the following is NOT part of how the greenhouse effect warms a planet's surface?",
-   "options": [
-    "Warm air heating the ground by contact",
-    "The surface emitting infrared radiation",
-    "Greenhouse gases absorbing infrared photons",
-    "Photons re-emitted in random directions",
-    "Some photons travelling back to the surface"
-   ],
-   "answer": 0,
-   "why": "Air warmed by infrared does warm up, but it does not noticeably heat the surface, so it is not the reason for the greenhouse effect. The other four are the real steps.",
-   "source": "Ch10.1 pt4 slides 3-4"
-  },
-  {
-   "id": "atm-f38",
-   "q": "Air that absorbs infrared from the ground does warm up. Why is that NOT the reason the surface is warmer?",
-   "options": [
-    "Warm air barely heats the ground; infrared sent back down does",
-    "The warm air rises straight out of the atmosphere into space",
-    "Air cannot absorb any infrared light, so it never warms up",
-    "The warm air sits in the stratosphere, too far from the ground",
-    "Warm air cools the ground, because convection carries heat away"
-   ],
-   "answer": 0,
-   "why": "Air warming does happen, but warmed air does not noticeably heat the planet's surface. The surface is warmer because greenhouse gases send part of its infrared photons back, so it cannot cool as fast as the Sun heats it. Greenhouse gases do absorb infrared, and most of that absorption happens in the lowest layer.",
-   "source": "Ch10.1 pt4 slide 3"
-  },
-  {
-   "id": "atm-f39",
-   "q": "How does a glass greenhouse stay warm, and why is the atmosphere's greenhouse effect different?",
-   "options": [
-    "Glass slows infrared photons down; greenhouse gases speed them up",
-    "Both work the same way, by trapping the warm air near the ground",
-    "Glass stops warm air rising; greenhouse gases send infrared back down",
-    "Glass absorbs sunlight, while greenhouse gases reflect sunlight away",
-    "Glass sends infrared back down; greenhouse gases stop warm air rising"
-   ],
-   "answer": 2,
-   "why": "A glass greenhouse works mainly by blocking convection: warm air cannot rise and drift away. Greenhouse gases do nothing like that (convection carries on below them); they absorb the surface's infrared and re-emit a portion back down. That is why 'trapping heat like a greenhouse' is a wrong explanation.",
-   "source": "Ch10.1 pt4 slide 3; Book 10.1, p. 281"
-  },
-  {
-   "id": "atm-f37",
-   "q": "What is wrong with explaining the greenhouse effect as a blanket that traps heat?",
-   "options": [
-    "Blankets work by reflecting light, while greenhouse gases absorb it",
-    "Greenhouse gases are spread far too thin to cover the planet",
-    "Nothing: a heat-trapping blanket is exactly the correct picture",
-    "Nothing is stored: at balance, energy leaves as fast as sunlight arrives",
-    "Blankets keep things cool, so the comparison runs the wrong way"
-   ],
-   "answer": 3,
-   "why": "'Trapping' suggests energy piling up. In fact the planet settles into a balance in which the energy it loses equals the sunlight it absorbs; it just has to be warmer to get there, because part of the surface's infrared keeps being sent back down. The other options do not describe the real flaw.",
-   "source": "Ch10.1 pt4 slides 3, 5"
-  },
-  {
-   "id": "atm-37",
-   "q": "Why does the surface get warmer when greenhouse gases send some of its infrared photons back down?",
-   "options": [
-    "The returning photons carry more energy than the ones that left",
-    "The returning photons turn into visible light, which heats the ground better",
-    "A photon sent out and absorbed back is as if never sent, so cooling slows",
-    "The greenhouse gases add some energy of their own to each photon they return",
-    "The photons are held up in the air so long that heat piles up there"
-   ],
-   "answer": 2,
-   "why": "Emitting a photon and then reabsorbing it leaves the surface no cooler. With part of its infrared coming back, the surface cannot shed energy as fast as sunlight adds it, so its temperature rises.",
-   "source": "Ch10.1 pt4 slide 5"
-  },
-  {
-   "id": "atm-38",
-   "q": "After greenhouse gases are added to a planet's air, when does its surface temperature stop rising?",
-   "options": [
-    "When every infrared photon is trapped inside the atmosphere for good",
-    "When the air above has become just as hot as the surface",
-    "When no more infrared photons can escape out to space at all",
-    "It never stops: the planet keeps on warming forever",
-    "When the net infrared energy lost equals the sunlight energy arriving"
-   ],
-   "answer": 4,
-   "why": "The warmer surface gives off more infrared. The temperature climbs until the net photon energy lost matches the incoming sunlight, then stays steady. Photons still escape; it is a balance, not a trap.",
-   "source": "Ch10.1 pt4 slide 5"
-  },
-  {
-   "id": "atm-f40",
-   "q": "After greenhouse gases are added, a planet's surface settles at a new, warmer temperature. Compared with before, what is true at this new balance?",
-   "options": [
-    "The surface emits less infrared, so less energy escapes than before",
-    "No infrared escapes to space at all once the new balance is reached",
-    "The planet keeps gaining energy forever, so it never truly balances",
-    "The surface emits the same infrared as before, but it travels slower",
-    "The surface emits more infrared, and net loss again equals the sunlight in"
-   ],
-   "answer": 4,
-   "why": "A warmer surface glows more brightly in infrared. Part of it comes back, so the surface warms until the net loss again matches the sunlight coming in; then the temperature stays steady. Infrared still escapes, the planet stops gaining energy, and photons are not slowed.",
-   "source": "Ch10.1 pt4 slide 5"
-  },
-  {
-   "id": "atm-f42",
-   "q": "Why does only part of the infrared absorbed by greenhouse gases return to the surface?",
-   "options": [
-    "Half of the photons are destroyed at the moment they are absorbed",
-    "Only the infrared given off by the night side is ever sent back",
-    "The ozone layer reflects part of the infrared back out to space",
-    "Re-emission goes in random directions: some photons go up, some come down",
-    "Photons heading down are slowed, while the rest speed up and escape"
-   ],
-   "answer": 3,
-   "why": "Re-emission happens in random directions, so a fraction escapes to space and the rest travels back toward the surface; how big each fraction is depends on how much greenhouse gas there is. Photons are not destroyed or slowed, and ozone absorbs UV rather than reflecting infrared.",
-   "source": "Ch10.1 pt4 slide 4"
-  },
-  {
-   "id": "atm-f41",
-   "q": "What would happen to a planet's average surface temperature if the amount of greenhouse gas in its air doubled?",
-   "options": [
-    "It would stay the same, because the gases cannot hold any more heat",
-    "It would rise: a larger fraction of the infrared would come back down",
-    "It would fall, because the extra gas would block more sunlight",
-    "It would rise only at night, when the ground gives off infrared",
-    "It would fall, because more infrared would be re-emitted out to space"
-   ],
-   "answer": 1,
-   "why": "How much infrared comes back depends on how much greenhouse gas there is. More gas returns a larger fraction, so the surface must warm further before the escaping energy balances the sunlight again. Greenhouse gases let visible sunlight through, and they do not 'fill up'.",
-   "source": "Ch10.1 pt4 slides 4-5"
-  },
-  {
-   "id": "atm-x8-14",
-   "q": "Which list ranks these planets by the strength of their greenhouse effect, from weakest to strongest?",
-   "options": [
-    "Mars, Mercury, Earth, Venus",
-    "Mercury, Venus, Earth, Mars",
-    "Mercury, Earth, Mars, Venus",
-    "Mars, Earth, Venus, Mercury",
-    "Mercury, Mars, Earth, Venus"
-   ],
-   "answer": 4,
-   "why": "Mercury has almost no atmosphere and so no greenhouse warming; thin-aired Mars gets a little; Earth a moderate amount; thick-aired Venus an enormous amount. The strength follows the amount of greenhouse gas, not the distance from the Sun.",
-   "source": "Owner's Practice Test 4 (Q14)"
-  },
-  {
-   "id": "atm-f43",
-   "q": "Venus and Mars both have carbon dioxide atmospheres. Why is Venus's greenhouse effect enormous and Mars's small?",
-   "options": [
-    "Venus has vastly more CO₂, so far more infrared is sent back down",
-    "Venus's CO₂ is hotter because Venus is closer to the Sun",
-    "Mars's CO₂ reflects infrared away instead of absorbing it",
-    "Venus's bright clouds reflect much more of the sunlight",
-    "Mars is too far from the Sun to have any greenhouse effect"
-   ],
-   "answer": 0,
-   "why": "Greenhouse strength depends on the amount of greenhouse gas, set by atmosphere thickness. Same gas, very different amounts: Venus's air is enormously more massive than Mars's. Venus's bright clouds actually make its 'no greenhouse' temperature lower, CO₂ absorbs infrared on both worlds, and Mars does get a small greenhouse boost.",
-   "source": "Ch10.1 pt1 slides 4, 9, 11; pt4 slides 2, 6"
-  },
-  {
-   "id": "atm-f44",
-   "q": "Without any greenhouse effect, what would Earth's average surface temperature be like?",
-   "options": [
-    "About the same as now, because distance alone sets the temperature",
-    "Much hotter, because infrared would escape faster",
-    "Below freezing, too cold for liquid water to flow",
-    "Hotter than Venus is today",
-    "Below freezing only at night, and mild by day"
-   ],
-   "answer": 2,
-   "why": "Earth's 'no greenhouse' temperature, set by its distance and reflectivity alone, is below freezing on average. The greenhouse effect of its trace gases lifts the average to the mild temperatures that allow liquid water and life.",
-   "source": "Ch10.1 pt4 slide 6"
-  },
-  {
-   "id": "atm-31",
-   "q": "Venus is closer to the Sun than Earth, yet its 'no greenhouse' temperature would be lower than Earth's. Why?",
-   "options": [
-    "Its slow rotation lets its long night side freeze solid",
-    "It is actually farther from the Sun than Earth is",
-    "It has too little atmosphere to absorb any sunlight",
-    "Its bright clouds reflect most of the sunlight reaching it",
-    "Its carbon dioxide reflects infrared straight back to space"
-   ],
-   "answer": 3,
-   "why": "Without greenhouse warming, a world's temperature depends only on its distance and its reflectivity. Venus's bright clouds reflect most of the sunlight that reaches it, so it absorbs less than Earth does. Venus is not farther from the Sun, it has a very thick atmosphere, and CO₂ absorbs infrared rather than reflecting it. Its real, scorching temperature comes from its huge greenhouse effect.",
-   "source": "Ch10.1 pt4 slide 6 (Table 10.2)",
-   "img": {
-    "src": "img/atmospheres/gen_f_warming.webp",
-    "alt": "Four rows comparing the temperature without a greenhouse effect to the real average. Venus, very thick carbon dioxide air: below freezing, then a huge arrow to hotter than an oven. Earth: below freezing on average, a medium arrow to mild. Mars, thin air: far below freezing, a small arrow. Mercury and the Moon: no change."
-   }
-  },
-  {
-   "id": "atm-40",
-   "q": "Which statement about 'no greenhouse' temperatures is NOT correct?",
-   "options": [
-    "Venus would be far colder without its greenhouse effect",
-    "A world's 'no greenhouse' temperature depends on its distance from the Sun and its reflectivity",
-    "Mars gets only a little greenhouse warming because its air is thin",
-    "Without the greenhouse effect, Earth would average above freezing",
-    "Mercury and the Moon get no greenhouse warming"
-   ],
-   "answer": 3,
-   "why": "Without the greenhouse effect Earth would average below freezing; its trace greenhouse gases lift it to the mild temperatures that allow liquid water. The other statements are true.",
-   "source": "Ch10.1 pt4 slide 6"
-  },
-  {
-   "id": "ah-x8-22",
-   "q": "What is the Coriolis effect?",
-   "options": [
-    "A law of physics that explains why toilets flush the opposite way in Australia.",
-    "An effect involving straight-line motion being perceived as curved because the observer is rotating.",
-    "An effect that involves objects' trajectories curving on the surface of the Earth due to the atmosphere.",
-    "An effect that involves airborne spinning objects curving their trajectories in the direction of their rotation."
-   ],
-   "answer": 1,
-   "why": "On a rotating surface (a merry-go-round or a spinning planet), something moving in a straight line appears to curve to an observer turning with the surface.",
-   "source": "Owner's Practice Test 4 (Q22)"
-  },
-  {
-   "id": "ah-x8-23",
-   "q": "Which of the following is not caused by the Coriolis effect on Earth?",
-   "options": [
-    "Hurricanes swirl in opposite directions in the Northern and Southern hemispheres.",
-    "Water going down a drain swirls in opposite directions in the Northern and Southern hemispheres.",
-    "Air or objects moving northward in the Northern Hemisphere are deflected to the east.",
-    "Earth's global circulation cells are split into three separate cells in each hemisphere."
-   ],
-   "answer": 1,
-   "why": "The Coriolis effect only matters over large distances. A sink or toilet is far too small, so its swirl is set by its shape and how the water entered, not by hemisphere.",
-   "source": "Owner's Practice Test 4 (Q23)"
-  },
-  {
-   "id": "ah-x8-24",
-   "q": "Venus experiences the Coriolis effect, but it is much weaker compared to Earth. Which of the following explains why this is the case?",
-   "options": [
-    "Venus has a much thicker atmosphere",
-    "Venus is much hotter",
-    "Venus rotates much slower",
-    "Venus rotates backwards relative to its orbit",
-    "Venus is smaller than Earth"
-   ],
-   "answer": 2,
-   "why": "The Coriolis effect comes from rotation, and it is stronger on bigger, faster-spinning planets. Venus turns extremely slowly, so its Coriolis effect is weak and its circulation cells are not split up. Spinning backwards would only reverse the direction of the deflection, Venus is nearly Earth's size, and its thick, hot air does not weaken the effect.",
-   "source": "Owner's Practice Test 4 (Q24)"
-  },
-  {
-   "id": "ah-x8-21",
-   "q": "Which of the following describes a primary role of global circulation cells in a planet's atmosphere?",
-   "options": [
-    "They create severe weather such as thunderstorms.",
-    "They cause air to be diverted into hurricane-like swirls.",
-    "They transport heat from the equator toward the poles.",
-    "They keep the poles cold enough to have polar caps."
-   ],
-   "answer": 2,
-   "why": "Circulation cells carry heat from the warm equator toward the cooler poles: warm air rises at the equator, moves poleward high up, cools, sinks and flows back near the surface.",
-   "source": "Owner's Practice Test 4 (Q21)"
-  },
-  {
-   "id": "atm-43",
-   "q": "Air in the Northern Hemisphere moves from the tropics toward the middle latitudes. How is it deflected relative to the ground?",
-   "options": [
-    "Toward the west, because it falls behind the surface",
-    "Toward the east, because the solar wind pushes it",
-    "Not at all: the Coriolis effect acts only at the equator",
-    "Back toward the equator, where it came from",
-    "Toward the east, because it gets ahead of the slower-moving surface"
-   ],
-   "answer": 4,
-   "why": "Places nearer the equator circle Earth's axis faster. Air moving toward the pole keeps its faster eastward speed, gets ahead of the slower ground beneath it and travels east (to its right in the Northern Hemisphere). Falling behind and drifting west is what happens to air moving toward the equator, and the solar wind has nothing to do with it.",
-   "source": "Ch10.2 slide 4"
-  },
-  {
-   "id": "atm-f46",
-   "q": "Air near the ground flows from the middle latitudes toward the equator. How does the Coriolis effect change its path?",
-   "options": [
-    "It gets ahead of the slower ground beneath it and turns east",
-    "It falls behind the faster ground beneath it and turns west",
-    "It is not turned at all, because it moves toward the equator",
-    "It is turned straight upward, which starts convection",
-    "It speeds up and reaches the equator sooner than expected"
-   ],
-   "answer": 1,
-   "why": "Places nearer the equator circle the axis faster. Air moving toward the equator keeps its slower eastward speed, falls behind the ground and drifts west. That is why the trade winds blow from east to west. Getting ahead and drifting east is what happens to air moving toward the poles.",
-   "source": "Ch10.2 slides 3-4"
-  },
-  {
-   "id": "atm-42",
-   "q": "A sailor crossing the tropics rides the steady surface winds called the trade winds. Which way do they blow?",
-   "options": [
-    "From west to east",
-    "Only from north to south",
-    "From east to west",
-    "Straight upward, with convection",
-    "They reverse direction every day"
-   ],
-   "answer": 2,
-   "why": "The trade winds are the tropical easterlies, blowing from east to west. The westerlies at temperate latitudes blow west to east, and the polar easterlies east to west again.",
-   "source": "Ch10.2 slide 3"
-  },
-  {
-   "id": "ah-4",
-   "q": "Why do surface winds in the middle latitudes blow from west to east?",
-   "options": [
-    "Earth's magnetic field pushes the air eastward",
-    "Surface air there flows toward the equator and is turned eastward",
-    "The Sun heats the western side of continents first",
-    "Mountain ranges steer the winds eastward",
-    "Surface air there flows poleward, and the Coriolis effect turns it eastward"
-   ],
-   "answer": 4,
-   "why": "In the mid-latitude cells the surface air moves toward the poles; the Coriolis effect diverts it into eastward winds. In the cells nearest the equator and the poles the surface air flows toward the equator and becomes westward winds.",
-   "source": "Book 10.2, p. 288",
-   "img": {
-    "src": "img/atmospheres/gen_f_three_cells.webp",
-    "alt": "A globe with three loops of circulating air in each hemisphere. Labels: polar regions, polar easterlies blowing east to west; middle latitudes, westerlies blowing west to east; tropics near the equator, trade winds blowing east to west. The Coriolis effect turns north-south flow into east-west winds."
-   }
-  },
-  {
-   "id": "atm-f45",
-   "q": "A low-pressure storm forms in the Southern Hemisphere. Which way does it spin, and why?",
-   "options": [
-    "Counterclockwise, because the inflowing air turns to its right",
-    "Clockwise, because the inflowing air turns to its right",
-    "Counterclockwise, because the inflowing air turns to its left",
-    "It does not spin, because the Coriolis effect works only in the north",
-    "Clockwise, because the inflowing air turns to its left"
-   ],
-   "answer": 4,
-   "why": "In the Southern Hemisphere moving air turns to its left. Air flowing into a low is deflected left, which sets the storm turning clockwise, the opposite of northern storms (air turns right, storms spin counterclockwise). The Coriolis effect works in both hemispheres.",
-   "source": "Ch10.2 slide 4; Book 10.2, p. 287",
-   "img": {
-    "src": "img/atmospheres/coriolis_globe_c102-4.webp",
-    "alt": "Earth spinning with two low-pressure centres marked L: air flowing into the northern low curves so the storm turns counterclockwise, and the southern one turns clockwise."
-   }
-  },
-  {
-   "id": "ah-2",
-   "q": "Which statement about the Coriolis effect is NOT correct?",
-   "options": [
-    "It decides which way water swirls down a sink",
-    "It is stronger on larger, faster-rotating planets",
-    "It makes moving air turn right in the Northern Hemisphere",
-    "It splits Earth's circulation into three cells per hemisphere",
-    "It makes storms spin opposite ways in the two hemispheres"
-   ],
-   "answer": 0,
-   "why": "The Coriolis effect matters only when material moves hundreds of kilometres toward or away from the rotation axis. For a sink it is negligible; the bowl's shape and the water's starting motion decide.",
-   "source": "Book 10.2, pp. 287-289 (Common Misconceptions, p. 288)",
-   "img": {
-    "src": "img/atmhistory/gen_drain_scale.webp",
-    "alt": "Left: a hurricane hundreds of kilometres across whose spin is set by the Coriolis effect. Right: a small sink drain under a metre across, where the Coriolis effect is far too weak; the bowl's shape and how the water started moving decide which way it swirls."
-   }
-  },
-  {
-   "id": "ah-1",
-   "q": "If Earth did not rotate, how would air circulate between the equator and the poles?",
-   "options": [
-    "Winds would blow only east to west at every latitude",
-    "One large cell per hemisphere: air rises at the poles and sinks at the equator",
-    "Three cells per hemisphere, as it does today",
-    "Air would not circulate, because rotation is what moves it",
-    "One large cell per hemisphere: air rises at the equator and sinks at the poles"
-   ],
-   "answer": 4,
-   "why": "Heating alone drives warm equatorial air up and poleward, and cool polar air down and back along the surface: one cell per hemisphere. Rotation (the Coriolis effect) is what splits each one into three.",
-   "source": "Book 10.2, p. 287 (Figure 10.13)",
-   "img": {
-    "src": "img/atmhistory/gen_hadley.webp",
-    "alt": "Animation: a globe lit by the Sun from the right with one large loop of air in each hemisphere. Dots ride the loops: warm air rises at the equator and flows toward the poles high up, then cool polar air sinks and returns to the equator along the surface. The loops are drawn much taller than the few kilometres they really are."
-   }
-  },
-  {
-   "id": "atm-44",
-   "q": "Which change would turn Earth's six circulation cells into just two (one per hemisphere)?",
-   "options": [
-    "Removing all greenhouse gases",
-    "Stopping Earth's rotation",
-    "Tilting Earth's axis a little more",
-    "Making the Sun slightly brighter",
-    "Raising Earth's albedo"
-   ],
-   "answer": 1,
-   "why": "Without rotation there is no Coriolis effect, and convection alone makes one large north-south cell per hemisphere. Rotation is what breaks off the Hadley cells and makes three per hemisphere; greenhouse gases, tilt, the Sun's brightness and albedo change temperatures, not the number of cells.",
-   "source": "Ch10.2 slides 5-6"
-  },
-  {
-   "id": "atm-f47",
-   "q": "Venus and Mars both have weak Coriolis effects. Which pairing of each planet with its reason is correct?",
-   "options": [
-    "Venus: it is small; Mars: it rotates very slowly",
-    "Both: their atmospheres are mostly carbon dioxide",
-    "Venus: its atmosphere is too thick; Mars: it is too cold",
-    "Venus: it rotates very slowly; Mars: it is small",
-    "Both: they have no magnetic fields"
-   ],
-   "answer": 3,
-   "why": "The Coriolis effect is stronger on larger and faster-spinning planets. Venus is nearly Earth's size but turns extremely slowly; Mars spins about as fast as Earth but is much smaller. The make-up of the air, its thickness, temperature and magnetic fields do not set the Coriolis strength.",
-   "source": "Ch10.2 slide 7; Book 10.2, p. 289"
-  },
-  {
-   "id": "atm-45",
-   "q": "Why does Jupiter have many more opposing jet streams and air currents than Earth?",
-   "options": [
-    "It is farther from the Sun, so its air is much colder",
-    "Its air is mostly hydrogen and helium, which flow more easily",
-    "It has a much stronger magnetic field that steers its winds",
-    "It is larger and rotates faster, so its Coriolis effect is stronger",
-    "It reflects more sunlight, so its clouds heat unevenly"
-   ],
-   "answer": 3,
-   "why": "The number of circulation cells is a product of a planet's rotation speed and size. Jupiter is far bigger and spins faster, so the Coriolis effect splits its circulation into many more bands.",
-   "source": "Ch10.2 slide 7"
-  },
-  {
-   "id": "atm-f48",
-   "q": "Why does surface air in the middle-latitude cells flow the opposite way to the surface air in the cells nearest the equator and the poles?",
-   "options": [
-    "The cells interlock like gears, so neighbours turn it the other way",
-    "The middle cells are heated from above instead of from below",
-    "The middle cells lie in the opposite hemisphere from the others",
-    "The Coriolis effect switches off in the middle latitudes",
-    "Mountain ranges push the middle cells around backward"
-   ],
-   "answer": 0,
-   "why": "Earth's three cells per hemisphere mesh like gears: the middle cell is driven by the cells on either side, so its surface air flows poleward while theirs flows toward the equator. The Coriolis effect then turns the poleward flow eastward, making the westerlies.",
-   "source": "Ch10.2 slide 6; Book 10.2, p. 288"
-  },
-  {
-   "id": "ah-3",
-   "q": "In the Northern Hemisphere you launch a long-range missile at a distant target due north. Where should you aim to hit it?",
-   "options": [
-    "Directly at the target",
-    "Somewhat to the left (west)",
-    "Somewhat to the right (east)",
-    "Higher, but straight at the target",
-    "It depends on the time of day"
-   ],
-   "answer": 1,
-   "why": "Moving away from the equator, the missile keeps its faster eastward speed and gets ahead of the ground, curving to the right (east). Aiming somewhat left makes up for it.",
-   "source": "Book 10.2, pp. 287-288 (Think About It)"
-  },
-  {
-   "id": "atm-46",
-   "q": "Which of these is NOT one of the four causes of long-term climate change?",
-   "options": [
-    "A change in the planet's rotation rate",
-    "A change in the Sun's luminosity",
-    "A change in axial tilt",
-    "A change in albedo",
-    "A change in greenhouse gas content"
-   ],
-   "answer": 0,
-   "why": "The four causes are changes in the Sun's luminosity, axial tilt, albedo and greenhouse gas content. Rotation rate affects the day-night temperature difference, but it is not on the list.",
-   "source": "Ch10.2 slides 8-11"
-  },
-  {
-   "id": "atm-41",
-   "q": "Which statement best describes the difference between weather and climate?",
-   "options": [
-    "Weather is conditions at a place and time; climate is the steadier long-term average",
-    "Weather is the long-term average; climate is the conditions on a given day",
-    "Weather is set by permanent global features; climate changes hour by hour",
-    "Climate is harder to predict than weather because it covers more years",
-    "They are the same thing, just measured with different instruments"
-   ],
-   "answer": 0,
-   "why": "Weather is the state of the atmosphere at a specific place and time and is hard to predict far ahead. Climate is the long-term average of weather, more stable and predictable because permanent local and global features shape it.",
-   "source": "Ch10.2 slide 2"
-  },
-  {
-   "id": "atm-f53",
-   "q": "Two unusually cold winters in a row hit a city. What do they tell you about its climate?",
-   "options": [
-    "Very little: they are weather, and climate is the average over many years",
-    "The climate is cooling, because two years make a trend",
-    "The climate has changed, because climate is just the weather in a place",
-    "Nothing, because climate can never change",
-    "Its planet's axis tilt must have decreased"
-   ],
-   "answer": 0,
-   "why": "Weather is the state of the atmosphere at a particular place and time; climate is the long-term average. A couple of cold winters are weather. Only a trend over many years shows a change in climate, which does happen, usually slowly.",
-   "source": "Ch10.2 slide 2"
-  },
-  {
-   "id": "atm-48",
-   "q": "Which pair of changes would BOTH tend to cool a planet?",
-   "options": [
-    "More greenhouse gas and a higher albedo",
-    "Less greenhouse gas and a lower albedo",
-    "More greenhouse gas and a lower albedo",
-    "A brighter Sun and a lower albedo",
-    "Less greenhouse gas and a higher albedo"
-   ],
-   "answer": 4,
-   "why": "More greenhouse gas means a warmer planet and a higher albedo means a cooler one. So less greenhouse gas and more reflection both cool it.",
-   "source": "Ch10.2 slide 10"
-  },
-  {
-   "id": "ah-7",
-   "q": "Which change would tend to make Earth WARMER?",
-   "options": [
-    "Ice caps growing larger",
-    "Volcanic aerosols reaching the stratosphere",
-    "More smog particles in the air",
-    "Arctic sea ice melting into open water",
-    "Cutting down large areas of forest"
-   ],
-   "answer": 3,
-   "why": "Open water reflects much less sunlight than ice, so Earth absorbs more and warms. Growing ice, aerosols, smog and deforestation all raise reflectivity and tend to cool.",
-   "source": "Book 10.2, p. 291",
-   "img": {
-    "src": "img/atmhistory/gen_reflectivity.webp",
-    "alt": "Four cards. Reflect more and cool: ice and snow, more clouds, volcanic dust. Reflect less and warm: open water where sea ice was, shrinking ice caps. People raise reflectivity with smog and by cutting forests. People lower it with roads and cities and by melting Arctic sea ice."
-   }
-  },
-  {
-   "id": "ah-8",
-   "q": "If Earth's axis tilt increased a little, what would be the most likely result?",
-   "options": [
-    "Milder seasons and more ice, so a cooler Earth",
-    "More extreme seasons and less ice, so a warmer Earth",
-    "No change, because tilt does not affect climate",
-    "Shorter years, because the orbit would speed up",
-    "A runaway greenhouse effect from melting ice caps"
-   ],
-   "answer": 1,
-   "why": "Greater tilt means warmer summers and colder winters. The extra summer warmth keeps ice from building up, which lowers reflectivity and warms the planet overall.",
-   "source": "Book 10.2, pp. 290-291",
-   "img": {
-    "src": "img/atmospheres/gen_f_tilt.webp",
-    "alt": "Animation: Earth's tilted axis rocks slowly back and forth, drawn exaggerated. Cards: more tilt brings hotter summers, colder winters and less ice, so warmer overall; less tilt gives milder seasons and lets ice build up, so cooler, matching Earth's ice ages; the real change is small."
-   }
-  },
-  {
-   "id": "atm-f49",
-   "q": "Could the Sun's slow brightening explain a warming trend over the last few centuries?",
-   "options": [
-    "Yes: the Sun brightens noticeably every century",
-    "Yes: it is the most important cause of climate change",
-    "No: it is far too slow to matter over mere centuries",
-    "No: the Sun is actually getting dimmer as it ages",
-    "Only if Earth's axis tilt also increased at the same time"
-   ],
-   "answer": 2,
-   "why": "The Sun's luminosity is very gradually increasing, but the change only becomes noticeable over tens of millions of years or more. Over centuries it is negligible, and changes in greenhouse gases seem to matter most for long-term climate.",
-   "source": "Ch10.2 slide 8; Book 10.2, p. 290"
-  },
-  {
-   "id": "atm-f50",
-   "q": "A huge volcanic eruption blasts tiny particles high into the stratosphere. What is the most likely effect on climate?",
-   "options": [
-    "Warming for centuries, because the particles act as greenhouse gases",
-    "No effect at all, because particles fall out of the air within a day",
-    "Cooling for millions of years, because the eruption blocks the Sun",
-    "Warming, because the particles absorb ultraviolet in the stratosphere",
-    "Cooling for a few years, because the aerosols reflect sunlight"
-   ],
-   "answer": 4,
-   "why": "Volcanic aerosols raise a planet's reflectivity (albedo), and higher albedo means a cooler planet. In the stratosphere they can stay up for years, so the cooling lasts years, not days or millions of years. They are not greenhouse gases.",
-   "source": "Ch10.2 slide 10; Book 10.2, p. 291"
-  },
-  {
-   "id": "atm-f51",
-   "q": "Which factor seems to have had the biggest effect on the long-term climates of Venus, Earth and Mars?",
-   "options": [
-    "The Sun's slow brightening",
-    "Changes in greenhouse gas content",
-    "Changes in axial tilt",
-    "Changes in rotation rate",
-    "Changes in their distance from the Sun"
-   ],
-   "answer": 1,
-   "why": "Of the four causes of climate change, changes in greenhouse gases appear to have mattered most for all three worlds. The Sun's brightening is very slow, tilt changes drive smaller cycles such as ice ages, and rotation rate and orbital distance are not among the four causes.",
-   "source": "Ch10.2 slide 10; Book 10.2, p. 291"
-  },
-  {
-   "id": "atm-f52",
-   "q": "A planet's greenhouse gases increase and it warms. How could that warming then strengthen itself?",
-   "options": [
-    "Warmer air reflects more of the incoming sunlight back to space",
-    "The planet's axis tilts further as the planet warms up",
-    "The Sun brightens in response to the warmer planet",
-    "More water evaporates, adding greenhouse gas and raising the pressure",
-    "Warm air speeds up the escape of greenhouse gases into space"
-   ],
-   "answer": 3,
-   "why": "Warming can vaporize more water; water vapour is itself a greenhouse gas, so more infrared is sent back down and the extra gas raises the pressure. Cooling works the other way, freezing gases out. Losing greenhouse gas to space would weaken the warming, and the tilt and the Sun do not respond to a planet's temperature.",
-   "source": "Ch10.2 slide 10; Book 10.2, p. 291"
-  },
-  {
-   "id": "ah-6",
-   "q": "Weather can be forecast only about a week ahead, yet climate models give reliable long-term predictions. Why?",
-   "options": [
-    "Climate models use completely different physical laws",
-    "Climate is an average, and the chaotic details average out",
-    "Climate never changes, so it is easy to predict",
-    "Weather forecasts use too few computers",
-    "The butterfly effect only applies to climate, not weather"
-   ],
-   "answer": 1,
-   "why": "Weather is chaotic: tiny changes in starting conditions grow over time (the butterfly effect). Climate is the long-term average of weather, so those unpredictable details tend to cancel out.",
-   "source": "Book 10.2, p. 289 (Special Topic: Weather and Chaos)",
-   "img": {
-    "src": "img/atmhistory/gen_chaos.webp",
-    "alt": "Animation of a graph over a month with two forecast lines, blue and red, that start almost the same, stay together for the first few days and then wander completely apart. A grey band marks the long-term average, which stays predictable."
-   }
-  },
-  {
-   "id": "atm-f54",
-   "q": "The Sun was dimmer long ago, yet both Earth and Mars were warmer at times in the past. What does this show?",
-   "options": [
-    "The Sun was actually brighter long ago than it is now",
-    "Both planets orbited much closer to the Sun long ago",
-    "Other factors, like greenhouse gases, can outweigh the Sun",
-    "A planet's climate does not depend on sunlight at all",
-    "Neither planet had any atmosphere back then"
-   ],
-   "answer": 2,
-   "why": "If solar brightening were all that mattered, every planet would be warmer now than ever before. Past warm periods on a dimmer Sun mean other factors, above all greenhouse gas content, can outweigh it. The Sun really has brightened, and sunlight is still the planets' energy source.",
-   "source": "Ch10.2 slide 8; Book 10.2, p. 290"
   }
  ],
  "games": [
